@@ -1,0 +1,46 @@
+{
+  "source_repository": "https://github.com/genomicepidemiology/PathogenFinder2",
+  "revision": "3837caf6710da5da3038f5d1246dd82ab26e003a",
+  "files": [
+    {
+      "name": "METADATA_PF2DB.tsv",
+      "url": "https://raw.githubusercontent.com/genomicepidemiology/PathogenFinder2/3837caf6710da5da3038f5d1246dd82ab26e003a/data/PathogenFinder2_dataset/METADATA_PF2DB.tsv",
+      "resolved_url": "https://raw.githubusercontent.com/genomicepidemiology/PathogenFinder2/3837caf6710da5da3038f5d1246dd82ab26e003a/data/PathogenFinder2_dataset/METADATA_PF2DB.tsv",
+      "revision": "3837caf6710da5da3038f5d1246dd82ab26e003a",
+      "bytes": 7940211,
+      "sha256": "a82e392804f706b21196115c0c6c7134b60ebb0ff387ab0210dac4a36be8b645",
+      "expected_sha256": "a82e392804f706b21196115c0c6c7134b60ebb0ff387ab0210dac4a36be8b645",
+      "retrieved_at_utc": "2026-11-05T21:27:46.734939+00:00"
+    },
+    {
+      "name": "METADATA_2024strain.tsv",
+      "url": "https://raw.githubusercontent.com/genomicepidemiology/PathogenFinder2/3837caf6710da5da3038f5d1246dd82ab26e003a/data/PathogenFinder2_dataset/METADATA_2024strain.tsv",
+      "resolved_url": "https://raw.githubusercontent.com/genomicepidemiology/PathogenFinder2/3837caf6710da5da3038f5d1246dd82ab26e003a/data/PathogenFinder2_dataset/METADATA_2024strain.tsv",
+      "revision": "3837caf6710da5da3038f5d1246dd82ab26e003a",
+      "bytes": 1334964,
+      "sha256": "7b5364022c5325ea0e466cc41a6b3bfc8fae63b49a2b29c45892a4e7052c19bc",
+      "expected_sha256": "7b5364022c5325ea0e466cc41a6b3bfc8fae63b49a2b29c45892a4e7052c19bc",
+      "retrieved_at_utc": "2026-11-05T21:27:48.037105+00:00"
+    },
+    {
+      "name": "DataPF2.md",
+      "url": "https://raw.githubusercontent.com/genomicepidemiology/PathogenFinder2/3837caf6710da5da3038f5d1246dd82ab26e003a/docs/DataPF2.md",
+      "resolved_url": "https://raw.githubusercontent.com/genomicepidemiology/PathogenFinder2/3837caf6710da5da3038f5d1246dd82ab26e003a/docs/DataPF2.md",
+      "revision": "3837caf6710da5da3038f5d1246dd82ab26e003a",
+      "bytes": 2851,
+      "sha256": "638919f49b0cb237e21c3e9898beae8e315e2a779a5c7893913c944b8ab15f7e",
+      "expected_sha256": null,
+      "retrieved_at_utc": "2026-11-05T21:27:48.583868+00:00"
+    },
+    {
+      "name": "LICENSE.PathogenFinder2.txt",
+      "url": "https://raw.githubusercontent.com/genomicepidemiology/PathogenFinder2/3837caf6710da5da3038f5d1246dd82ab26e003a/LICENSE",
+      "resolved_url": "https://raw.githubusercontent.com/genomicepidemiology/PathogenFinder2/3837caf6710da5da3038f5d1246dd82ab26e003a/LICENSE",
+      "revision": "3837caf6710da5da3038f5d1246dd82ab26e003a",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "expected_sha256": null,
+      "retrieved_at_utc": "2026-11-05T21:27:48.994304+00:00"
+    }
+  ]
+}

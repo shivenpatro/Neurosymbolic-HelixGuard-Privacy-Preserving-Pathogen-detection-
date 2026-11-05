@@ -1,0 +1,125 @@
+{
+  "completed_at_utc": "2026-11-05T21:39:05.740957+00:00",
+  "phase": "PHASE1_ONLY_STOPPED_PENDING_PHASE2_APPROVAL",
+  "checks": {
+    "git_identity_main_exact_origin_zero_commits_empty_index": "PASS",
+    "deterministic_byte_recomputation_and_reversed_input_order": "PASS",
+    "four_phase0_reports_unchanged_and_original_state_prefix_snapshot_preserved": "PASS",
+    "four_pinned_source_hashes_and_readonly_attributes": "PASS",
+    "all_four_generated_csvs_parse_and_have_expected_counts": "PASS",
+    "independent_source_join_raw_labels_partitions_and_all_14_overlap_flags": "PASS",
+    "no_unknown_label_became_negative_and_no_synthetic_uncertain_rows": "PASS",
+    "unique_selected_metadata_components_and_six_quarantined_records": "PASS",
+    "exact_allowlisted_inventory_no_genomes_weights_packages_application_or_windowing": "PASS"
+  },
+  "git_and_recompute_commands": [
+    {
+      "command": "git rev-parse --show-toplevel",
+      "exit_code": 0,
+      "stdout": "D:/complete CSE/projects/capstone-final\n",
+      "stderr": ""
+    },
+    {
+      "command": "git branch --show-current",
+      "exit_code": 0,
+      "stdout": "main\n",
+      "stderr": ""
+    },
+    {
+      "command": "git remote get-url origin",
+      "exit_code": 0,
+      "stdout": "https://github.com/shivenpatro/Neurosymbolic-HelixGuard-Privacy-Preserving-Pathogen-detection-.git\n",
+      "stderr": ""
+    },
+    {
+      "command": "git remote get-url --push origin",
+      "exit_code": 0,
+      "stdout": "https://github.com/shivenpatro/Neurosymbolic-HelixGuard-Privacy-Preserving-Pathogen-detection-.git\n",
+      "stderr": ""
+    },
+    {
+      "command": "git rev-list --all --count",
+      "exit_code": 0,
+      "stdout": "0\n",
+      "stderr": ""
+    },
+    {
+      "command": "git diff --cached --name-only",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": "git status --short --branch",
+      "exit_code": 0,
+      "stdout": "## No commits yet on main\n?? PHASE0_BACTERIA_DATA_AUDIT.md\n?? PHASE0_MODEL_AND_CKKS_FEASIBILITY.md\n?? PHASE0_REPOSITORY_AUDIT.md\n?? PHASE0_SOLO_CRITICAL_PATH.md\n?? PHASE1_REPOSITORY_DATA_CONTRACT.md\n?? PROJECT_STATE.md\n?? data/\n?? docs/\n",
+      "stderr": ""
+    },
+    {
+      "command": "python -B docs/data/phase1_data_contract.py check",
+      "exit_code": 0,
+      "stdout": "{\n  \"algorithm\": \"helixguard-phase1-v1\",\n  \"artifact_sha256\": {\n    \"data/manifests/bacterial_cohort_proposed.csv\": \"192dab046d3a609e4bf68361af015392a55fa7d459f7e1f94f6e233109edbb8a\",\n    \"data/manifests/bacterial_main_later_overlaps.csv\": \"a60d712ce040f229ddaf710e751cf6da65897eb49a791425560f8f6f13c1709d\",\n    \"data/manifests/bacterial_metadata_group_review.csv\": \"d8d597f476b499302666c6976d9e7d4e4fc602d2983414d5e024708555f2ca2c\",\n    \"data/manifests/bacterial_selection_audit.csv\": \"968fbf90558f8be118e1c0585ece0a9718ffe92042ce526a86627ddc05cc818e\",\n    \"docs/data/phase1_selection_summary.json\": \"bb2af54c5038af1dc624144cc46171e844e4de9077b5f4ef1e137094adf5c0b2\"\n  },\n  \"biosample_available_in_source\": false,\n  \"cohort_organism_name_intersections\": {\n    \"train__test\": 2,\n    \"train__validation\": 3,\n    \"validation__test\": 0\n  },\n  \"cohort_taxonomy_id_intersections\": {\n    \"train__test\": 2,\n    \"train__validation\": 3,\n    \"validation__test\": 0\n  },\n  \"deterministic_reversed_input_check\": \"PASS\",\n  \"eligible_component_representatives\": 21051,\n  \"exclusion_reasons\": {\n    \"metadata_component_crosses_official_partitions\": 2,\n    \"metadata_component_has_conflicting_source_labels\": 4,\n    \"metadata_component_nonrepresentative\": 122,\n    \"not_selected_by_seeded_rank\": 20051\n  },\n  \"live_genome_resolution\": \"NOT_CHECKED\",\n  \"main_later_overlap_partition_counts\": {\n    \"1\": 4,\n    \"2\": 6,\n    \"4\": 2,\n    \"5\": 2\n  },\n  \"main_later_overlap_records\": 14,\n  \"metadata_components\": 21054,\n  \"quotas\": {\n    \"1\": {\n      \"No Pathogenic\": 46,\n      \"Pathogenic\": 154\n    },\n    \"2\": {\n      \"No Pathogenic\": 46,\n      \"Pathogenic\": 154\n    },\n    \"3\": {\n      \"No Pathogenic\": 46,\n      \"Pathogenic\": 154\n    },\n    \"4\": {\n      \"No Pathogenic\": 46,\n      \"Pathogenic\": 154\n    },\n    \"5\": {\n      \"No Pathogenic\": 46,\n      \"Pathogenic\": 154\n    }\n  },\n  \"seed\": \"20261106\",\n  \"selected_assembly_levels\": {\n    \"Chromosome\": 10,\n    \"Complete Genome\": 96,\n    \"Contig\": 527,\n    \"Scaffold\": 367\n  },\n  \"selected_later_overlap_records\": 0,\n  \"selected_missing_both_strain_fields\": 3,\n  \"selected_origin_db_strings\": {\n    \"ENA\": 152,\n    \"ENA, ENA\": 1,\n    \"ENA, ENA, ENA, ENA, NCBI\": 1,\n    \"ENA, ENA, ENA, NCBI, Patric (diseases)\": 1,\n    \"ENA, ENA, NCBI\": 6,\n    \"ENA, ENA, NCBI, Patric (diseases)\": 3,\n    \"ENA, NCBI\": 184,\n    \"ENA, NCBI, Patric (diseases)\": 135,\n    \"ENA, NCBI, Patric (diseases), Patric (diseases), Patric (diseases)\": 1,\n    \"ENA, NCBI, Patric (diseases), Patric (diseases), Patric (diseases), Patric (diseases), Patric (diseases), Patric (diseases)\": 1,\n    \"ENA, Patric (diseases)\": 102,\n    \"ENA, Patric (diseases), Patric (diseases)\": 3,\n    \"ENA, Patric (diseases), Patric (diseases), Patric (diseases), Patric (diseases), Patric (diseases)\": 1,\n    \"Extremophile\": 16,\n    \"Microbiome (HMP1)\": 37,\n    \"NCBI\": 45,\n    \"NCBI, Patric (diseases)\": 32,\n    \"NCBI, Patric (diseases), Patric (diseases), Patric (diseases)\": 2,\n    \"Patric (diseases)\": 96,\n    \"Patric (diseases), Patric (diseases)\": 3,\n    \"Patric (diseases), Patric (diseases), Patric (diseases), Patric (diseases), Patric (diseases)\": 1,\n    \"Patric (microbiome)\": 32,\n    \"Patric (microbiome), Microbiome (HMP1)\": 21,\n    \"Patric (nonpathogen)\": 21,\n    \"Patric (nonpathogen), Patric (microbiome)\": 38,\n    \"Patric (nonpathogen), Patric (probiotic)\": 2,\n    \"Patric (probiotic)\": 60,\n    \"Patric (probiotic), Patric (probiotic), Patric (probiotic)\": 1,\n    \"Patric (probiotic), Patric (probiotic), Patric (probiotic), Patric (probiotic)\": 1,\n    \"Patric (probiotic), Patric (probiotic), Patric (probiotic), Patric (probiotic), Patric (probiotic), Patric (probiotic), Patric (probiotic)\": 1\n  },\n  \"selected_rows\": 1000,\n  \"selected_split_counts\": {\n    \"test\": 200,\n    \"train\": 600,\n    \"validation\": 200\n  },\n  \"selected_split_labels\": {\n    \"test\": {\n      \"No Pathogenic\": 46,\n      \"Pathogenic\": 154\n    },\n    \"train\": {\n      \"No Pathogenic\": 138,\n      \"Pathogenic\": 462\n    },\n    \"validation\": {\n      \"No Pathogenic\": 46,\n      \"Pathogenic\": 154\n    }\n  },\n  \"selected_unique_organism_name_strings\": 494,\n  \"selected_unique_taxonomy_ids\": 494,\n  \"sequence_duplicate_and_homology_checks\": \"NOT_CHECKED_NO_SEQUENCE\",\n  \"source_hashes\": {\n    \"METADATA_2024strain.tsv\": \"7b5364022c5325ea0e466cc41a6b3bfc8fae63b49a2b29c45892a4e7052c19bc\",\n    \"METADATA_PF2DB.tsv\": \"a82e392804f706b21196115c0c6c7134b60ebb0ff387ab0210dac4a36be8b645\"\n  },\n  \"source_later_labels\": {\n    \"No Pathogenic\": 174,\n    \"Pathogenic\": 3703\n  },\n  \"source_later_rows\": 3877,\n  \"source_main_labels\": {\n    \"No Pathogenic\": 4882,\n    \"Pathogenic\": 16297\n  },\n  \"source_main_rows\": 21179,\n  \"source_partition_labels\": {\n    \"1\": {\n      \"No Pathogenic\": 977,\n      \"Pathogenic\": 3256\n    },\n    \"2\": {\n      \"No Pathogenic\": 977,\n      \"Pathogenic\": 3261\n    },\n    \"3\": {\n      \"No Pathogenic\": 976,\n      \"Pathogenic\": 3261\n    },\n    \"4\": {\n      \"No Pathogenic\": 976,\n      \"Pathogenic\": 3260\n    },\n    \"5\": {\n      \"No Pathogenic\": 976,\n      \"Pathogenic\": 3259\n    }\n  },\n  \"source_revision\": \"3837caf6710da5da3038f5d1246dd82ab26e003a\",\n  \"test_status\": \"SEALED_FOR_MODEL_TUNING_NOT_ACCESS_CONTROLLED\",\n  \"unknown_source_label_rows\": 0,\n  \"validation_mode\": \"check\",\n  \"window_count_decision\": \"UNRESOLVED_8_VERSUS_64_NOT_IMPLEMENTED\"\n}\n",
+      "stderr": ""
+    }
+  ],
+  "expected_worktree_files": [
+    "PHASE0_BACTERIA_DATA_AUDIT.md",
+    "PHASE0_MODEL_AND_CKKS_FEASIBILITY.md",
+    "PHASE0_REPOSITORY_AUDIT.md",
+    "PHASE0_SOLO_CRITICAL_PATH.md",
+    "PHASE1_REPOSITORY_DATA_CONTRACT.md",
+    "PROJECT_STATE.md",
+    "data/manifests/bacterial_cohort_proposed.csv",
+    "data/manifests/bacterial_main_later_overlaps.csv",
+    "data/manifests/bacterial_metadata_group_review.csv",
+    "data/manifests/bacterial_selection_audit.csv",
+    "data/source_metadata/DataPF2.md",
+    "data/source_metadata/LICENSE.PathogenFinder2.txt",
+    "data/source_metadata/METADATA_2024strain.tsv",
+    "data/source_metadata/METADATA_PF2DB.tsv",
+    "docs/data/BACTERIAL_COHORT_SELECTION_REPORT.md",
+    "docs/data/BACTERIAL_DATA_CONTRACT.md",
+    "docs/data/DATA_SOURCE_PROVENANCE.md",
+    "docs/data/PHASE1_COMMAND_LOG.md",
+    "docs/data/PROJECT_STATE_PHASE0_BASELINE.md",
+    "docs/data/phase0_baseline_hashes.json",
+    "docs/data/phase1_artifact_hashes.json",
+    "docs/data/phase1_data_contract.py",
+    "docs/data/phase1_selection_summary.json",
+    "docs/data/phase1_source_receipt.json",
+    "docs/data/phase1_validation.json"
+  ],
+  "git_administrative_files": [
+    ".git/HEAD",
+    ".git/config",
+    ".git/description",
+    ".git/hooks/applypatch-msg.sample",
+    ".git/hooks/commit-msg.sample",
+    ".git/hooks/fsmonitor-watchman.sample",
+    ".git/hooks/post-update.sample",
+    ".git/hooks/pre-applypatch.sample",
+    ".git/hooks/pre-commit.sample",
+    ".git/hooks/pre-merge-commit.sample",
+    ".git/hooks/pre-push.sample",
+    ".git/hooks/pre-rebase.sample",
+    ".git/hooks/pre-receive.sample",
+    ".git/hooks/prepare-commit-msg.sample",
+    ".git/hooks/push-to-checkout.sample",
+    ".git/hooks/sendemail-validate.sample",
+    ".git/hooks/update.sample",
+    ".git/info/exclude"
+  ],
+  "source_rows": {
+    "main": 21179,
+    "later": 3877
+  },
+  "csv_rows": {
+    "proposal": 1000,
+    "selection_audit": 21179,
+    "overlaps": 14,
+    "group_review": 6
+  },
+  "source_and_artifact_hash_check": "PASS",
+  "all_tests_are_metadata_or_repository_checks": true,
+  "model_ckks_application_tests_run": false
+}

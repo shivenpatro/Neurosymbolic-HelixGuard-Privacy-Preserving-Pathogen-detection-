@@ -1,0 +1,156 @@
+{
+  "algorithm": "helixguard-phase1-v1",
+  "biosample_available_in_source": false,
+  "cohort_organism_name_intersections": {
+    "train__test": 2,
+    "train__validation": 3,
+    "validation__test": 0
+  },
+  "cohort_taxonomy_id_intersections": {
+    "train__test": 2,
+    "train__validation": 3,
+    "validation__test": 0
+  },
+  "eligible_component_representatives": 21051,
+  "exclusion_reasons": {
+    "metadata_component_crosses_official_partitions": 2,
+    "metadata_component_has_conflicting_source_labels": 4,
+    "metadata_component_nonrepresentative": 122,
+    "not_selected_by_seeded_rank": 20051
+  },
+  "live_genome_resolution": "NOT_CHECKED",
+  "main_later_overlap_partition_counts": {
+    "1": 4,
+    "2": 6,
+    "4": 2,
+    "5": 2
+  },
+  "main_later_overlap_records": 14,
+  "metadata_components": 21054,
+  "quotas": {
+    "1": {
+      "No Pathogenic": 46,
+      "Pathogenic": 154
+    },
+    "2": {
+      "No Pathogenic": 46,
+      "Pathogenic": 154
+    },
+    "3": {
+      "No Pathogenic": 46,
+      "Pathogenic": 154
+    },
+    "4": {
+      "No Pathogenic": 46,
+      "Pathogenic": 154
+    },
+    "5": {
+      "No Pathogenic": 46,
+      "Pathogenic": 154
+    }
+  },
+  "seed": "20261106",
+  "selected_assembly_levels": {
+    "Chromosome": 10,
+    "Complete Genome": 96,
+    "Contig": 527,
+    "Scaffold": 367
+  },
+  "selected_later_overlap_records": 0,
+  "selected_missing_both_strain_fields": 3,
+  "selected_origin_db_strings": {
+    "ENA": 152,
+    "ENA, ENA": 1,
+    "ENA, ENA, ENA, ENA, NCBI": 1,
+    "ENA, ENA, ENA, NCBI, Patric (diseases)": 1,
+    "ENA, ENA, NCBI": 6,
+    "ENA, ENA, NCBI, Patric (diseases)": 3,
+    "ENA, NCBI": 184,
+    "ENA, NCBI, Patric (diseases)": 135,
+    "ENA, NCBI, Patric (diseases), Patric (diseases), Patric (diseases)": 1,
+    "ENA, NCBI, Patric (diseases), Patric (diseases), Patric (diseases), Patric (diseases), Patric (diseases), Patric (diseases)": 1,
+    "ENA, Patric (diseases)": 102,
+    "ENA, Patric (diseases), Patric (diseases)": 3,
+    "ENA, Patric (diseases), Patric (diseases), Patric (diseases), Patric (diseases), Patric (diseases)": 1,
+    "Extremophile": 16,
+    "Microbiome (HMP1)": 37,
+    "NCBI": 45,
+    "NCBI, Patric (diseases)": 32,
+    "NCBI, Patric (diseases), Patric (diseases), Patric (diseases)": 2,
+    "Patric (diseases)": 96,
+    "Patric (diseases), Patric (diseases)": 3,
+    "Patric (diseases), Patric (diseases), Patric (diseases), Patric (diseases), Patric (diseases)": 1,
+    "Patric (microbiome)": 32,
+    "Patric (microbiome), Microbiome (HMP1)": 21,
+    "Patric (nonpathogen)": 21,
+    "Patric (nonpathogen), Patric (microbiome)": 38,
+    "Patric (nonpathogen), Patric (probiotic)": 2,
+    "Patric (probiotic)": 60,
+    "Patric (probiotic), Patric (probiotic), Patric (probiotic)": 1,
+    "Patric (probiotic), Patric (probiotic), Patric (probiotic), Patric (probiotic)": 1,
+    "Patric (probiotic), Patric (probiotic), Patric (probiotic), Patric (probiotic), Patric (probiotic), Patric (probiotic), Patric (probiotic)": 1
+  },
+  "selected_rows": 1000,
+  "selected_split_counts": {
+    "test": 200,
+    "train": 600,
+    "validation": 200
+  },
+  "selected_split_labels": {
+    "test": {
+      "No Pathogenic": 46,
+      "Pathogenic": 154
+    },
+    "train": {
+      "No Pathogenic": 138,
+      "Pathogenic": 462
+    },
+    "validation": {
+      "No Pathogenic": 46,
+      "Pathogenic": 154
+    }
+  },
+  "selected_unique_organism_name_strings": 494,
+  "selected_unique_taxonomy_ids": 494,
+  "sequence_duplicate_and_homology_checks": "NOT_CHECKED_NO_SEQUENCE",
+  "source_hashes": {
+    "METADATA_2024strain.tsv": "7b5364022c5325ea0e466cc41a6b3bfc8fae63b49a2b29c45892a4e7052c19bc",
+    "METADATA_PF2DB.tsv": "a82e392804f706b21196115c0c6c7134b60ebb0ff387ab0210dac4a36be8b645"
+  },
+  "source_later_labels": {
+    "No Pathogenic": 174,
+    "Pathogenic": 3703
+  },
+  "source_later_rows": 3877,
+  "source_main_labels": {
+    "No Pathogenic": 4882,
+    "Pathogenic": 16297
+  },
+  "source_main_rows": 21179,
+  "source_partition_labels": {
+    "1": {
+      "No Pathogenic": 977,
+      "Pathogenic": 3256
+    },
+    "2": {
+      "No Pathogenic": 977,
+      "Pathogenic": 3261
+    },
+    "3": {
+      "No Pathogenic": 976,
+      "Pathogenic": 3261
+    },
+    "4": {
+      "No Pathogenic": 976,
+      "Pathogenic": 3260
+    },
+    "5": {
+      "No Pathogenic": 976,
+      "Pathogenic": 3259
+    }
+  },
+  "source_revision": "3837caf6710da5da3038f5d1246dd82ab26e003a",
+  "test_status": "SEALED_FOR_MODEL_TUNING_NOT_ACCESS_CONTROLLED",
+  "unknown_source_label_rows": 0,
+  "window_count_decision": "UNRESOLVED_8_VERSUS_64_NOT_IMPLEMENTED"
+}

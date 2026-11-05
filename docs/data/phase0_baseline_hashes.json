@@ -1,0 +1,11 @@
+{
+  "baseline_sha256": {
+    "PHASE0_BACTERIA_DATA_AUDIT.md": "969253c0f23598a51ce1d05aad098f5be1ac0ea120654fa12bc509dbd7ce0905",
+    "PHASE0_MODEL_AND_CKKS_FEASIBILITY.md": "c02be8eba6fcecc6a83dbc4ba552bd06680d691af7fd4cd8a23451e3cd9df0e6",
+    "PHASE0_REPOSITORY_AUDIT.md": "f72d534aceb8dbf7878165fceb6f7cc0611afa8c1eb2d6b6b2be685aff80827c",
+    "PHASE0_SOLO_CRITICAL_PATH.md": "2a3afbb9d0ad0d03c229280259ff3a1921b5ba51d3858ffa9f652f0181acff3d",
+    "PROJECT_STATE.md": "5603cbc3b01fcd36b828d2829d6780d25de5607eb21f12fe82a59d8a75db58af"
+  },
+  "original_state_bytes": 6717,
+  "state_preservation_path": "docs/data/PROJECT_STATE_PHASE0_BASELINE.md"
+}

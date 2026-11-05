@@ -1,0 +1,77 @@
+# Isolated Python environments and generated Python/tool caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# Local credentials and environment files
+.env
+.env.*
+secrets/
+*.secret
+
+# Downloaded pretrained artifacts, checkpoints and model caches
+.model_cache/
+.hf_cache/
+models/
+pretrained_models/
+weights/
+checkpoints/
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.h5
+
+# Genome/sequence acquisition (metadata and manifests stay tracked)
+data/genomes/
+data/raw_sequences/
+*.fasta
+*.fa
+*.fna
+*.faa
+*.ffn
+*.frn
+*.fastq
+*.fq
+*.fasta.gz
+*.fa.gz
+*.fna.gz
+*.faa.gz
+*.fastq.gz
+*.fq.gz
+*.gbff
+*.gbff.gz
+
+# Generated embedding caches
+embeddings/
+embedding_cache/
+data/embeddings/
+*.npy
+*.npz
+*.hdf5
+
+# Temporary job output and potentially sensitive runtime logs
+tmp/
+temp/
+outputs/
+runtime_logs/
+logs/
+*.log
+
+# Cryptographic secret material and generated ciphertext artifacts
+keys/
+crypto_keys/
+*.key
+*.pem
+*.p12
+*.pfx
+*.der
+*.ciphertext

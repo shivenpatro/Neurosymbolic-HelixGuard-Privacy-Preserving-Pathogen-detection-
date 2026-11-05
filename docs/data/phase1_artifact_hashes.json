@@ -1,0 +1,30 @@
+{
+  "excludes_own_self_hash": true,
+  "files": {
+    "PHASE0_BACTERIA_DATA_AUDIT.md": "969253c0f23598a51ce1d05aad098f5be1ac0ea120654fa12bc509dbd7ce0905",
+    "PHASE0_MODEL_AND_CKKS_FEASIBILITY.md": "c02be8eba6fcecc6a83dbc4ba552bd06680d691af7fd4cd8a23451e3cd9df0e6",
+    "PHASE0_REPOSITORY_AUDIT.md": "f72d534aceb8dbf7878165fceb6f7cc0611afa8c1eb2d6b6b2be685aff80827c",
+    "PHASE0_SOLO_CRITICAL_PATH.md": "2a3afbb9d0ad0d03c229280259ff3a1921b5ba51d3858ffa9f652f0181acff3d",
+    "PHASE1_REPOSITORY_DATA_CONTRACT.md": "7f67273c8198b73b6bd397e25c3a7abcfa6047db74c8f27df2f09966293b292f",
+    "PROJECT_STATE.md": "31f5f9f654e0b4d59475c4c9e13567c304aaa5014f8f10ac1f89e2c9e22ca725",
+    "data/manifests/bacterial_cohort_proposed.csv": "192dab046d3a609e4bf68361af015392a55fa7d459f7e1f94f6e233109edbb8a",
+    "data/manifests/bacterial_main_later_overlaps.csv": "a60d712ce040f229ddaf710e751cf6da65897eb49a791425560f8f6f13c1709d",
+    "data/manifests/bacterial_metadata_group_review.csv": "d8d597f476b499302666c6976d9e7d4e4fc602d2983414d5e024708555f2ca2c",
+    "data/manifests/bacterial_selection_audit.csv": "968fbf90558f8be118e1c0585ece0a9718ffe92042ce526a86627ddc05cc818e",
+    "data/source_metadata/DataPF2.md": "638919f49b0cb237e21c3e9898beae8e315e2a779a5c7893913c944b8ab15f7e",
+    "data/source_metadata/LICENSE.PathogenFinder2.txt": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "data/source_metadata/METADATA_2024strain.tsv": "7b5364022c5325ea0e466cc41a6b3bfc8fae63b49a2b29c45892a4e7052c19bc",
+    "data/source_metadata/METADATA_PF2DB.tsv": "a82e392804f706b21196115c0c6c7134b60ebb0ff387ab0210dac4a36be8b645",
+    "docs/data/BACTERIAL_COHORT_SELECTION_REPORT.md": "641455b1e63f1a81b9cf3ad3eaae9396c62e770adf163b208c958f8712d1c163",
+    "docs/data/BACTERIAL_DATA_CONTRACT.md": "3633a48cf4394adb70d20e077b389e9bd5632e87897a58922f0f20713e5965c7",
+    "docs/data/DATA_SOURCE_PROVENANCE.md": "7caef87f311a420a42b7a036e1fe9dd07f0821d1338c2ce0332c6dd982170d14",
+    "docs/data/PHASE1_COMMAND_LOG.md": "eb14a642f8094303ec0097b2a533fc7bee1709ce4a731b47efc3557f6d295da0",
+    "docs/data/PROJECT_STATE_PHASE0_BASELINE.md": "5603cbc3b01fcd36b828d2829d6780d25de5607eb21f12fe82a59d8a75db58af",
+    "docs/data/phase0_baseline_hashes.json": "369b86f1efd8d7797bfaa4af2675bb50ed99e854d34170094eb1cc34501cab8d",
+    "docs/data/phase1_data_contract.py": "11ecb4702807e0c6e485551a9156b3f2594d262ff38ef80697e55c40545f629a",
+    "docs/data/phase1_selection_summary.json": "bb2af54c5038af1dc624144cc46171e844e4de9077b5f4ef1e137094adf5c0b2",
+    "docs/data/phase1_source_receipt.json": "ce4e51f05e0d88a1e92bd6cc1778f741bf828f254c6c8c5426f5abe5ee099617",
+    "docs/data/phase1_validation.json": "e94e92e3d841c1a4e3d89d18746d7136136462b5745ea42d0da0b2ac31dda354"
+  },
+  "hash_algorithm": "SHA256"
+}
