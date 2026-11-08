@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:helixguard:schema:evidence:v1",
+  "title": "HelixGuard Administrative Evidence Record",
+  "description": "Metadata-only administrative evidence. This schema does not represent biological findings or predictions.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "evidence_id",
+    "schema_version",
+    "subject_reference",
+    "evidence_type",
+    "evidence_status",
+    "source_reference",
+    "source_version",
+    "evidence_reference",
+    "reviewer_reference",
+    "decision_timestamp",
+    "uncertainty_status",
+    "limitation_notes",
+    "data_classification"
+  ],
+  "properties": {
+    "evidence_id": {"type": "string", "minLength": 1},
+    "schema_version": {"const": "helixguard-evidence-v1"},
+    "subject_reference": {"type": "string", "minLength": 1},
+    "evidence_type": {
+      "enum": [
+        "ACQUISITION_RECEIPT",
+        "PROVENANCE_REVIEW",
+        "SOURCE_TERMS_REVIEW",
+        "TAXONOMY_METADATA_REVIEW",
+        "BIOSAMPLE_METADATA_REVIEW",
+        "HOMOLOGY_REVIEW_STATUS",
+        "FEATURE_CONTRACT_APPROVAL",
+        "OWNER_APPROVAL",
+        "EXPERIMENT_RECORD_REFERENCE"
+      ]
+    },
+    "evidence_status": {
+      "enum": ["PRESENT", "MISSING", "PENDING", "REVIEW_REQUIRED", "APPROVED", "REJECTED", "CONFLICTING", "QUARANTINED", "NOT_APPLICABLE"]
+    },
+    "source_reference": {"type": "string", "minLength": 1},
+    "source_version": {"type": "string", "minLength": 1},
+    "evidence_reference": {"type": "string", "minLength": 1},
+    "reviewer_reference": {"type": "string"},
+    "decision_timestamp": {"type": "string"},
+    "uncertainty_status": {"enum": ["NONE_RECORDED", "EXPLICIT", "UNRESOLVED", "CONFLICTING", "NOT_APPLICABLE"]},
+    "limitation_notes": {"type": "string", "minLength": 1},
+    "data_classification": {"type": "string", "minLength": 1}
+  }
+}

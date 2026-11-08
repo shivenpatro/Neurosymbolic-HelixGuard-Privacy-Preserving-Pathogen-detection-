@@ -1,0 +1,9 @@
+{
+  "cross_split_identical_biosample_groups": 0,
+  "evidence_source": "data/reports/phase3e/metadata_lookup_2026-11-07/ncbi_assembly_metadata.jsonl",
+  "limitation": "This does not establish species, strain, isolate or sequence-homology independence.",
+  "manifest_sha256": "192dab046d3a609e4bf68361af015392a55fa7d459f7e1f94f6e233109edbb8a",
+  "records_with_biosample_id": 1000,
+  "schema_version": "helixguard-biosample-cross-split-evidence-v1",
+  "status": "RESOLVED_WITH_EVIDENCE"
+}

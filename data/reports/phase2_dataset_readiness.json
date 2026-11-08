@@ -1,0 +1,303 @@
+{
+  "blockers": [
+    "780 development records remain NOT_ACQUIRED; sealed-test acquisition is separately controlled.",
+    "800 development records lack human-verified provenance in the eligibility ledger.",
+    "800 development records are not established as ELIGIBLE.",
+    "Validation acquired records: 0 of 200.",
+    "Persistent metadata, BioProject, source-terms, Feature Contract and eligibility decisions remain incomplete.",
+    "Sequence-homology independence has not been assessed; sealed-test custody remains protected and incomplete."
+  ],
+  "class_counts": {
+    "acquired": {
+      "test": {
+        "source_labels": {
+          "No Pathogenic": 0,
+          "Pathogenic": 0
+        },
+        "total": 0
+      },
+      "train": {
+        "source_labels": {
+          "No Pathogenic": 5,
+          "Pathogenic": 15
+        },
+        "total": 20
+      },
+      "validation": {
+        "source_labels": {
+          "No Pathogenic": 0,
+          "Pathogenic": 0
+        },
+        "total": 0
+      }
+    },
+    "eligible": {
+      "test": {
+        "source_labels": {
+          "No Pathogenic": 0,
+          "Pathogenic": 0
+        },
+        "total": 0
+      },
+      "train": {
+        "source_labels": {
+          "No Pathogenic": 0,
+          "Pathogenic": 0
+        },
+        "total": 0
+      },
+      "validation": {
+        "source_labels": {
+          "No Pathogenic": 0,
+          "Pathogenic": 0
+        },
+        "total": 0
+      }
+    },
+    "proposed": {
+      "test": {
+        "source_labels": {
+          "No Pathogenic": 46,
+          "Pathogenic": 154
+        },
+        "total": 200
+      },
+      "train": {
+        "source_labels": {
+          "No Pathogenic": 138,
+          "Pathogenic": 462
+        },
+        "total": 600
+      },
+      "validation": {
+        "source_labels": {
+          "No Pathogenic": 46,
+          "Pathogenic": 154
+        },
+        "total": 200
+      }
+    }
+  },
+  "classifier_status": "CLASSIFIER_NOT_TRAINED",
+  "cohort_options": {
+    "option_a_original_1000": {
+      "acquired": 20,
+      "eligible": 0,
+      "proposed": 1000,
+      "remaining_acquisition": 980,
+      "status": "PRESERVED_NOT_READY"
+    },
+    "option_b_smaller_cohort": {
+      "candidate_class_counts": {
+        "test": {
+          "source_labels": {
+            "No Pathogenic": 0,
+            "Pathogenic": 0
+          },
+          "total": 0
+        },
+        "train": {
+          "source_labels": {
+            "No Pathogenic": 5,
+            "Pathogenic": 15
+          },
+          "total": 20
+        },
+        "validation": {
+          "source_labels": {
+            "No Pathogenic": 0,
+            "Pathogenic": 0
+          },
+          "total": 0
+        }
+      },
+      "candidate_partition_counts": {
+        "test": 0,
+        "train": 20,
+        "validation": 0
+      },
+      "currently_acquired_candidate_records": 20,
+      "currently_eligible_records": 0,
+      "limitation": "The acquired pilot has training records only and cannot establish a training/validation experiment.",
+      "required_approval": "Project owner and qualified reviewer approval before any cohort or partition revision.",
+      "status": "NOT_PROPOSED_NOT_APPROVED"
+    }
+  },
+  "counts": {
+    "acquired": 20,
+    "acquired_metadata_review_cases": 2,
+    "acquired_records_in_cross_split_bioproject_groups": 3,
+    "administrative_register_rows": 1000,
+    "cross_split_bioproject_groups": 32,
+    "cross_split_identical_biosample_groups": 0,
+    "eligible": 0,
+    "metadata_review_cases": 148,
+    "outstanding": 980,
+    "proposed": 1000,
+    "provenance_verified": 0,
+    "quarantined": 1
+  },
+  "data_acquisition": "INCOMPLETE",
+  "dataset_eligibility": "NOT_ESTABLISHED",
+  "feature_contract_decisions": {
+    "owner_approvals_completed": 0,
+    "review_register": "data/governance/pretraining/feature_contract_review_register.csv",
+    "specialist_recommendations_completed": 0,
+    "total_contracts": 6
+  },
+  "generated_at_utc": "2026-11-07T22:33:55.191298+00:00",
+  "known_risks": {
+    "cross_split_bioproject_groups": 32,
+    "cross_split_identical_biosample_groups": 0,
+    "metadata_review_cases": 148,
+    "sealed_test_outcomes_accessed": false,
+    "sequence_homology_independence": "NOT_ASSESSED",
+    "taxonomy_intersections": [
+      "195",
+      "550",
+      "33038",
+      "40324",
+      "61645"
+    ]
+  },
+  "manifest": {
+    "path": "data/manifests/bacterial_cohort_proposed.csv",
+    "records": 1000,
+    "sha256": "192dab046d3a609e4bf68361af015392a55fa7d459f7e1f94f6e233109edbb8a",
+    "splits": {
+      "test": 200,
+      "train": 600,
+      "validation": 200
+    },
+    "unchanged": true
+  },
+  "metadata_review_workflow": {
+    "affecting_acquired_records": 2,
+    "by_partition": {
+      "test": 26,
+      "train": 96,
+      "validation": 26
+    },
+    "completed": 0,
+    "decision_register": "data/governance/pretraining/review_decisions.csv",
+    "decision_template": "data/governance/pretraining/review_decision_template.csv",
+    "pending": 148,
+    "requiring_additional_evidence": 148,
+    "total": 148
+  },
+  "outcome": "PHASE2_DATASET_FINALIZATION_BLOCKED",
+  "partitions": {
+    "test": {
+      "acquired": 0,
+      "awaiting_review": 200,
+      "class_counts": {
+        "No Pathogenic": {
+          "acquired": 0,
+          "eligible": 0,
+          "proposed": 46,
+          "provenance_verified": 0
+        },
+        "Pathogenic": {
+          "acquired": 0,
+          "eligible": 0,
+          "proposed": 154,
+          "provenance_verified": 0
+        }
+      },
+      "eligible": 0,
+      "outstanding": 200,
+      "proposed": 200,
+      "provenance_verified": 0,
+      "quarantined": 0,
+      "source_label_traceable": 200
+    },
+    "train": {
+      "acquired": 20,
+      "awaiting_review": 599,
+      "class_counts": {
+        "No Pathogenic": {
+          "acquired": 5,
+          "eligible": 0,
+          "proposed": 138,
+          "provenance_verified": 0
+        },
+        "Pathogenic": {
+          "acquired": 15,
+          "eligible": 0,
+          "proposed": 462,
+          "provenance_verified": 0
+        }
+      },
+      "eligible": 0,
+      "outstanding": 580,
+      "proposed": 600,
+      "provenance_verified": 0,
+      "quarantined": 1,
+      "source_label_traceable": 600
+    },
+    "validation": {
+      "acquired": 0,
+      "awaiting_review": 200,
+      "class_counts": {
+        "No Pathogenic": {
+          "acquired": 0,
+          "eligible": 0,
+          "proposed": 46,
+          "provenance_verified": 0
+        },
+        "Pathogenic": {
+          "acquired": 0,
+          "eligible": 0,
+          "proposed": 154,
+          "provenance_verified": 0
+        }
+      },
+      "eligible": 0,
+      "outstanding": 200,
+      "proposed": 200,
+      "provenance_verified": 0,
+      "quarantined": 0,
+      "source_label_traceable": 200
+    }
+  },
+  "persistent_review_decisions": {
+    "active_completed_by_type": {},
+    "automatic_eligibility_promotion": false,
+    "provenance_verified_decisions_not_reflected_in_ledger": [],
+    "register_rows": 0,
+    "requiring_reassessment": 0
+  },
+  "pilot20": {
+    "cross_split_bioproject_accessions": [
+      "GCF_001022835.1",
+      "GCF_015547765.1",
+      "GCF_902387675.1"
+    ],
+    "human_eligibility_review_ready": 0,
+    "human_provenance_review_candidates": 19,
+    "metadata_review_accessions": [
+      "GCF_000176475.1",
+      "GCF_017142405.1"
+    ],
+    "outcomes": {
+      "PROVENANCE_INCOMPLETE": 19,
+      "QUARANTINED": 1
+    },
+    "records": 20
+  },
+  "provenance_verification": "INCOMPLETE",
+  "schema_version": "helixguard-phase2-dataset-finalization-v1",
+  "software_implementation": "COMPLETE",
+  "source_label_traceability": {
+    "active_persistent_provenance_decisions": 0,
+    "active_persistent_verified_decisions": 0,
+    "human_provenance_verified_records": 0,
+    "limitation": "Source-row traceability is not human provenance verification or modelling eligibility.",
+    "missing_or_inconsistent_records": 0,
+    "source": "PathogenFinder2 METADATA_PF2DB.tsv",
+    "source_revision": "3837caf6710da5da3038f5d1246dd82ab26e003a",
+    "source_sha256": "a82e392804f706b21196115c0c6c7134b60ebb0ff387ab0210dac4a36be8b645",
+    "traceable_records": 1000
+  },
+  "training_validation_population": "NOT_ESTABLISHED"
+}

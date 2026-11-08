@@ -1,0 +1,60 @@
+{
+  "ani_categorical_status": {
+    "NOT_REPORTED": 23,
+    "below_threshold_match": 19,
+    "below_threshold_mismatch": 39,
+    "derived_species_match": 97,
+    "genus_match": 82,
+    "low_coverage": 14,
+    "mismatch": 34,
+    "species_match": 670,
+    "subspecies_match": 18,
+    "synonym_match": 4
+  },
+  "assembly_status": {
+    "current": 928,
+    "previous": 5,
+    "suppressed": 67
+  },
+  "counts": {
+    "cross_split_bioproject_groups": 32,
+    "cross_split_biosample_groups": 0,
+    "cross_split_ncbi_taxonomy_groups": 5,
+    "current_accession_version_differences": 12,
+    "duplicate_or_nonunit": 0,
+    "matched_exact_accession_version": 1000,
+    "metadata_component_cross_split_groups": 0,
+    "requested": 1000,
+    "returned": 1000,
+    "review_queue": 148,
+    "unmatched": 0
+  },
+  "decision_persistence": {
+    "active_completed_decisions": 0,
+    "current_decision_rows": 0,
+    "history_rows": 0,
+    "reassessment_required": 0,
+    "stable_identifier": "review_type+subject_id"
+  },
+  "eligible": 0,
+  "homology_status": "NOT_ASSESSED",
+  "known_taxonomy_intersections": [
+    "195",
+    "550",
+    "33038",
+    "40324",
+    "61645"
+  ],
+  "manifest_sha256": "192dab046d3a609e4bf68361af015392a55fa7d459f7e1f94f6e233109edbb8a",
+  "provenance_verified": 0,
+  "review_queue_status": "IMPLEMENTED_REVIEW_REQUIRED",
+  "schema_version": "helixguard-metadata-reconciliation-summary-v1",
+  "source_terms_status": "NOT_REVIEWED",
+  "taxonomy_check_status": {
+    "Failed": 29,
+    "Inconclusive": 46,
+    "NOT_REPORTED": 23,
+    "OK": 902
+  },
+  "version": "helixguard-pretraining-governance-v1-2026-11-07"
+}

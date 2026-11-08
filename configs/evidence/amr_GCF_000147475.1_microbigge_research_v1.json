@@ -1,0 +1,26 @@
+{
+  "schema_version": "helixguard-biological-rule-pack-v1",
+  "rule_id": "bacteria.amr.GCF_000147475.1.microbigge-control.v1",
+  "rule_version": "1.0.0",
+  "domain": "bacteria",
+  "mechanism_type": "single_gene_amr_control",
+  "organism_scope": [
+    "GCF_000147475.1 paired with GCA_000147475.1 and exact pinned MicroBIGG-E export"
+  ],
+  "required_roles": ["amr_gene"],
+  "supportive_roles": ["amr_point_mutation"],
+  "source_policy": {"allowed_databases": ["NCBI_AMRFINDERPLUS"]},
+  "status": "SUPPORTED_FOR_PINNED_RESEARCH_DEMO",
+  "citations": [
+    {
+      "citation_id": "NCBI-MICROBIGGE",
+      "reference": "https://www.ncbi.nlm.nih.gov/pathogens/microbigge/",
+      "supports": "Public versioned AMRFinderPlus result rows and provenance fields"
+    },
+    {
+      "citation_id": "PMC8208984",
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8208984/",
+      "supports": "AMRFinderPlus and Reference Gene Catalog methodology"
+    }
+  ]
+}

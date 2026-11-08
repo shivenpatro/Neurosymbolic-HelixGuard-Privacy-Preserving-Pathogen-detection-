@@ -1,0 +1,29 @@
+{
+  "artifact_sha256": {
+    "cross_split_related_pairs.csv": "bad37d75c59782ec99195c7a87d142c48dde6c6c074e927247e07ab498ee6b46",
+    "exact_sequence_groups.csv": "b914939867cfa5d43d941a9c3a6e22586976c3838b3f558eb46ba084782c8054"
+  },
+  "claim_boundary": "FracMinHash ANI is an estimated k-mer similarity audit. The existing split and fitted model were not changed; results qualify, rather than erase, the original performance claims.",
+  "cohort_records": 933,
+  "created_at_utc": "2026-11-08T17:39:40.275826+00:00",
+  "cross_split_high_risk_pairs": 0,
+  "cross_split_pairs_checked": 245874,
+  "cross_split_related_pairs_ge_0_95": 12,
+  "exact_duplicate_groups": 0,
+  "schema_version": "helixguard-homology-audit-v1",
+  "split_or_model_changed": false,
+  "status": "COMPLETE_REPORT_ONLY_NO_SPLIT_CHANGES",
+  "thresholds": {
+    "high_risk_estimated_ani": 0.99,
+    "high_risk_max_containment": 0.9,
+    "reported_estimated_ani": 0.95
+  },
+  "tool": {
+    "canonical_kmers": true,
+    "ksize": 31,
+    "molecule": "DNA",
+    "name": "sourmash",
+    "scaled": 1000,
+    "version": "4.9.4"
+  }
+}

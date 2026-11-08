@@ -1,0 +1,130 @@
+{
+  "receipt_version": "helixguard-pgap-evidence-receipt-v1",
+  "record_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS",
+  "assembly_accession": "GCF_002242285.1",
+  "biosample": "SAMN02737302",
+  "organism": "Salmonella enterica subsp. enterica serovar Newport str. CVM75_1280",
+  "tax_id": 1399776,
+  "annotation_release": "GCF_002242285.1-RS_2026_08_17",
+  "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+  "annotation_software_version": "6.11",
+  "annotation_release_date": "2026-08-17",
+  "source_package": "D:\\complete CSE\\projects\\capstone-final\\data\\evidence\\source_packages\\GCF_002242285.1_annotation.zip",
+  "source_package_sha256": "9ee1d42e669bf858c89aab7fbe059062465e5b79dac6b150d34d4f0c9410db6c",
+  "gff_path": "D:\\complete CSE\\projects\\capstone-final\\data\\evidence\\source_packages\\GCF_002242285.1_annotation\\ncbi_dataset\\data\\GCF_002242285.1\\genomic.gff",
+  "gff_sha256": "9672b362bad2b1101d3b6a0702fd125bf6ec2815d625c50c00b8160d37742551",
+  "mapping_path": "D:\\complete CSE\\projects\\capstone-final\\configs\\evidence\\t3ss_spi1_GCF_002242285.1_mapping_v1.json",
+  "mapping_sha256": "b6b3a17ead538156e0006808fc908704abfdb0773605678d214f41efa6425233",
+  "rule_pack_path": "D:\\complete CSE\\projects\\capstone-final\\configs\\evidence\\t3ss_spi1_ncbi_pgap_research_v1.json",
+  "rule_pack_sha256": "ad94d072c76582bc7e90b8981ff24d5715f8a24bbfc8888496feac704cc2daae",
+  "retrieved_at": "2026-11-08T17:58:20+05:30",
+  "contig_id": "NZ_JAMF01000019.1",
+  "cluster_interval": {
+    "coordinate_system": "1-based-inclusive",
+    "start": 135414,
+    "end": 163703
+  },
+  "event_count": 21,
+  "selected_features": [
+    {
+      "role": "basal_body",
+      "gene": "invG",
+      "protein_id": "WP_000848101.1",
+      "product": "type III secretion system outer membrane ring protein InvG",
+      "start": 135414,
+      "end": 137102,
+      "strand": "+"
+    },
+    {
+      "role": "export_apparatus",
+      "gene": "invA",
+      "protein_id": "WP_000927220.1",
+      "product": "type III secretion system export apparatus protein InvA",
+      "start": 138242,
+      "end": 140299,
+      "strand": "+"
+    },
+    {
+      "role": "cytoplasmic_atpase",
+      "gene": "invC",
+      "protein_id": "WP_000856766.1",
+      "product": "SctN family type III secretion system ATPase InvC",
+      "start": 140727,
+      "end": 142022,
+      "strand": "+"
+    },
+    {
+      "role": "export_apparatus",
+      "gene": "spaP",
+      "protein_id": "WP_000526016.1",
+      "product": "SPI-1 type III secretion system export apparatus protein SpaP",
+      "start": 144354,
+      "end": 145028,
+      "strand": "+"
+    },
+    {
+      "role": "export_apparatus",
+      "gene": "spaQ",
+      "protein_id": "WP_000342503.1",
+      "product": "SPI-1 type III secretion system export apparatus protein SpaQ",
+      "start": 145054,
+      "end": 145314,
+      "strand": "+"
+    },
+    {
+      "role": "export_apparatus",
+      "gene": "spaR",
+      "protein_id": "WP_000498965.1",
+      "product": "SPI-1 type III secretion system export apparatus protein SpaR",
+      "start": 145318,
+      "end": 146109,
+      "strand": "+"
+    },
+    {
+      "role": "export_apparatus",
+      "gene": "spaS",
+      "protein_id": "WP_000097717.1",
+      "product": "SPI-1 type III secretion system export apparatus protein SpaS",
+      "start": 146096,
+      "end": 147166,
+      "strand": "+"
+    },
+    {
+      "role": "basal_body",
+      "gene": "prgH",
+      "protein_id": "WP_000450200.1",
+      "product": "type III secretion system inner membrane ring protein PrgH",
+      "start": 161179,
+      "end": 162357,
+      "strand": "+"
+    },
+    {
+      "role": "needle_or_pilus",
+      "gene": "prgI",
+      "protein_id": "WP_000235228.1",
+      "product": "type III secretion system needle filament protein PrgI",
+      "start": 162382,
+      "end": 162624,
+      "strand": "+"
+    },
+    {
+      "role": "needle_or_pilus",
+      "gene": "prgJ",
+      "protein_id": "WP_000020431.1",
+      "product": "type III secretion system inner rod protein PrgJ",
+      "start": 162643,
+      "end": 162948,
+      "strand": "+"
+    },
+    {
+      "role": "basal_body",
+      "gene": "prgK",
+      "protein_id": "WP_000621238.1",
+      "product": "type III secretion system inner membrane ring lipoprotein PrgK",
+      "start": 162945,
+      "end": 163703,
+      "strand": "+"
+    }
+  ],
+  "claim_boundary": "This receipt validates a source-supported T3SS annotation hierarchy. It is not by itself a pathogen label, clinical diagnosis, or universal virulence assertion."
+}

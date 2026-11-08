@@ -1,0 +1,48 @@
+{
+  "schema_version": "helixguard-biological-rule-pack-v1",
+  "rule_id": "bacteria.t3ss.hierarchical-research.v1",
+  "rule_version": "1.0.0",
+  "domain": "bacteria",
+  "mechanism_type": "type_iii_secretion_system",
+  "organism_scope": [
+    "Gram-negative bacterium with explicitly sourced T3SS annotations"
+  ],
+  "required_roles": [
+    "export_apparatus",
+    "basal_body",
+    "needle_or_pilus",
+    "cytoplasmic_atpase"
+  ],
+  "supportive_roles": [
+    "translocon",
+    "effector",
+    "chaperone",
+    "regulator"
+  ],
+  "source_policy": {
+    "allowed_databases": [
+      "VFDB",
+      "NCBI_AMRFINDERPLUS",
+      "NCBI_PGAP",
+      "CURATED_PRIMARY_LITERATURE"
+    ]
+  },
+  "status": "DRAFT_REQUIRES_REAL_EVIDENCE",
+  "citations": [
+    {
+      "citation_id": "VFDB-OFFICIAL",
+      "reference": "https://www.mgc.ac.cn/VFs/main.htm",
+      "supports": "Curated bacterial virulence-factor categories and research-use evidence source"
+    },
+    {
+      "citation_id": "PMID-25002086",
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/25002086/",
+      "supports": "T3SS hierarchical secretion-apparatus architecture"
+    },
+    {
+      "citation_id": "NCBI-AMRFINDERPLUS",
+      "reference": "https://www.ncbi.nlm.nih.gov/pathogens/antimicrobial-resistance/AMRFinder/",
+      "supports": "Curated AMR and selected virulence-gene evidence and versioned analysis tooling"
+    }
+  ]
+}

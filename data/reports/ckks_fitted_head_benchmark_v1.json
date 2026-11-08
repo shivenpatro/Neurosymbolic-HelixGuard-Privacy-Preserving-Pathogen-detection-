@@ -1,0 +1,972 @@
+{
+  "claim_boundary": "Cryptographic fidelity and cost only; not biological model accuracy.",
+  "created_at_utc": "2026-11-08T18:23:00.629295+00:00",
+  "fresh_key_repetitions": 5,
+  "fresh_key_results": [
+    {
+      "receipt": {
+        "absolute_error": 2.7746911125392515e-06,
+        "ckks_decrypted_logit": 0.39817555765746493,
+        "ckks_probability": 0.5982492394186602,
+        "client_process_id": 171040,
+        "created_at_utc": "2026-11-08T18:22:50.466483+00:00",
+        "dimension": 768,
+        "head_sha256": "09e6fbf6ba49513c0f7a5bc7e476f26c0d627b6d8efc05b6e232ffeb363d344b",
+        "head_version": "capstone-dnabert-s-logistic-v1",
+        "normalization_sha256": "5a8b263d3b540a5e6fc895dbb17f4ce23b2556b2db71af030a4b390370ced7f6",
+        "parameter_id": "ckks-p8192-b60-40-40-60-scale2p40-v1",
+        "plaintext_embedding_sent_to_server": false,
+        "plaintext_logit": 0.39817833234857747,
+        "plaintext_probability": 0.5982499063074045,
+        "plaintext_sequence_sent_to_server": false,
+        "prediction_agreement": true,
+        "process_boundary": "SEPARATE_LOCAL_LOOPBACK_PROCESSES",
+        "protocol_version": "helixguard-ckks-capstone-v1",
+        "raw_vector_sha256": "58261570dd8cc74ff958737254f6d9ecc484caec678b3bac3f97b1647453faa4",
+        "record": {
+          "accession": "GCF_015698535.1",
+          "record_id": "GCF_015698535.1"
+        },
+        "schema_version": "helixguard-capstone-ckks-vector-score-v1",
+        "secret_key_sent_to_server": false,
+        "secret_or_raw_vector_persisted": false,
+        "serialized_sizes_bytes": {
+          "ciphertext_vector": 331556,
+          "encrypted_response": 235140,
+          "public_context": 33895902,
+          "request_payload": 45637014,
+          "response_payload": 314132
+        },
+        "server_decryption_attempt": "REJECTED_NO_SECRET_KEY",
+        "server_process_id": 183436,
+        "server_secret_key_present": false,
+        "standardized_vector_sha256": "3b07470489bd70aa45cf04befabe21004a84cf68ef86f2362566a7fdfb18ae73",
+        "status": "FITTED_DNABERT_HEAD_CKKS_INTEGRATION_PASSED",
+        "threshold": 0.6,
+        "timing_ms": {
+          "decryption": 2.636500052176416,
+          "encrypted_evaluation": 17.71379995625466,
+          "encryption": 13.676900009158999,
+          "end_to_end_loopback": 524.7725000372157,
+          "key_generation": 1568.4589000302367
+        }
+      },
+      "repetition": 1
+    },
+    {
+      "receipt": {
+        "absolute_error": 1.6620611333895141e-06,
+        "ckks_decrypted_logit": 0.39817999440971086,
+        "ckks_probability": 0.5982503057786732,
+        "client_process_id": 171040,
+        "created_at_utc": "2026-11-08T18:22:52.967496+00:00",
+        "dimension": 768,
+        "head_sha256": "09e6fbf6ba49513c0f7a5bc7e476f26c0d627b6d8efc05b6e232ffeb363d344b",
+        "head_version": "capstone-dnabert-s-logistic-v1",
+        "normalization_sha256": "5a8b263d3b540a5e6fc895dbb17f4ce23b2556b2db71af030a4b390370ced7f6",
+        "parameter_id": "ckks-p8192-b60-40-40-60-scale2p40-v1",
+        "plaintext_embedding_sent_to_server": false,
+        "plaintext_logit": 0.39817833234857747,
+        "plaintext_probability": 0.5982499063074045,
+        "plaintext_sequence_sent_to_server": false,
+        "prediction_agreement": true,
+        "process_boundary": "SEPARATE_LOCAL_LOOPBACK_PROCESSES",
+        "protocol_version": "helixguard-ckks-capstone-v1",
+        "raw_vector_sha256": "58261570dd8cc74ff958737254f6d9ecc484caec678b3bac3f97b1647453faa4",
+        "record": {
+          "accession": "GCF_015698535.1",
+          "record_id": "GCF_015698535.1"
+        },
+        "schema_version": "helixguard-capstone-ckks-vector-score-v1",
+        "secret_key_sent_to_server": false,
+        "secret_or_raw_vector_persisted": false,
+        "serialized_sizes_bytes": {
+          "ciphertext_vector": 331544,
+          "encrypted_response": 234829,
+          "public_context": 33898671,
+          "request_payload": 45640690,
+          "response_payload": 313721
+        },
+        "server_decryption_attempt": "REJECTED_NO_SECRET_KEY",
+        "server_process_id": 163232,
+        "server_secret_key_present": false,
+        "standardized_vector_sha256": "3b07470489bd70aa45cf04befabe21004a84cf68ef86f2362566a7fdfb18ae73",
+        "status": "FITTED_DNABERT_HEAD_CKKS_INTEGRATION_PASSED",
+        "threshold": 0.6,
+        "timing_ms": {
+          "decryption": 2.855099970474839,
+          "encrypted_evaluation": 17.590500006917864,
+          "encryption": 28.592799964826554,
+          "end_to_end_loopback": 472.8117000195198,
+          "key_generation": 1523.0388999916613
+        }
+      },
+      "repetition": 2
+    },
+    {
+      "receipt": {
+        "absolute_error": 1.6118573153978133e-07,
+        "ckks_decrypted_logit": 0.398178493534309,
+        "ckks_probability": 0.5982499450479037,
+        "client_process_id": 171040,
+        "created_at_utc": "2026-11-08T18:22:55.493525+00:00",
+        "dimension": 768,
+        "head_sha256": "09e6fbf6ba49513c0f7a5bc7e476f26c0d627b6d8efc05b6e232ffeb363d344b",
+        "head_version": "capstone-dnabert-s-logistic-v1",
+        "normalization_sha256": "5a8b263d3b540a5e6fc895dbb17f4ce23b2556b2db71af030a4b390370ced7f6",
+        "parameter_id": "ckks-p8192-b60-40-40-60-scale2p40-v1",
+        "plaintext_embedding_sent_to_server": false,
+        "plaintext_logit": 0.39817833234857747,
+        "plaintext_probability": 0.5982499063074045,
+        "plaintext_sequence_sent_to_server": false,
+        "prediction_agreement": true,
+        "process_boundary": "SEPARATE_LOCAL_LOOPBACK_PROCESSES",
+        "protocol_version": "helixguard-ckks-capstone-v1",
+        "raw_vector_sha256": "58261570dd8cc74ff958737254f6d9ecc484caec678b3bac3f97b1647453faa4",
+        "record": {
+          "accession": "GCF_015698535.1",
+          "record_id": "GCF_015698535.1"
+        },
+        "schema_version": "helixguard-capstone-ckks-vector-score-v1",
+        "secret_key_sent_to_server": false,
+        "secret_or_raw_vector_persisted": false,
+        "serialized_sizes_bytes": {
+          "ciphertext_vector": 330274,
+          "encrypted_response": 234786,
+          "public_context": 33892275,
+          "request_payload": 45630470,
+          "response_payload": 313661
+        },
+        "server_decryption_attempt": "REJECTED_NO_SECRET_KEY",
+        "server_process_id": 167224,
+        "server_secret_key_present": false,
+        "standardized_vector_sha256": "3b07470489bd70aa45cf04befabe21004a84cf68ef86f2362566a7fdfb18ae73",
+        "status": "FITTED_DNABERT_HEAD_CKKS_INTEGRATION_PASSED",
+        "threshold": 0.6,
+        "timing_ms": {
+          "decryption": 3.3860999974422157,
+          "encrypted_evaluation": 17.514700011815876,
+          "encryption": 8.838500012643635,
+          "end_to_end_loopback": 584.619700035546,
+          "key_generation": 1435.3377999505028
+        }
+      },
+      "repetition": 3
+    },
+    {
+      "receipt": {
+        "absolute_error": 9.266470204494226e-07,
+        "ckks_decrypted_logit": 0.398177405701557,
+        "ckks_probability": 0.5982496835905936,
+        "client_process_id": 171040,
+        "created_at_utc": "2026-11-08T18:22:58.154680+00:00",
+        "dimension": 768,
+        "head_sha256": "09e6fbf6ba49513c0f7a5bc7e476f26c0d627b6d8efc05b6e232ffeb363d344b",
+        "head_version": "capstone-dnabert-s-logistic-v1",
+        "normalization_sha256": "5a8b263d3b540a5e6fc895dbb17f4ce23b2556b2db71af030a4b390370ced7f6",
+        "parameter_id": "ckks-p8192-b60-40-40-60-scale2p40-v1",
+        "plaintext_embedding_sent_to_server": false,
+        "plaintext_logit": 0.39817833234857747,
+        "plaintext_probability": 0.5982499063074045,
+        "plaintext_sequence_sent_to_server": false,
+        "prediction_agreement": true,
+        "process_boundary": "SEPARATE_LOCAL_LOOPBACK_PROCESSES",
+        "protocol_version": "helixguard-ckks-capstone-v1",
+        "raw_vector_sha256": "58261570dd8cc74ff958737254f6d9ecc484caec678b3bac3f97b1647453faa4",
+        "record": {
+          "accession": "GCF_015698535.1",
+          "record_id": "GCF_015698535.1"
+        },
+        "schema_version": "helixguard-capstone-ckks-vector-score-v1",
+        "secret_key_sent_to_server": false,
+        "secret_or_raw_vector_persisted": false,
+        "serialized_sizes_bytes": {
+          "ciphertext_vector": 331694,
+          "encrypted_response": 235061,
+          "public_context": 33894540,
+          "request_payload": 45635382,
+          "response_payload": 314028
+        },
+        "server_decryption_attempt": "REJECTED_NO_SECRET_KEY",
+        "server_process_id": 163916,
+        "server_secret_key_present": false,
+        "standardized_vector_sha256": "3b07470489bd70aa45cf04befabe21004a84cf68ef86f2362566a7fdfb18ae73",
+        "status": "FITTED_DNABERT_HEAD_CKKS_INTEGRATION_PASSED",
+        "threshold": 0.6,
+        "timing_ms": {
+          "decryption": 3.034599998500198,
+          "encrypted_evaluation": 17.97179999994114,
+          "encryption": 24.580600031185895,
+          "end_to_end_loopback": 521.4068000204861,
+          "key_generation": 1613.4691999759525
+        }
+      },
+      "repetition": 4
+    },
+    {
+      "receipt": {
+        "absolute_error": 3.1465505690997375e-06,
+        "ckks_decrypted_logit": 0.39818147889914657,
+        "ckks_probability": 0.5982506625710216,
+        "client_process_id": 171040,
+        "created_at_utc": "2026-11-08T18:23:00.615198+00:00",
+        "dimension": 768,
+        "head_sha256": "09e6fbf6ba49513c0f7a5bc7e476f26c0d627b6d8efc05b6e232ffeb363d344b",
+        "head_version": "capstone-dnabert-s-logistic-v1",
+        "normalization_sha256": "5a8b263d3b540a5e6fc895dbb17f4ce23b2556b2db71af030a4b390370ced7f6",
+        "parameter_id": "ckks-p8192-b60-40-40-60-scale2p40-v1",
+        "plaintext_embedding_sent_to_server": false,
+        "plaintext_logit": 0.39817833234857747,
+        "plaintext_probability": 0.5982499063074045,
+        "plaintext_sequence_sent_to_server": false,
+        "prediction_agreement": true,
+        "process_boundary": "SEPARATE_LOCAL_LOOPBACK_PROCESSES",
+        "protocol_version": "helixguard-ckks-capstone-v1",
+        "raw_vector_sha256": "58261570dd8cc74ff958737254f6d9ecc484caec678b3bac3f97b1647453faa4",
+        "record": {
+          "accession": "GCF_015698535.1",
+          "record_id": "GCF_015698535.1"
+        },
+        "schema_version": "helixguard-capstone-ckks-vector-score-v1",
+        "secret_key_sent_to_server": false,
+        "secret_or_raw_vector_persisted": false,
+        "serialized_sizes_bytes": {
+          "ciphertext_vector": 331542,
+          "encrypted_response": 235052,
+          "public_context": 33895730,
+          "request_payload": 45636766,
+          "response_payload": 314017
+        },
+        "server_decryption_attempt": "REJECTED_NO_SECRET_KEY",
+        "server_process_id": 157528,
+        "server_secret_key_present": false,
+        "standardized_vector_sha256": "3b07470489bd70aa45cf04befabe21004a84cf68ef86f2362566a7fdfb18ae73",
+        "status": "FITTED_DNABERT_HEAD_CKKS_INTEGRATION_PASSED",
+        "threshold": 0.6,
+        "timing_ms": {
+          "decryption": 2.8489999822340906,
+          "encrypted_evaluation": 18.282499979250133,
+          "encryption": 12.201900011859834,
+          "end_to_end_loopback": 555.3122999845073,
+          "key_generation": 1348.3383000129834
+        }
+      },
+      "repetition": 5
+    }
+  ],
+  "head_sha256": "09e6fbf6ba49513c0f7a5bc7e476f26c0d627b6d8efc05b6e232ffeb363d344b",
+  "latency_ms": {
+    "median_end_to_end": 545.2117499662563,
+    "p95_end_to_end": 611.7892699985531
+  },
+  "maximum_absolute_logit_error": 8.595264156197047e-06,
+  "mean_absolute_logit_error": 3.113257502758889e-06,
+  "normalization_sha256": "5a8b263d3b540a5e6fc895dbb17f4ce23b2556b2db71af030a4b390370ced7f6",
+  "predeclared_absolute_logit_tolerance": 0.001,
+  "prediction_agreement_count": 30,
+  "record_count": 30,
+  "records": [
+    {
+      "absolute_logit_error": 1.2646203293442682e-06,
+      "accession": "GCF_011317135.1",
+      "ckks_probability": 0.00036559843279135805,
+      "plaintext_probability": 0.00036559889496582857,
+      "prediction_agreement": true,
+      "serialized_sizes_bytes": {
+        "ciphertext_vector": 331474,
+        "encrypted_response": 235148,
+        "public_context": 33895459,
+        "request_payload": 45636318,
+        "response_payload": 314143
+      },
+      "split": "train",
+      "stratum": "LOW",
+      "timing_ms": {
+        "decryption": 1.4417000347748399,
+        "encrypted_evaluation": 17.4426999874413,
+        "encryption": 4.760000039823353,
+        "end_to_end_loopback": 418.76910004066303,
+        "key_generation": 543.7905000289902
+      }
+    },
+    {
+      "absolute_logit_error": 7.85085479826364e-06,
+      "accession": "GCF_003434055.1",
+      "ckks_probability": 0.0004474847763536229,
+      "plaintext_probability": 0.00044748828793332276,
+      "prediction_agreement": true,
+      "serialized_sizes_bytes": {
+        "ciphertext_vector": 331125,
+        "encrypted_response": 235082,
+        "public_context": 33897420,
+        "request_payload": 45638462,
+        "response_payload": 314056
+      },
+      "split": "train",
+      "stratum": "LOW",
+      "timing_ms": {
+        "decryption": 1.3344999752007425,
+        "encrypted_evaluation": 17.54959998652339,
+        "encryption": 4.140099976211786,
+        "end_to_end_loopback": 419.6730999974534,
+        "key_generation": 525.2665999578312
+      }
+    },
+    {
+      "absolute_logit_error": 2.9190821217994767e-06,
+      "accession": "GCF_000157975.1",
+      "ckks_probability": 0.0011932504443729862,
+      "plaintext_probability": 0.0011932539234177657,
+      "prediction_agreement": true,
+      "serialized_sizes_bytes": {
+        "ciphertext_vector": 331436,
+        "encrypted_response": 234839,
+        "public_context": 33892800,
+        "request_payload": 45632718,
+        "response_payload": 313733
+      },
+      "split": "validation",
+      "stratum": "LOW",
+      "timing_ms": {
+        "decryption": 2.742099983152002,
+        "encrypted_evaluation": 17.511799989733845,
+        "encryption": 24.043099954724312,
+        "end_to_end_loopback": 561.5367999998853,
+        "key_generation": 952.1326000103727
+      }
+    },
+    {
+      "absolute_logit_error": 1.763519218656029e-06,
+      "accession": "GCF_014897675.1",
+      "ckks_probability": 0.0016392393832262504,
+      "plaintext_probability": 0.0016392364971373934,
+      "prediction_agreement": true,
+      "serialized_sizes_bytes": {
+        "ciphertext_vector": 331042,
+        "encrypted_response": 235101,
+        "public_context": 33897815,
+        "request_payload": 45638882,
+        "response_payload": 314081
+      },
+      "split": "train",
+      "stratum": "LOW",
+      "timing_ms": {
+        "decryption": 2.8402000316418707,
+        "encrypted_evaluation": 18.630900012794882,
+        "encryption": 10.92400000197813,
+        "end_to_end_loopback": 547.6055999752134,
+        "key_generation": 1489.7464999812655
+      }
+    },
+    {
+      "absolute_logit_error": 1.1645366218004938e-06,
+      "accession": "GCF_020532005.1",
+      "ckks_probability": 0.0017575715966586653,
+      "plaintext_probability": 0.0017575736398190197,
+      "prediction_agreement": true,
+      "serialized_sizes_bytes": {
+        "ciphertext_vector": 331395,
+        "encrypted_response": 235119,
+        "public_context": 33894957,
+        "request_payload": 45635538,
+        "response_payload": 314104
+      },
+      "split": "train",
+      "stratum": "LOW",
+      "timing_ms": {
+        "decryption": 2.7484999736770988,
+        "encrypted_evaluation": 18.24870001291856,
+        "encryption": 10.994700016453862,
+        "end_to_end_loopback": 625.3645999822766,
+        "key_generation": 1413.7515000184067
+      }
+    },
+    {
+      "absolute_logit_error": 1.1201235174951307e-06,
+      "accession": "GCF_020554465.1",
+      "ckks_probability": 0.0017579852695908747,
+      "plaintext_probability": 0.00175798723529086,
+      "prediction_agreement": true,
+      "serialized_sizes_bytes": {
+        "ciphertext_vector": 331559,
+        "encrypted_response": 235123,
+        "public_context": 33890747,
+        "request_payload": 45630146,
+        "response_payload": 314113
+      },
+      "split": "validation",
+      "stratum": "LOW",
+      "timing_ms": {
+        "decryption": 2.974500006530434,
+        "encrypted_evaluation": 17.838999978266656,
+        "encryption": 11.723699979484081,
+        "end_to_end_loopback": 485.83530000178143,
+        "key_generation": 1485.1675999816507
+      }
+    },
+    {
+      "absolute_logit_error": 3.3501170744187903e-06,
+      "accession": "GCF_003466845.1",
+      "ckks_probability": 0.0019387110718271409,
+      "plaintext_probability": 0.0019387045895206453,
+      "prediction_agreement": true,
+      "serialized_sizes_bytes": {
+        "ciphertext_vector": 331600,
+        "encrypted_response": 235117,
+        "public_context": 33901794,
+        "request_payload": 45644930,
+        "response_payload": 314104
+      },
+      "split": "validation",
+      "stratum": "LOW",
+      "timing_ms": {
+        "decryption": 2.7627000235952437,
+        "encrypted_evaluation": 18.07859999826178,
+        "encryption": 10.77409996651113,
+        "end_to_end_loopback": 558.1385000259615,
+        "key_generation": 1391.3133000023663
+      }
+    },
+    {
+      "absolute_logit_error": 5.307605190907339e-07,
+      "accession": "GCF_011516885.1",
+      "ckks_probability": 0.0020277202669551427,
+      "plaintext_probability": 0.002027721341006987,
+      "prediction_agreement": true,
+      "serialized_sizes_bytes": {
+        "ciphertext_vector": 331706,
+        "encrypted_response": 235042,
+        "public_context": 33904189,
+        "request_payload": 45648266,
+        "response_payload": 314005
+      },
+      "split": "train",
+      "stratum": "LOW",
+      "timing_ms": {
+        "decryption": 5.372699990402907,
+        "encrypted_evaluation": 17.493699968326837,
+        "encryption": 17.403799982275814,
+        "end_to_end_loopback": 515.2499999967404,
+        "key_generation": 1497.211600013543
+      }
+    },
+    {
+      "absolute_logit_error": 6.842729263212277e-07,
+      "accession": "GCF_000758145.1",
+      "ckks_probability": 0.002944114984067213,
+      "plaintext_probability": 0.002944116992714922,
+      "prediction_agreement": true,
+      "serialized_sizes_bytes": {
+        "ciphertext_vector": 331646,
+        "encrypted_response": 235100,
+        "public_context": 33897123,
+        "request_payload": 45638762,
+        "response_payload": 314081
+      },
+      "split": "train",
+      "stratum": "LOW",
+      "timing_ms": {
+        "decryption": 3.7255000206641853,
+        "encrypted_evaluation": 19.066400011070073,
+        "encryption": 10.72219997877255,
+        "end_to_end_loopback": 553.805600036867,
+        "key_generation": 1525.1683999667875
+      }
+    },
+    {
+      "absolute_logit_error": 6.329621502487726e-06,
+      "accession": "GCF_016861525.1",
+      "ckks_probability": 0.004895072036608026,
+      "plaintext_probability": 0.004895102868989186,
+      "prediction_agreement": true,
+      "serialized_sizes_bytes": {
+        "ciphertext_vector": 331514,
+        "encrypted_response": 235158,
+        "public_context": 33898167,
+        "request_payload": 45639978,
+        "response_payload": 314157
+      },
+      "split": "train",
+      "stratum": "LOW",
+      "timing_ms": {
+        "decryption": 2.7495999820530415,
+        "encrypted_evaluation": 18.086600000970066,
+        "encryption": 14.444899978116155,
+        "end_to_end_loopback": 523.5330000286922,
+        "key_generation": 1532.4555999832228
+      }
+    },
+    {
+      "absolute_logit_error": 5.401778307212446e-06,
+      "accession": "GCF_015698535.1",
+      "ckks_probability": 0.5982486080057428,
+      "plaintext_probability": 0.5982499063074045,
+      "prediction_agreement": true,
+      "serialized_sizes_bytes": {
+        "ciphertext_vector": 331463,
+        "encrypted_response": 235109,
+        "public_context": 33899942,
+        "request_payload": 45642278,
+        "response_payload": 314093
+      },
+      "split": "train",
+      "stratum": "THRESHOLD_NEAR",
+      "timing_ms": {
+        "decryption": 2.7464000158943236,
+        "encrypted_evaluation": 17.362200014758855,
+        "encryption": 26.53679996728897,
+        "end_to_end_loopback": 632.5432999874465,
+        "key_generation": 1396.33469999535
+      }
+    },
+    {
+      "absolute_logit_error": 3.586648851805485e-06,
+      "accession": "GCF_000350465.1",
+      "ckks_probability": 0.5953124711747969,
+      "plaintext_probability": 0.5953133352539207,
+      "prediction_agreement": true,
+      "serialized_sizes_bytes": {
+        "ciphertext_vector": 331160,
+        "encrypted_response": 235075,
+        "public_context": 33891172,
+        "request_payload": 45630182,
+        "response_payload": 314048
+      },
+      "split": "validation",
+      "stratum": "THRESHOLD_NEAR",
+      "timing_ms": {
+        "decryption": 2.755700028501451,
+        "encrypted_evaluation": 17.58360001258552,
+        "encryption": 10.494599991943687,
+        "end_to_end_loopback": 525.6427000276744,
+        "key_generation": 1713.8315999764018
+      }
+    },
+    {
+      "absolute_logit_error": 8.595264156197047e-06,
+      "accession": "GCF_014385325.1",
+      "ckks_probability": 0.5929761244359611,
+      "plaintext_probability": 0.592978198948068,
+      "prediction_agreement": true,
+      "serialized_sizes_bytes": {
+        "ciphertext_vector": 331122,
+        "encrypted_response": 235047,
+        "public_context": 33894751,
+        "request_payload": 45634902,
+        "response_payload": 314009
+      },
+      "split": "train",
+      "stratum": "THRESHOLD_NEAR",
+      "timing_ms": {
+        "decryption": 2.7648000395856798,
+        "encrypted_evaluation": 17.837999970652163,
+        "encryption": 13.536199985537678,
+        "end_to_end_loopback": 491.5204999851994,
+        "key_generation": 1642.463600030169
+      }
+    },
+    {
+      "absolute_logit_error": 4.321089523973143e-07,
+      "accession": "GCF_023277665.1",
+      "ckks_probability": 0.6107588791087335,
+      "plaintext_probability": 0.6107589818350574,
+      "prediction_agreement": true,
+      "serialized_sizes_bytes": {
+        "ciphertext_vector": 331667,
+        "encrypted_response": 235016,
+        "public_context": 33895842,
+        "request_payload": 45637082,
+        "response_payload": 313969
+      },
+      "split": "validation",
+      "stratum": "THRESHOLD_NEAR",
+      "timing_ms": {
+        "decryption": 4.608700051903725,
+        "encrypted_evaluation": 17.740099981892854,
+        "encryption": 15.44000004651025,
+        "end_to_end_loopback": 570.1253999723122,
+        "key_generation": 1472.9775000014342
+      }
+    },
+    {
+      "absolute_logit_error": 1.231241567367647e-06,
+      "accession": "GCF_000775415.1",
+      "ckks_probability": 0.5882702647594465,
+      "plaintext_probability": 0.5882705629764153,
+      "prediction_agreement": true,
+      "serialized_sizes_bytes": {
+        "ciphertext_vector": 331720,
+        "encrypted_response": 235009,
+        "public_context": 33895576,
+        "request_payload": 45636802,
+        "response_payload": 313960
+      },
+      "split": "train",
+      "stratum": "THRESHOLD_NEAR",
+      "timing_ms": {
+        "decryption": 2.7398000238463283,
+        "encrypted_evaluation": 18.47700000507757,
+        "encryption": 10.677699989173561,
+        "end_to_end_loopback": 595.1972000184469,
+        "key_generation": 1472.3075000219978
+      }
+    },
+    {
+      "absolute_logit_error": 1.3773905480629622e-06,
+      "accession": "GCF_001648335.1",
+      "ckks_probability": 0.5810869655553571,
+      "plaintext_probability": 0.5810873008464817,
+      "prediction_agreement": true,
+      "serialized_sizes_bytes": {
+        "ciphertext_vector": 331561,
+        "encrypted_response": 235078,
+        "public_context": 33897447,
+        "request_payload": 45639082,
+        "response_payload": 314053
+      },
+      "split": "train",
+      "stratum": "THRESHOLD_NEAR",
+      "timing_ms": {
+        "decryption": 2.881099993828684,
+        "encrypted_evaluation": 18.657600041478872,
+        "encryption": 10.63340000109747,
+        "end_to_end_loopback": 552.3260000045411,
+        "key_generation": 1564.7954000160098
+      }
+    },
+    {
+      "absolute_logit_error": 2.253706931520938e-06,
+      "accession": "GCF_003326125.1",
+      "ckks_probability": 0.6237582777912741,
+      "plaintext_probability": 0.62375774888242,
+      "prediction_agreement": true,
+      "serialized_sizes_bytes": {
+        "ciphertext_vector": 330921,
+        "encrypted_response": 235110,
+        "public_context": 33899604,
+        "request_payload": 45641102,
+        "response_payload": 314092
+      },
+      "split": "train",
+      "stratum": "THRESHOLD_NEAR",
+      "timing_ms": {
+        "decryption": 5.580199998803437,
+        "encrypted_evaluation": 17.79389998409897,
+        "encryption": 27.658300008624792,
+        "end_to_end_loopback": 520.8362000412308,
+        "key_generation": 1461.4851999795064
+      }
+    },
+    {
+      "absolute_logit_error": 3.819515089764636e-06,
+      "accession": "GCF_000273175.1",
+      "ckks_probability": 0.6238490459479797,
+      "plaintext_probability": 0.6238481496547447,
+      "prediction_agreement": true,
+      "serialized_sizes_bytes": {
+        "ciphertext_vector": 331576,
+        "encrypted_response": 235153,
+        "public_context": 33901535,
+        "request_payload": 45644554,
+        "response_payload": 314152
+      },
+      "split": "train",
+      "stratum": "THRESHOLD_NEAR",
+      "timing_ms": {
+        "decryption": 7.151399971917272,
+        "encrypted_evaluation": 17.81629998004064,
+        "encryption": 18.646500015165657,
+        "end_to_end_loopback": 568.434500019066,
+        "key_generation": 1497.001799987629
+      }
+    },
+    {
+      "absolute_logit_error": 3.688637571275244e-06,
+      "accession": "GCF_014854945.1",
+      "ckks_probability": 0.6253150511610375,
+      "plaintext_probability": 0.6253159153941752,
+      "prediction_agreement": true,
+      "serialized_sizes_bytes": {
+        "ciphertext_vector": 331363,
+        "encrypted_response": 235083,
+        "public_context": 33898468,
+        "request_payload": 45640182,
+        "response_payload": 314057
+      },
+      "split": "train",
+      "stratum": "THRESHOLD_NEAR",
+      "timing_ms": {
+        "decryption": 3.4241999965161085,
+        "encrypted_evaluation": 17.473299987614155,
+        "encryption": 25.651799980551004,
+        "end_to_end_loopback": 521.5336999972351,
+        "key_generation": 1618.875799991656
+      }
+    },
+    {
+      "absolute_logit_error": 2.1537308295682678e-06,
+      "accession": "GCF_000775995.1",
+      "ckks_probability": 0.6271865585903162,
+      "plaintext_probability": 0.6271870621832297,
+      "prediction_agreement": true,
+      "serialized_sizes_bytes": {
+        "ciphertext_vector": 331079,
+        "encrypted_response": 235106,
+        "public_context": 33895807,
+        "request_payload": 45636254,
+        "response_payload": 314089
+      },
+      "split": "train",
+      "stratum": "THRESHOLD_NEAR",
+      "timing_ms": {
+        "decryption": 2.792899962514639,
+        "encrypted_evaluation": 17.494199972134084,
+        "encryption": 10.124499967787415,
+        "end_to_end_loopback": 473.6183999921195,
+        "key_generation": 1317.1101000043564
+      }
+    },
+    {
+      "absolute_logit_error": 3.9669241314044257e-07,
+      "accession": "GCF_020118535.1",
+      "ckks_probability": 0.9996354813798053,
+      "plaintext_probability": 0.9996354812352563,
+      "prediction_agreement": true,
+      "serialized_sizes_bytes": {
+        "ciphertext_vector": 330995,
+        "encrypted_response": 235139,
+        "public_context": 33893209,
+        "request_payload": 45632678,
+        "response_payload": 314133
+      },
+      "split": "train",
+      "stratum": "HIGH",
+      "timing_ms": {
+        "decryption": 2.797699999064207,
+        "encrypted_evaluation": 17.948000051546842,
+        "encryption": 20.25190001586452,
+        "end_to_end_loopback": 554.1578999836929,
+        "key_generation": 1556.7825000034645
+      }
+    },
+    {
+      "absolute_logit_error": 2.774811334482763e-06,
+      "accession": "GCF_022856945.1",
+      "ckks_probability": 0.999639891302896,
+      "plaintext_probability": 0.9996398923017685,
+      "prediction_agreement": true,
+      "serialized_sizes_bytes": {
+        "ciphertext_vector": 331474,
+        "encrypted_response": 235078,
+        "public_context": 33895247,
+        "request_payload": 45636034,
+        "response_payload": 314053
+      },
+      "split": "train",
+      "stratum": "HIGH",
+      "timing_ms": {
+        "decryption": 2.748599974438548,
+        "encrypted_evaluation": 18.053599982522428,
+        "encryption": 17.227599979378283,
+        "end_to_end_loopback": 496.3841999997385,
+        "key_generation": 1411.130900029093
+      }
+    },
+    {
+      "absolute_logit_error": 3.4640256370011002e-06,
+      "accession": "GCF_022592735.1",
+      "ckks_probability": 0.9996538011486245,
+      "plaintext_probability": 0.9996538023474488,
+      "prediction_agreement": true,
+      "serialized_sizes_bytes": {
+        "ciphertext_vector": 331483,
+        "encrypted_response": 235075,
+        "public_context": 33893534,
+        "request_payload": 45633762,
+        "response_payload": 314047
+      },
+      "split": "train",
+      "stratum": "HIGH",
+      "timing_ms": {
+        "decryption": 5.0561000243760645,
+        "encrypted_evaluation": 17.8887999500148,
+        "encryption": 13.466700038406998,
+        "end_to_end_loopback": 542.8178999572992,
+        "key_generation": 1660.1863999967463
+      }
+    },
+    {
+      "absolute_logit_error": 7.764524845299547e-08,
+      "accession": "GCF_002635365.1",
+      "ckks_probability": 0.9996578551526881,
+      "plaintext_probability": 0.9996578551792449,
+      "prediction_agreement": true,
+      "serialized_sizes_bytes": {
+        "ciphertext_vector": 331047,
+        "encrypted_response": 235121,
+        "public_context": 33894101,
+        "request_payload": 45633934,
+        "response_payload": 314108
+      },
+      "split": "validation",
+      "stratum": "HIGH",
+      "timing_ms": {
+        "decryption": 2.7618000167421997,
+        "encrypted_evaluation": 18.03710003150627,
+        "encryption": 27.169000008143485,
+        "end_to_end_loopback": 548.7235000473447,
+        "key_generation": 1612.5413000117987
+      }
+    },
+    {
+      "absolute_logit_error": 4.861188704907704e-06,
+      "accession": "GCF_018476445.1",
+      "ckks_probability": 0.9996616142379048,
+      "plaintext_probability": 0.9996616158823013,
+      "prediction_agreement": true,
+      "serialized_sizes_bytes": {
+        "ciphertext_vector": 331693,
+        "encrypted_response": 235089,
+        "public_context": 33897255,
+        "request_payload": 45639002,
+        "response_payload": 314064
+      },
+      "split": "train",
+      "stratum": "HIGH",
+      "timing_ms": {
+        "decryption": 2.9826000100001693,
+        "encrypted_evaluation": 17.24570000078529,
+        "encryption": 14.80559998890385,
+        "end_to_end_loopback": 591.568699979689,
+        "key_generation": 1478.6863999906927
+      }
+    },
+    {
+      "absolute_logit_error": 1.3839409866989172e-06,
+      "accession": "GCF_001011915.1",
+      "ckks_probability": 0.9997141019586114,
+      "plaintext_probability": 0.9997141023541641,
+      "prediction_agreement": true,
+      "serialized_sizes_bytes": {
+        "ciphertext_vector": 331566,
+        "encrypted_response": 235084,
+        "public_context": 33901747,
+        "request_payload": 45644822,
+        "response_payload": 314059
+      },
+      "split": "train",
+      "stratum": "HIGH",
+      "timing_ms": {
+        "decryption": 2.0469999872148037,
+        "encrypted_evaluation": 17.7834999631159,
+        "encryption": 14.962100016418844,
+        "end_to_end_loopback": 531.5885000163689,
+        "key_generation": 1526.2164999730885
+      }
+    },
+    {
+      "absolute_logit_error": 5.880078024489421e-06,
+      "accession": "GCF_009733875.1",
+      "ckks_probability": 0.9997900333983254,
+      "plaintext_probability": 0.9997900321639608,
+      "prediction_agreement": true,
+      "serialized_sizes_bytes": {
+        "ciphertext_vector": 331141,
+        "encrypted_response": 235176,
+        "public_context": 33891794,
+        "request_payload": 45630986,
+        "response_payload": 314181
+      },
+      "split": "train",
+      "stratum": "HIGH",
+      "timing_ms": {
+        "decryption": 2.735899994149804,
+        "encrypted_evaluation": 17.729599960148335,
+        "encryption": 23.903399996925145,
+        "end_to_end_loopback": 521.1619000183418,
+        "key_generation": 1452.230499999132
+      }
+    },
+    {
+      "absolute_logit_error": 6.370877180472689e-06,
+      "accession": "GCF_023573705.1",
+      "ckks_probability": 0.9997936377831796,
+      "plaintext_probability": 0.9997936390976124,
+      "prediction_agreement": true,
+      "serialized_sizes_bytes": {
+        "ciphertext_vector": 331582,
+        "encrypted_response": 235088,
+        "public_context": 33899543,
+        "request_payload": 45641906,
+        "response_payload": 314065
+      },
+      "split": "train",
+      "stratum": "HIGH",
+      "timing_ms": {
+        "decryption": 2.8052999987266958,
+        "encrypted_evaluation": 18.434899975545704,
+        "encryption": 18.35389999905601,
+        "end_to_end_loopback": 585.2882000035606,
+        "key_generation": 1489.6681999671273
+      }
+    },
+    {
+      "absolute_logit_error": 3.950985096423665e-06,
+      "accession": "GCF_001304675.1",
+      "ckks_probability": 0.9998020195349165,
+      "plaintext_probability": 0.9998020187528522,
+      "prediction_agreement": true,
+      "serialized_sizes_bytes": {
+        "ciphertext_vector": 331303,
+        "encrypted_response": 235096,
+        "public_context": 33902175,
+        "request_payload": 45645042,
+        "response_payload": 314077
+      },
+      "split": "train",
+      "stratum": "HIGH",
+      "timing_ms": {
+        "decryption": 2.772300038486719,
+        "encrypted_evaluation": 18.049600010272115,
+        "encryption": 11.331799963954836,
+        "end_to_end_loopback": 556.1970999697223,
+        "key_generation": 1447.8609000216238
+      }
+    },
+    {
+      "absolute_logit_error": 4.719949021847469e-06,
+      "accession": "GCF_002187105.1",
+      "ckks_probability": 0.9999107680851246,
+      "plaintext_probability": 0.9999107676639909,
+      "prediction_agreement": true,
+      "serialized_sizes_bytes": {
+        "ciphertext_vector": 331670,
+        "encrypted_response": 235115,
+        "public_context": 33897939,
+        "request_payload": 45639882,
+        "response_payload": 314100
+      },
+      "split": "train",
+      "stratum": "HIGH",
+      "timing_ms": {
+        "decryption": 3.83300002431497,
+        "encrypted_evaluation": 18.31119996495545,
+        "encryption": 15.735300024971366,
+        "end_to_end_loopback": 528.9281999575906,
+        "key_generation": 1547.0879999920726
+      }
+    }
+  ],
+  "resource_use": {
+    "client_cpu_seconds": 65.765625,
+    "client_peak_working_set_bytes": 317071360,
+    "wall_seconds": 86.41862270003185
+  },
+  "rmse_logit_error": 3.853176455533656e-06,
+  "schema_version": "helixguard-fitted-ckks-benchmark-v1",
+  "sealed_test_accessed": false,
+  "selection": "10 lowest, 10 closest to frozen threshold, 10 highest development probabilities",
+  "selection_used_for_model_or_threshold_tuning": false,
+  "status": "PASS",
+  "threshold": 0.6
+}

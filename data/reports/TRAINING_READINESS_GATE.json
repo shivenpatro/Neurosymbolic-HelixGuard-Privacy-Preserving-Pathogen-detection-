@@ -1,0 +1,207 @@
+{
+  "biological_training_executed": false,
+  "blocking_failure_count": 7,
+  "blocking_gate_ids": [
+    "TG-02",
+    "TG-03",
+    "TG-04",
+    "TG-05",
+    "TG-06",
+    "TG-08",
+    "TG-12"
+  ],
+  "classifier_status": "CLASSIFIER_NOT_TRAINED",
+  "counts": {
+    "acquired": 20,
+    "bioproject_decisions_completed": 0,
+    "bioproject_decisions_total": 32,
+    "eligible": 0,
+    "evaluation_requirements_approved": 0,
+    "evaluation_requirements_total": 8,
+    "feature_contracts_closed": 0,
+    "feature_owner_decisions": 0,
+    "feature_specialist_decisions": 0,
+    "metadata_decisions_completed": 0,
+    "metadata_decisions_total": 148,
+    "outstanding": 980,
+    "proposed": 1000,
+    "provenance_verified": 0,
+    "quarantined": 1,
+    "relationship_decisions_completed": 0,
+    "relationship_decisions_pending": 38,
+    "source_terms_decisions_completed": 0,
+    "source_terms_decisions_total": 1000,
+    "training_evaluation_requirements_approved": 0,
+    "training_evaluation_requirements_total": 7
+  },
+  "evidence": {
+    "experiment_register": "data/governance/experiment_readiness_register.csv",
+    "feature_register": "data/governance/pretraining/feature_contract_review_register.csv",
+    "manifest_sha256": "192dab046d3a609e4bf68361af015392a55fa7d459f7e1f94f6e233109edbb8a",
+    "phase2_summary": "data/reports/phase2_dataset_readiness.json",
+    "pretraining_closure": "data/reports/pretraining_readiness_closure.json",
+    "privacy_receipt": "data/reports/phase3i/ckks_demo_receipt.json",
+    "sealed_test_custody": "data/governance/pretraining/sealed_test/custody_status.json",
+    "training_authorization": "data/governance/pretraining/training_authorization.json"
+  },
+  "gate_checks": [
+    {
+      "blocks_training": true,
+      "evidence": "data/manifests/bacterial_cohort_proposed.csv",
+      "finding": "Manifest hash, 1,000-row identity and 600/200/200 split are verified.",
+      "gate_id": "TG-01",
+      "required_evidence": null,
+      "requirement": "Original cohort integrity",
+      "status": "PASSED"
+    },
+    {
+      "blocks_training": true,
+      "evidence": "data/reports/phase2_dataset_readiness.json",
+      "finding": "Acquired training=20/600; validation=0/200.",
+      "gate_id": "TG-02",
+      "required_evidence": "Authorized exact-accession acquisition receipts and integrity/QC references for all proposed training and validation records.",
+      "requirement": "Training and validation acquisition",
+      "status": "FAILED"
+    },
+    {
+      "blocks_training": true,
+      "evidence": "data/governance/eligibility_ledger.csv",
+      "finding": "Training provenance VERIFIED=0/600; validation VERIFIED=0/200.",
+      "gate_id": "TG-03",
+      "required_evidence": "Accountable record-level provenance decisions for all training and validation records, supported by evidence and immutable decision events.",
+      "requirement": "Human provenance review",
+      "status": "FAILED"
+    },
+    {
+      "blocks_training": true,
+      "evidence": "data/governance/pretraining/metadata_review_queue.csv",
+      "finding": "Metadata decisions completed=0/148; pending=148; requiring additional evidence=148.",
+      "gate_id": "TG-04",
+      "required_evidence": "Reviewer dispositions and required supporting evidence for all flagged metadata cases.",
+      "requirement": "Metadata review",
+      "status": "FAILED"
+    },
+    {
+      "blocks_training": true,
+      "evidence": "data/governance/eligibility_ledger.csv",
+      "finding": "Eligible training=0/600; validation=0/200.",
+      "gate_id": "TG-05",
+      "required_evidence": "Explicit terminal eligibility decisions establishing the complete proposed training and validation populations.",
+      "requirement": "Eligibility population",
+      "status": "FAILED"
+    },
+    {
+      "blocks_training": true,
+      "evidence": "data/governance/pretraining/feature_contract_review_register.csv",
+      "finding": "Specialist=0/6; owner=0/6; closed=0/6.",
+      "gate_id": "TG-06",
+      "required_evidence": "Qualified specialist recommendations and separate owner approvals for FC-01/04/05/06/07/09.",
+      "requirement": "Feature Contract closure",
+      "status": "FAILED"
+    },
+    {
+      "blocks_training": true,
+      "evidence": "src/helixguard/model_interface/contracts.py; tests/model_interface/test_model_interface_contract.py",
+      "finding": "Frozen encoder identity, 768-vector, linear/logistic head, k-mer baseline and fail-closed result schemas are implemented for synthetic fixtures.",
+      "gate_id": "TG-07",
+      "required_evidence": null,
+      "requirement": "Model-interface software contract",
+      "status": "PASSED"
+    },
+    {
+      "blocks_training": true,
+      "evidence": "data/governance/experiment_readiness_register.csv",
+      "finding": "Pre-fitting evaluation approvals=0/7 (EV-01 through EV-07); EV-08 is reserved for final test access.",
+      "gate_id": "TG-08",
+      "required_evidence": "Qualified approval of EV-01 through EV-07 before fitting; EV-08 is a separate final-evaluation gate.",
+      "requirement": "Baseline and evaluation protocol",
+      "status": "FAILED"
+    },
+    {
+      "blocks_training": false,
+      "evidence": "data/reports/phase3i/ckks_demo_receipt.json",
+      "finding": "Synthetic encrypted 768-vector linear scoring passed; server secret key absent; biological integration remains NOT_IMPLEMENTED.",
+      "gate_id": "TG-09",
+      "required_evidence": "A genuine trained-head integration test is required later; this does not block plaintext research fitting.",
+      "requirement": "Privacy architecture readiness",
+      "status": "PASSED_SYNTHETIC_ONLY"
+    },
+    {
+      "blocks_training": true,
+      "evidence": "environment/requirements-inference.lock.txt; data/governance/pretraining/experiment/EXPERIMENT_RECORD_TEMPLATE.json; tools/training/run_capstone_experiment.py; tests/training/test_logistic_training.py",
+      "finding": "Pinned environment, immutable experiment-record fields and the preserved capstone experiment runner exist. This remains an archival governance result, not the active runtime gate.",
+      "gate_id": "TG-10",
+      "required_evidence": null,
+      "requirement": "Reproducibility infrastructure",
+      "status": "PASSED"
+    },
+    {
+      "blocks_training": false,
+      "evidence": "data/governance/pretraining/sealed_test/custody_status.json",
+      "finding": "Custodian appointment and/or custody authorization is not verified; this blocks final evaluation, not development fitting.",
+      "gate_id": "TG-11",
+      "required_evidence": "Named custodian, accepted appointment and owner authorization bound to the sealed-test manifest before test access.",
+      "requirement": "Sealed-test custody",
+      "status": "FAILED"
+    },
+    {
+      "blocks_training": true,
+      "evidence": "data/governance/pretraining/training_authorization.json",
+      "finding": "No valid owner authorization is bound to the current manifest, Feature Contract register and evaluation protocol.",
+      "gate_id": "TG-12",
+      "required_evidence": "Written owner authorization with reviewer, timestamp and matching manifest/Feature Contract/evaluation protocol identities.",
+      "requirement": "Explicit training authorization",
+      "status": "FAILED"
+    }
+  ],
+  "generated_at_utc": "2026-11-08T18:25:28.812577+00:00",
+  "outcome": "TRAINING_READINESS_BLOCKED",
+  "phase2_outcome": "PHASE2_DATASET_FINALIZATION_BLOCKED",
+  "phase_status": [
+    {
+      "implementation_completed": "Reconciliation, receipt administration, persistent decisions, administrative register and frontend status.",
+      "phase": "Phase 2 \u2014 Dataset finalization",
+      "remaining_blocker": "Acquisition, provenance, metadata/eligibility and human approvals.",
+      "status": "SOFTWARE_IMPLEMENTATION_COMPLETE / DATASET_BLOCKED"
+    },
+    {
+      "implementation_completed": "Governance, evidence, privacy and GET-only application schemas integrated with fail-closed tests.",
+      "phase": "Phase 3 \u2014 Integration correctness",
+      "remaining_blocker": "Biological execution remains outside this software-only phase.",
+      "status": "COMPLETE_AND_VERIFIED"
+    },
+    {
+      "implementation_completed": "768-dimensional encoder/head/baseline contracts, no-result/error validation and a fail-closed downstream fitting runner over precomputed features.",
+      "phase": "Phase 4 \u2014 Model interface",
+      "remaining_blocker": "No approved feature bundles or fitted classifier artifact; biological representation generation remains blocked.",
+      "status": "COMPLETE_AND_VERIFIED_SYNTHETIC_ONLY"
+    },
+    {
+      "implementation_completed": "Genuine synthetic CKKS client/server proof with no server secret key.",
+      "phase": "Phase 5 \u2014 Privacy integration readiness",
+      "remaining_blocker": "No biological classifier integration or production security controls.",
+      "status": "COMPLETE_SYNTHETIC_ONLY"
+    },
+    {
+      "implementation_completed": "Dataset, decisions, model, privacy and blocker states exposed through fixed GET-only interfaces.",
+      "phase": "Phase 6 \u2014 Application workflow",
+      "remaining_blocker": "Human decisions remain external; no write workflow authorized.",
+      "status": "COMPLETE_AND_VERIFIED_READ_ONLY"
+    },
+    {
+      "implementation_completed": "EV-01 through EV-08 register and reporting boundaries.",
+      "phase": "Phase 7 \u2014 Evaluation protocol",
+      "remaining_blocker": "Qualified approval of EV-01 through EV-07 is pending.",
+      "status": "SOFTWARE_IMPLEMENTATION_COMPLETE / APPROVAL_PENDING"
+    },
+    {
+      "implementation_completed": "Authoritative aggregate gate and evidence-linked blocker register.",
+      "phase": "Phase 8 \u2014 Training readiness",
+      "remaining_blocker": "7 training-blocking gate conditions failed.",
+      "status": "TRAINING_READINESS_BLOCKED"
+    }
+  ],
+  "readiness_classification": "SOFTWARE_READY_BUT_DATASET_BLOCKED",
+  "schema_version": "helixguard-training-readiness-gate-v1",
+  "sealed_test_outcomes_accessed": false
+}

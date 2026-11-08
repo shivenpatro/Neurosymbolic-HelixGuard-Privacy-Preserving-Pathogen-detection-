@@ -1,0 +1,38 @@
+{
+  "installer_exit_code": 0,
+  "installer_sha256": "5ee42c4eee1e6b4464bb23722f90b45303f79442df63083f05322f1785f5fdde",
+  "signer": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+  "preservation_checks": {
+    "user_pathext": true,
+    "machine_pathext": true,
+    "python313_sha256": true,
+    "machine_path": true,
+    "file_associations": true,
+    "user_path": true
+  },
+  "authenticode_status": "Valid",
+  "target": "C:\\Users\\shiven\\AppData\\Local\\Programs\\Python\\Python311",
+  "python313_sha256_after": "85B71D8C6EC1905935F74BE0C9869AAE198D00E98F39DF699EC66F9C5A84CECD",
+  "arguments": [
+    "/quiet",
+    "InstallAllUsers=0",
+    "TargetDir=\"C:\\Users\\shiven\\AppData\\Local\\Programs\\Python\\Python311\"",
+    "PrependPath=0",
+    "AppendPath=0",
+    "AssociateFiles=0",
+    "Shortcuts=0",
+    "Include_launcher=0",
+    "InstallLauncherAllUsers=0",
+    "Include_pip=1",
+    "Include_doc=0",
+    "Include_test=0",
+    "Include_tcltk=0",
+    "Include_tools=0",
+    "Include_dev=1",
+    "Include_exe=1",
+    "Include_lib=1",
+    "/log",
+    "\"D:\\complete CSE\\projects\\capstone-final\\.cache\\installers\\python311-install.log\""
+  ],
+  "python313_sha256_before": "85B71D8C6EC1905935F74BE0C9869AAE198D00E98F39DF699EC66F9C5A84CECD"
+}

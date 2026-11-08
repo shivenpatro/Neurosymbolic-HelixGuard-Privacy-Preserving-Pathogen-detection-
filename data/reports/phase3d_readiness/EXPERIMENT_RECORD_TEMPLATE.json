@@ -1,0 +1,176 @@
+{
+  "template_schema": "helixguard-experiment-record-v1",
+  "template_status": "UNPOPULATED",
+  "experiment": {
+    "experiment_id": null,
+    "title": null,
+    "objective": null,
+    "role": null,
+    "owner": null,
+    "qualified_reviewer": null,
+    "started_at": null,
+    "completed_at": null,
+    "authorization_reference": null,
+    "status": "NOT_RUN"
+  },
+  "dataset": {
+    "source_name": "PathogenFinder2",
+    "source_repository_revision": "3837caf6710da5da3038f5d1246dd82ab26e003a",
+    "source_metadata_sha256": "a82e392804f706b21196115c0c6c7134b60ebb0ff387ab0210dac4a36be8b645",
+    "proposed_manifest_path": "data/manifests/bacterial_cohort_proposed.csv",
+    "proposed_manifest_sha256": "192dab046d3a609e4bf68361af015392a55fa7d459f7e1f94f6e233109edbb8a",
+    "acquisition_receipt_version": null,
+    "provenance_review_version": null,
+    "eligibility_ledger_path": null,
+    "eligibility_ledger_version": null,
+    "eligibility_ledger_sha256": null,
+    "partition_roles": {
+      "training": {
+        "source_partitions": [1, 2, 4],
+        "proposed_records": 600,
+        "admitted_records": null,
+        "positive_records": null,
+        "negative_records": null
+      },
+      "validation": {
+        "source_partitions": [3],
+        "proposed_records": 200,
+        "admitted_records": null,
+        "positive_records": null,
+        "negative_records": null
+      },
+      "sealed_test": {
+        "source_partitions": [5],
+        "proposed_records": 200,
+        "admitted_records": null,
+        "positive_records": null,
+        "negative_records": null,
+        "access_receipt": null
+      }
+    },
+    "exclusions": [],
+    "known_leakage_limitations": [
+      "Training/validation taxonomy intersections: 33038, 40324, 61645",
+      "Training/test taxonomy intersections: 195, 550",
+      "BioSample and sequence-homology independence not yet established"
+    ]
+  },
+  "feature_contract": {
+    "register_path": "data/reports/phase3d_readiness/FEATURE_CONTRACT_REGISTER.csv",
+    "version": null,
+    "configuration_identifier": null,
+    "configuration_sha256": null,
+    "window_cap": 64,
+    "window_cap_status": "PROVISIONAL",
+    "coordinate_convention": "zero-based-half-open",
+    "token_budget_total_including_special_tokens": 512,
+    "strand_policy": "reference-orientation-only",
+    "ambiguous_base_policy": null,
+    "contig_allocation_policy": null,
+    "short_tail_policy": null,
+    "fewer_than_cap_policy": null,
+    "window_pooling": "masked-mean-provisional",
+    "record_aggregation": null,
+    "numeric_precision": "float32",
+    "implementation_receipt": null
+  },
+  "model": {
+    "encoder": {
+      "identifier": "zhihan1996/DNABERT-S",
+      "revision": "00e47f96cdea35e4b6f5df89e5419cbe47d490c6",
+      "checkpoint_sha256": "f3cfc3d0541859df64759e758cc4bc40fe1d5760799a7d098a9f9f09501c1e5f",
+      "frozen": true,
+      "hidden_dimension": 768,
+      "artifact_receipt": "environment/PHASE2B_MODEL_SMOKE_REPORT.md"
+    },
+    "downstream_classifier": {
+      "family": "regularized-linear-or-logistic",
+      "status": "NOT_TRAINED",
+      "configuration_identifier": null,
+      "artifact_path": null,
+      "artifact_sha256": null
+    },
+    "kmer_baseline": {
+      "status": "NOT_IMPLEMENTED",
+      "configuration_identifier": null,
+      "artifact_path": null,
+      "artifact_sha256": null
+    }
+  },
+  "environment": {
+    "environment_identifier": null,
+    "requirements_lock_path": "environment/requirements-inference.lock.txt",
+    "requirements_lock_sha256": null,
+    "python_version": null,
+    "pytorch_version": null,
+    "cuda_version": null,
+    "device": null,
+    "determinism_configuration": null,
+    "command_receipt": null
+  },
+  "training": {
+    "status": "NOT_RUN",
+    "configuration_identifier": null,
+    "random_seeds": [],
+    "fit_partition": null,
+    "regularization": null,
+    "class_weighting": null,
+    "threshold_selection": null,
+    "calibration": null,
+    "run_log": null,
+    "exit_code": null
+  },
+  "protocol": {
+    "evaluation_protocol_path": "data/reports/phase3d_readiness/EVALUATION_PROTOCOL_TEMPLATE.md",
+    "evaluation_protocol_version": null,
+    "evaluation_protocol_sha256": null,
+    "sealed_test_protection_confirmed": false,
+    "metric_definitions": {},
+    "confidence_interval_method": null,
+    "missing_result_policy": null
+  },
+  "results": {
+    "status": "NOT_AVAILABLE",
+    "validation": {
+      "accuracy": null,
+      "precision": null,
+      "recall_sensitivity": null,
+      "specificity": null,
+      "macro_f1": null,
+      "auroc": null,
+      "confusion_matrix": null,
+      "confidence_intervals": null,
+      "class_wise_performance": null
+    },
+    "sealed_test": {
+      "independent_evaluation_status": "NOT_STARTED",
+      "accuracy": null,
+      "precision": null,
+      "recall_sensitivity": null,
+      "specificity": null,
+      "macro_f1": null,
+      "auroc": null,
+      "confusion_matrix": null,
+      "confidence_intervals": null,
+      "class_wise_performance": null
+    },
+    "baseline_comparison": null,
+    "result_report_path": null,
+    "prediction_receipt_path": null
+  },
+  "limitations": {
+    "known": [],
+    "unresolved_assumptions": [],
+    "deviations": [],
+    "biological_performance_claim_permitted": false,
+    "clinical_use_permitted": false
+  },
+  "evidence_references": [],
+  "approvals": {
+    "dataset_governance": null,
+    "feature_contract": null,
+    "experiment_execution": null,
+    "sealed_test_access": null,
+    "result_release": null
+  }
+}

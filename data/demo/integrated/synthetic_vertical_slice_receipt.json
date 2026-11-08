@@ -1,0 +1,419 @@
+{
+  "actual_biological_project_state": {
+    "biological_evaluation": "NOT_AVAILABLE",
+    "biological_model_integration": "NOT_IMPLEMENTED",
+    "biological_result": "BIOLOGICAL_RESULT_NO_RESULT",
+    "classifier_status": "CLASSIFIER_NOT_TRAINED",
+    "reason": "No biological sequence or embedding is processed by this synthetic-only demonstration."
+  },
+  "ckks": {
+    "absolute_error": 1.3624258867750427e-06,
+    "ciphertext_vector_bytes": 331597,
+    "decrypted_score": 6.221845891500839,
+    "decryption_ms": 1.3964999816380441,
+    "encrypted_evaluation_ms": 18.092199985403568,
+    "encrypted_response_bytes": 235074,
+    "encryption_ms": 4.708799999207258,
+    "end_to_end_loopback_ms": 438.8607000000775,
+    "library": "TenSEAL 0.3.18",
+    "operation": "ENCRYPTED_768_VECTOR_DOT_FICTIONAL_PLAINTEXT_WEIGHTS_PLUS_BIAS",
+    "plaintext_reference": 6.221844529074953,
+    "public_context_bytes": 33895310,
+    "scheme": "CKKS",
+    "server_context_has_secret_key": false,
+    "server_decryption_attempt": "REJECTED_NO_SECRET_KEY",
+    "status": "PASSED_SYNTHETIC_ONLY"
+  },
+  "created_at_utc": "2026-11-07T22:01:43.832159+00:00",
+  "data_classification": "SYNTHETIC_TEST_DATA",
+  "generic_provenance_pda": {
+    "data_classification": "DEMONSTRATION DATA",
+    "events_processed": 7,
+    "evidence_bindings": 1,
+    "findings": [],
+    "grammar_id": "helixguard-generic-provenance-pda-v1",
+    "maximum_stack_depth": 3,
+    "status": "FORMALLY_COMPLETE",
+    "trace": [
+      {
+        "event_index": 0,
+        "event_type": "OPEN_SCOPE",
+        "message": "Event accepted under the generic provenance grammar.",
+        "operation": "PUSH",
+        "outcome": "PASS",
+        "stack_after": [
+          "DEMO-PKG-001"
+        ],
+        "stack_before": []
+      },
+      {
+        "event_index": 1,
+        "event_type": "OPEN_SCOPE",
+        "message": "Event accepted under the generic provenance grammar.",
+        "operation": "PUSH",
+        "outcome": "PASS",
+        "stack_after": [
+          "DEMO-PKG-001",
+          "DEMO-SRC-001"
+        ],
+        "stack_before": [
+          "DEMO-PKG-001"
+        ]
+      },
+      {
+        "event_index": 2,
+        "event_type": "OPEN_SCOPE",
+        "message": "Event accepted under the generic provenance grammar.",
+        "operation": "PUSH",
+        "outcome": "PASS",
+        "stack_after": [
+          "DEMO-PKG-001",
+          "DEMO-SRC-001",
+          "DEMO-CLAIM-001"
+        ],
+        "stack_before": [
+          "DEMO-PKG-001",
+          "DEMO-SRC-001"
+        ]
+      },
+      {
+        "event_index": 3,
+        "event_type": "ATTACH_EVIDENCE",
+        "message": "Evidence bound to the active claim and its active source scope.",
+        "operation": "BIND",
+        "outcome": "PASS",
+        "stack_after": [
+          "DEMO-PKG-001",
+          "DEMO-SRC-001",
+          "DEMO-CLAIM-001"
+        ],
+        "stack_before": [
+          "DEMO-PKG-001",
+          "DEMO-SRC-001",
+          "DEMO-CLAIM-001"
+        ]
+      },
+      {
+        "event_index": 4,
+        "event_type": "CLOSE_SCOPE",
+        "message": "Top scope closed in last-in-first-out order.",
+        "operation": "POP",
+        "outcome": "PASS",
+        "stack_after": [
+          "DEMO-PKG-001",
+          "DEMO-SRC-001"
+        ],
+        "stack_before": [
+          "DEMO-PKG-001",
+          "DEMO-SRC-001",
+          "DEMO-CLAIM-001"
+        ]
+      },
+      {
+        "event_index": 5,
+        "event_type": "CLOSE_SCOPE",
+        "message": "Top scope closed in last-in-first-out order.",
+        "operation": "POP",
+        "outcome": "PASS",
+        "stack_after": [
+          "DEMO-PKG-001"
+        ],
+        "stack_before": [
+          "DEMO-PKG-001",
+          "DEMO-SRC-001"
+        ]
+      },
+      {
+        "event_index": 6,
+        "event_type": "CLOSE_SCOPE",
+        "message": "Top scope closed in last-in-first-out order.",
+        "operation": "POP",
+        "outcome": "PASS",
+        "stack_after": [],
+        "stack_before": [
+          "DEMO-PKG-001"
+        ]
+      }
+    ]
+  },
+  "invalid_pda_negative_control": {
+    "data_classification": "DEMONSTRATION DATA",
+    "events_processed": 2,
+    "evidence_bindings": 0,
+    "findings": [
+      {
+        "code": "PDA-E009",
+        "event_index": "1",
+        "message": "scope close does not match the top of the stack"
+      }
+    ],
+    "grammar_id": "helixguard-generic-provenance-pda-v1",
+    "maximum_stack_depth": 1,
+    "status": "VIOLATION",
+    "trace": [
+      {
+        "event_index": 0,
+        "event_type": "OPEN_SCOPE",
+        "message": "Event accepted under the generic provenance grammar.",
+        "operation": "PUSH",
+        "outcome": "PASS",
+        "stack_after": [
+          "BAD-PKG"
+        ],
+        "stack_before": []
+      },
+      {
+        "event_index": 1,
+        "event_type": "CLOSE_SCOPE",
+        "message": "scope close does not match the top of the stack",
+        "operation": "NONE",
+        "outcome": "REJECT",
+        "stack_after": [
+          "BAD-PKG"
+        ],
+        "stack_before": [
+          "BAD-PKG"
+        ]
+      }
+    ]
+  },
+  "limitations": [
+    "The synthetic vector is not a biological representation or trained encoder output.",
+    "The fictional linear head is fixed synthetic arithmetic, not a fitted classifier.",
+    "The provenance PDA is generic and does not implement mechanism-specific biological constraints.",
+    "CKKS is demonstrated on a local loopback process boundary without TLS or authentication.",
+    "The synthetic score transform and thresholds are illustrative and are not calibrated probabilities.",
+    "No biological accuracy, generalization, pathogenicity or clinical utility claim is supported."
+  ],
+  "notice": "Synthetic architecture demonstration only. No DNA/FASTA, biological embedding, biological label, trained biological model, pathogenicity rule or prediction is used.",
+  "pipeline": [
+    {
+      "component": "Local representation",
+      "detail": "Deterministic fictional numeric vector; not DNABERT-S output.",
+      "stage": 1,
+      "status": "SYNTHETIC_768D_VECTOR"
+    },
+    {
+      "component": "CKKS client",
+      "detail": "Client-generated secret key remains client-side.",
+      "stage": 2,
+      "status": "ENCRYPTED"
+    },
+    {
+      "component": "Remote linear scoring",
+      "detail": "Separate local server process evaluates encrypted vector against a fictional plaintext linear head.",
+      "stage": 3,
+      "status": "ENCRYPTED_EVALUATION_PASSED"
+    },
+    {
+      "component": "Client decryption",
+      "detail": "Client validates response identity and decrypts one scalar.",
+      "stage": 4,
+      "status": "DECRYPTED_SYNTHETIC_SCORE"
+    },
+    {
+      "component": "Typed evidence",
+      "detail": "Fictional package/source/claim/evidence relationship.",
+      "stage": 5,
+      "status": "GENERIC_PROVENANCE_EVENTS"
+    },
+    {
+      "component": "Pushdown verifier",
+      "detail": "Generic nested-scope and source-binding grammar; not a biological PDA rule pack.",
+      "stage": 6,
+      "status": "FORMALLY_COMPLETE"
+    },
+    {
+      "component": "Neuro-symbolic reconciliation",
+      "detail": "Agreement, evidence conflict, invalid stack, uncertainty and missing-model paths.",
+      "stage": 7,
+      "status": "FIVE_POLICY_CASES"
+    }
+  ],
+  "reconciliation_cases": [
+    {
+      "case_id": "DEMO-AGREEMENT",
+      "data_classification": "SYNTHETIC_TEST_DATA",
+      "disposition": "DEMO_SUPPORTED_SIGNAL",
+      "evidence": {
+        "domain": "GENERIC_FICTIONAL_PROVENANCE",
+        "status": "CONSISTENT"
+      },
+      "limitations": [
+        "No biological sequence, embedding or biological label is used.",
+        "The vector and linear-head weights are deterministic synthetic numbers, not a trained model.",
+        "The generic PDA is not a mechanism-specific biological verifier.",
+        "This demonstration is not a pathogen prediction, clinical result or evidence of biological performance."
+      ],
+      "model": {
+        "score": 0.9980183580287387,
+        "score_semantics": "ILLUSTRATIVE_SYNTHETIC_SCORE_NOT_A_BIOLOGICAL_PROBABILITY",
+        "status": "SYNTHETIC_SCORE_AVAILABLE",
+        "uncertainty": "LOW"
+      },
+      "pda": {
+        "grammar_domain": "GENERIC_FICTIONAL_PROVENANCE",
+        "status": "FORMALLY_COMPLETE"
+      },
+      "privacy": {
+        "status": "CKKS_ENCRYPTED_SCORE_DECRYPTED_BY_CLIENT"
+      },
+      "reason": "Illustrative synthetic score and generic provenance evidence agree under the demo policy.",
+      "schema_version": "helixguard-neuro-symbolic-reconciliation-demo-v1",
+      "thresholds": {
+        "high": 0.65,
+        "low": 0.35,
+        "status": "ILLUSTRATIVE_SYNTHETIC_ONLY_NOT_CALIBRATED"
+      }
+    },
+    {
+      "case_id": "DEMO-EVIDENCE-CONFLICT",
+      "data_classification": "SYNTHETIC_TEST_DATA",
+      "disposition": "CONFLICT_REVIEW",
+      "evidence": {
+        "domain": "GENERIC_FICTIONAL_PROVENANCE",
+        "status": "CONFLICT"
+      },
+      "limitations": [
+        "No biological sequence, embedding or biological label is used.",
+        "The vector and linear-head weights are deterministic synthetic numbers, not a trained model.",
+        "The generic PDA is not a mechanism-specific biological verifier.",
+        "This demonstration is not a pathogen prediction, clinical result or evidence of biological performance."
+      ],
+      "model": {
+        "score": 0.9980183580287387,
+        "score_semantics": "ILLUSTRATIVE_SYNTHETIC_SCORE_NOT_A_BIOLOGICAL_PROBABILITY",
+        "status": "SYNTHETIC_SCORE_AVAILABLE",
+        "uncertainty": "LOW"
+      },
+      "pda": {
+        "grammar_domain": "GENERIC_FICTIONAL_PROVENANCE",
+        "status": "FORMALLY_COMPLETE"
+      },
+      "privacy": {
+        "status": "CKKS_ENCRYPTED_SCORE_DECRYPTED_BY_CLIENT"
+      },
+      "reason": "The synthetic model channel cannot override missing, conflicting or unsupported evidence.",
+      "schema_version": "helixguard-neuro-symbolic-reconciliation-demo-v1",
+      "thresholds": {
+        "high": 0.65,
+        "low": 0.35,
+        "status": "ILLUSTRATIVE_SYNTHETIC_ONLY_NOT_CALIBRATED"
+      }
+    },
+    {
+      "case_id": "DEMO-PDA-VIOLATION",
+      "data_classification": "SYNTHETIC_TEST_DATA",
+      "disposition": "REVIEW_REQUIRED",
+      "evidence": {
+        "domain": "GENERIC_FICTIONAL_PROVENANCE",
+        "status": "CONSISTENT"
+      },
+      "limitations": [
+        "No biological sequence, embedding or biological label is used.",
+        "The vector and linear-head weights are deterministic synthetic numbers, not a trained model.",
+        "The generic PDA is not a mechanism-specific biological verifier.",
+        "This demonstration is not a pathogen prediction, clinical result or evidence of biological performance."
+      ],
+      "model": {
+        "score": 0.9980183580287387,
+        "score_semantics": "ILLUSTRATIVE_SYNTHETIC_SCORE_NOT_A_BIOLOGICAL_PROBABILITY",
+        "status": "SYNTHETIC_SCORE_AVAILABLE",
+        "uncertainty": "LOW"
+      },
+      "pda": {
+        "grammar_domain": "GENERIC_FICTIONAL_PROVENANCE",
+        "status": "VIOLATION"
+      },
+      "privacy": {
+        "status": "CKKS_ENCRYPTED_SCORE_DECRYPTED_BY_CLIENT"
+      },
+      "reason": "The typed evidence-scope verifier reports a violation, conflict or unsupported event.",
+      "schema_version": "helixguard-neuro-symbolic-reconciliation-demo-v1",
+      "thresholds": {
+        "high": 0.65,
+        "low": 0.35,
+        "status": "ILLUSTRATIVE_SYNTHETIC_ONLY_NOT_CALIBRATED"
+      }
+    },
+    {
+      "case_id": "DEMO-UNCERTAINTY",
+      "data_classification": "SYNTHETIC_TEST_DATA",
+      "disposition": "ABSTAIN_REVIEW",
+      "evidence": {
+        "domain": "GENERIC_FICTIONAL_PROVENANCE",
+        "status": "CONSISTENT"
+      },
+      "limitations": [
+        "No biological sequence, embedding or biological label is used.",
+        "The vector and linear-head weights are deterministic synthetic numbers, not a trained model.",
+        "The generic PDA is not a mechanism-specific biological verifier.",
+        "This demonstration is not a pathogen prediction, clinical result or evidence of biological performance."
+      ],
+      "model": {
+        "score": 0.5,
+        "score_semantics": "ILLUSTRATIVE_SYNTHETIC_SCORE_NOT_A_BIOLOGICAL_PROBABILITY",
+        "status": "SYNTHETIC_SCORE_AVAILABLE",
+        "uncertainty": "HIGH"
+      },
+      "pda": {
+        "grammar_domain": "GENERIC_FICTIONAL_PROVENANCE",
+        "status": "FORMALLY_COMPLETE"
+      },
+      "privacy": {
+        "status": "CKKS_ENCRYPTED_SCORE_DECRYPTED_BY_CLIENT"
+      },
+      "reason": "The synthetic score is uncertain or near the illustrative decision boundary.",
+      "schema_version": "helixguard-neuro-symbolic-reconciliation-demo-v1",
+      "thresholds": {
+        "high": 0.65,
+        "low": 0.35,
+        "status": "ILLUSTRATIVE_SYNTHETIC_ONLY_NOT_CALIBRATED"
+      }
+    },
+    {
+      "case_id": "DEMO-MODEL-UNAVAILABLE",
+      "data_classification": "SYNTHETIC_TEST_DATA",
+      "disposition": "NO_RESULT",
+      "evidence": {
+        "domain": "GENERIC_FICTIONAL_PROVENANCE",
+        "status": "CONSISTENT"
+      },
+      "limitations": [
+        "No biological sequence, embedding or biological label is used.",
+        "The vector and linear-head weights are deterministic synthetic numbers, not a trained model.",
+        "The generic PDA is not a mechanism-specific biological verifier.",
+        "This demonstration is not a pathogen prediction, clinical result or evidence of biological performance."
+      ],
+      "model": {
+        "score": null,
+        "score_semantics": "ILLUSTRATIVE_SYNTHETIC_SCORE_NOT_A_BIOLOGICAL_PROBABILITY",
+        "status": "MODEL_UNAVAILABLE",
+        "uncertainty": "UNAVAILABLE"
+      },
+      "pda": {
+        "grammar_domain": "GENERIC_FICTIONAL_PROVENANCE",
+        "status": "FORMALLY_COMPLETE"
+      },
+      "privacy": {
+        "status": "NOT_RUN"
+      },
+      "reason": "No synthetic score is available; missing output is never converted into a negative result.",
+      "schema_version": "helixguard-neuro-symbolic-reconciliation-demo-v1",
+      "thresholds": {
+        "high": 0.65,
+        "low": 0.35,
+        "status": "ILLUSTRATIVE_SYNTHETIC_ONLY_NOT_CALIBRATED"
+      }
+    }
+  ],
+  "schema_version": "helixguard-integrated-synthetic-demo-v1",
+  "synthetic_representation": {
+    "dimension": 768,
+    "encoder": "NOT_USED",
+    "head_status": "FICTIONAL_FIXED_WEIGHTS_NOT_TRAINED",
+    "head_version": "synthetic-linear-head-v1",
+    "origin": "DETERMINISTIC_SYNTHETIC_NUMBERS"
+  },
+  "title": "HelixGuard integrated synthetic vertical slice"
+}

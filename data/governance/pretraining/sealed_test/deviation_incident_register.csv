@@ -1,0 +1,1 @@
+incident_id,timestamp_utc,reporter,deviation_type,description,affected_artifacts,test_outcomes_exposed,corrective_action,owner_disposition,reference

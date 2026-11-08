@@ -1,0 +1,3717 @@
+{
+  "scope": "RESTRICTED_LOCAL_METADATA_AUDIT_AND_SYNTHETIC_FASTA_TESTS_ONLY",
+  "synthetic_data_marker": "SYNTHETIC_TEST_DATA",
+  "started_at_utc": "2026-11-06T07:58:01.206632+00:00",
+  "network_attempts": [],
+  "prohibited_sequence_file_access_attempts": [],
+  "commands": [
+    {
+      "command": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "display_command": "git rev-parse HEAD",
+      "exit_code": 0,
+      "stdout": "d8b35ebe24106f244c2f3f41cf30a9f8e385886f\n",
+      "stderr": "",
+      "elapsed_seconds": 0.026272899995092303
+    },
+    {
+      "command": [
+        "git",
+        "branch",
+        "--show-current"
+      ],
+      "display_command": "git branch --show-current",
+      "exit_code": 0,
+      "stdout": "main\n",
+      "stderr": "",
+      "elapsed_seconds": 0.02380200003972277
+    },
+    {
+      "command": [
+        "git",
+        "remote",
+        "get-url",
+        "origin"
+      ],
+      "display_command": "git remote get-url origin",
+      "exit_code": 0,
+      "stdout": "https://github.com/shivenpatro/Neurosymbolic-HelixGuard-Privacy-Preserving-Pathogen-detection-.git\n",
+      "stderr": "",
+      "elapsed_seconds": 0.026086300029419363
+    },
+    {
+      "command": [
+        "git",
+        "remote",
+        "get-url",
+        "--push",
+        "origin"
+      ],
+      "display_command": "git remote get-url --push origin",
+      "exit_code": 0,
+      "stdout": "https://github.com/shivenpatro/Neurosymbolic-HelixGuard-Privacy-Preserving-Pathogen-detection-.git\n",
+      "stderr": "",
+      "elapsed_seconds": 0.02491310000186786
+    },
+    {
+      "command": [
+        "git",
+        "rev-list",
+        "--all",
+        "--count"
+      ],
+      "display_command": "git rev-list --all --count",
+      "exit_code": 0,
+      "stdout": "1\n",
+      "stderr": "",
+      "elapsed_seconds": 0.027313099999446422
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--cached",
+        "--name-only"
+      ],
+      "display_command": "git diff --cached --name-only",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "elapsed_seconds": 0.02623050002148375
+    },
+    {
+      "command": [
+        "git",
+        "status",
+        "--short",
+        "--branch"
+      ],
+      "display_command": "git status --short --branch",
+      "exit_code": 0,
+      "stdout": "## main\n M PROJECT_STATE.md\n?? PHASE2_ENVIRONMENT_MODEL_REPORT.md\n?? data/manifests/bacterial_pilot20_manifest.csv\n?? data/reports/\n?? docs/data/phase3_restricted_audit.py\n?? docs/data/phase3_restricted_audit_v2.py\n?? docs/data/phase3a_fasta_qc.py\n?? docs/data/phase3a_pilot.py\n?? docs/data/test_phase3a_fasta_qc.py\n?? environment/\n",
+      "stderr": "",
+      "elapsed_seconds": 0.03025299997534603
+    }
+  ],
+  "tests": [
+    {
+      "name": "locked_manifest_hashes",
+      "category": "metadata",
+      "status": "PASS",
+      "details": null,
+      "elapsed_seconds": 0.000595899997279048
+    },
+    {
+      "name": "twenty_unique_training_records_only",
+      "category": "metadata",
+      "status": "PASS",
+      "details": null,
+      "elapsed_seconds": 9.700015652924776e-06
+    },
+    {
+      "name": "predeclared_partition_and_15_positive_5_negative_quotas",
+      "category": "metadata",
+      "status": "PASS",
+      "details": null,
+      "elapsed_seconds": 5.89998671784997e-06
+    },
+    {
+      "name": "every_original_manifest_field_preserved",
+      "category": "metadata",
+      "status": "PASS",
+      "details": null,
+      "elapsed_seconds": 5.229999078437686e-05
+    },
+    {
+      "name": "raw_labels_and_mapping_preserved",
+      "category": "metadata",
+      "status": "PASS",
+      "details": null,
+      "elapsed_seconds": 3.8000289350748062e-06
+    },
+    {
+      "name": "versioned_accessions_preserved",
+      "category": "metadata",
+      "status": "PASS",
+      "details": null,
+      "elapsed_seconds": 0.00010299996938556433
+    },
+    {
+      "name": "seed_algorithm_and_source_seal",
+      "category": "metadata",
+      "status": "PASS",
+      "details": null,
+      "elapsed_seconds": 3.999972250312567e-06
+    },
+    {
+      "name": "independent_SHA256_rank_audit",
+      "category": "metadata",
+      "status": "PASS",
+      "details": {
+        "in_memory_comparison_only": true,
+        "cohort_file_not_regenerated": true
+      },
+      "elapsed_seconds": 0.0005191000527702272
+    },
+    {
+      "name": "pure_selector_reversed_input_and_nonmutation",
+      "category": "metadata",
+      "status": "PASS",
+      "details": {
+        "calls": "select_rows only; never selection(), write_csv(), install_tool() or download()"
+      },
+      "elapsed_seconds": 0.006296300038229674
+    },
+    {
+      "name": "original_PathogenFinder2_raw_metadata_join",
+      "category": "metadata",
+      "status": "PASS",
+      "details": {
+        "rows_joined": 20,
+        "metadata_only": true
+      },
+      "elapsed_seconds": 0.06222329998854548
+    },
+    {
+      "name": "no_silent_record_replacement",
+      "category": "metadata",
+      "status": "PASS",
+      "details": null,
+      "elapsed_seconds": 4.299974534660578e-06
+    },
+    {
+      "name": "selection_does_not_use_sequences_predictions_or_retrieval_success",
+      "category": "metadata",
+      "status": "PASS",
+      "details": {
+        "sequence_predictions_and_retrieval_success_absent_from_rank": true
+      },
+      "elapsed_seconds": 0.002317700011190027
+    },
+    {
+      "name": "synthetic_acgt_single",
+      "category": "synthetic_FASTA",
+      "status": "PASS",
+      "details": {
+        "status": "PASS_PARSE",
+        "contig_count": 1,
+        "total_bases": 4,
+        "N50": 4,
+        "GC_percent_ACGT_denominator": 50.0,
+        "non_acgt_bases": 0,
+        "non_acgt_percent": 0.0,
+        "errors": []
+      },
+      "elapsed_seconds": 0.004364299995359033
+    },
+    {
+      "name": "synthetic_multiple_contigs",
+      "category": "synthetic_FASTA",
+      "status": "PASS",
+      "details": {
+        "status": "PASS_PARSE",
+        "contig_count": 4,
+        "total_bases": 20,
+        "N50": 10,
+        "GC_percent_ACGT_denominator": 50.0,
+        "non_acgt_bases": 0,
+        "non_acgt_percent": 0.0,
+        "errors": []
+      },
+      "elapsed_seconds": 0.001638100016862154
+    },
+    {
+      "name": "synthetic_IUPAC_and_N",
+      "category": "synthetic_FASTA",
+      "status": "PASS",
+      "details": {
+        "status": "PASS_PARSE",
+        "contig_count": 1,
+        "total_bases": 16,
+        "N50": 16,
+        "GC_percent_ACGT_denominator": 50.0,
+        "non_acgt_bases": 12,
+        "non_acgt_percent": 75.0,
+        "errors": []
+      },
+      "elapsed_seconds": 0.0013194000348448753
+    },
+    {
+      "name": "synthetic_long_ambiguity_cross_line",
+      "category": "synthetic_FASTA",
+      "status": "PASS",
+      "details": {
+        "status": "PASS_PARSE",
+        "contig_count": 1,
+        "total_bases": 14,
+        "N50": 14,
+        "GC_percent_ACGT_denominator": 50.0,
+        "non_acgt_bases": 10,
+        "non_acgt_percent": 71.42857142857143,
+        "errors": []
+      },
+      "elapsed_seconds": 0.007565400039311498
+    },
+    {
+      "name": "synthetic_one_base_contigs",
+      "category": "synthetic_FASTA",
+      "status": "PASS",
+      "details": {
+        "status": "PASS_PARSE",
+        "contig_count": 4,
+        "total_bases": 4,
+        "N50": 1,
+        "GC_percent_ACGT_denominator": 50.0,
+        "non_acgt_bases": 0,
+        "non_acgt_percent": 0.0,
+        "errors": []
+      },
+      "elapsed_seconds": 0.001416600018274039
+    },
+    {
+      "name": "synthetic_lowercase_wrapped",
+      "category": "synthetic_FASTA",
+      "status": "PASS",
+      "details": {
+        "status": "PASS_PARSE",
+        "contig_count": 2,
+        "total_bases": 6,
+        "N50": 4,
+        "GC_percent_ACGT_denominator": 50.0,
+        "non_acgt_bases": 2,
+        "non_acgt_percent": 33.333333333333336,
+        "errors": []
+      },
+      "elapsed_seconds": 0.0013309000059962273
+    },
+    {
+      "name": "synthetic_duplicate_full_headers",
+      "category": "synthetic_FASTA",
+      "status": "PASS",
+      "details": {
+        "status": "FAIL_PARSE_OR_ALPHABET",
+        "contig_count": 2,
+        "total_bases": 8,
+        "N50": 4,
+        "GC_percent_ACGT_denominator": 50.0,
+        "non_acgt_bases": 0,
+        "non_acgt_percent": 0.0,
+        "errors": [
+          "DUPLICATE_HEADER_OR_PRIMARY_ID:SYNTHETIC_TEST_DATA_same"
+        ]
+      },
+      "elapsed_seconds": 0.007994100044015795
+    },
+    {
+      "name": "synthetic_duplicate_primary_ids",
+      "category": "synthetic_FASTA",
+      "status": "PASS",
+      "details": {
+        "status": "FAIL_PARSE_OR_ALPHABET",
+        "contig_count": 2,
+        "total_bases": 6,
+        "N50": 4,
+        "GC_percent_ACGT_denominator": 66.66666666666667,
+        "non_acgt_bases": 0,
+        "non_acgt_percent": 0.0,
+        "errors": [
+          "DUPLICATE_HEADER_OR_PRIMARY_ID:SYNTHETIC_TEST_DATA_same"
+        ]
+      },
+      "elapsed_seconds": 0.0015602000057697296
+    },
+    {
+      "name": "synthetic_repeated_sequences",
+      "category": "synthetic_FASTA",
+      "status": "PASS",
+      "details": {
+        "status": "PASS_PARSE",
+        "contig_count": 2,
+        "total_bases": 8,
+        "N50": 4,
+        "GC_percent_ACGT_denominator": 50.0,
+        "non_acgt_bases": 0,
+        "non_acgt_percent": 0.0,
+        "errors": []
+      },
+      "elapsed_seconds": 0.0016616000211797655
+    },
+    {
+      "name": "synthetic_empty_file",
+      "category": "synthetic_FASTA",
+      "status": "PASS",
+      "details": {
+        "status": "FAIL_PARSE_OR_ALPHABET",
+        "contig_count": 0,
+        "total_bases": 0,
+        "N50": 0,
+        "GC_percent_ACGT_denominator": null,
+        "non_acgt_bases": 0,
+        "non_acgt_percent": null,
+        "errors": [
+          "NO_NONEMPTY_SEQUENCE_RECORDS"
+        ]
+      },
+      "elapsed_seconds": 0.0007206000154837966
+    },
+    {
+      "name": "synthetic_empty_record",
+      "category": "synthetic_FASTA",
+      "status": "PASS",
+      "details": {
+        "status": "FAIL_PARSE_OR_ALPHABET",
+        "contig_count": 2,
+        "total_bases": 4,
+        "N50": 4,
+        "GC_percent_ACGT_denominator": 50.0,
+        "non_acgt_bases": 0,
+        "non_acgt_percent": 0.0,
+        "errors": [
+          "EMPTY_SEQUENCE:SYNTHETIC_TEST_DATA_empty"
+        ]
+      },
+      "elapsed_seconds": 0.0013915999443270266
+    },
+    {
+      "name": "synthetic_empty_header",
+      "category": "synthetic_FASTA",
+      "status": "PASS",
+      "details": {
+        "status": "FAIL_PARSE_OR_ALPHABET",
+        "contig_count": 1,
+        "total_bases": 4,
+        "N50": 4,
+        "GC_percent_ACGT_denominator": 50.0,
+        "non_acgt_bases": 0,
+        "non_acgt_percent": 0.0,
+        "errors": [
+          "EMPTY_HEADER"
+        ]
+      },
+      "elapsed_seconds": 0.001478400023188442
+    },
+    {
+      "name": "synthetic_sequence_before_header",
+      "category": "synthetic_FASTA",
+      "status": "PASS",
+      "details": {
+        "status": "FAIL_PARSE_OR_ALPHABET",
+        "contig_count": 1,
+        "total_bases": 4,
+        "N50": 4,
+        "GC_percent_ACGT_denominator": 50.0,
+        "non_acgt_bases": 0,
+        "non_acgt_percent": 0.0,
+        "errors": [
+          "SEQUENCE_BEFORE_HEADER_AT_LINE:1"
+        ]
+      },
+      "elapsed_seconds": 0.0013113999739289284
+    },
+    {
+      "name": "synthetic_invalid_characters",
+      "category": "synthetic_FASTA",
+      "status": "PASS",
+      "details": {
+        "status": "FAIL_PARSE_OR_ALPHABET",
+        "contig_count": 1,
+        "total_bases": 9,
+        "N50": 9,
+        "GC_percent_ACGT_denominator": 66.66666666666667,
+        "non_acgt_bases": 6,
+        "non_acgt_percent": 66.66666666666667,
+        "errors": [
+          "INVALID_CHARACTERS:SYNTHETIC_TEST_DATA_invalid"
+        ]
+      },
+      "elapsed_seconds": 0.0013087999541312456
+    },
+    {
+      "name": "synthetic_whitespace_sequence",
+      "category": "synthetic_FASTA",
+      "status": "PASS",
+      "details": {
+        "status": "FAIL_PARSE_OR_ALPHABET",
+        "contig_count": 1,
+        "total_bases": 3,
+        "N50": 3,
+        "GC_percent_ACGT_denominator": null,
+        "non_acgt_bases": 3,
+        "non_acgt_percent": 100.0,
+        "errors": [
+          "INVALID_CHARACTERS:SYNTHETIC_TEST_DATA_spaces"
+        ]
+      },
+      "elapsed_seconds": 0.00210390001302585
+    },
+    {
+      "name": "synthetic_unsupported_comment",
+      "category": "synthetic_FASTA",
+      "status": "PASS",
+      "details": {
+        "status": "FAIL_PARSE_OR_ALPHABET",
+        "contig_count": 1,
+        "total_bases": 32,
+        "N50": 32,
+        "GC_percent_ACGT_denominator": 28.571428571428573,
+        "non_acgt_bases": 18,
+        "non_acgt_percent": 56.25,
+        "errors": [
+          "INVALID_CHARACTERS:SYNTHETIC_TEST_DATA_comment"
+        ]
+      },
+      "elapsed_seconds": 0.001382000045850873
+    },
+    {
+      "name": "synthetic_non_ASCII",
+      "category": "synthetic_FASTA",
+      "status": "PASS",
+      "details": {
+        "expected_exception": "UnicodeDecodeError",
+        "limitation": "Non-ASCII decoding raises; no structured FAIL result is returned"
+      },
+      "elapsed_seconds": 0.0016983000095933676
+    },
+    {
+      "name": "synthetic_all_N",
+      "category": "synthetic_FASTA",
+      "status": "PASS",
+      "details": {
+        "status": "PASS_PARSE",
+        "contig_count": 1,
+        "total_bases": 12,
+        "N50": 12,
+        "GC_percent_ACGT_denominator": null,
+        "non_acgt_bases": 12,
+        "non_acgt_percent": 100.0,
+        "errors": []
+      },
+      "elapsed_seconds": 0.0014602000010199845
+    },
+    {
+      "name": "synthetic_long_run_threshold",
+      "category": "synthetic_FASTA",
+      "status": "PASS",
+      "details": {
+        "status": "PASS_PARSE",
+        "contig_count": 1,
+        "total_bases": 23,
+        "N50": 23,
+        "GC_percent_ACGT_denominator": 50.0,
+        "non_acgt_bases": 19,
+        "non_acgt_percent": 82.6086956521739,
+        "errors": []
+      },
+      "elapsed_seconds": 0.0017072000191546977
+    },
+    {
+      "name": "synthetic_no_terminal_newline",
+      "category": "synthetic_FASTA",
+      "status": "PASS",
+      "details": {
+        "status": "PASS_PARSE",
+        "contig_count": 1,
+        "total_bases": 4,
+        "N50": 4,
+        "GC_percent_ACGT_denominator": 50.0,
+        "non_acgt_bases": 0,
+        "non_acgt_percent": 0.0,
+        "errors": []
+      },
+      "elapsed_seconds": 0.001368400000501424
+    },
+    {
+      "name": "synthetic_order_a",
+      "category": "synthetic_FASTA",
+      "status": "PASS",
+      "details": {
+        "status": "PASS_PARSE",
+        "contig_count": 2,
+        "total_bases": 6,
+        "N50": 4,
+        "GC_percent_ACGT_denominator": 66.66666666666667,
+        "non_acgt_bases": 0,
+        "non_acgt_percent": 0.0,
+        "errors": []
+      },
+      "elapsed_seconds": 0.0013293999945744872
+    },
+    {
+      "name": "synthetic_order_b",
+      "category": "synthetic_FASTA",
+      "status": "PASS",
+      "details": {
+        "status": "PASS_PARSE",
+        "contig_count": 2,
+        "total_bases": 6,
+        "N50": 4,
+        "GC_percent_ACGT_denominator": 66.66666666666667,
+        "non_acgt_bases": 0,
+        "non_acgt_percent": 0.0,
+        "errors": []
+      },
+      "elapsed_seconds": 0.001769099966622889
+    },
+    {
+      "name": "synthetic_linewrap_a",
+      "category": "synthetic_FASTA",
+      "status": "PASS",
+      "details": {
+        "status": "PASS_PARSE",
+        "contig_count": 1,
+        "total_bases": 8,
+        "N50": 8,
+        "GC_percent_ACGT_denominator": 50.0,
+        "non_acgt_bases": 0,
+        "non_acgt_percent": 0.0,
+        "errors": []
+      },
+      "elapsed_seconds": 0.0012796000228263438
+    },
+    {
+      "name": "synthetic_linewrap_b",
+      "category": "synthetic_FASTA",
+      "status": "PASS",
+      "details": {
+        "status": "PASS_PARSE",
+        "contig_count": 1,
+        "total_bases": 8,
+        "N50": 8,
+        "GC_percent_ACGT_denominator": 50.0,
+        "non_acgt_bases": 0,
+        "non_acgt_percent": 0.0,
+        "errors": []
+      },
+      "elapsed_seconds": 0.001400899956934154
+    },
+    {
+      "name": "synthetic_hash_representation_invariants",
+      "category": "synthetic_FASTA",
+      "status": "PASS",
+      "details": {
+        "raw_bytes_distinct": true,
+        "case_and_wrapping_normalization_only": true,
+        "no_base_deletion_or_substitution": true
+      },
+      "elapsed_seconds": 2.300017513334751e-06
+    },
+    {
+      "name": "existing_test_bad_structure",
+      "category": "existing_synthetic_unittest",
+      "status": "PASS",
+      "details": {
+        "original_test_method": "test_phase3a_fasta_qc.FastaQA.test_bad_structure",
+        "unittest_tests_run": 1,
+        "existing_test_source_unchanged": true,
+        "fixture_directory_marker": "SYNTHETIC_TEST_DATA"
+      },
+      "elapsed_seconds": 0.006378699967171997
+    },
+    {
+      "name": "existing_test_duplicate_id_and_repeated_sequences",
+      "category": "existing_synthetic_unittest",
+      "status": "PASS",
+      "details": {
+        "original_test_method": "test_phase3a_fasta_qc.FastaQA.test_duplicate_id_and_repeated_sequences",
+        "unittest_tests_run": 1,
+        "existing_test_source_unchanged": true,
+        "fixture_directory_marker": "SYNTHETIC_TEST_DATA"
+      },
+      "elapsed_seconds": 0.0017401999793946743
+    },
+    {
+      "name": "existing_test_invalid_not_silently_deleted",
+      "category": "existing_synthetic_unittest",
+      "status": "PASS",
+      "details": {
+        "original_test_method": "test_phase3a_fasta_qc.FastaQA.test_invalid_not_silently_deleted",
+        "unittest_tests_run": 1,
+        "existing_test_source_unchanged": true,
+        "fixture_directory_marker": "SYNTHETIC_TEST_DATA"
+      },
+      "elapsed_seconds": 0.0018024000455625355
+    },
+    {
+      "name": "existing_test_iupac_and_long_runs_across_lines",
+      "category": "existing_synthetic_unittest",
+      "status": "PASS",
+      "details": {
+        "original_test_method": "test_phase3a_fasta_qc.FastaQA.test_iupac_and_long_runs_across_lines",
+        "unittest_tests_run": 1,
+        "existing_test_source_unchanged": true,
+        "fixture_directory_marker": "SYNTHETIC_TEST_DATA"
+      },
+      "elapsed_seconds": 0.00161650002701208
+    },
+    {
+      "name": "existing_test_metrics_and_case_preservation",
+      "category": "existing_synthetic_unittest",
+      "status": "PASS",
+      "details": {
+        "original_test_method": "test_phase3a_fasta_qc.FastaQA.test_metrics_and_case_preservation",
+        "unittest_tests_run": 1,
+        "existing_test_source_unchanged": true,
+        "fixture_directory_marker": "SYNTHETIC_TEST_DATA"
+      },
+      "elapsed_seconds": 0.002211799961514771
+    },
+    {
+      "name": "existing_test_order_and_header_independent_hash",
+      "category": "existing_synthetic_unittest",
+      "status": "PASS",
+      "details": {
+        "original_test_method": "test_phase3a_fasta_qc.FastaQA.test_order_and_header_independent_hash",
+        "unittest_tests_run": 1,
+        "existing_test_source_unchanged": true,
+        "fixture_directory_marker": "SYNTHETIC_TEST_DATA"
+      },
+      "elapsed_seconds": 0.0038429000414907932
+    },
+    {
+      "name": "local_Git_baseline_branch_remote_and_empty_index",
+      "category": "preservation",
+      "status": "PASS",
+      "details": null,
+      "elapsed_seconds": 0.15464199997950345
+    },
+    {
+      "name": "inference_package_versions_from_metadata_only",
+      "category": "preservation",
+      "status": "PASS",
+      "details": null,
+      "elapsed_seconds": 5.00003807246685e-06
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "acgt_single",
+      "synthetic": true,
+      "label": "SYNTHETIC_TEST_DATA",
+      "path": "D:\\complete CSE\\projects\\capstone-final\\.cache\\SYNTHETIC_TEST_DATA\\phase3_88957ff656474b82a9770e50fa7424f0\\SYNTHETIC_TEST_DATA_acgt_single.fna",
+      "raw_bytes": 30,
+      "sha256": "115c7d7b667cdb581feae113c7844b3e3a34fd18fdf8dc1ad9d15c11efe63c2a",
+      "expected_parser_outcome": "PASS_PARSE",
+      "expected_normalized_sequences": [
+        "ACGT"
+      ]
+    },
+    {
+      "id": "multiple_contigs",
+      "synthetic": true,
+      "label": "SYNTHETIC_TEST_DATA",
+      "path": "D:\\complete CSE\\projects\\capstone-final\\.cache\\SYNTHETIC_TEST_DATA\\phase3_88957ff656474b82a9770e50fa7424f0\\SYNTHETIC_TEST_DATA_multiple_contigs.fna",
+      "raw_bytes": 116,
+      "sha256": "bc964eada852960d801421835e640c6a74a1c0b08b7e7deb7d8c9d5d144af98f",
+      "expected_parser_outcome": "PASS_PARSE",
+      "expected_normalized_sequences": [
+        "ACGTACGTAC",
+        "GGCCC",
+        "AAA",
+        "TT"
+      ]
+    },
+    {
+      "id": "IUPAC_and_N",
+      "synthetic": true,
+      "label": "SYNTHETIC_TEST_DATA",
+      "path": "D:\\complete CSE\\projects\\capstone-final\\.cache\\SYNTHETIC_TEST_DATA\\phase3_88957ff656474b82a9770e50fa7424f0\\SYNTHETIC_TEST_DATA_IUPAC_and_N.fna",
+      "raw_bytes": 44,
+      "sha256": "0c4eda3aa13d4495786272e44bcdfbf3490af5e303a5eeab8eb46abe7353b36e",
+      "expected_parser_outcome": "PASS_PARSE",
+      "expected_normalized_sequences": [
+        "ACGTNNRYSWKMBDHV"
+      ]
+    },
+    {
+      "id": "long_ambiguity_cross_line",
+      "synthetic": true,
+      "label": "SYNTHETIC_TEST_DATA",
+      "path": "D:\\complete CSE\\projects\\capstone-final\\.cache\\SYNTHETIC_TEST_DATA\\phase3_88957ff656474b82a9770e50fa7424f0\\SYNTHETIC_TEST_DATA_long_ambiguity_cross_line.fna",
+      "raw_bytes": 45,
+      "sha256": "c54d0e83ff271016fe66c7fab45a1be8071f224fa5a13876e648e948dcd96a06",
+      "expected_parser_outcome": "PASS_PARSE",
+      "expected_normalized_sequences": [
+        "ACNNNNNNNNNNTG"
+      ]
+    },
+    {
+      "id": "one_base_contigs",
+      "synthetic": true,
+      "label": "SYNTHETIC_TEST_DATA",
+      "path": "D:\\complete CSE\\projects\\capstone-final\\.cache\\SYNTHETIC_TEST_DATA\\phase3_88957ff656474b82a9770e50fa7424f0\\SYNTHETIC_TEST_DATA_one_base_contigs.fna",
+      "raw_bytes": 100,
+      "sha256": "5eb235d2d4c55409a14398c90503000f9748ac14008dd018a8bb07b3d4e102e2",
+      "expected_parser_outcome": "PASS_PARSE",
+      "expected_normalized_sequences": [
+        "A",
+        "C",
+        "G",
+        "T"
+      ]
+    },
+    {
+      "id": "lowercase_wrapped",
+      "synthetic": true,
+      "label": "SYNTHETIC_TEST_DATA",
+      "path": "D:\\complete CSE\\projects\\capstone-final\\.cache\\SYNTHETIC_TEST_DATA\\phase3_88957ff656474b82a9770e50fa7424f0\\SYNTHETIC_TEST_DATA_lowercase_wrapped.fna",
+      "raw_bytes": 58,
+      "sha256": "27b0cec0153b8d53bfe2eb7d8536dfbe37c74614e23335007f6a2e5fec2a9f21",
+      "expected_parser_outcome": "PASS_PARSE",
+      "expected_normalized_sequences": [
+        "ACGT",
+        "NN"
+      ]
+    },
+    {
+      "id": "duplicate_full_headers",
+      "synthetic": true,
+      "label": "SYNTHETIC_TEST_DATA",
+      "path": "D:\\complete CSE\\projects\\capstone-final\\.cache\\SYNTHETIC_TEST_DATA\\phase3_88957ff656474b82a9770e50fa7424f0\\SYNTHETIC_TEST_DATA_duplicate_full_headers.fna",
+      "raw_bytes": 62,
+      "sha256": "939f4ee4326124a9f0b74f0fae902f3a7545d10f6fd42d110034dd881c36ca58",
+      "expected_parser_outcome": "FAIL_PARSE_OR_ALPHABET",
+      "expected_normalized_sequences": [
+        "ACGT",
+        "ACGT"
+      ]
+    },
+    {
+      "id": "duplicate_primary_ids",
+      "synthetic": true,
+      "label": "SYNTHETIC_TEST_DATA",
+      "path": "D:\\complete CSE\\projects\\capstone-final\\.cache\\SYNTHETIC_TEST_DATA\\phase3_88957ff656474b82a9770e50fa7424f0\\SYNTHETIC_TEST_DATA_duplicate_primary_ids.fna",
+      "raw_bytes": 72,
+      "sha256": "62e24eff675b05aa3b24eed9d526ef6c1b109d7becb6d200e74fcd081ba83700",
+      "expected_parser_outcome": "FAIL_PARSE_OR_ALPHABET",
+      "expected_normalized_sequences": [
+        "ACGT",
+        "GG"
+      ]
+    },
+    {
+      "id": "repeated_sequences",
+      "synthetic": true,
+      "label": "SYNTHETIC_TEST_DATA",
+      "path": "D:\\complete CSE\\projects\\capstone-final\\.cache\\SYNTHETIC_TEST_DATA\\phase3_88957ff656474b82a9770e50fa7424f0\\SYNTHETIC_TEST_DATA_repeated_sequences.fna",
+      "raw_bytes": 65,
+      "sha256": "9bd46bcd62f98517a1d71c547f24e3a446f6a62175f905c1283c3472923e6921",
+      "expected_parser_outcome": "PASS_PARSE",
+      "expected_normalized_sequences": [
+        "ACGT",
+        "ACGT"
+      ]
+    },
+    {
+      "id": "empty_file",
+      "synthetic": true,
+      "label": "SYNTHETIC_TEST_DATA",
+      "path": "D:\\complete CSE\\projects\\capstone-final\\.cache\\SYNTHETIC_TEST_DATA\\phase3_88957ff656474b82a9770e50fa7424f0\\SYNTHETIC_TEST_DATA_empty_file.fna",
+      "raw_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_parser_outcome": "FAIL_PARSE_OR_ALPHABET",
+      "expected_normalized_sequences": []
+    },
+    {
+      "id": "empty_record",
+      "synthetic": true,
+      "label": "SYNTHETIC_TEST_DATA",
+      "path": "D:\\complete CSE\\projects\\capstone-final\\.cache\\SYNTHETIC_TEST_DATA\\phase3_88957ff656474b82a9770e50fa7424f0\\SYNTHETIC_TEST_DATA_empty_record.fna",
+      "raw_bytes": 62,
+      "sha256": "4d558881a338c32e833854fd5c2af9f932fe3c50201a489c9010d4c92aa4c6a8",
+      "expected_parser_outcome": "FAIL_PARSE_OR_ALPHABET",
+      "expected_normalized_sequences": [
+        "",
+        "ACGT"
+      ]
+    },
+    {
+      "id": "empty_header",
+      "synthetic": true,
+      "label": "SYNTHETIC_TEST_DATA",
+      "path": "D:\\complete CSE\\projects\\capstone-final\\.cache\\SYNTHETIC_TEST_DATA\\phase3_88957ff656474b82a9770e50fa7424f0\\SYNTHETIC_TEST_DATA_empty_header.fna",
+      "raw_bytes": 7,
+      "sha256": "5b6e5fae5dd3e2db259d0f57149992f23ac7cb68b7dfedb8bde2bbdaec2e3a2e",
+      "expected_parser_outcome": "FAIL_PARSE_OR_ALPHABET",
+      "expected_normalized_sequences": [
+        "ACGT"
+      ]
+    },
+    {
+      "id": "sequence_before_header",
+      "synthetic": true,
+      "label": "SYNTHETIC_TEST_DATA",
+      "path": "D:\\complete CSE\\projects\\capstone-final\\.cache\\SYNTHETIC_TEST_DATA\\phase3_88957ff656474b82a9770e50fa7424f0\\SYNTHETIC_TEST_DATA_sequence_before_header.fna",
+      "raw_bytes": 37,
+      "sha256": "97621a377d42fcd49d20f59ef8a33cc019f0fbbead00de66808ef5608e1d25e2",
+      "expected_parser_outcome": "FAIL_PARSE_OR_ALPHABET",
+      "expected_normalized_sequences": [
+        "TGCA"
+      ]
+    },
+    {
+      "id": "invalid_characters",
+      "synthetic": true,
+      "label": "SYNTHETIC_TEST_DATA",
+      "path": "D:\\complete CSE\\projects\\capstone-final\\.cache\\SYNTHETIC_TEST_DATA\\phase3_88957ff656474b82a9770e50fa7424f0\\SYNTHETIC_TEST_DATA_invalid_characters.fna",
+      "raw_bytes": 39,
+      "sha256": "152c3feca06622e494ae9654e37fe5be4f91b120dced248ee527de350b50f537",
+      "expected_parser_outcome": "FAIL_PARSE_OR_ALPHABET",
+      "expected_normalized_sequences": [
+        "AC GX-U.!"
+      ]
+    },
+    {
+      "id": "whitespace_sequence",
+      "synthetic": true,
+      "label": "SYNTHETIC_TEST_DATA",
+      "path": "D:\\complete CSE\\projects\\capstone-final\\.cache\\SYNTHETIC_TEST_DATA\\phase3_88957ff656474b82a9770e50fa7424f0\\SYNTHETIC_TEST_DATA_whitespace_sequence.fna",
+      "raw_bytes": 32,
+      "sha256": "e1cae58932d62080f6a3d4a0310eb8401b08599e879e6e414f66d0deb2eae246",
+      "expected_parser_outcome": "FAIL_PARSE_OR_ALPHABET",
+      "expected_normalized_sequences": [
+        "   "
+      ]
+    },
+    {
+      "id": "unsupported_comment",
+      "synthetic": true,
+      "label": "SYNTHETIC_TEST_DATA",
+      "path": "D:\\complete CSE\\projects\\capstone-final\\.cache\\SYNTHETIC_TEST_DATA\\phase3_88957ff656474b82a9770e50fa7424f0\\SYNTHETIC_TEST_DATA_unsupported_comment.fna",
+      "raw_bytes": 63,
+      "sha256": "1438505d563ebe7079dc8a45a2d3974e28ecb1fae60fe38c89263c776ac1bcde",
+      "expected_parser_outcome": "FAIL_PARSE_OR_ALPHABET",
+      "expected_normalized_sequences": [
+        "ACGT;SYNTHETIC_TEST_DATA_COMMENT"
+      ]
+    },
+    {
+      "id": "non_ASCII",
+      "synthetic": true,
+      "label": "SYNTHETIC_TEST_DATA",
+      "path": "D:\\complete CSE\\projects\\capstone-final\\.cache\\SYNTHETIC_TEST_DATA\\phase3_88957ff656474b82a9770e50fa7424f0\\SYNTHETIC_TEST_DATA_non_ASCII.fna",
+      "raw_bytes": 36,
+      "sha256": "0dd4e679155c9442bb542a03af3e6e9f0810baee75a7adda49c212da55ff4fea",
+      "expected_parser_outcome": "UnicodeDecodeError",
+      "expected_normalized_sequences": null
+    },
+    {
+      "id": "all_N",
+      "synthetic": true,
+      "label": "SYNTHETIC_TEST_DATA",
+      "path": "D:\\complete CSE\\projects\\capstone-final\\.cache\\SYNTHETIC_TEST_DATA\\phase3_88957ff656474b82a9770e50fa7424f0\\SYNTHETIC_TEST_DATA_all_N.fna",
+      "raw_bytes": 39,
+      "sha256": "90ef53f929ddad9011149b3854775684d86c07cc2b6b3b6db6bd6fd924f6fa41",
+      "expected_parser_outcome": "PASS_PARSE",
+      "expected_normalized_sequences": [
+        "NNNNNNNNNNNN"
+      ]
+    },
+    {
+      "id": "long_run_threshold",
+      "synthetic": true,
+      "label": "SYNTHETIC_TEST_DATA",
+      "path": "D:\\complete CSE\\projects\\capstone-final\\.cache\\SYNTHETIC_TEST_DATA\\phase3_88957ff656474b82a9770e50fa7424f0\\SYNTHETIC_TEST_DATA_long_run_threshold.fna",
+      "raw_bytes": 55,
+      "sha256": "f20a2c29852f094e8874a2fda6157fbe878501dc47a6764cd113f159bf52c80c",
+      "expected_parser_outcome": "PASS_PARSE",
+      "expected_normalized_sequences": [
+        "NNNNNNNNNACGTNNNNNNNNNN"
+      ]
+    },
+    {
+      "id": "no_terminal_newline",
+      "synthetic": true,
+      "label": "SYNTHETIC_TEST_DATA",
+      "path": "D:\\complete CSE\\projects\\capstone-final\\.cache\\SYNTHETIC_TEST_DATA\\phase3_88957ff656474b82a9770e50fa7424f0\\SYNTHETIC_TEST_DATA_no_terminal_newline.fna",
+      "raw_bytes": 31,
+      "sha256": "e1b589bc9d882faea848fd428577baa157a820acf79fa27fe54607967385b752",
+      "expected_parser_outcome": "PASS_PARSE",
+      "expected_normalized_sequences": [
+        "ACGT"
+      ]
+    },
+    {
+      "id": "order_a",
+      "synthetic": true,
+      "label": "SYNTHETIC_TEST_DATA",
+      "path": "D:\\complete CSE\\projects\\capstone-final\\.cache\\SYNTHETIC_TEST_DATA\\phase3_88957ff656474b82a9770e50fa7424f0\\SYNTHETIC_TEST_DATA_order_a.fna",
+      "raw_bytes": 56,
+      "sha256": "3514c8be8e607342bf15d1e09ff4b5da783405bb251b1c47f202aa337cae81bd",
+      "expected_parser_outcome": "PASS_PARSE",
+      "expected_normalized_sequences": [
+        "ACGT",
+        "GG"
+      ]
+    },
+    {
+      "id": "order_b",
+      "synthetic": true,
+      "label": "SYNTHETIC_TEST_DATA",
+      "path": "D:\\complete CSE\\projects\\capstone-final\\.cache\\SYNTHETIC_TEST_DATA\\phase3_88957ff656474b82a9770e50fa7424f0\\SYNTHETIC_TEST_DATA_order_b.fna",
+      "raw_bytes": 66,
+      "sha256": "19d0c7f6ed6711609f40ce7cbd5dc0f59df9a48b2f34af8ce4c3bb93bdedcf2b",
+      "expected_parser_outcome": "PASS_PARSE",
+      "expected_normalized_sequences": [
+        "GG",
+        "ACGT"
+      ]
+    },
+    {
+      "id": "linewrap_a",
+      "synthetic": true,
+      "label": "SYNTHETIC_TEST_DATA",
+      "path": "D:\\complete CSE\\projects\\capstone-final\\.cache\\SYNTHETIC_TEST_DATA\\phase3_88957ff656474b82a9770e50fa7424f0\\SYNTHETIC_TEST_DATA_linewrap_a.fna",
+      "raw_bytes": 39,
+      "sha256": "c3ecfa7f08d7ba0f52cfd035c78b96689650c3deed2d64a54b1bfcd5377a812b",
+      "expected_parser_outcome": "PASS_PARSE",
+      "expected_normalized_sequences": [
+        "ACGTACGT"
+      ]
+    },
+    {
+      "id": "linewrap_b",
+      "synthetic": true,
+      "label": "SYNTHETIC_TEST_DATA",
+      "path": "D:\\complete CSE\\projects\\capstone-final\\.cache\\SYNTHETIC_TEST_DATA\\phase3_88957ff656474b82a9770e50fa7424f0\\SYNTHETIC_TEST_DATA_linewrap_b.fna",
+      "raw_bytes": 43,
+      "sha256": "064bc7c4548f579ec50268940903d072ebec427f80b3069472602bf9409e4af0",
+      "expected_parser_outcome": "PASS_PARSE",
+      "expected_normalized_sequences": [
+        "ACGTACGT"
+      ]
+    }
+  ],
+  "biological_evidence": false,
+  "real_genome_acquisition_authorized": false,
+  "real_sequence_files_accessed": false,
+  "model_inference_or_embeddings_or_training": false,
+  "existing_files_before": {
+    ".gitignore": {
+      "bytes": 976,
+      "sha256": "6e341bfef8e26baba951690f875385ed12989fb818f94ed767b70c1431ea0e9a"
+    },
+    "PHASE0_BACTERIA_DATA_AUDIT.md": {
+      "bytes": 15135,
+      "sha256": "969253c0f23598a51ce1d05aad098f5be1ac0ea120654fa12bc509dbd7ce0905"
+    },
+    "PHASE0_MODEL_AND_CKKS_FEASIBILITY.md": {
+      "bytes": 18389,
+      "sha256": "c02be8eba6fcecc6a83dbc4ba552bd06680d691af7fd4cd8a23451e3cd9df0e6"
+    },
+    "PHASE0_REPOSITORY_AUDIT.md": {
+      "bytes": 12005,
+      "sha256": "f72d534aceb8dbf7878165fceb6f7cc0611afa8c1eb2d6b6b2be685aff80827c"
+    },
+    "PHASE0_SOLO_CRITICAL_PATH.md": {
+      "bytes": 11650,
+      "sha256": "2a3afbb9d0ad0d03c229280259ff3a1921b5ba51d3858ffa9f652f0181acff3d"
+    },
+    "PHASE1_REPOSITORY_DATA_CONTRACT.md": {
+      "bytes": 11076,
+      "sha256": "7f67273c8198b73b6bd397e25c3a7abcfa6047db74c8f27df2f09966293b292f"
+    },
+    "PHASE2_ENVIRONMENT_MODEL_REPORT.md": {
+      "bytes": 5618,
+      "sha256": "e97b3d307773332680af68eec13b0a5864a07493a9f87bcd7ec05e1439554e99"
+    },
+    "PROJECT_STATE.md": {
+      "bytes": 33408,
+      "sha256": "beb27251e373ce0b7b4084d4194163e68b8356b7a49c8eec391b98cce734da12"
+    },
+    "data/manifests/bacterial_cohort_proposed.csv": {
+      "bytes": 532051,
+      "sha256": "192dab046d3a609e4bf68361af015392a55fa7d459f7e1f94f6e233109edbb8a"
+    },
+    "data/manifests/bacterial_main_later_overlaps.csv": {
+      "bytes": 3864,
+      "sha256": "a60d712ce040f229ddaf710e751cf6da65897eb49a791425560f8f6f13c1709d"
+    },
+    "data/manifests/bacterial_metadata_group_review.csv": {
+      "bytes": 4139,
+      "sha256": "d8d597f476b499302666c6976d9e7d4e4fc602d2983414d5e024708555f2ca2c"
+    },
+    "data/manifests/bacterial_pilot20_manifest.csv": {
+      "bytes": 36141,
+      "sha256": "83ad69dffa7c64d7eeaba777e124d569281b8fb60c596fe866969ee7e536913f"
+    },
+    "data/manifests/bacterial_selection_audit.csv": {
+      "bytes": 12218110,
+      "sha256": "968fbf90558f8be118e1c0585ece0a9718ffe92042ce526a86627ddc05cc818e"
+    },
+    "data/reports/phase3a_commands.jsonl": {
+      "bytes": 19748,
+      "sha256": "303527c4d792ca1d535863dd7b6f7a4494abd0b4e68d1ac517beec085c914315"
+    },
+    "data/reports/PHASE3A_METADATA_AND_CODE_AUDIT.md": {
+      "bytes": 8045,
+      "sha256": "da44271f525dfddb7e1df7919ed7034560aaf8977fc5996e088a6a838ffb2f7f"
+    },
+    "data/reports/PHASE3A_QUALITY_SUMMARY.json": {
+      "bytes": 29472,
+      "sha256": "39ab76c93b75c63f6651ee31a7a9f3b670f319d316436cc7cb105c8aa12ab66a"
+    },
+    "data/reports/PHASE3B_SYNTHETIC_FASTA_QC_REPORT.md": {
+      "bytes": 7168,
+      "sha256": "88f30ae01d61ab6d240cf7e6de8606015434aeb5634c75d3249a231d5a4c1c84"
+    },
+    "data/reports/PHASE3_SYNTHETIC_TEST_RESULTS.json": {
+      "bytes": 128288,
+      "sha256": "67796d00c5e56240d2ee9cfc2d893b5e73b44447f2aad3ad59cee22215f713fc"
+    },
+    "data/source_metadata/DataPF2.md": {
+      "bytes": 2851,
+      "sha256": "638919f49b0cb237e21c3e9898beae8e315e2a779a5c7893913c944b8ab15f7e"
+    },
+    "data/source_metadata/LICENSE.PathogenFinder2.txt": {
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    "data/source_metadata/METADATA_2024strain.tsv": {
+      "bytes": 1334964,
+      "sha256": "7b5364022c5325ea0e466cc41a6b3bfc8fae63b49a2b29c45892a4e7052c19bc"
+    },
+    "data/source_metadata/METADATA_PF2DB.tsv": {
+      "bytes": 7940211,
+      "sha256": "a82e392804f706b21196115c0c6c7134b60ebb0ff387ab0210dac4a36be8b645"
+    },
+    "docs/data/BACTERIAL_COHORT_SELECTION_REPORT.md": {
+      "bytes": 8638,
+      "sha256": "641455b1e63f1a81b9cf3ad3eaae9396c62e770adf163b208c958f8712d1c163"
+    },
+    "docs/data/BACTERIAL_DATA_CONTRACT.md": {
+      "bytes": 11334,
+      "sha256": "3633a48cf4394adb70d20e077b389e9bd5632e87897a58922f0f20713e5965c7"
+    },
+    "docs/data/DATA_SOURCE_PROVENANCE.md": {
+      "bytes": 5267,
+      "sha256": "7caef87f311a420a42b7a036e1fe9dd07f0821d1338c2ce0332c6dd982170d14"
+    },
+    "docs/data/phase0_baseline_hashes.json": {
+      "bytes": 652,
+      "sha256": "369b86f1efd8d7797bfaa4af2675bb50ed99e854d34170094eb1cc34501cab8d"
+    },
+    "docs/data/phase1_artifact_hashes.json": {
+      "bytes": 2792,
+      "sha256": "22eae98b521553c31d9746fbe1948837acea1f2131af6c81b0b88b88dbca02d7"
+    },
+    "docs/data/PHASE1_COMMAND_LOG.md": {
+      "bytes": 58326,
+      "sha256": "eb14a642f8094303ec0097b2a533fc7bee1709ce4a731b47efc3557f6d295da0"
+    },
+    "docs/data/phase1_data_contract.py": {
+      "bytes": 17940,
+      "sha256": "11ecb4702807e0c6e485551a9156b3f2594d262ff38ef80697e55c40545f629a"
+    },
+    "docs/data/phase1_selection_summary.json": {
+      "bytes": 4610,
+      "sha256": "bb2af54c5038af1dc624144cc46171e844e4de9077b5f4ef1e137094adf5c0b2"
+    },
+    "docs/data/phase1_source_receipt.json": {
+      "bytes": 2830,
+      "sha256": "ce4e51f05e0d88a1e92bd6cc1778f741bf828f254c6c8c5426f5abe5ee099617"
+    },
+    "docs/data/phase1_validation.json": {
+      "bytes": 10313,
+      "sha256": "e94e92e3d841c1a4e3d89d18746d7136136462b5745ea42d0da0b2ac31dda354"
+    },
+    "docs/data/phase3a_fasta_qc.py": {
+      "bytes": 6174,
+      "sha256": "8c59451b787d2e2a061aef5907ebc7c206cbbdbf45f422bf5894b8123c9a109c"
+    },
+    "docs/data/phase3a_pilot.py": {
+      "bytes": 11244,
+      "sha256": "5c5325ecc580a8d27b4be898eac09b7223b2d94421cf57716347779ceb2b612b"
+    },
+    "docs/data/phase3_restricted_audit.py": {
+      "bytes": 46720,
+      "sha256": "24bbb4991b2ef46ce522fed2119a4d099e03c5387f2576b794a12bd7719ef251"
+    },
+    "docs/data/phase3_restricted_audit_v2.py": {
+      "bytes": 48378,
+      "sha256": "3e07a48450e06e2626323adeeea3c0aae1114359a8e557be9017310eff575c48"
+    },
+    "docs/data/PROJECT_STATE_PHASE0_BASELINE.md": {
+      "bytes": 6717,
+      "sha256": "5603cbc3b01fcd36b828d2829d6780d25de5607eb21f12fe82a59d8a75db58af"
+    },
+    "docs/data/test_phase3a_fasta_qc.py": {
+      "bytes": 2534,
+      "sha256": "8bc99d7949179c44bcfeb607884b82dee20cb944e5d5dd138dacc7e1877b7452"
+    },
+    "environment/build_tool_install_report.json": {
+      "bytes": 20058,
+      "sha256": "f89827543d5cd089dd6fad19e3bd65b1e96a49179bf247a56980fb8a84057594"
+    },
+    "environment/complete_wheel_hashes.py": {
+      "bytes": 1933,
+      "sha256": "10111a4bcf01b746fd90606d0acfae23b9750831238428e1f4a9f57f2760cff5"
+    },
+    "environment/cuda_stack_verification.json": {
+      "bytes": 1308,
+      "sha256": "9d98ce4825df05a8b322d84b219420977a47b2dd58969a47ef723d54ec38ee27"
+    },
+    "environment/dnabert_s_smoke.py": {
+      "bytes": 24137,
+      "sha256": "b68f7ea57b5d06c17082c3aefdc5ac45bf5d575492c018b7946d7a1eaf8e353e"
+    },
+    "environment/download_pinned_model.py": {
+      "bytes": 3573,
+      "sha256": "94637e829fbf0931af9efde768f969e9e93099152529457c5011bd58e60c6d49"
+    },
+    "environment/ENVIRONMENT_REPORT.md": {
+      "bytes": 8635,
+      "sha256": "075dcfc29dba3e301f28d2a1272b05cd04648e0abeb667d9d41509dd9cb760d3"
+    },
+    "environment/finalize_phase2a_recovery.py": {
+      "bytes": 15293,
+      "sha256": "4c8d4e1de924662f9f5e0ae7b86a1f6163cc2df82d097520896a9fd31a4cffcb"
+    },
+    "environment/gpu_benchmark.json": {
+      "bytes": 3445,
+      "sha256": "599fab89c998192b8ee00a87fe8af01f0fe80c14cdb2d3ea62e6670ce0bb1666"
+    },
+    "environment/inference_install_report.json": {
+      "bytes": 404590,
+      "sha256": "8d73d52151bdd0b8aa344167c05f39d3c912c422e3dfa1f474c2cc8e533e90f4"
+    },
+    "environment/install_python311.ps1": {
+      "bytes": 3994,
+      "sha256": "9cc992916199b6250f577d0d81f9d9db68b3508c148d8e2b900294cfb3d1035f"
+    },
+    "environment/lock_installed_environment.py": {
+      "bytes": 2772,
+      "sha256": "c69aa37866c290fa9fb38e4e598cd83f14834b9bd6188570c5f0b9207719dc30"
+    },
+    "environment/model_revision.json": {
+      "bytes": 5616,
+      "sha256": "c5bf3224cd92c16e21da73bebcfa9ad5f0616f3327634fcbc45e307ca0bf1986"
+    },
+    "environment/model_smoke_test.json": {
+      "bytes": 54542,
+      "sha256": "84c6ef8109df4db7962bb675a025d23e99b5405fd201517364ef4ddd624a39be"
+    },
+    "environment/MODEL_SOURCE_REVIEW.md": {
+      "bytes": 3774,
+      "sha256": "c208e2b64f140b44152b65542aad343ddb5c38f0900c2a8291644a029312055a"
+    },
+    "environment/model_source_review_receipt.json": {
+      "bytes": 2701,
+      "sha256": "d0788f4c5e9eb5ea539496bebd3e3d2b16244cacfc145f06792ac35a3738a84d"
+    },
+    "environment/package_versions.json": {
+      "bytes": 8962,
+      "sha256": "e7ce21045647ad79569b671eb8e0715461c4831bda2a9e2dc46e81dd91679635"
+    },
+    "environment/PHASE2A_CHECKPOINT_RECOVERY_REPORT.md": {
+      "bytes": 6500,
+      "sha256": "419f322a1d32e4add834b3d355706dcf117379a9eab5c3b0cc3482201568f9ed"
+    },
+    "environment/PHASE2B_MODEL_SMOKE_REPORT.md": {
+      "bytes": 11781,
+      "sha256": "1ec74bf9f30989c52acd0c8edf0d3981262a0f6d2bde8cdd6688baf4001b5371"
+    },
+    "environment/phase2b_validation.json": {
+      "bytes": 253908,
+      "sha256": "69b900818ce1a7e25a8a2cbd2c1619e1af4c757218b7434f78450b3a2970b30c"
+    },
+    "environment/PHASE2_COMMAND_LOG.md": {
+      "bytes": 42922,
+      "sha256": "5d90367f0ac7db17aff71c174823755feaa724fc741d6ccf719122b7d97307fa"
+    },
+    "environment/phase2_command_runner.py": {
+      "bytes": 1688,
+      "sha256": "63949c4d6ce066ee1eb90f819611a4edcfef0aac465a0852baade102347c652e"
+    },
+    "environment/phase2_gate_diagnostics.json": {
+      "bytes": 24446,
+      "sha256": "0274930352e11ca77cc5245229c71b87f00cfce85a80296e223cf12c7dec8c7e"
+    },
+    "environment/phase2_resume_commands.jsonl": {
+      "bytes": 26282,
+      "sha256": "73ab7a7611642308b232a4c6b5b124d84ccb2b0a263025d28ef43da413d7d618"
+    },
+    "environment/phase2_resume_recon_commands.json": {
+      "bytes": 12148,
+      "sha256": "e75300aa98447bd87f038eab15d639d3f7d953fcfa5ff9212ca750f36c034dc1"
+    },
+    "environment/phase2_resume_validation.json": {
+      "bytes": 8880,
+      "sha256": "f5129f45514bc1dff25d7e75a788fe7f64c13c71da10201caa9e6eefdbde6859"
+    },
+    "environment/python311_installation.json": {
+      "bytes": 1333,
+      "sha256": "254c99af0093632014f07429b901b3c8694a57b9fcba93e20937eb8e0ed99bb0"
+    },
+    "environment/python311_installer_provenance.json": {
+      "bytes": 768,
+      "sha256": "2e558c590e16261a62b221a645d135eacf6ae2c56093a02fba47c5a638d578f7"
+    },
+    "environment/recovery_download_report.json": {
+      "bytes": 150717,
+      "sha256": "e915bfbadefd7a5731722d9bca8308ad7bb763afeef0e439e16e1e956f1d1e60"
+    },
+    "environment/recover_pinned_model_weights.py": {
+      "bytes": 24952,
+      "sha256": "a0447210791f5da8dab12799834eed2f61c2847d349cd73059f00f11f2ec07ab"
+    },
+    "environment/requirements-inference.in": {
+      "bytes": 370,
+      "sha256": "a208ded5b4df7130b24a1359a3ce51bedc5d40c987394bf51d3420d1ef2de829"
+    },
+    "environment/requirements-inference.lock.txt": {
+      "bytes": 2981,
+      "sha256": "210252262df2a8f7d13025e9fef5357c102de450c5ffaf826bba4e34932069d9"
+    },
+    "environment/run_activated_smoke.ps1": {
+      "bytes": 412,
+      "sha256": "d21992f6e410143ee3d476d0a4f17089847557ab3e15c0a095df2ccf13ec2749"
+    },
+    "environment/supplemental_wheel_hashes.json": {
+      "bytes": 618,
+      "sha256": "ebacb573c5447940eb6d56593d8848e1ba9c2d33718ff976b8753ccb17f9011f"
+    },
+    "environment/torch_install_report.json": {
+      "bytes": 98007,
+      "sha256": "4b8d895f8f76d27ff188141386a5ccf3c0b9b569cc769c0d9581145565f6aa1a"
+    },
+    "environment/validate_phase2_stop.py": {
+      "bytes": 8422,
+      "sha256": "68a9de3647c9be2cee448ea13942c772426ae319a560ba3bf5bbbedc19bb1898"
+    },
+    "environment/verify_cuda_stack.py": {
+      "bytes": 2679,
+      "sha256": "d1bc2b04c3294eac0b9ad62ac7decb3b3ab6affe466d1c18039081bced8400ad"
+    }
+  },
+  "original_project_state_bytes": 33408,
+  "original_project_state_sha256": "beb27251e373ce0b7b4084d4194163e68b8356b7a49c8eec391b98cce734da12",
+  "prior_run_preserved": {
+    "path": "D:\\complete CSE\\projects\\capstone-final\\data\\reports\\PHASE3_SYNTHETIC_TEST_RESULTS.json",
+    "sha256": "67796d00c5e56240d2ee9cfc2d893b5e73b44447f2aad3ad59cee22215f713fc",
+    "status": "FAIL_RESTRICTED_TESTS",
+    "test_count": 45,
+    "failures": [
+      {
+        "name": "synthetic_long_ambiguity_cross_line",
+        "category": "synthetic_FASTA",
+        "status": "FAIL",
+        "error": "KeyError('longest_N_run')",
+        "traceback": "Traceback (most recent call last):\n  File \"D:\\complete CSE\\projects\\capstone-final\\docs\\data\\phase3_restricted_audit.py\", line 101, in check\n    value = function()\n  File \"D:\\complete CSE\\projects\\capstone-final\\docs\\data\\phase3_restricted_audit.py\", line 262, in run_case\n    for key,value in extra.items(): require(r[key]==value,'Metric mismatch: '+key)\n                                            ~^^^^^\nKeyError: 'longest_N_run'\n",
+        "elapsed_seconds": 0.005663299991283566
+      },
+      {
+        "name": "synthetic_long_run_threshold",
+        "category": "synthetic_FASTA",
+        "status": "FAIL",
+        "error": "KeyError('longest_N_run')",
+        "traceback": "Traceback (most recent call last):\n  File \"D:\\complete CSE\\projects\\capstone-final\\docs\\data\\phase3_restricted_audit.py\", line 101, in check\n    value = function()\n  File \"D:\\complete CSE\\projects\\capstone-final\\docs\\data\\phase3_restricted_audit.py\", line 262, in run_case\n    for key,value in extra.items(): require(r[key]==value,'Metric mismatch: '+key)\n                                            ~^^^^^\nKeyError: 'longest_N_run'\n",
+        "elapsed_seconds": 0.007343900040723383
+      }
+    ]
+  },
+  "pilot": {
+    "path": "D:\\complete CSE\\projects\\capstone-final\\data\\manifests\\bacterial_pilot20_manifest.csv",
+    "sha256": "83ad69dffa7c64d7eeaba777e124d569281b8fb60c596fe866969ee7e536913f",
+    "source_manifest_sha256": "192dab046d3a609e4bf68361af015392a55fa7d459f7e1f94f6e233109edbb8a",
+    "seed": "20261107",
+    "algorithm": "helixguard-phase3a-pilot20-v1",
+    "quotas": {
+      "1": {
+        "PATHOGEN_CAPACITY_HUMAN_CONTEXT": 5,
+        "NON_PATHOGEN_CAPACITY_HUMAN_CONTEXT": 2
+      },
+      "2": {
+        "PATHOGEN_CAPACITY_HUMAN_CONTEXT": 5,
+        "NON_PATHOGEN_CAPACITY_HUMAN_CONTEXT": 2
+      },
+      "4": {
+        "PATHOGEN_CAPACITY_HUMAN_CONTEXT": 5,
+        "NON_PATHOGEN_CAPACITY_HUMAN_CONTEXT": 1
+      }
+    },
+    "record_ids": [
+      "pf2_GCF_000176475.1",
+      "pf2_GCF_017142405.1",
+      "pf2_GCF_001051865.1",
+      "pf2_GCF_001143845.1",
+      "pf2_GCF_015547765.1",
+      "pf2_GCF_000162915.1",
+      "pf2_GCF_002216125.1",
+      "pf2_GCF_022856945.1",
+      "pf2_GCF_000599185.2",
+      "pf2_GCF_900407825.1",
+      "pf2_GCF_019730595.1",
+      "pf2_GCF_015712265.1",
+      "pf2_GCF_020532005.1",
+      "pf2_GCF_016107525.1",
+      "pf2_GCF_001022835.1",
+      "pf2_GCF_003584065.1",
+      "pf2_GCF_013293745.1",
+      "pf2_GCF_001482625.1",
+      "pf2_GCF_016428425.1",
+      "pf2_GCF_902387675.1"
+    ],
+    "partition_label_counts": [
+      {
+        "partition": "1",
+        "label": "NON_PATHOGEN_CAPACITY_HUMAN_CONTEXT",
+        "count": 2
+      },
+      {
+        "partition": "1",
+        "label": "PATHOGEN_CAPACITY_HUMAN_CONTEXT",
+        "count": 5
+      },
+      {
+        "partition": "2",
+        "label": "NON_PATHOGEN_CAPACITY_HUMAN_CONTEXT",
+        "count": 2
+      },
+      {
+        "partition": "2",
+        "label": "PATHOGEN_CAPACITY_HUMAN_CONTEXT",
+        "count": 5
+      },
+      {
+        "partition": "4",
+        "label": "NON_PATHOGEN_CAPACITY_HUMAN_CONTEXT",
+        "count": 1
+      },
+      {
+        "partition": "4",
+        "label": "PATHOGEN_CAPACITY_HUMAN_CONTEXT",
+        "count": 5
+      }
+    ],
+    "manifest_regenerated_or_written": false,
+    "training_rows_considered": 600
+  },
+  "prior_work_ledger": [
+    {
+      "command": "git rev-parse HEAD",
+      "exit_code": 0
+    },
+    {
+      "command": "git remote get-url origin",
+      "exit_code": 0
+    },
+    {
+      "command": "git diff --cached --name-only",
+      "exit_code": 0
+    },
+    {
+      "command": "\"D:\\complete CSE\\projects\\capstone-final\\.venv\\Scripts\\python.exe\" -B -c \"import importlib.metadata,json,sys; print(json.dumps({'python':sys.version,'executable':sys.executable,'base_prefix':sys.base_prefix,'packages':{d.metadata['Name']:d.version for d in importlib.metadata.distributions()}}))\"",
+      "exit_code": 0
+    },
+    {
+      "command": "git check-ignore --no-index \"D:\\complete CSE\\projects\\capstone-final\\data\\genomes\\pilot20_v1\\record\\package.zip\"",
+      "exit_code": 0
+    },
+    {
+      "command": "git check-ignore --no-index \"D:\\complete CSE\\projects\\capstone-final\\data\\genomes\\pilot20_v1\\record\\summary.json\"",
+      "exit_code": 0
+    },
+    {
+      "command": "git check-ignore --no-index \"D:\\complete CSE\\projects\\capstone-final\\.cache\\tools\\ncbi-datasets\\datasets.exe\"",
+      "exit_code": 0
+    },
+    {
+      "command": "pwsh -NoProfile -Command \"Get-AuthenticodeSignature -LiteralPath 'D:\\complete CSE\\projects\\capstone-final\\.cache\\tools\\ncbi-datasets\\datasets.exe' | Select-Object Status,StatusMessage,@{Name='Subject';Expression={$_.SignerCertificate.Subject}} | ConvertTo-Json -Compress\"",
+      "exit_code": 0
+    },
+    {
+      "command": "\"D:\\complete CSE\\projects\\capstone-final\\.cache\\tools\\ncbi-datasets\\datasets.exe\" version",
+      "exit_code": 0
+    },
+    {
+      "command": "\"D:\\complete CSE\\projects\\capstone-final\\.cache\\tools\\ncbi-datasets\\datasets.exe\" summary genome accession --help",
+      "exit_code": 0
+    },
+    {
+      "command": "\"D:\\complete CSE\\projects\\capstone-final\\.cache\\tools\\ncbi-datasets\\datasets.exe\" download genome accession --help",
+      "exit_code": 0
+    },
+    {
+      "command": "\"D:\\complete CSE\\projects\\capstone-final\\.cache\\tools\\ncbi-datasets\\datasets.exe\" summary genome accession GCF_000176475.1 --assembly-version all --as-json-lines",
+      "exit_code": 0
+    }
+  ],
+  "prior_work_summary": {
+    "genome_download_command_count": 0,
+    "metadata_summary_commands": 1,
+    "summary_status": "SELECTION_FIXED_BEFORE_RETRIEVAL",
+    "retrieval_records_recorded": 0
+  },
+  "prior_local_metadata_observation": {
+    "accession": "GCF_000176475.1",
+    "paired_accession": "GCA_000176475.1",
+    "assembly_status": "suppressed",
+    "suppression_reason": "This record was removed by RefSeq staff. Please contact info@ncbi.nlm.nih.gov for further details. Reason: unverified source organism",
+    "new_request_issued": false
+  },
+  "corrected_harness_issue": "Prior harness incorrectly looked for top-level longest_N_run; schema defines this per contig. The v2 test reads the per-contig metric, without changing parser output or test expectations.",
+  "synthetic_QC_outputs": {
+    "acgt_single": {
+      "status": "PASS_PARSE",
+      "errors": [],
+      "raw_fasta_bytes": 30,
+      "raw_fasta_sha256": "115c7d7b667cdb581feae113c7844b3e3a34fd18fdf8dc1ad9d15c11efe63c2a",
+      "contig_count": 1,
+      "total_bases": 4,
+      "min_contig_length": 4,
+      "max_contig_length": 4,
+      "median_contig_length": 4,
+      "N50": 4,
+      "GC_percent_ACGT_denominator": 50.0,
+      "GC_percent_all_bases_denominator": 50.0,
+      "base_counts": {
+        "A": 1,
+        "B": 0,
+        "C": 1,
+        "D": 0,
+        "G": 1,
+        "H": 0,
+        "K": 0,
+        "M": 0,
+        "N": 0,
+        "R": 0,
+        "S": 0,
+        "T": 1,
+        "V": 0,
+        "W": 0,
+        "Y": 0
+      },
+      "invalid_character_counts": {},
+      "strict_acgt_bases": 4,
+      "non_acgt_bases": 0,
+      "non_acgt_percent": 0.0,
+      "iupac_nonN_ambiguity_bases": 0,
+      "long_non_acgt_run_reporting_threshold": 10,
+      "long_non_acgt_run_count": 0,
+      "longest_non_acgt_run": 0,
+      "acgt_run_count": 1,
+      "longest_acgt_run": 4,
+      "strict_acgt_bases_in_runs_at_least_2390": 0,
+      "ordered_length_framed_uppercase_sequences_sha256": "5822bda75824362b50a97a197bb13cf3417a788a7ddadd87f031c628fb27717b",
+      "unordered_contig_sha256_multiset_sha256": "0191ee5019ce90da4be306905500938be571b22c5c9fc1a9295ff03dfe6cf681",
+      "repeated_contig_sequence_groups": {},
+      "records": [
+        {
+          "contig_index": 1,
+          "header": "SYNTHETIC_TEST_DATA_one",
+          "contig_id": "SYNTHETIC_TEST_DATA_one",
+          "length": 4,
+          "uppercase_sequence_sha256": "1dff3e84fe7877e0673b69bbddcf40124e396e3f9943dd890c91b6a09adb9af0",
+          "character_counts": {
+            "A": 1,
+            "C": 1,
+            "G": 1,
+            "T": 1
+          },
+          "invalid_characters": {},
+          "strict_acgt_bases": 4,
+          "acgt_run_count": 1,
+          "acgt_run_lengths": [
+            4
+          ],
+          "non_acgt_run_count": 0,
+          "long_non_acgt_runs": [],
+          "longest_non_acgt_run": 0,
+          "N_run_count": 0,
+          "longest_N_run": 0
+        }
+      ],
+      "normalization": "ASCII uppercase, remove FASTA header/line endings only; preserve all sequence characters and contig boundaries",
+      "full_coverage_windows_2390base_proxy": 1,
+      "acgt_run_windows_2390base_proxy": 1,
+      "eight_window_upper_bound_fraction_2390base_proxy": 1
+    },
+    "multiple_contigs": {
+      "status": "PASS_PARSE",
+      "errors": [],
+      "raw_fasta_bytes": 116,
+      "raw_fasta_sha256": "bc964eada852960d801421835e640c6a74a1c0b08b7e7deb7d8c9d5d144af98f",
+      "contig_count": 4,
+      "total_bases": 20,
+      "min_contig_length": 2,
+      "max_contig_length": 10,
+      "median_contig_length": 4.0,
+      "N50": 10,
+      "GC_percent_ACGT_denominator": 50.0,
+      "GC_percent_all_bases_denominator": 50.0,
+      "base_counts": {
+        "A": 6,
+        "B": 0,
+        "C": 6,
+        "D": 0,
+        "G": 4,
+        "H": 0,
+        "K": 0,
+        "M": 0,
+        "N": 0,
+        "R": 0,
+        "S": 0,
+        "T": 4,
+        "V": 0,
+        "W": 0,
+        "Y": 0
+      },
+      "invalid_character_counts": {},
+      "strict_acgt_bases": 20,
+      "non_acgt_bases": 0,
+      "non_acgt_percent": 0.0,
+      "iupac_nonN_ambiguity_bases": 0,
+      "long_non_acgt_run_reporting_threshold": 10,
+      "long_non_acgt_run_count": 0,
+      "longest_non_acgt_run": 0,
+      "acgt_run_count": 4,
+      "longest_acgt_run": 10,
+      "strict_acgt_bases_in_runs_at_least_2390": 0,
+      "ordered_length_framed_uppercase_sequences_sha256": "918e6439f19dde954a5d1ca31f44dd12be50fc0773fe43a6582d055efe6f75b5",
+      "unordered_contig_sha256_multiset_sha256": "3e93e551c2a501f0cb5d89ef33d73fa39d9863f9c5c7a365eae1e1d279018671",
+      "repeated_contig_sequence_groups": {},
+      "records": [
+        {
+          "contig_index": 1,
+          "header": "SYNTHETIC_TEST_DATA_a",
+          "contig_id": "SYNTHETIC_TEST_DATA_a",
+          "length": 10,
+          "uppercase_sequence_sha256": "6612c0e673bc5b6636f9147556b461347642dcde65d5bc6b39e209d2b6b95af1",
+          "character_counts": {
+            "A": 3,
+            "C": 3,
+            "G": 2,
+            "T": 2
+          },
+          "invalid_characters": {},
+          "strict_acgt_bases": 10,
+          "acgt_run_count": 1,
+          "acgt_run_lengths": [
+            10
+          ],
+          "non_acgt_run_count": 0,
+          "long_non_acgt_runs": [],
+          "longest_non_acgt_run": 0,
+          "N_run_count": 0,
+          "longest_N_run": 0
+        },
+        {
+          "contig_index": 2,
+          "header": "SYNTHETIC_TEST_DATA_b",
+          "contig_id": "SYNTHETIC_TEST_DATA_b",
+          "length": 5,
+          "uppercase_sequence_sha256": "855fc97efc181e321f9162b7a00a3362e7bd3d62c4e55ce76a49be5701cc264a",
+          "character_counts": {
+            "C": 3,
+            "G": 2
+          },
+          "invalid_characters": {},
+          "strict_acgt_bases": 5,
+          "acgt_run_count": 1,
+          "acgt_run_lengths": [
+            5
+          ],
+          "non_acgt_run_count": 0,
+          "long_non_acgt_runs": [],
+          "longest_non_acgt_run": 0,
+          "N_run_count": 0,
+          "longest_N_run": 0
+        },
+        {
+          "contig_index": 3,
+          "header": "SYNTHETIC_TEST_DATA_c",
+          "contig_id": "SYNTHETIC_TEST_DATA_c",
+          "length": 3,
+          "uppercase_sequence_sha256": "cb1ad2119d8fafb69566510ee712661f9f14b83385006ef92aec47f523a38358",
+          "character_counts": {
+            "A": 3
+          },
+          "invalid_characters": {},
+          "strict_acgt_bases": 3,
+          "acgt_run_count": 1,
+          "acgt_run_lengths": [
+            3
+          ],
+          "non_acgt_run_count": 0,
+          "long_non_acgt_runs": [],
+          "longest_non_acgt_run": 0,
+          "N_run_count": 0,
+          "longest_N_run": 0
+        },
+        {
+          "contig_index": 4,
+          "header": "SYNTHETIC_TEST_DATA_d",
+          "contig_id": "SYNTHETIC_TEST_DATA_d",
+          "length": 2,
+          "uppercase_sequence_sha256": "9779469589f956f434b70b578302dcbaa084a5eabb0124ccd61b0ae58c596e70",
+          "character_counts": {
+            "T": 2
+          },
+          "invalid_characters": {},
+          "strict_acgt_bases": 2,
+          "acgt_run_count": 1,
+          "acgt_run_lengths": [
+            2
+          ],
+          "non_acgt_run_count": 0,
+          "long_non_acgt_runs": [],
+          "longest_non_acgt_run": 0,
+          "N_run_count": 0,
+          "longest_N_run": 0
+        }
+      ],
+      "normalization": "ASCII uppercase, remove FASTA header/line endings only; preserve all sequence characters and contig boundaries",
+      "full_coverage_windows_2390base_proxy": 4,
+      "acgt_run_windows_2390base_proxy": 4,
+      "eight_window_upper_bound_fraction_2390base_proxy": 1
+    },
+    "IUPAC_and_N": {
+      "status": "PASS_PARSE",
+      "errors": [],
+      "raw_fasta_bytes": 44,
+      "raw_fasta_sha256": "0c4eda3aa13d4495786272e44bcdfbf3490af5e303a5eeab8eb46abe7353b36e",
+      "contig_count": 1,
+      "total_bases": 16,
+      "min_contig_length": 16,
+      "max_contig_length": 16,
+      "median_contig_length": 16,
+      "N50": 16,
+      "GC_percent_ACGT_denominator": 50.0,
+      "GC_percent_all_bases_denominator": 12.5,
+      "base_counts": {
+        "A": 1,
+        "B": 1,
+        "C": 1,
+        "D": 1,
+        "G": 1,
+        "H": 1,
+        "K": 1,
+        "M": 1,
+        "N": 2,
+        "R": 1,
+        "S": 1,
+        "T": 1,
+        "V": 1,
+        "W": 1,
+        "Y": 1
+      },
+      "invalid_character_counts": {},
+      "strict_acgt_bases": 4,
+      "non_acgt_bases": 12,
+      "non_acgt_percent": 75.0,
+      "iupac_nonN_ambiguity_bases": 10,
+      "long_non_acgt_run_reporting_threshold": 10,
+      "long_non_acgt_run_count": 1,
+      "longest_non_acgt_run": 12,
+      "acgt_run_count": 1,
+      "longest_acgt_run": 4,
+      "strict_acgt_bases_in_runs_at_least_2390": 0,
+      "ordered_length_framed_uppercase_sequences_sha256": "996a451aa0843db9569fe0af276c3993edb61080c8c763c0d25904acd12b7e6d",
+      "unordered_contig_sha256_multiset_sha256": "127e35bf398e81ea682eeacb9b6cdc72d22c7563e913d99e87aa5f5c65a48ee1",
+      "repeated_contig_sequence_groups": {},
+      "records": [
+        {
+          "contig_index": 1,
+          "header": "SYNTHETIC_TEST_DATA_iupac",
+          "contig_id": "SYNTHETIC_TEST_DATA_iupac",
+          "length": 16,
+          "uppercase_sequence_sha256": "b55c569959e8b52087041cc93a7be66d9d2ee71e45dd97ea0f2cd930c87da5dc",
+          "character_counts": {
+            "A": 1,
+            "B": 1,
+            "C": 1,
+            "D": 1,
+            "G": 1,
+            "H": 1,
+            "K": 1,
+            "M": 1,
+            "N": 2,
+            "R": 1,
+            "S": 1,
+            "T": 1,
+            "V": 1,
+            "W": 1,
+            "Y": 1
+          },
+          "invalid_characters": {},
+          "strict_acgt_bases": 4,
+          "acgt_run_count": 1,
+          "acgt_run_lengths": [
+            4
+          ],
+          "non_acgt_run_count": 1,
+          "long_non_acgt_runs": [
+            {
+              "start_1based": 5,
+              "end_1based_inclusive": 16,
+              "length": 12
+            }
+          ],
+          "longest_non_acgt_run": 12,
+          "N_run_count": 1,
+          "longest_N_run": 2
+        }
+      ],
+      "normalization": "ASCII uppercase, remove FASTA header/line endings only; preserve all sequence characters and contig boundaries",
+      "full_coverage_windows_2390base_proxy": 1,
+      "acgt_run_windows_2390base_proxy": 1,
+      "eight_window_upper_bound_fraction_2390base_proxy": 1
+    },
+    "long_ambiguity_cross_line": {
+      "status": "PASS_PARSE",
+      "errors": [],
+      "raw_fasta_bytes": 45,
+      "raw_fasta_sha256": "c54d0e83ff271016fe66c7fab45a1be8071f224fa5a13876e648e948dcd96a06",
+      "contig_count": 1,
+      "total_bases": 14,
+      "min_contig_length": 14,
+      "max_contig_length": 14,
+      "median_contig_length": 14,
+      "N50": 14,
+      "GC_percent_ACGT_denominator": 50.0,
+      "GC_percent_all_bases_denominator": 14.285714285714286,
+      "base_counts": {
+        "A": 1,
+        "B": 0,
+        "C": 1,
+        "D": 0,
+        "G": 1,
+        "H": 0,
+        "K": 0,
+        "M": 0,
+        "N": 10,
+        "R": 0,
+        "S": 0,
+        "T": 1,
+        "V": 0,
+        "W": 0,
+        "Y": 0
+      },
+      "invalid_character_counts": {},
+      "strict_acgt_bases": 4,
+      "non_acgt_bases": 10,
+      "non_acgt_percent": 71.42857142857143,
+      "iupac_nonN_ambiguity_bases": 0,
+      "long_non_acgt_run_reporting_threshold": 10,
+      "long_non_acgt_run_count": 1,
+      "longest_non_acgt_run": 10,
+      "acgt_run_count": 2,
+      "longest_acgt_run": 2,
+      "strict_acgt_bases_in_runs_at_least_2390": 0,
+      "ordered_length_framed_uppercase_sequences_sha256": "17e076f9888d7dd40f3c266b1566986ed1560a4ea8c3f6cf90594046f92e9cc4",
+      "unordered_contig_sha256_multiset_sha256": "d5a1bae575e59486507328917a8e3de3ad68cb774ca66da05c261e4cb8754239",
+      "repeated_contig_sequence_groups": {},
+      "records": [
+        {
+          "contig_index": 1,
+          "header": "SYNTHETIC_TEST_DATA_long",
+          "contig_id": "SYNTHETIC_TEST_DATA_long",
+          "length": 14,
+          "uppercase_sequence_sha256": "9d866069e6192f56664befcd193435f5e6d3ef4f0cca207238b3127d4e34f711",
+          "character_counts": {
+            "A": 1,
+            "C": 1,
+            "G": 1,
+            "N": 10,
+            "T": 1
+          },
+          "invalid_characters": {},
+          "strict_acgt_bases": 4,
+          "acgt_run_count": 2,
+          "acgt_run_lengths": [
+            2,
+            2
+          ],
+          "non_acgt_run_count": 1,
+          "long_non_acgt_runs": [
+            {
+              "start_1based": 3,
+              "end_1based_inclusive": 12,
+              "length": 10
+            }
+          ],
+          "longest_non_acgt_run": 10,
+          "N_run_count": 1,
+          "longest_N_run": 10
+        }
+      ],
+      "normalization": "ASCII uppercase, remove FASTA header/line endings only; preserve all sequence characters and contig boundaries",
+      "full_coverage_windows_2390base_proxy": 1,
+      "acgt_run_windows_2390base_proxy": 2,
+      "eight_window_upper_bound_fraction_2390base_proxy": 1
+    },
+    "one_base_contigs": {
+      "status": "PASS_PARSE",
+      "errors": [],
+      "raw_fasta_bytes": 100,
+      "raw_fasta_sha256": "5eb235d2d4c55409a14398c90503000f9748ac14008dd018a8bb07b3d4e102e2",
+      "contig_count": 4,
+      "total_bases": 4,
+      "min_contig_length": 1,
+      "max_contig_length": 1,
+      "median_contig_length": 1.0,
+      "N50": 1,
+      "GC_percent_ACGT_denominator": 50.0,
+      "GC_percent_all_bases_denominator": 50.0,
+      "base_counts": {
+        "A": 1,
+        "B": 0,
+        "C": 1,
+        "D": 0,
+        "G": 1,
+        "H": 0,
+        "K": 0,
+        "M": 0,
+        "N": 0,
+        "R": 0,
+        "S": 0,
+        "T": 1,
+        "V": 0,
+        "W": 0,
+        "Y": 0
+      },
+      "invalid_character_counts": {},
+      "strict_acgt_bases": 4,
+      "non_acgt_bases": 0,
+      "non_acgt_percent": 0.0,
+      "iupac_nonN_ambiguity_bases": 0,
+      "long_non_acgt_run_reporting_threshold": 10,
+      "long_non_acgt_run_count": 0,
+      "longest_non_acgt_run": 0,
+      "acgt_run_count": 4,
+      "longest_acgt_run": 1,
+      "strict_acgt_bases_in_runs_at_least_2390": 0,
+      "ordered_length_framed_uppercase_sequences_sha256": "1c081377d7d53e5f08907a6abdbadcad0336d891e10924762d58e6b874bd44cb",
+      "unordered_contig_sha256_multiset_sha256": "90b0fbc4ab3d5e7f796a6a21a48e644537370dcde0e6ac2a469c4ea8e4cb5bf6",
+      "repeated_contig_sequence_groups": {},
+      "records": [
+        {
+          "contig_index": 1,
+          "header": "SYNTHETIC_TEST_DATA_0",
+          "contig_id": "SYNTHETIC_TEST_DATA_0",
+          "length": 1,
+          "uppercase_sequence_sha256": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd",
+          "character_counts": {
+            "A": 1
+          },
+          "invalid_characters": {},
+          "strict_acgt_bases": 1,
+          "acgt_run_count": 1,
+          "acgt_run_lengths": [
+            1
+          ],
+          "non_acgt_run_count": 0,
+          "long_non_acgt_runs": [],
+          "longest_non_acgt_run": 0,
+          "N_run_count": 0,
+          "longest_N_run": 0
+        },
+        {
+          "contig_index": 2,
+          "header": "SYNTHETIC_TEST_DATA_1",
+          "contig_id": "SYNTHETIC_TEST_DATA_1",
+          "length": 1,
+          "uppercase_sequence_sha256": "6b23c0d5f35d1b11f9b683f0b0a617355deb11277d91ae091d399c655b87940d",
+          "character_counts": {
+            "C": 1
+          },
+          "invalid_characters": {},
+          "strict_acgt_bases": 1,
+          "acgt_run_count": 1,
+          "acgt_run_lengths": [
+            1
+          ],
+          "non_acgt_run_count": 0,
+          "long_non_acgt_runs": [],
+          "longest_non_acgt_run": 0,
+          "N_run_count": 0,
+          "longest_N_run": 0
+        },
+        {
+          "contig_index": 3,
+          "header": "SYNTHETIC_TEST_DATA_2",
+          "contig_id": "SYNTHETIC_TEST_DATA_2",
+          "length": 1,
+          "uppercase_sequence_sha256": "333e0a1e27815d0ceee55c473fe3dc93d56c63e3bee2b3b4aee8eed6d70191a3",
+          "character_counts": {
+            "G": 1
+          },
+          "invalid_characters": {},
+          "strict_acgt_bases": 1,
+          "acgt_run_count": 1,
+          "acgt_run_lengths": [
+            1
+          ],
+          "non_acgt_run_count": 0,
+          "long_non_acgt_runs": [],
+          "longest_non_acgt_run": 0,
+          "N_run_count": 0,
+          "longest_N_run": 0
+        },
+        {
+          "contig_index": 4,
+          "header": "SYNTHETIC_TEST_DATA_3",
+          "contig_id": "SYNTHETIC_TEST_DATA_3",
+          "length": 1,
+          "uppercase_sequence_sha256": "e632b7095b0bf32c260fa4c539e9fd7b852d0de454e9be26f24d0d6f91d069d3",
+          "character_counts": {
+            "T": 1
+          },
+          "invalid_characters": {},
+          "strict_acgt_bases": 1,
+          "acgt_run_count": 1,
+          "acgt_run_lengths": [
+            1
+          ],
+          "non_acgt_run_count": 0,
+          "long_non_acgt_runs": [],
+          "longest_non_acgt_run": 0,
+          "N_run_count": 0,
+          "longest_N_run": 0
+        }
+      ],
+      "normalization": "ASCII uppercase, remove FASTA header/line endings only; preserve all sequence characters and contig boundaries",
+      "full_coverage_windows_2390base_proxy": 4,
+      "acgt_run_windows_2390base_proxy": 4,
+      "eight_window_upper_bound_fraction_2390base_proxy": 1
+    },
+    "lowercase_wrapped": {
+      "status": "PASS_PARSE",
+      "errors": [],
+      "raw_fasta_bytes": 58,
+      "raw_fasta_sha256": "27b0cec0153b8d53bfe2eb7d8536dfbe37c74614e23335007f6a2e5fec2a9f21",
+      "contig_count": 2,
+      "total_bases": 6,
+      "min_contig_length": 2,
+      "max_contig_length": 4,
+      "median_contig_length": 3.0,
+      "N50": 4,
+      "GC_percent_ACGT_denominator": 50.0,
+      "GC_percent_all_bases_denominator": 33.333333333333336,
+      "base_counts": {
+        "A": 1,
+        "B": 0,
+        "C": 1,
+        "D": 0,
+        "G": 1,
+        "H": 0,
+        "K": 0,
+        "M": 0,
+        "N": 2,
+        "R": 0,
+        "S": 0,
+        "T": 1,
+        "V": 0,
+        "W": 0,
+        "Y": 0
+      },
+      "invalid_character_counts": {},
+      "strict_acgt_bases": 4,
+      "non_acgt_bases": 2,
+      "non_acgt_percent": 33.333333333333336,
+      "iupac_nonN_ambiguity_bases": 0,
+      "long_non_acgt_run_reporting_threshold": 10,
+      "long_non_acgt_run_count": 0,
+      "longest_non_acgt_run": 2,
+      "acgt_run_count": 1,
+      "longest_acgt_run": 4,
+      "strict_acgt_bases_in_runs_at_least_2390": 0,
+      "ordered_length_framed_uppercase_sequences_sha256": "a4b4439ff1c054e0b7b79e018920b464b035fce0853e2ec0450c08719bfecde7",
+      "unordered_contig_sha256_multiset_sha256": "18154425c3f4cf75430103c1b8466380c2b3ff58060b4951280667d49de37397",
+      "repeated_contig_sequence_groups": {},
+      "records": [
+        {
+          "contig_index": 1,
+          "header": "SYNTHETIC_TEST_DATA_wrap",
+          "contig_id": "SYNTHETIC_TEST_DATA_wrap",
+          "length": 4,
+          "uppercase_sequence_sha256": "1dff3e84fe7877e0673b69bbddcf40124e396e3f9943dd890c91b6a09adb9af0",
+          "character_counts": {
+            "A": 1,
+            "C": 1,
+            "G": 1,
+            "T": 1
+          },
+          "invalid_characters": {},
+          "strict_acgt_bases": 4,
+          "acgt_run_count": 1,
+          "acgt_run_lengths": [
+            4
+          ],
+          "non_acgt_run_count": 0,
+          "long_non_acgt_runs": [],
+          "longest_non_acgt_run": 0,
+          "N_run_count": 0,
+          "longest_N_run": 0
+        },
+        {
+          "contig_index": 2,
+          "header": "SYNTHETIC_TEST_DATA_n",
+          "contig_id": "SYNTHETIC_TEST_DATA_n",
+          "length": 2,
+          "uppercase_sequence_sha256": "15c841dff8407a197a8be456d43283d973c0ba690724b24da5e5d0d6dbc70423",
+          "character_counts": {
+            "N": 2
+          },
+          "invalid_characters": {},
+          "strict_acgt_bases": 0,
+          "acgt_run_count": 0,
+          "acgt_run_lengths": [],
+          "non_acgt_run_count": 1,
+          "long_non_acgt_runs": [],
+          "longest_non_acgt_run": 2,
+          "N_run_count": 1,
+          "longest_N_run": 2
+        }
+      ],
+      "normalization": "ASCII uppercase, remove FASTA header/line endings only; preserve all sequence characters and contig boundaries",
+      "full_coverage_windows_2390base_proxy": 2,
+      "acgt_run_windows_2390base_proxy": 1,
+      "eight_window_upper_bound_fraction_2390base_proxy": 1
+    },
+    "duplicate_full_headers": {
+      "status": "FAIL_PARSE_OR_ALPHABET",
+      "errors": [
+        "DUPLICATE_HEADER_OR_PRIMARY_ID:SYNTHETIC_TEST_DATA_same"
+      ],
+      "raw_fasta_bytes": 62,
+      "raw_fasta_sha256": "939f4ee4326124a9f0b74f0fae902f3a7545d10f6fd42d110034dd881c36ca58",
+      "contig_count": 2,
+      "total_bases": 8,
+      "min_contig_length": 4,
+      "max_contig_length": 4,
+      "median_contig_length": 4.0,
+      "N50": 4,
+      "GC_percent_ACGT_denominator": 50.0,
+      "GC_percent_all_bases_denominator": 50.0,
+      "base_counts": {
+        "A": 2,
+        "B": 0,
+        "C": 2,
+        "D": 0,
+        "G": 2,
+        "H": 0,
+        "K": 0,
+        "M": 0,
+        "N": 0,
+        "R": 0,
+        "S": 0,
+        "T": 2,
+        "V": 0,
+        "W": 0,
+        "Y": 0
+      },
+      "invalid_character_counts": {},
+      "strict_acgt_bases": 8,
+      "non_acgt_bases": 0,
+      "non_acgt_percent": 0.0,
+      "iupac_nonN_ambiguity_bases": 0,
+      "long_non_acgt_run_reporting_threshold": 10,
+      "long_non_acgt_run_count": 0,
+      "longest_non_acgt_run": 0,
+      "acgt_run_count": 2,
+      "longest_acgt_run": 4,
+      "strict_acgt_bases_in_runs_at_least_2390": 0,
+      "ordered_length_framed_uppercase_sequences_sha256": "2ee4bf358accc9c89c402fe30ee3d687ca8c1ba958f20bc83cc8307be5a96979",
+      "unordered_contig_sha256_multiset_sha256": "7bc15a4b1fce2e9d7d3986cb5d7cd08c29bba14c712be764459632d343a7cc24",
+      "repeated_contig_sequence_groups": {
+        "1dff3e84fe7877e0673b69bbddcf40124e396e3f9943dd890c91b6a09adb9af0": [
+          "SYNTHETIC_TEST_DATA_same",
+          "SYNTHETIC_TEST_DATA_same"
+        ]
+      },
+      "records": [
+        {
+          "contig_index": 1,
+          "header": "SYNTHETIC_TEST_DATA_same",
+          "contig_id": "SYNTHETIC_TEST_DATA_same",
+          "length": 4,
+          "uppercase_sequence_sha256": "1dff3e84fe7877e0673b69bbddcf40124e396e3f9943dd890c91b6a09adb9af0",
+          "character_counts": {
+            "A": 1,
+            "C": 1,
+            "G": 1,
+            "T": 1
+          },
+          "invalid_characters": {},
+          "strict_acgt_bases": 4,
+          "acgt_run_count": 1,
+          "acgt_run_lengths": [
+            4
+          ],
+          "non_acgt_run_count": 0,
+          "long_non_acgt_runs": [],
+          "longest_non_acgt_run": 0,
+          "N_run_count": 0,
+          "longest_N_run": 0
+        },
+        {
+          "contig_index": 2,
+          "header": "SYNTHETIC_TEST_DATA_same",
+          "contig_id": "SYNTHETIC_TEST_DATA_same",
+          "length": 4,
+          "uppercase_sequence_sha256": "1dff3e84fe7877e0673b69bbddcf40124e396e3f9943dd890c91b6a09adb9af0",
+          "character_counts": {
+            "A": 1,
+            "C": 1,
+            "G": 1,
+            "T": 1
+          },
+          "invalid_characters": {},
+          "strict_acgt_bases": 4,
+          "acgt_run_count": 1,
+          "acgt_run_lengths": [
+            4
+          ],
+          "non_acgt_run_count": 0,
+          "long_non_acgt_runs": [],
+          "longest_non_acgt_run": 0,
+          "N_run_count": 0,
+          "longest_N_run": 0
+        }
+      ],
+      "normalization": "ASCII uppercase, remove FASTA header/line endings only; preserve all sequence characters and contig boundaries",
+      "full_coverage_windows_2390base_proxy": 2,
+      "acgt_run_windows_2390base_proxy": 2,
+      "eight_window_upper_bound_fraction_2390base_proxy": 1
+    },
+    "duplicate_primary_ids": {
+      "status": "FAIL_PARSE_OR_ALPHABET",
+      "errors": [
+        "DUPLICATE_HEADER_OR_PRIMARY_ID:SYNTHETIC_TEST_DATA_same"
+      ],
+      "raw_fasta_bytes": 72,
+      "raw_fasta_sha256": "62e24eff675b05aa3b24eed9d526ef6c1b109d7becb6d200e74fcd081ba83700",
+      "contig_count": 2,
+      "total_bases": 6,
+      "min_contig_length": 2,
+      "max_contig_length": 4,
+      "median_contig_length": 3.0,
+      "N50": 4,
+      "GC_percent_ACGT_denominator": 66.66666666666667,
+      "GC_percent_all_bases_denominator": 66.66666666666667,
+      "base_counts": {
+        "A": 1,
+        "B": 0,
+        "C": 1,
+        "D": 0,
+        "G": 3,
+        "H": 0,
+        "K": 0,
+        "M": 0,
+        "N": 0,
+        "R": 0,
+        "S": 0,
+        "T": 1,
+        "V": 0,
+        "W": 0,
+        "Y": 0
+      },
+      "invalid_character_counts": {},
+      "strict_acgt_bases": 6,
+      "non_acgt_bases": 0,
+      "non_acgt_percent": 0.0,
+      "iupac_nonN_ambiguity_bases": 0,
+      "long_non_acgt_run_reporting_threshold": 10,
+      "long_non_acgt_run_count": 0,
+      "longest_non_acgt_run": 0,
+      "acgt_run_count": 2,
+      "longest_acgt_run": 4,
+      "strict_acgt_bases_in_runs_at_least_2390": 0,
+      "ordered_length_framed_uppercase_sequences_sha256": "be658e129e5543e1edd7438f5b8b40fb40fdd1e4c893775d7b07ccedbe070321",
+      "unordered_contig_sha256_multiset_sha256": "4ff841356282e3402a97bc31ba9d18c871cd43a8cfadd9e085efd876d3478ac0",
+      "repeated_contig_sequence_groups": {},
+      "records": [
+        {
+          "contig_index": 1,
+          "header": "SYNTHETIC_TEST_DATA_same desc1",
+          "contig_id": "SYNTHETIC_TEST_DATA_same",
+          "length": 4,
+          "uppercase_sequence_sha256": "1dff3e84fe7877e0673b69bbddcf40124e396e3f9943dd890c91b6a09adb9af0",
+          "character_counts": {
+            "A": 1,
+            "C": 1,
+            "G": 1,
+            "T": 1
+          },
+          "invalid_characters": {},
+          "strict_acgt_bases": 4,
+          "acgt_run_count": 1,
+          "acgt_run_lengths": [
+            4
+          ],
+          "non_acgt_run_count": 0,
+          "long_non_acgt_runs": [],
+          "longest_non_acgt_run": 0,
+          "N_run_count": 0,
+          "longest_N_run": 0
+        },
+        {
+          "contig_index": 2,
+          "header": "SYNTHETIC_TEST_DATA_same desc2",
+          "contig_id": "SYNTHETIC_TEST_DATA_same",
+          "length": 2,
+          "uppercase_sequence_sha256": "bee30e5b6d59c1bdf10100ef331706553fd3c4e6b0a342a092c6f6f733b8be36",
+          "character_counts": {
+            "G": 2
+          },
+          "invalid_characters": {},
+          "strict_acgt_bases": 2,
+          "acgt_run_count": 1,
+          "acgt_run_lengths": [
+            2
+          ],
+          "non_acgt_run_count": 0,
+          "long_non_acgt_runs": [],
+          "longest_non_acgt_run": 0,
+          "N_run_count": 0,
+          "longest_N_run": 0
+        }
+      ],
+      "normalization": "ASCII uppercase, remove FASTA header/line endings only; preserve all sequence characters and contig boundaries",
+      "full_coverage_windows_2390base_proxy": 2,
+      "acgt_run_windows_2390base_proxy": 2,
+      "eight_window_upper_bound_fraction_2390base_proxy": 1
+    },
+    "repeated_sequences": {
+      "status": "PASS_PARSE",
+      "errors": [],
+      "raw_fasta_bytes": 65,
+      "raw_fasta_sha256": "9bd46bcd62f98517a1d71c547f24e3a446f6a62175f905c1283c3472923e6921",
+      "contig_count": 2,
+      "total_bases": 8,
+      "min_contig_length": 4,
+      "max_contig_length": 4,
+      "median_contig_length": 4.0,
+      "N50": 4,
+      "GC_percent_ACGT_denominator": 50.0,
+      "GC_percent_all_bases_denominator": 50.0,
+      "base_counts": {
+        "A": 2,
+        "B": 0,
+        "C": 2,
+        "D": 0,
+        "G": 2,
+        "H": 0,
+        "K": 0,
+        "M": 0,
+        "N": 0,
+        "R": 0,
+        "S": 0,
+        "T": 2,
+        "V": 0,
+        "W": 0,
+        "Y": 0
+      },
+      "invalid_character_counts": {},
+      "strict_acgt_bases": 8,
+      "non_acgt_bases": 0,
+      "non_acgt_percent": 0.0,
+      "iupac_nonN_ambiguity_bases": 0,
+      "long_non_acgt_run_reporting_threshold": 10,
+      "long_non_acgt_run_count": 0,
+      "longest_non_acgt_run": 0,
+      "acgt_run_count": 2,
+      "longest_acgt_run": 4,
+      "strict_acgt_bases_in_runs_at_least_2390": 0,
+      "ordered_length_framed_uppercase_sequences_sha256": "2ee4bf358accc9c89c402fe30ee3d687ca8c1ba958f20bc83cc8307be5a96979",
+      "unordered_contig_sha256_multiset_sha256": "7bc15a4b1fce2e9d7d3986cb5d7cd08c29bba14c712be764459632d343a7cc24",
+      "repeated_contig_sequence_groups": {
+        "1dff3e84fe7877e0673b69bbddcf40124e396e3f9943dd890c91b6a09adb9af0": [
+          "SYNTHETIC_TEST_DATA_first",
+          "SYNTHETIC_TEST_DATA_second"
+        ]
+      },
+      "records": [
+        {
+          "contig_index": 1,
+          "header": "SYNTHETIC_TEST_DATA_first",
+          "contig_id": "SYNTHETIC_TEST_DATA_first",
+          "length": 4,
+          "uppercase_sequence_sha256": "1dff3e84fe7877e0673b69bbddcf40124e396e3f9943dd890c91b6a09adb9af0",
+          "character_counts": {
+            "A": 1,
+            "C": 1,
+            "G": 1,
+            "T": 1
+          },
+          "invalid_characters": {},
+          "strict_acgt_bases": 4,
+          "acgt_run_count": 1,
+          "acgt_run_lengths": [
+            4
+          ],
+          "non_acgt_run_count": 0,
+          "long_non_acgt_runs": [],
+          "longest_non_acgt_run": 0,
+          "N_run_count": 0,
+          "longest_N_run": 0
+        },
+        {
+          "contig_index": 2,
+          "header": "SYNTHETIC_TEST_DATA_second",
+          "contig_id": "SYNTHETIC_TEST_DATA_second",
+          "length": 4,
+          "uppercase_sequence_sha256": "1dff3e84fe7877e0673b69bbddcf40124e396e3f9943dd890c91b6a09adb9af0",
+          "character_counts": {
+            "A": 1,
+            "C": 1,
+            "G": 1,
+            "T": 1
+          },
+          "invalid_characters": {},
+          "strict_acgt_bases": 4,
+          "acgt_run_count": 1,
+          "acgt_run_lengths": [
+            4
+          ],
+          "non_acgt_run_count": 0,
+          "long_non_acgt_runs": [],
+          "longest_non_acgt_run": 0,
+          "N_run_count": 0,
+          "longest_N_run": 0
+        }
+      ],
+      "normalization": "ASCII uppercase, remove FASTA header/line endings only; preserve all sequence characters and contig boundaries",
+      "full_coverage_windows_2390base_proxy": 2,
+      "acgt_run_windows_2390base_proxy": 2,
+      "eight_window_upper_bound_fraction_2390base_proxy": 1
+    },
+    "empty_file": {
+      "status": "FAIL_PARSE_OR_ALPHABET",
+      "errors": [
+        "NO_NONEMPTY_SEQUENCE_RECORDS"
+      ],
+      "raw_fasta_bytes": 0,
+      "raw_fasta_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contig_count": 0,
+      "total_bases": 0,
+      "min_contig_length": 0,
+      "max_contig_length": 0,
+      "median_contig_length": 0,
+      "N50": 0,
+      "GC_percent_ACGT_denominator": null,
+      "GC_percent_all_bases_denominator": null,
+      "base_counts": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "G": 0,
+        "H": 0,
+        "K": 0,
+        "M": 0,
+        "N": 0,
+        "R": 0,
+        "S": 0,
+        "T": 0,
+        "V": 0,
+        "W": 0,
+        "Y": 0
+      },
+      "invalid_character_counts": {},
+      "strict_acgt_bases": 0,
+      "non_acgt_bases": 0,
+      "non_acgt_percent": null,
+      "iupac_nonN_ambiguity_bases": 0,
+      "long_non_acgt_run_reporting_threshold": 10,
+      "long_non_acgt_run_count": 0,
+      "longest_non_acgt_run": 0,
+      "acgt_run_count": 0,
+      "longest_acgt_run": 0,
+      "strict_acgt_bases_in_runs_at_least_2390": 0,
+      "ordered_length_framed_uppercase_sequences_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "unordered_contig_sha256_multiset_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "repeated_contig_sequence_groups": {},
+      "records": [],
+      "normalization": "ASCII uppercase, remove FASTA header/line endings only; preserve all sequence characters and contig boundaries",
+      "full_coverage_windows_2390base_proxy": 0,
+      "acgt_run_windows_2390base_proxy": 0,
+      "eight_window_upper_bound_fraction_2390base_proxy": null
+    },
+    "empty_record": {
+      "status": "FAIL_PARSE_OR_ALPHABET",
+      "errors": [
+        "EMPTY_SEQUENCE:SYNTHETIC_TEST_DATA_empty"
+      ],
+      "raw_fasta_bytes": 62,
+      "raw_fasta_sha256": "4d558881a338c32e833854fd5c2af9f932fe3c50201a489c9010d4c92aa4c6a8",
+      "contig_count": 2,
+      "total_bases": 4,
+      "min_contig_length": 0,
+      "max_contig_length": 4,
+      "median_contig_length": 2.0,
+      "N50": 4,
+      "GC_percent_ACGT_denominator": 50.0,
+      "GC_percent_all_bases_denominator": 50.0,
+      "base_counts": {
+        "A": 1,
+        "B": 0,
+        "C": 1,
+        "D": 0,
+        "G": 1,
+        "H": 0,
+        "K": 0,
+        "M": 0,
+        "N": 0,
+        "R": 0,
+        "S": 0,
+        "T": 1,
+        "V": 0,
+        "W": 0,
+        "Y": 0
+      },
+      "invalid_character_counts": {},
+      "strict_acgt_bases": 4,
+      "non_acgt_bases": 0,
+      "non_acgt_percent": 0.0,
+      "iupac_nonN_ambiguity_bases": 0,
+      "long_non_acgt_run_reporting_threshold": 10,
+      "long_non_acgt_run_count": 0,
+      "longest_non_acgt_run": 0,
+      "acgt_run_count": 1,
+      "longest_acgt_run": 4,
+      "strict_acgt_bases_in_runs_at_least_2390": 0,
+      "ordered_length_framed_uppercase_sequences_sha256": "c062e1b733cde26e44551629d08903ff523f9f954c92d3e02800042028fabd36",
+      "unordered_contig_sha256_multiset_sha256": "30258c87f4f8f70266e3719fe4531e572de5117f077d8294653328403d117ae2",
+      "repeated_contig_sequence_groups": {},
+      "records": [
+        {
+          "contig_index": 1,
+          "header": "SYNTHETIC_TEST_DATA_empty",
+          "contig_id": "SYNTHETIC_TEST_DATA_empty",
+          "length": 0,
+          "uppercase_sequence_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "character_counts": {},
+          "invalid_characters": {},
+          "strict_acgt_bases": 0,
+          "acgt_run_count": 0,
+          "acgt_run_lengths": [],
+          "non_acgt_run_count": 0,
+          "long_non_acgt_runs": [],
+          "longest_non_acgt_run": 0,
+          "N_run_count": 0,
+          "longest_N_run": 0
+        },
+        {
+          "contig_index": 2,
+          "header": "SYNTHETIC_TEST_DATA_nonempty",
+          "contig_id": "SYNTHETIC_TEST_DATA_nonempty",
+          "length": 4,
+          "uppercase_sequence_sha256": "1dff3e84fe7877e0673b69bbddcf40124e396e3f9943dd890c91b6a09adb9af0",
+          "character_counts": {
+            "A": 1,
+            "C": 1,
+            "G": 1,
+            "T": 1
+          },
+          "invalid_characters": {},
+          "strict_acgt_bases": 4,
+          "acgt_run_count": 1,
+          "acgt_run_lengths": [
+            4
+          ],
+          "non_acgt_run_count": 0,
+          "long_non_acgt_runs": [],
+          "longest_non_acgt_run": 0,
+          "N_run_count": 0,
+          "longest_N_run": 0
+        }
+      ],
+      "normalization": "ASCII uppercase, remove FASTA header/line endings only; preserve all sequence characters and contig boundaries",
+      "full_coverage_windows_2390base_proxy": 1,
+      "acgt_run_windows_2390base_proxy": 1,
+      "eight_window_upper_bound_fraction_2390base_proxy": 1
+    },
+    "empty_header": {
+      "status": "FAIL_PARSE_OR_ALPHABET",
+      "errors": [
+        "EMPTY_HEADER"
+      ],
+      "raw_fasta_bytes": 7,
+      "raw_fasta_sha256": "5b6e5fae5dd3e2db259d0f57149992f23ac7cb68b7dfedb8bde2bbdaec2e3a2e",
+      "contig_count": 1,
+      "total_bases": 4,
+      "min_contig_length": 4,
+      "max_contig_length": 4,
+      "median_contig_length": 4,
+      "N50": 4,
+      "GC_percent_ACGT_denominator": 50.0,
+      "GC_percent_all_bases_denominator": 50.0,
+      "base_counts": {
+        "A": 1,
+        "B": 0,
+        "C": 1,
+        "D": 0,
+        "G": 1,
+        "H": 0,
+        "K": 0,
+        "M": 0,
+        "N": 0,
+        "R": 0,
+        "S": 0,
+        "T": 1,
+        "V": 0,
+        "W": 0,
+        "Y": 0
+      },
+      "invalid_character_counts": {},
+      "strict_acgt_bases": 4,
+      "non_acgt_bases": 0,
+      "non_acgt_percent": 0.0,
+      "iupac_nonN_ambiguity_bases": 0,
+      "long_non_acgt_run_reporting_threshold": 10,
+      "long_non_acgt_run_count": 0,
+      "longest_non_acgt_run": 0,
+      "acgt_run_count": 1,
+      "longest_acgt_run": 4,
+      "strict_acgt_bases_in_runs_at_least_2390": 0,
+      "ordered_length_framed_uppercase_sequences_sha256": "5822bda75824362b50a97a197bb13cf3417a788a7ddadd87f031c628fb27717b",
+      "unordered_contig_sha256_multiset_sha256": "0191ee5019ce90da4be306905500938be571b22c5c9fc1a9295ff03dfe6cf681",
+      "repeated_contig_sequence_groups": {},
+      "records": [
+        {
+          "contig_index": 1,
+          "header": "",
+          "contig_id": "",
+          "length": 4,
+          "uppercase_sequence_sha256": "1dff3e84fe7877e0673b69bbddcf40124e396e3f9943dd890c91b6a09adb9af0",
+          "character_counts": {
+            "A": 1,
+            "C": 1,
+            "G": 1,
+            "T": 1
+          },
+          "invalid_characters": {},
+          "strict_acgt_bases": 4,
+          "acgt_run_count": 1,
+          "acgt_run_lengths": [
+            4
+          ],
+          "non_acgt_run_count": 0,
+          "long_non_acgt_runs": [],
+          "longest_non_acgt_run": 0,
+          "N_run_count": 0,
+          "longest_N_run": 0
+        }
+      ],
+      "normalization": "ASCII uppercase, remove FASTA header/line endings only; preserve all sequence characters and contig boundaries",
+      "full_coverage_windows_2390base_proxy": 1,
+      "acgt_run_windows_2390base_proxy": 1,
+      "eight_window_upper_bound_fraction_2390base_proxy": 1
+    },
+    "sequence_before_header": {
+      "status": "FAIL_PARSE_OR_ALPHABET",
+      "errors": [
+        "SEQUENCE_BEFORE_HEADER_AT_LINE:1"
+      ],
+      "raw_fasta_bytes": 37,
+      "raw_fasta_sha256": "97621a377d42fcd49d20f59ef8a33cc019f0fbbead00de66808ef5608e1d25e2",
+      "contig_count": 1,
+      "total_bases": 4,
+      "min_contig_length": 4,
+      "max_contig_length": 4,
+      "median_contig_length": 4,
+      "N50": 4,
+      "GC_percent_ACGT_denominator": 50.0,
+      "GC_percent_all_bases_denominator": 50.0,
+      "base_counts": {
+        "A": 1,
+        "B": 0,
+        "C": 1,
+        "D": 0,
+        "G": 1,
+        "H": 0,
+        "K": 0,
+        "M": 0,
+        "N": 0,
+        "R": 0,
+        "S": 0,
+        "T": 1,
+        "V": 0,
+        "W": 0,
+        "Y": 0
+      },
+      "invalid_character_counts": {},
+      "strict_acgt_bases": 4,
+      "non_acgt_bases": 0,
+      "non_acgt_percent": 0.0,
+      "iupac_nonN_ambiguity_bases": 0,
+      "long_non_acgt_run_reporting_threshold": 10,
+      "long_non_acgt_run_count": 0,
+      "longest_non_acgt_run": 0,
+      "acgt_run_count": 1,
+      "longest_acgt_run": 4,
+      "strict_acgt_bases_in_runs_at_least_2390": 0,
+      "ordered_length_framed_uppercase_sequences_sha256": "072fc9b0f85454ecfc40d209850f1b6ecac183e1040b3e8860fa2c9e553dd816",
+      "unordered_contig_sha256_multiset_sha256": "45fface241a734d4378d00f63c59be463d3cb539902f4e75fbc33753e4375778",
+      "repeated_contig_sequence_groups": {},
+      "records": [
+        {
+          "contig_index": 1,
+          "header": "SYNTHETIC_TEST_DATA_later",
+          "contig_id": "SYNTHETIC_TEST_DATA_later",
+          "length": 4,
+          "uppercase_sequence_sha256": "e081f84772e0c1ab852bb6e3dad4ac634535243bb62892a96ed2604c25799c4d",
+          "character_counts": {
+            "A": 1,
+            "C": 1,
+            "G": 1,
+            "T": 1
+          },
+          "invalid_characters": {},
+          "strict_acgt_bases": 4,
+          "acgt_run_count": 1,
+          "acgt_run_lengths": [
+            4
+          ],
+          "non_acgt_run_count": 0,
+          "long_non_acgt_runs": [],
+          "longest_non_acgt_run": 0,
+          "N_run_count": 0,
+          "longest_N_run": 0
+        }
+      ],
+      "normalization": "ASCII uppercase, remove FASTA header/line endings only; preserve all sequence characters and contig boundaries",
+      "full_coverage_windows_2390base_proxy": 1,
+      "acgt_run_windows_2390base_proxy": 1,
+      "eight_window_upper_bound_fraction_2390base_proxy": 1
+    },
+    "invalid_characters": {
+      "status": "FAIL_PARSE_OR_ALPHABET",
+      "errors": [
+        "INVALID_CHARACTERS:SYNTHETIC_TEST_DATA_invalid"
+      ],
+      "raw_fasta_bytes": 39,
+      "raw_fasta_sha256": "152c3feca06622e494ae9654e37fe5be4f91b120dced248ee527de350b50f537",
+      "contig_count": 1,
+      "total_bases": 9,
+      "min_contig_length": 9,
+      "max_contig_length": 9,
+      "median_contig_length": 9,
+      "N50": 9,
+      "GC_percent_ACGT_denominator": 66.66666666666667,
+      "GC_percent_all_bases_denominator": 22.22222222222222,
+      "base_counts": {
+        "A": 1,
+        "B": 0,
+        "C": 1,
+        "D": 0,
+        "G": 1,
+        "H": 0,
+        "K": 0,
+        "M": 0,
+        "N": 0,
+        "R": 0,
+        "S": 0,
+        "T": 0,
+        "V": 0,
+        "W": 0,
+        "Y": 0
+      },
+      "invalid_character_counts": {
+        " ": 1,
+        "X": 1,
+        "-": 1,
+        "U": 1,
+        ".": 1,
+        "!": 1
+      },
+      "strict_acgt_bases": 3,
+      "non_acgt_bases": 6,
+      "non_acgt_percent": 66.66666666666667,
+      "iupac_nonN_ambiguity_bases": 0,
+      "long_non_acgt_run_reporting_threshold": 10,
+      "long_non_acgt_run_count": 0,
+      "longest_non_acgt_run": 5,
+      "acgt_run_count": 2,
+      "longest_acgt_run": 2,
+      "strict_acgt_bases_in_runs_at_least_2390": 0,
+      "ordered_length_framed_uppercase_sequences_sha256": "a1ffbd818eae1b3a050ee00a88ef578f1528f30a547dad693286d6e2f75a46da",
+      "unordered_contig_sha256_multiset_sha256": "226c9b53884bbdc1289ca716b3fb3e789452fadd9cd6e6213a87ae16a314b767",
+      "repeated_contig_sequence_groups": {},
+      "records": [
+        {
+          "contig_index": 1,
+          "header": "SYNTHETIC_TEST_DATA_invalid",
+          "contig_id": "SYNTHETIC_TEST_DATA_invalid",
+          "length": 9,
+          "uppercase_sequence_sha256": "8f8512ffac84be99b5aca5b6b1b70daf4cd4cdd0d57451030aacd8e4991e7a59",
+          "character_counts": {
+            " ": 1,
+            "!": 1,
+            "-": 1,
+            ".": 1,
+            "A": 1,
+            "C": 1,
+            "G": 1,
+            "U": 1,
+            "X": 1
+          },
+          "invalid_characters": {
+            " ": 1,
+            "X": 1,
+            "-": 1,
+            "U": 1,
+            ".": 1,
+            "!": 1
+          },
+          "strict_acgt_bases": 3,
+          "acgt_run_count": 2,
+          "acgt_run_lengths": [
+            2,
+            1
+          ],
+          "non_acgt_run_count": 2,
+          "long_non_acgt_runs": [],
+          "longest_non_acgt_run": 5,
+          "N_run_count": 0,
+          "longest_N_run": 0
+        }
+      ],
+      "normalization": "ASCII uppercase, remove FASTA header/line endings only; preserve all sequence characters and contig boundaries",
+      "full_coverage_windows_2390base_proxy": 1,
+      "acgt_run_windows_2390base_proxy": 2,
+      "eight_window_upper_bound_fraction_2390base_proxy": 1
+    },
+    "whitespace_sequence": {
+      "status": "FAIL_PARSE_OR_ALPHABET",
+      "errors": [
+        "INVALID_CHARACTERS:SYNTHETIC_TEST_DATA_spaces"
+      ],
+      "raw_fasta_bytes": 32,
+      "raw_fasta_sha256": "e1cae58932d62080f6a3d4a0310eb8401b08599e879e6e414f66d0deb2eae246",
+      "contig_count": 1,
+      "total_bases": 3,
+      "min_contig_length": 3,
+      "max_contig_length": 3,
+      "median_contig_length": 3,
+      "N50": 3,
+      "GC_percent_ACGT_denominator": null,
+      "GC_percent_all_bases_denominator": 0.0,
+      "base_counts": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "G": 0,
+        "H": 0,
+        "K": 0,
+        "M": 0,
+        "N": 0,
+        "R": 0,
+        "S": 0,
+        "T": 0,
+        "V": 0,
+        "W": 0,
+        "Y": 0
+      },
+      "invalid_character_counts": {
+        " ": 3
+      },
+      "strict_acgt_bases": 0,
+      "non_acgt_bases": 3,
+      "non_acgt_percent": 100.0,
+      "iupac_nonN_ambiguity_bases": 0,
+      "long_non_acgt_run_reporting_threshold": 10,
+      "long_non_acgt_run_count": 0,
+      "longest_non_acgt_run": 3,
+      "acgt_run_count": 0,
+      "longest_acgt_run": 0,
+      "strict_acgt_bases_in_runs_at_least_2390": 0,
+      "ordered_length_framed_uppercase_sequences_sha256": "2fd5f750b9c8b97d35966ba03f659bfbe5bc6b61675521ff74192c013fb18dca",
+      "unordered_contig_sha256_multiset_sha256": "0284d896183296ec74559cd7511ba14c713d6be1a89608145a4f2b75fe8a87bd",
+      "repeated_contig_sequence_groups": {},
+      "records": [
+        {
+          "contig_index": 1,
+          "header": "SYNTHETIC_TEST_DATA_spaces",
+          "contig_id": "SYNTHETIC_TEST_DATA_spaces",
+          "length": 3,
+          "uppercase_sequence_sha256": "0aad7da77d2ed59c396c99a74e49f3a4524dcdbcb5163251b1433d640247aeb4",
+          "character_counts": {
+            " ": 3
+          },
+          "invalid_characters": {
+            " ": 3
+          },
+          "strict_acgt_bases": 0,
+          "acgt_run_count": 0,
+          "acgt_run_lengths": [],
+          "non_acgt_run_count": 1,
+          "long_non_acgt_runs": [],
+          "longest_non_acgt_run": 3,
+          "N_run_count": 0,
+          "longest_N_run": 0
+        }
+      ],
+      "normalization": "ASCII uppercase, remove FASTA header/line endings only; preserve all sequence characters and contig boundaries",
+      "full_coverage_windows_2390base_proxy": 1,
+      "acgt_run_windows_2390base_proxy": 0,
+      "eight_window_upper_bound_fraction_2390base_proxy": 1
+    },
+    "unsupported_comment": {
+      "status": "FAIL_PARSE_OR_ALPHABET",
+      "errors": [
+        "INVALID_CHARACTERS:SYNTHETIC_TEST_DATA_comment"
+      ],
+      "raw_fasta_bytes": 63,
+      "raw_fasta_sha256": "1438505d563ebe7079dc8a45a2d3974e28ecb1fae60fe38c89263c776ac1bcde",
+      "contig_count": 1,
+      "total_bases": 32,
+      "min_contig_length": 32,
+      "max_contig_length": 32,
+      "median_contig_length": 32,
+      "N50": 32,
+      "GC_percent_ACGT_denominator": 28.571428571428573,
+      "GC_percent_all_bases_denominator": 12.5,
+      "base_counts": {
+        "A": 3,
+        "B": 0,
+        "C": 3,
+        "D": 1,
+        "G": 1,
+        "H": 1,
+        "K": 0,
+        "M": 2,
+        "N": 2,
+        "R": 0,
+        "S": 2,
+        "T": 7,
+        "V": 0,
+        "W": 0,
+        "Y": 1
+      },
+      "invalid_character_counts": {
+        ";": 1,
+        "E": 3,
+        "I": 1,
+        "_": 3,
+        "O": 1
+      },
+      "strict_acgt_bases": 14,
+      "non_acgt_bases": 18,
+      "non_acgt_percent": 56.25,
+      "iupac_nonN_ambiguity_bases": 7,
+      "long_non_acgt_run_reporting_threshold": 10,
+      "long_non_acgt_run_count": 0,
+      "longest_non_acgt_run": 5,
+      "acgt_run_count": 9,
+      "longest_acgt_run": 4,
+      "strict_acgt_bases_in_runs_at_least_2390": 0,
+      "ordered_length_framed_uppercase_sequences_sha256": "44d46704391f5dc4f05cc9917e0d76eb19d3f881dd5fd8c6b1237dfb1e70a600",
+      "unordered_contig_sha256_multiset_sha256": "77a8bedb15cd045882285ded0ca8a0237517521fa649d010819f1e2d956c324d",
+      "repeated_contig_sequence_groups": {},
+      "records": [
+        {
+          "contig_index": 1,
+          "header": "SYNTHETIC_TEST_DATA_comment",
+          "contig_id": "SYNTHETIC_TEST_DATA_comment",
+          "length": 32,
+          "uppercase_sequence_sha256": "865ee0d55506b1aae595a2225fee1858ce07bebf5342c65e63d90165c1cfd05b",
+          "character_counts": {
+            ";": 1,
+            "A": 3,
+            "C": 3,
+            "D": 1,
+            "E": 3,
+            "G": 1,
+            "H": 1,
+            "I": 1,
+            "M": 2,
+            "N": 2,
+            "O": 1,
+            "S": 2,
+            "T": 7,
+            "Y": 1,
+            "_": 3
+          },
+          "invalid_characters": {
+            ";": 1,
+            "E": 3,
+            "I": 1,
+            "_": 3,
+            "O": 1
+          },
+          "strict_acgt_bases": 14,
+          "acgt_run_count": 9,
+          "acgt_run_lengths": [
+            4,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          "non_acgt_run_count": 8,
+          "long_non_acgt_runs": [],
+          "longest_non_acgt_run": 5,
+          "N_run_count": 2,
+          "longest_N_run": 1
+        }
+      ],
+      "normalization": "ASCII uppercase, remove FASTA header/line endings only; preserve all sequence characters and contig boundaries",
+      "full_coverage_windows_2390base_proxy": 1,
+      "acgt_run_windows_2390base_proxy": 9,
+      "eight_window_upper_bound_fraction_2390base_proxy": 1
+    },
+    "non_ASCII": {
+      "expected_exception": "UnicodeDecodeError",
+      "error": "'ascii' codec can't decode byte 0xc3 in position 33: ordinal not in range(128)"
+    },
+    "all_N": {
+      "status": "PASS_PARSE",
+      "errors": [],
+      "raw_fasta_bytes": 39,
+      "raw_fasta_sha256": "90ef53f929ddad9011149b3854775684d86c07cc2b6b3b6db6bd6fd924f6fa41",
+      "contig_count": 1,
+      "total_bases": 12,
+      "min_contig_length": 12,
+      "max_contig_length": 12,
+      "median_contig_length": 12,
+      "N50": 12,
+      "GC_percent_ACGT_denominator": null,
+      "GC_percent_all_bases_denominator": 0.0,
+      "base_counts": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "G": 0,
+        "H": 0,
+        "K": 0,
+        "M": 0,
+        "N": 12,
+        "R": 0,
+        "S": 0,
+        "T": 0,
+        "V": 0,
+        "W": 0,
+        "Y": 0
+      },
+      "invalid_character_counts": {},
+      "strict_acgt_bases": 0,
+      "non_acgt_bases": 12,
+      "non_acgt_percent": 100.0,
+      "iupac_nonN_ambiguity_bases": 0,
+      "long_non_acgt_run_reporting_threshold": 10,
+      "long_non_acgt_run_count": 1,
+      "longest_non_acgt_run": 12,
+      "acgt_run_count": 0,
+      "longest_acgt_run": 0,
+      "strict_acgt_bases_in_runs_at_least_2390": 0,
+      "ordered_length_framed_uppercase_sequences_sha256": "5184842864b3bf0c8dc2f6f2618cb06d4d6f389a1e4124b7f04b51f0503a3850",
+      "unordered_contig_sha256_multiset_sha256": "99fdaeda63b9b9206fde604dc8fd6d053ce3947c6b2a997bd1497798a4bd1732",
+      "repeated_contig_sequence_groups": {},
+      "records": [
+        {
+          "contig_index": 1,
+          "header": "SYNTHETIC_TEST_DATA_alln",
+          "contig_id": "SYNTHETIC_TEST_DATA_alln",
+          "length": 12,
+          "uppercase_sequence_sha256": "874f1b32227dbf716f29fe9cd0003a6df935630515164f0e684cb4eb916bbc9b",
+          "character_counts": {
+            "N": 12
+          },
+          "invalid_characters": {},
+          "strict_acgt_bases": 0,
+          "acgt_run_count": 0,
+          "acgt_run_lengths": [],
+          "non_acgt_run_count": 1,
+          "long_non_acgt_runs": [
+            {
+              "start_1based": 1,
+              "end_1based_inclusive": 12,
+              "length": 12
+            }
+          ],
+          "longest_non_acgt_run": 12,
+          "N_run_count": 1,
+          "longest_N_run": 12
+        }
+      ],
+      "normalization": "ASCII uppercase, remove FASTA header/line endings only; preserve all sequence characters and contig boundaries",
+      "full_coverage_windows_2390base_proxy": 1,
+      "acgt_run_windows_2390base_proxy": 0,
+      "eight_window_upper_bound_fraction_2390base_proxy": 1
+    },
+    "long_run_threshold": {
+      "status": "PASS_PARSE",
+      "errors": [],
+      "raw_fasta_bytes": 55,
+      "raw_fasta_sha256": "f20a2c29852f094e8874a2fda6157fbe878501dc47a6764cd113f159bf52c80c",
+      "contig_count": 1,
+      "total_bases": 23,
+      "min_contig_length": 23,
+      "max_contig_length": 23,
+      "median_contig_length": 23,
+      "N50": 23,
+      "GC_percent_ACGT_denominator": 50.0,
+      "GC_percent_all_bases_denominator": 8.695652173913043,
+      "base_counts": {
+        "A": 1,
+        "B": 0,
+        "C": 1,
+        "D": 0,
+        "G": 1,
+        "H": 0,
+        "K": 0,
+        "M": 0,
+        "N": 19,
+        "R": 0,
+        "S": 0,
+        "T": 1,
+        "V": 0,
+        "W": 0,
+        "Y": 0
+      },
+      "invalid_character_counts": {},
+      "strict_acgt_bases": 4,
+      "non_acgt_bases": 19,
+      "non_acgt_percent": 82.6086956521739,
+      "iupac_nonN_ambiguity_bases": 0,
+      "long_non_acgt_run_reporting_threshold": 10,
+      "long_non_acgt_run_count": 1,
+      "longest_non_acgt_run": 10,
+      "acgt_run_count": 1,
+      "longest_acgt_run": 4,
+      "strict_acgt_bases_in_runs_at_least_2390": 0,
+      "ordered_length_framed_uppercase_sequences_sha256": "10282ae5db2c2d5f555a575761560388d5a3bb26b9fa51acd838d501197695e2",
+      "unordered_contig_sha256_multiset_sha256": "01af70ce6dd0b2e5370c72084bc7e6690cd1619c09a758901cb67ca00625dfe0",
+      "repeated_contig_sequence_groups": {},
+      "records": [
+        {
+          "contig_index": 1,
+          "header": "SYNTHETIC_TEST_DATA_threshold",
+          "contig_id": "SYNTHETIC_TEST_DATA_threshold",
+          "length": 23,
+          "uppercase_sequence_sha256": "445101d93fbf78552d215859db76f5e509ecdf3111222ef8ed9e2ef308d5cd50",
+          "character_counts": {
+            "A": 1,
+            "C": 1,
+            "G": 1,
+            "N": 19,
+            "T": 1
+          },
+          "invalid_characters": {},
+          "strict_acgt_bases": 4,
+          "acgt_run_count": 1,
+          "acgt_run_lengths": [
+            4
+          ],
+          "non_acgt_run_count": 2,
+          "long_non_acgt_runs": [
+            {
+              "start_1based": 14,
+              "end_1based_inclusive": 23,
+              "length": 10
+            }
+          ],
+          "longest_non_acgt_run": 10,
+          "N_run_count": 2,
+          "longest_N_run": 10
+        }
+      ],
+      "normalization": "ASCII uppercase, remove FASTA header/line endings only; preserve all sequence characters and contig boundaries",
+      "full_coverage_windows_2390base_proxy": 1,
+      "acgt_run_windows_2390base_proxy": 1,
+      "eight_window_upper_bound_fraction_2390base_proxy": 1
+    },
+    "no_terminal_newline": {
+      "status": "PASS_PARSE",
+      "errors": [],
+      "raw_fasta_bytes": 31,
+      "raw_fasta_sha256": "e1b589bc9d882faea848fd428577baa157a820acf79fa27fe54607967385b752",
+      "contig_count": 1,
+      "total_bases": 4,
+      "min_contig_length": 4,
+      "max_contig_length": 4,
+      "median_contig_length": 4,
+      "N50": 4,
+      "GC_percent_ACGT_denominator": 50.0,
+      "GC_percent_all_bases_denominator": 50.0,
+      "base_counts": {
+        "A": 1,
+        "B": 0,
+        "C": 1,
+        "D": 0,
+        "G": 1,
+        "H": 0,
+        "K": 0,
+        "M": 0,
+        "N": 0,
+        "R": 0,
+        "S": 0,
+        "T": 1,
+        "V": 0,
+        "W": 0,
+        "Y": 0
+      },
+      "invalid_character_counts": {},
+      "strict_acgt_bases": 4,
+      "non_acgt_bases": 0,
+      "non_acgt_percent": 0.0,
+      "iupac_nonN_ambiguity_bases": 0,
+      "long_non_acgt_run_reporting_threshold": 10,
+      "long_non_acgt_run_count": 0,
+      "longest_non_acgt_run": 0,
+      "acgt_run_count": 1,
+      "longest_acgt_run": 4,
+      "strict_acgt_bases_in_runs_at_least_2390": 0,
+      "ordered_length_framed_uppercase_sequences_sha256": "5822bda75824362b50a97a197bb13cf3417a788a7ddadd87f031c628fb27717b",
+      "unordered_contig_sha256_multiset_sha256": "0191ee5019ce90da4be306905500938be571b22c5c9fc1a9295ff03dfe6cf681",
+      "repeated_contig_sequence_groups": {},
+      "records": [
+        {
+          "contig_index": 1,
+          "header": "SYNTHETIC_TEST_DATA_noend",
+          "contig_id": "SYNTHETIC_TEST_DATA_noend",
+          "length": 4,
+          "uppercase_sequence_sha256": "1dff3e84fe7877e0673b69bbddcf40124e396e3f9943dd890c91b6a09adb9af0",
+          "character_counts": {
+            "A": 1,
+            "C": 1,
+            "G": 1,
+            "T": 1
+          },
+          "invalid_characters": {},
+          "strict_acgt_bases": 4,
+          "acgt_run_count": 1,
+          "acgt_run_lengths": [
+            4
+          ],
+          "non_acgt_run_count": 0,
+          "long_non_acgt_runs": [],
+          "longest_non_acgt_run": 0,
+          "N_run_count": 0,
+          "longest_N_run": 0
+        }
+      ],
+      "normalization": "ASCII uppercase, remove FASTA header/line endings only; preserve all sequence characters and contig boundaries",
+      "full_coverage_windows_2390base_proxy": 1,
+      "acgt_run_windows_2390base_proxy": 1,
+      "eight_window_upper_bound_fraction_2390base_proxy": 1
+    },
+    "order_a": {
+      "status": "PASS_PARSE",
+      "errors": [],
+      "raw_fasta_bytes": 56,
+      "raw_fasta_sha256": "3514c8be8e607342bf15d1e09ff4b5da783405bb251b1c47f202aa337cae81bd",
+      "contig_count": 2,
+      "total_bases": 6,
+      "min_contig_length": 2,
+      "max_contig_length": 4,
+      "median_contig_length": 3.0,
+      "N50": 4,
+      "GC_percent_ACGT_denominator": 66.66666666666667,
+      "GC_percent_all_bases_denominator": 66.66666666666667,
+      "base_counts": {
+        "A": 1,
+        "B": 0,
+        "C": 1,
+        "D": 0,
+        "G": 3,
+        "H": 0,
+        "K": 0,
+        "M": 0,
+        "N": 0,
+        "R": 0,
+        "S": 0,
+        "T": 1,
+        "V": 0,
+        "W": 0,
+        "Y": 0
+      },
+      "invalid_character_counts": {},
+      "strict_acgt_bases": 6,
+      "non_acgt_bases": 0,
+      "non_acgt_percent": 0.0,
+      "iupac_nonN_ambiguity_bases": 0,
+      "long_non_acgt_run_reporting_threshold": 10,
+      "long_non_acgt_run_count": 0,
+      "longest_non_acgt_run": 0,
+      "acgt_run_count": 2,
+      "longest_acgt_run": 4,
+      "strict_acgt_bases_in_runs_at_least_2390": 0,
+      "ordered_length_framed_uppercase_sequences_sha256": "be658e129e5543e1edd7438f5b8b40fb40fdd1e4c893775d7b07ccedbe070321",
+      "unordered_contig_sha256_multiset_sha256": "4ff841356282e3402a97bc31ba9d18c871cd43a8cfadd9e085efd876d3478ac0",
+      "repeated_contig_sequence_groups": {},
+      "records": [
+        {
+          "contig_index": 1,
+          "header": "SYNTHETIC_TEST_DATA_oa",
+          "contig_id": "SYNTHETIC_TEST_DATA_oa",
+          "length": 4,
+          "uppercase_sequence_sha256": "1dff3e84fe7877e0673b69bbddcf40124e396e3f9943dd890c91b6a09adb9af0",
+          "character_counts": {
+            "A": 1,
+            "C": 1,
+            "G": 1,
+            "T": 1
+          },
+          "invalid_characters": {},
+          "strict_acgt_bases": 4,
+          "acgt_run_count": 1,
+          "acgt_run_lengths": [
+            4
+          ],
+          "non_acgt_run_count": 0,
+          "long_non_acgt_runs": [],
+          "longest_non_acgt_run": 0,
+          "N_run_count": 0,
+          "longest_N_run": 0
+        },
+        {
+          "contig_index": 2,
+          "header": "SYNTHETIC_TEST_DATA_ob",
+          "contig_id": "SYNTHETIC_TEST_DATA_ob",
+          "length": 2,
+          "uppercase_sequence_sha256": "bee30e5b6d59c1bdf10100ef331706553fd3c4e6b0a342a092c6f6f733b8be36",
+          "character_counts": {
+            "G": 2
+          },
+          "invalid_characters": {},
+          "strict_acgt_bases": 2,
+          "acgt_run_count": 1,
+          "acgt_run_lengths": [
+            2
+          ],
+          "non_acgt_run_count": 0,
+          "long_non_acgt_runs": [],
+          "longest_non_acgt_run": 0,
+          "N_run_count": 0,
+          "longest_N_run": 0
+        }
+      ],
+      "normalization": "ASCII uppercase, remove FASTA header/line endings only; preserve all sequence characters and contig boundaries",
+      "full_coverage_windows_2390base_proxy": 2,
+      "acgt_run_windows_2390base_proxy": 2,
+      "eight_window_upper_bound_fraction_2390base_proxy": 1
+    },
+    "order_b": {
+      "status": "PASS_PARSE",
+      "errors": [],
+      "raw_fasta_bytes": 66,
+      "raw_fasta_sha256": "19d0c7f6ed6711609f40ce7cbd5dc0f59df9a48b2f34af8ce4c3bb93bdedcf2b",
+      "contig_count": 2,
+      "total_bases": 6,
+      "min_contig_length": 2,
+      "max_contig_length": 4,
+      "median_contig_length": 3.0,
+      "N50": 4,
+      "GC_percent_ACGT_denominator": 66.66666666666667,
+      "GC_percent_all_bases_denominator": 66.66666666666667,
+      "base_counts": {
+        "A": 1,
+        "B": 0,
+        "C": 1,
+        "D": 0,
+        "G": 3,
+        "H": 0,
+        "K": 0,
+        "M": 0,
+        "N": 0,
+        "R": 0,
+        "S": 0,
+        "T": 1,
+        "V": 0,
+        "W": 0,
+        "Y": 0
+      },
+      "invalid_character_counts": {},
+      "strict_acgt_bases": 6,
+      "non_acgt_bases": 0,
+      "non_acgt_percent": 0.0,
+      "iupac_nonN_ambiguity_bases": 0,
+      "long_non_acgt_run_reporting_threshold": 10,
+      "long_non_acgt_run_count": 0,
+      "longest_non_acgt_run": 0,
+      "acgt_run_count": 2,
+      "longest_acgt_run": 4,
+      "strict_acgt_bases_in_runs_at_least_2390": 0,
+      "ordered_length_framed_uppercase_sequences_sha256": "275beffe1966fef86d1ddab5ddf57de3ea4a7a434ae2640db90541c4db6f680b",
+      "unordered_contig_sha256_multiset_sha256": "4ff841356282e3402a97bc31ba9d18c871cd43a8cfadd9e085efd876d3478ac0",
+      "repeated_contig_sequence_groups": {},
+      "records": [
+        {
+          "contig_index": 1,
+          "header": "SYNTHETIC_TEST_DATA_different",
+          "contig_id": "SYNTHETIC_TEST_DATA_different",
+          "length": 2,
+          "uppercase_sequence_sha256": "bee30e5b6d59c1bdf10100ef331706553fd3c4e6b0a342a092c6f6f733b8be36",
+          "character_counts": {
+            "G": 2
+          },
+          "invalid_characters": {},
+          "strict_acgt_bases": 2,
+          "acgt_run_count": 1,
+          "acgt_run_lengths": [
+            2
+          ],
+          "non_acgt_run_count": 0,
+          "long_non_acgt_runs": [],
+          "longest_non_acgt_run": 0,
+          "N_run_count": 0,
+          "longest_N_run": 0
+        },
+        {
+          "contig_index": 2,
+          "header": "SYNTHETIC_TEST_DATA_other",
+          "contig_id": "SYNTHETIC_TEST_DATA_other",
+          "length": 4,
+          "uppercase_sequence_sha256": "1dff3e84fe7877e0673b69bbddcf40124e396e3f9943dd890c91b6a09adb9af0",
+          "character_counts": {
+            "A": 1,
+            "C": 1,
+            "G": 1,
+            "T": 1
+          },
+          "invalid_characters": {},
+          "strict_acgt_bases": 4,
+          "acgt_run_count": 1,
+          "acgt_run_lengths": [
+            4
+          ],
+          "non_acgt_run_count": 0,
+          "long_non_acgt_runs": [],
+          "longest_non_acgt_run": 0,
+          "N_run_count": 0,
+          "longest_N_run": 0
+        }
+      ],
+      "normalization": "ASCII uppercase, remove FASTA header/line endings only; preserve all sequence characters and contig boundaries",
+      "full_coverage_windows_2390base_proxy": 2,
+      "acgt_run_windows_2390base_proxy": 2,
+      "eight_window_upper_bound_fraction_2390base_proxy": 1
+    },
+    "linewrap_a": {
+      "status": "PASS_PARSE",
+      "errors": [],
+      "raw_fasta_bytes": 39,
+      "raw_fasta_sha256": "c3ecfa7f08d7ba0f52cfd035c78b96689650c3deed2d64a54b1bfcd5377a812b",
+      "contig_count": 1,
+      "total_bases": 8,
+      "min_contig_length": 8,
+      "max_contig_length": 8,
+      "median_contig_length": 8,
+      "N50": 8,
+      "GC_percent_ACGT_denominator": 50.0,
+      "GC_percent_all_bases_denominator": 50.0,
+      "base_counts": {
+        "A": 2,
+        "B": 0,
+        "C": 2,
+        "D": 0,
+        "G": 2,
+        "H": 0,
+        "K": 0,
+        "M": 0,
+        "N": 0,
+        "R": 0,
+        "S": 0,
+        "T": 2,
+        "V": 0,
+        "W": 0,
+        "Y": 0
+      },
+      "invalid_character_counts": {},
+      "strict_acgt_bases": 8,
+      "non_acgt_bases": 0,
+      "non_acgt_percent": 0.0,
+      "iupac_nonN_ambiguity_bases": 0,
+      "long_non_acgt_run_reporting_threshold": 10,
+      "long_non_acgt_run_count": 0,
+      "longest_non_acgt_run": 0,
+      "acgt_run_count": 1,
+      "longest_acgt_run": 8,
+      "strict_acgt_bases_in_runs_at_least_2390": 0,
+      "ordered_length_framed_uppercase_sequences_sha256": "5ed1342b912145630da052d708c10f26966e8e0e2d08887a99a210cbb1a3e167",
+      "unordered_contig_sha256_multiset_sha256": "e77a0d9239adbebb8cfb9288d51ed68961b987f3ec3158122cfe251864b15a41",
+      "repeated_contig_sequence_groups": {},
+      "records": [
+        {
+          "contig_index": 1,
+          "header": "SYNTHETIC_TEST_DATA_samewrap",
+          "contig_id": "SYNTHETIC_TEST_DATA_samewrap",
+          "length": 8,
+          "uppercase_sequence_sha256": "b28b7e7e6b70661dfee15d5290c4bca097ca145f721c4fbc4de73ad1d1660b8b",
+          "character_counts": {
+            "A": 2,
+            "C": 2,
+            "G": 2,
+            "T": 2
+          },
+          "invalid_characters": {},
+          "strict_acgt_bases": 8,
+          "acgt_run_count": 1,
+          "acgt_run_lengths": [
+            8
+          ],
+          "non_acgt_run_count": 0,
+          "long_non_acgt_runs": [],
+          "longest_non_acgt_run": 0,
+          "N_run_count": 0,
+          "longest_N_run": 0
+        }
+      ],
+      "normalization": "ASCII uppercase, remove FASTA header/line endings only; preserve all sequence characters and contig boundaries",
+      "full_coverage_windows_2390base_proxy": 1,
+      "acgt_run_windows_2390base_proxy": 1,
+      "eight_window_upper_bound_fraction_2390base_proxy": 1
+    },
+    "linewrap_b": {
+      "status": "PASS_PARSE",
+      "errors": [],
+      "raw_fasta_bytes": 43,
+      "raw_fasta_sha256": "064bc7c4548f579ec50268940903d072ebec427f80b3069472602bf9409e4af0",
+      "contig_count": 1,
+      "total_bases": 8,
+      "min_contig_length": 8,
+      "max_contig_length": 8,
+      "median_contig_length": 8,
+      "N50": 8,
+      "GC_percent_ACGT_denominator": 50.0,
+      "GC_percent_all_bases_denominator": 50.0,
+      "base_counts": {
+        "A": 2,
+        "B": 0,
+        "C": 2,
+        "D": 0,
+        "G": 2,
+        "H": 0,
+        "K": 0,
+        "M": 0,
+        "N": 0,
+        "R": 0,
+        "S": 0,
+        "T": 2,
+        "V": 0,
+        "W": 0,
+        "Y": 0
+      },
+      "invalid_character_counts": {},
+      "strict_acgt_bases": 8,
+      "non_acgt_bases": 0,
+      "non_acgt_percent": 0.0,
+      "iupac_nonN_ambiguity_bases": 0,
+      "long_non_acgt_run_reporting_threshold": 10,
+      "long_non_acgt_run_count": 0,
+      "longest_non_acgt_run": 0,
+      "acgt_run_count": 1,
+      "longest_acgt_run": 8,
+      "strict_acgt_bases_in_runs_at_least_2390": 0,
+      "ordered_length_framed_uppercase_sequences_sha256": "5ed1342b912145630da052d708c10f26966e8e0e2d08887a99a210cbb1a3e167",
+      "unordered_contig_sha256_multiset_sha256": "e77a0d9239adbebb8cfb9288d51ed68961b987f3ec3158122cfe251864b15a41",
+      "repeated_contig_sequence_groups": {},
+      "records": [
+        {
+          "contig_index": 1,
+          "header": "SYNTHETIC_TEST_DATA_samewrap",
+          "contig_id": "SYNTHETIC_TEST_DATA_samewrap",
+          "length": 8,
+          "uppercase_sequence_sha256": "b28b7e7e6b70661dfee15d5290c4bca097ca145f721c4fbc4de73ad1d1660b8b",
+          "character_counts": {
+            "A": 2,
+            "C": 2,
+            "G": 2,
+            "T": 2
+          },
+          "invalid_characters": {},
+          "strict_acgt_bases": 8,
+          "acgt_run_count": 1,
+          "acgt_run_lengths": [
+            8
+          ],
+          "non_acgt_run_count": 0,
+          "long_non_acgt_runs": [],
+          "longest_non_acgt_run": 0,
+          "N_run_count": 0,
+          "longest_N_run": 0
+        }
+      ],
+      "normalization": "ASCII uppercase, remove FASTA header/line endings only; preserve all sequence characters and contig boundaries",
+      "full_coverage_windows_2390base_proxy": 1,
+      "acgt_run_windows_2390base_proxy": 1,
+      "eight_window_upper_bound_fraction_2390base_proxy": 1
+    }
+  },
+  "fixture_root": "D:\\complete CSE\\projects\\capstone-final\\.cache\\SYNTHETIC_TEST_DATA\\phase3_88957ff656474b82a9770e50fa7424f0",
+  "fixture_count": 24,
+  "existing_unittest_fixture_files": [
+    {
+      "label": "SYNTHETIC_TEST_DATA",
+      "synthetic": true,
+      "path": "D:\\complete CSE\\projects\\capstone-final\\.cache\\SYNTHETIC_TEST_DATA\\phase3_88957ff656474b82a9770e50fa7424f0\\SYNTHETIC_TEST_DATA_existing_unittest_5e44661f41a3486bbe4b7458bd65f165\\test.fna",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "SYNTHETIC_TEST_DATA",
+      "synthetic": true,
+      "path": "D:\\complete CSE\\projects\\capstone-final\\.cache\\SYNTHETIC_TEST_DATA\\phase3_88957ff656474b82a9770e50fa7424f0\\SYNTHETIC_TEST_DATA_existing_unittest_e1aa3b2312c74f92bb83b828a2e21ae7\\test.fna",
+      "bytes": 5,
+      "sha256": "a4b0723993d3751f3d530e3c20da4c24ccdd32e65820fba897cc5f119e85ca55"
+    },
+    {
+      "label": "SYNTHETIC_TEST_DATA",
+      "synthetic": true,
+      "path": "D:\\complete CSE\\projects\\capstone-final\\.cache\\SYNTHETIC_TEST_DATA\\phase3_88957ff656474b82a9770e50fa7424f0\\SYNTHETIC_TEST_DATA_existing_unittest_57ff30bd55d94721ac684afdd74212f3\\test.fna",
+      "bytes": 7,
+      "sha256": "5b6e5fae5dd3e2db259d0f57149992f23ac7cb68b7dfedb8bde2bbdaec2e3a2e"
+    },
+    {
+      "label": "SYNTHETIC_TEST_DATA",
+      "synthetic": true,
+      "path": "D:\\complete CSE\\projects\\capstone-final\\.cache\\SYNTHETIC_TEST_DATA\\phase3_88957ff656474b82a9770e50fa7424f0\\SYNTHETIC_TEST_DATA_existing_unittest_53ba24b76614459caa6b23201ef5ee3d\\test.fna",
+      "bytes": 3,
+      "sha256": "c7b856c332aadae14c445b40b935cdba8ae9f599c5c427cf4ca8d66fa78037d2"
+    },
+    {
+      "label": "SYNTHETIC_TEST_DATA",
+      "synthetic": true,
+      "path": "D:\\complete CSE\\projects\\capstone-final\\.cache\\SYNTHETIC_TEST_DATA\\phase3_88957ff656474b82a9770e50fa7424f0\\SYNTHETIC_TEST_DATA_existing_unittest_2c285b3493f546e7a752194bd35833bd\\test.fna",
+      "bytes": 48,
+      "sha256": "13a3f060dd5a0cbe39cf059dedefc58e17bb15db00cb55bf33b0c8d0dd739293"
+    },
+    {
+      "label": "SYNTHETIC_TEST_DATA",
+      "synthetic": true,
+      "path": "D:\\complete CSE\\projects\\capstone-final\\.cache\\SYNTHETIC_TEST_DATA\\phase3_88957ff656474b82a9770e50fa7424f0\\SYNTHETIC_TEST_DATA_existing_unittest_e101fe096d6448598fee159c35b8a3f5\\test.fna",
+      "bytes": 10,
+      "sha256": "a4a461422044da89be0d470f5826b49290c1256bd202a6049b870bb260b285ad"
+    },
+    {
+      "label": "SYNTHETIC_TEST_DATA",
+      "synthetic": true,
+      "path": "D:\\complete CSE\\projects\\capstone-final\\.cache\\SYNTHETIC_TEST_DATA\\phase3_88957ff656474b82a9770e50fa7424f0\\SYNTHETIC_TEST_DATA_existing_unittest_5d172b86092044369af0b99d2fc1f59a\\test.fna",
+      "bytes": 30,
+      "sha256": "68d60dccd4c4e0ae389c92fc759cf469399e9178023686e4acbe514401809f56"
+    },
+    {
+      "label": "SYNTHETIC_TEST_DATA",
+      "synthetic": true,
+      "path": "D:\\complete CSE\\projects\\capstone-final\\.cache\\SYNTHETIC_TEST_DATA\\phase3_88957ff656474b82a9770e50fa7424f0\\SYNTHETIC_TEST_DATA_existing_unittest_7b2f5e6410c44760ba5044eaa2789dcc\\test.fna",
+      "bytes": 30,
+      "sha256": "deb3ffef473253b2a9ae638c52163683459124ac1b1bb1c08d3dc41dfb261b36"
+    },
+    {
+      "label": "SYNTHETIC_TEST_DATA",
+      "synthetic": true,
+      "path": "D:\\complete CSE\\projects\\capstone-final\\.cache\\SYNTHETIC_TEST_DATA\\phase3_88957ff656474b82a9770e50fa7424f0\\SYNTHETIC_TEST_DATA_existing_unittest_700974ba253c4cf68745e7028d1e035b\\test.fna",
+      "bytes": 14,
+      "sha256": "38fbc944ff29236f0499fb9e75ffe10aa000000a1e8ae84e7a25626b82c6539e"
+    },
+    {
+      "label": "SYNTHETIC_TEST_DATA",
+      "synthetic": true,
+      "path": "D:\\complete CSE\\projects\\capstone-final\\.cache\\SYNTHETIC_TEST_DATA\\phase3_88957ff656474b82a9770e50fa7424f0\\SYNTHETIC_TEST_DATA_existing_unittest_744ca88d5a6d48ec9ec3c97ab7ab6c15\\test.fna",
+      "bytes": 26,
+      "sha256": "95c66f771be125f2c0348331503a46be9d832f8cf8b641f36073168b4654294f"
+    }
+  ],
+  "existing_unittest_fixture_isolation": "In-memory temporary-directory factory directs original unchanged tests into fresh labelled retained directories; no existing code/file modified",
+  "inference_packages_observed_without_import": {
+    "certifi": "2026.10.23",
+    "charset-normalizer": "3.5.2",
+    "colorama": "0.4.6",
+    "einops": "0.8.1",
+    "filelock": "4.2.4",
+    "fsspec": "2026.9.0",
+    "huggingface-hub": "0.25.2",
+    "idna": "3.20",
+    "Jinja2": "3.1.6",
+    "MarkupSafe": "3.0.3",
+    "mpmath": "1.3.0",
+    "networkx": "3.6.1",
+    "numpy": "1.26.4",
+    "packaging": "26.3",
+    "pip": "26.3",
+    "PyYAML": "6.0.3",
+    "regex": "2026.9.29",
+    "requests": "2.34.2",
+    "setuptools": "84.2.1",
+    "sympy": "1.14.0",
+    "tokenizers": "0.13.3",
+    "torch": "2.14.1+cu132",
+    "tqdm": "4.70.1",
+    "transformers": "4.28.1",
+    "typing_extensions": "4.16.0",
+    "urllib3": "2.8.0",
+    "wheel": "0.48.0"
+  },
+  "runner_python": {
+    "executable": "C:\\Users\\shiven\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "version": "3.13.15 (tags/v3.13.15:4061bc4, Aug  5 2026, 13:05:39) [MSC v.1944 64 bit (AMD64)]"
+  },
+  "counts": {
+    "existing_synthetic_unittest": {
+      "PASS": 6
+    },
+    "metadata": {
+      "PASS": 12
+    },
+    "preservation": {
+      "PASS": 2
+    },
+    "synthetic_FASTA": {
+      "PASS": 25
+    }
+  },
+  "test_count": 45,
+  "test_failures": [],
+  "status": "PASS_RESTRICTED_METADATA_AND_SYNTHETIC_TESTS_WITH_DOCUMENTED_LIMITATIONS",
+  "preservation": {
+    "existing_files_unchanged_except_authorized_state_append": true,
+    "project_state_previous_prefix_preserved": true,
+    "pilot_manifest_sha256_after": "83ad69dffa7c64d7eeaba777e124d569281b8fb60c596fe866969ee7e536913f",
+    "source_manifest_sha256_after": "192dab046d3a609e4bf68361af015392a55fa7d459f7e1f94f6e233109edbb8a",
+    "original_code_hashes": {
+      "docs/data/phase3a_pilot.py": "5c5325ecc580a8d27b4be898eac09b7223b2d94421cf57716347779ceb2b612b",
+      "docs/data/phase3a_fasta_qc.py": "8c59451b787d2e2a061aef5907ebc7c206cbbdbf45f422bf5894b8123c9a109c",
+      "docs/data/test_phase3a_fasta_qc.py": "8bc99d7949179c44bcfeb607884b82dee20cb944e5d5dd138dacc7e1877b7452"
+    },
+    "model_or_sequence_files_opened": false,
+    "remote_network_request_made": false
+  },
+  "new_deliverable_files": [
+    "D:\\complete CSE\\projects\\capstone-final\\data\\reports\\PHASE3A_METADATA_AND_CODE_AUDIT_v2.md",
+    "D:\\complete CSE\\projects\\capstone-final\\data\\reports\\PHASE3B_SYNTHETIC_FASTA_QC_REPORT_v2.md",
+    "D:\\complete CSE\\projects\\capstone-final\\data\\reports\\PHASE3_SYNTHETIC_TEST_RESULTS_v2.json",
+    "D:\\complete CSE\\projects\\capstone-final\\docs\\data\\phase3_restricted_audit_v2.py"
+  ],
+  "updated_existing_files": [
+    "D:\\complete CSE\\projects\\capstone-final\\PROJECT_STATE.md"
+  ],
+  "reports": [
+    {
+      "path": "D:\\complete CSE\\projects\\capstone-final\\data\\reports\\PHASE3A_METADATA_AND_CODE_AUDIT_v2.md",
+      "bytes": 8092,
+      "sha256": "4a6a9cc527c52a0fa04e195866ccc1e89ba1b2c3aeecf08d4677eff78821cbce"
+    },
+    {
+      "path": "D:\\complete CSE\\projects\\capstone-final\\data\\reports\\PHASE3B_SYNTHETIC_FASTA_QC_REPORT_v2.md",
+      "bytes": 7517,
+      "sha256": "7ccbc28404aefed93597a5473fc7cdf9d1878856da64bdb5beca734488219265"
+    }
+  ],
+  "local_git_status": "## main\n M PROJECT_STATE.md\n?? PHASE2_ENVIRONMENT_MODEL_REPORT.md\n?? data/manifests/bacterial_pilot20_manifest.csv\n?? data/reports/\n?? docs/data/phase3_restricted_audit.py\n?? docs/data/phase3_restricted_audit_v2.py\n?? docs/data/phase3a_fasta_qc.py\n?? docs/data/phase3a_pilot.py\n?? docs/data/test_phase3a_fasta_qc.py\n?? environment/",
+  "primary_command": {
+    "shell_command": "python -B docs/data/phase3_restricted_audit_v2.py",
+    "resolved_argv": [
+      "C:\\Users\\shiven\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "-B",
+      "docs/data/phase3_restricted_audit_v2.py"
+    ],
+    "exit_code": 0,
+    "started_at_utc": "2026-11-06T07:58:01.206632+00:00",
+    "completed_at_utc": "2026-11-06T07:58:01.789513+00:00"
+  },
+  "real_acquisition_status": "BLOCKED_PENDING_APPROPRIATE_RESEARCH_ACCESS_AUTHORIZATION_AND_APPLICABLE_RESTRICTIONS",
+  "objective_changed": false
+}

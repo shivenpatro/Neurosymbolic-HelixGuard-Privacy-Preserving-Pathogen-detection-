@@ -1,0 +1,184 @@
+{
+  "artifacts": [
+    {
+      "bytes": 2972,
+      "category": "archived_governance_record",
+      "path": "data/governance/experiment_readiness_register.csv",
+      "sha256": "f8716f8282036cbb54b11c0ebc71552ea1dd8dc6f2a56da55577a0d4aa390446"
+    },
+    {
+      "bytes": 660,
+      "category": "archived_governance_record",
+      "path": "data/governance/pretraining/sealed_test/custody_status.json",
+      "sha256": "a77aeba9198c46629d1733d98ab58336bc2de75c702fe4c374f413a5d50c7d04"
+    },
+    {
+      "bytes": 1004,
+      "category": "archived_governance_record",
+      "path": "data/governance/pretraining/training_authorization.json",
+      "sha256": "c03ecc0d1a3910e09af247b81cfccf8a56ece21b94c51d6fbff9b6673c902c41"
+    },
+    {
+      "bytes": 1132,
+      "category": "evidence_and_privacy_reference",
+      "path": "configs/evidence/t3ss_spi1_ncbi_pgap_research_v1.json",
+      "sha256": "bf724ca6a287e9c7b232fbb787848b86c3fda00d1a376d145193d53980f79fe6"
+    },
+    {
+      "bytes": 26597,
+      "category": "evidence_and_privacy_reference",
+      "path": "data/evidence/bundles/GCF_002242285.1_spi1_t3ss_events_v1.json",
+      "sha256": "8ed7bab74a4de2caefa932fe4c20ede29b98450b8386f9ab75f7b169a0323fbe"
+    },
+    {
+      "bytes": 4717,
+      "category": "evidence_and_privacy_reference",
+      "path": "data/evidence/bundles/GCF_002242285.1_spi1_t3ss_receipt_v1.json",
+      "sha256": "d5d1f202a2007ca5257318f96526f79614c9de73ead6226df202bee6f41d3541"
+    },
+    {
+      "bytes": 36705,
+      "category": "evidence_and_privacy_reference",
+      "path": "data/reports/ckks_fitted_head_benchmark_v1.json",
+      "sha256": "e0513a5cc9dc848229352f21e0fec9fc719b65fc1f94ee5ba10b8d36b3a2f6fd"
+    },
+    {
+      "bytes": 508788,
+      "category": "immutable_historical_evaluation",
+      "path": "data/manifests/bacterial_capstone_experiment_manifest.csv",
+      "sha256": "15a1b8fae036b351c7f8172e7c48ef22446a44cde914775171c902fe7a6625db"
+    },
+    {
+      "bytes": 47594,
+      "category": "immutable_historical_evaluation",
+      "path": "outputs/capstone_experiment_v1/training_receipt.json",
+      "sha256": "494fe64b37c980fda0d5e130a4fcbfa72579b79b08c06a796052337909fad640"
+    },
+    {
+      "bytes": 3848,
+      "category": "immutable_historical_evaluation",
+      "path": "outputs/capstone_final_evaluation_v1/final_evaluation_receipt.json",
+      "sha256": "9775461e2ab825cae72f05cfc7479a1dfdb89c67afec3001b109d47d1464205f"
+    },
+    {
+      "bytes": 44798,
+      "category": "immutable_historical_evaluation",
+      "path": "outputs/capstone_final_evaluation_v1/test_predictions.json",
+      "sha256": "605c47a14f2ea485d586f9261a56ce73f17f409985638d39a0fef77916b3673a"
+    },
+    {
+      "bytes": 498,
+      "category": "immutable_model_artifact",
+      "path": "configs/capstone_training_v1.json",
+      "sha256": "119a66915a0f38579dbe06c5a56bd6728562a6cc13433ce164af7f6e60ff21ea"
+    },
+    {
+      "bytes": 6272,
+      "category": "immutable_model_artifact",
+      "path": "outputs/capstone_experiment_v1/dnabert_s_logistic_normalization.npy",
+      "sha256": "5a8b263d3b540a5e6fc895dbb17f4ce23b2556b2db71af030a4b390370ced7f6"
+    },
+    {
+      "bytes": 3204,
+      "category": "immutable_model_artifact",
+      "path": "outputs/capstone_experiment_v1/dnabert_s_logistic_weights.npy",
+      "sha256": "09e6fbf6ba49513c0f7a5bc7e476f26c0d627b6d8efc05b6e232ffeb363d344b"
+    },
+    {
+      "bytes": 5616,
+      "category": "immutable_model_identity",
+      "path": "environment/model_revision.json",
+      "sha256": "c5bf3224cd92c16e21da73bebcfa9ad5f0616f3327634fcbc45e307ca0bf1986"
+    },
+    {
+      "bytes": 54,
+      "category": "immutable_model_or_tokenizer",
+      "path": ".model_cache/DNABERT-S/00e47f96cdea35e4b6f5df89e5419cbe47d490c6/README.md",
+      "sha256": "d58d735f6173814aab198c1e7e0f620809f85e37e0af8dab1330329692075e98"
+    },
+    {
+      "bytes": 40807,
+      "category": "immutable_model_or_tokenizer",
+      "path": ".model_cache/DNABERT-S/00e47f96cdea35e4b6f5df89e5419cbe47d490c6/bert_layers.py",
+      "sha256": "cd2fe0efbb90db624fe4e25aa96bd049513e81740ba3f980163c385e894df561"
+    },
+    {
+      "bytes": 6099,
+      "category": "immutable_model_or_tokenizer",
+      "path": ".model_cache/DNABERT-S/00e47f96cdea35e4b6f5df89e5419cbe47d490c6/bert_padding.py",
+      "sha256": "44d1c68afb1f585fdc66c150d4c60f1ed44a89c006abc57d50531d71940d7421"
+    },
+    {
+      "bytes": 1025,
+      "category": "immutable_model_or_tokenizer",
+      "path": ".model_cache/DNABERT-S/00e47f96cdea35e4b6f5df89e5419cbe47d490c6/config.json",
+      "sha256": "d54c142114563aa34ef7c2b54ccc921d08e50cd7c3cd69c439d5e0d2bbcfcdee"
+    },
+    {
+      "bytes": 1017,
+      "category": "immutable_model_or_tokenizer",
+      "path": ".model_cache/DNABERT-S/00e47f96cdea35e4b6f5df89e5419cbe47d490c6/configuration_bert.py",
+      "sha256": "d030166bd279ca81e9d2304eaff9419171f2f8c69ab419e7cd37873b72f47a22"
+    },
+    {
+      "bytes": 42737,
+      "category": "immutable_model_or_tokenizer",
+      "path": ".model_cache/DNABERT-S/00e47f96cdea35e4b6f5df89e5419cbe47d490c6/flash_attn_triton.py",
+      "sha256": "568d1ac3beca0b5e1df528a1f136aa19b6489a616fcf3784f33336a50bb1de81"
+    },
+    {
+      "bytes": 468320053,
+      "category": "immutable_model_or_tokenizer",
+      "path": ".model_cache/DNABERT-S/00e47f96cdea35e4b6f5df89e5419cbe47d490c6/pytorch_model.bin",
+      "sha256": "f3cfc3d0541859df64759e758cc4bc40fe1d5760799a7d098a9f9f09501c1e5f"
+    },
+    {
+      "bytes": 125,
+      "category": "immutable_model_or_tokenizer",
+      "path": ".model_cache/DNABERT-S/00e47f96cdea35e4b6f5df89e5419cbe47d490c6/special_tokens_map.json",
+      "sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3"
+    },
+    {
+      "bytes": 168203,
+      "category": "immutable_model_or_tokenizer",
+      "path": ".model_cache/DNABERT-S/00e47f96cdea35e4b6f5df89e5419cbe47d490c6/tokenizer.json",
+      "sha256": "667f5a0e6e9630f7052b004784dda7c7aeba395cc4ca3c01b11b02e6aa29d7b1"
+    },
+    {
+      "bytes": 268,
+      "category": "immutable_model_or_tokenizer",
+      "path": ".model_cache/DNABERT-S/00e47f96cdea35e4b6f5df89e5419cbe47d490c6/tokenizer_config.json",
+      "sha256": "f13dbe9968de35aff25b06965f18e30449ec37ed94811bd0c7f97990f3b18ebb"
+    }
+  ],
+  "created_at_utc": "2026-11-08T18:55:15.803465+00:00",
+  "environment": {
+    "cuda": {
+      "available": true,
+      "device": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "torch_cuda": "13.2"
+    },
+    "packages": {
+      "numpy": "1.26.4",
+      "sourmash": "4.9.4",
+      "tenseal": "0.3.18",
+      "torch": "2.14.1+cu132",
+      "transformers": "4.28.1"
+    },
+    "platform": "Windows-10-10.0.26300-SP0",
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]"
+  },
+  "git": {
+    "branch": "codex/bacterial-completion",
+    "head": "d8b35ebe24106f244c2f3f41cf30a9f8e385886f",
+    "remote": "origin\thttps://github.com/shivenpatro/Neurosymbolic-HelixGuard-Privacy-Preserving-Pathogen-detection-.git (fetch)\norigin\thttps://github.com/shivenpatro/Neurosymbolic-HelixGuard-Privacy-Preserving-Pathogen-detection-.git (push)",
+    "status_porcelain": "M  .gitignore\nA  PHASE2_ENVIRONMENT_MODEL_REPORT.md\n M PROJECT_STATE.md\nA  README.md\nA  configs/CAPSTONE_EXPERIMENT_PROTOCOL_V1.md\nA  configs/capstone_training_v1.json\nA  configs/evidence/amr_GCF_000147475.1_microbigge_research_v1.json\nA  configs/evidence/amr_single_gene_control_v1.json\nA  configs/evidence/t3ss_hierarchical_research_v1.json\nA  configs/evidence/t3ss_spi1_GCF_002242285.1_mapping_v1.json\nA  configs/evidence/t3ss_spi1_ncbi_pgap_research_v1.json\nA  data/demo/evidence/synthetic_evidence_fixtures.json\nA  data/demo/evidence/synthetic_review_history.jsonl\nA  data/demo/integrated/synthetic_vertical_slice_receipt.json\nA  data/evidence/bundles/GCF_000147475.1_amr_control_events_v1.json\nA  data/evidence/bundles/GCF_000147475.1_amr_control_receipt_v1.json\nA  data/evidence/bundles/GCF_000147475.1_amr_selection_manifest_v1.json\nA  data/evidence/bundles/GCF_002242285.1_spi1_t3ss_events_v1.json\nA  data/evidence/bundles/GCF_002242285.1_spi1_t3ss_receipt_v1.json\nA  data/evidence/source_packages/GCF_000147475.1_microbigge_amr_v1.tsv\nA  data/governance/FEATURE_CONTRACT_DECISION_RECORDS.md\nA  data/governance/GOVERNANCE_SCHEMA.md\nA  data/governance/SEALED_TEST_CUSTODY.md\nA  data/governance/acquisition_register.csv\nA  data/governance/dataset_administrative_register.csv\nA  data/governance/eligibility_ledger.csv\nA  data/governance/experiment_readiness_register.csv\nA  data/governance/feature_contract_closure_register.csv\nA  data/governance/partition_leakage_register.csv\nA  data/governance/partition_leakage_register_v1_pre_biosample_lookup.csv\nA  data/governance/pilot20_evidence_status.csv\nA  data/governance/pretraining/accession_version_review.csv\nA  data/governance/pretraining/bioproject_relationship_dossier.csv\nA  data/governance/pretraining/biosample_cross_split_evidence.json\nA  data/governance/pretraining/experiment/EVALUATION_PROTOCOL_TRACKER.csv\nA  data/governance/pretraining/experiment/EXPERIMENT_RECORD_TEMPLATE.json\nA  data/governance/pretraining/feature_contract_closure_tracker.json\nA  data/governance/pretraining/feature_contract_expert_review_packet.csv\nA  data/governance/pretraining/feature_contract_review_register.csv\nA  data/governance/pretraining/metadata_reconciliation.csv\nA  data/governance/pretraining/metadata_review_queue.csv\nA  data/governance/pretraining/provenance_review_register.csv\nA  data/governance/pretraining/relationship_review_register.csv\nA  data/governance/pretraining/review_decision_history.csv\nA  data/governance/pretraining/review_decision_template.csv\nA  data/governance/pretraining/review_decisions.csv\nA  data/governance/pretraining/sealed_test/CUSTODY_AUTHORIZATION_TEMPLATE.md\nA  data/governance/pretraining/sealed_test/EVALUATION_CUSTODIAN_APPOINTMENT.md\nA  data/governance/pretraining/sealed_test/access_event_register.csv\nA  data/governance/pretraining/sealed_test/custody_status.json\nA  data/governance/pretraining/sealed_test/deviation_incident_register.csv\nA  data/governance/pretraining/sealed_test/final_evaluation_release_checklist.csv\nA  data/governance/pretraining/sealed_test/model_feature_threshold_freeze_checklist.csv\nA  data/governance/pretraining/sealed_test/one_time_evaluation_authorization_checklist.csv\nA  data/governance/pretraining/sealed_test/sealed_test_manifest_identity.csv\nA  data/governance/pretraining/source_terms_review_register.csv\nA  data/governance/pretraining/training_authorization.json\nA  data/governance/provenance_receipts.csv\nA  data/governance/workbench/README.md\nA  data/governance/workbench/development_acquisition_receipt_history.csv\nA  data/governance/workbench/development_acquisition_receipts.csv\nA  data/governance/workbench/protocol_approval_history.csv\nA  data/governance/workbench/protocol_approvals.csv\nA  data/governance/workbench/sealed_test_custody_decisions.csv\nA  data/governance/workbench/sealed_test_custody_history.csv\nA  data/governance/workbench/templates/development_acquisition_intake.csv\nA  data/governance/workbench/templates/feature_contract_review_packet.csv\nA  data/governance/workbench/templates/protocol_approval_packet.csv\nA  data/governance/workbench/templates/sealed_test_custody_packet.csv\nA  data/governance/workbench/templates/terminal_eligibility_packet.csv\nA  data/governance/workbench/templates/training_authorization_packet.csv\nA  data/governance/workbench/templates/training_configuration.json\nA  data/governance/workbench/templates/unified_review_workbench.csv\nA  data/governance/workbench/training_authorization_decisions.csv\nA  data/governance/workbench/training_authorization_history.csv\nA  data/manifests/bacterial_capstone_acquisition_receipt.csv\nA  data/manifests/bacterial_capstone_experiment_manifest.csv\nA  data/manifests/bacterial_pilot20_archive_hashes_v2.csv\nA  data/manifests/bacterial_pilot20_independent_qc_v2.csv\nA  data/manifests/bacterial_pilot20_manifest.csv\nA  data/manifests/bacterial_pilot20_provenance_review_v2.csv\nA  data/manifests/bacterial_pilot20_provenance_review_v3.csv\nA  data/manifests/bacterial_pilot20_retrieval_receipt.csv\nA  data/manifests/bacterial_pilot20_sequence_hashes.csv\nA  data/manifests/bacterial_pilot20_sequence_qc.csv\nA  data/manifests/bacterial_temporal_acquisition_receipt_v1.csv\nA  data/manifests/bacterial_temporal_candidate_v1.csv\nA  data/manifests/bacterial_temporal_evaluation_v1.csv\nA  data/reports/BIOLOGICAL_PDA_ABLATION_REPORT.json\nA  data/reports/BIOLOGICAL_PDA_ABLATION_REPORT.md\nA  data/reports/CAPSTONE_DATASET_SNAPSHOT.md\nA  data/reports/CAPSTONE_FINAL_RESULTS.md\nA  data/reports/CAPSTONE_MODEL_SIZE_AND_RUNTIME_EXPLANATION.md\nA  data/reports/CAPSTONE_TEST_ACCESS_AND_SEALING_RECEIPT.md\nA  data/reports/CAPSTONE_VALIDATION_SHIFT_ANALYSIS.md\nA  data/reports/GCF_002242285.1_bacterial_vertical_slice_v1.json\nA  data/reports/GCF_002242285.1_bacterial_vertical_slice_v1.md\nA  data/reports/GCF_002242285.1_ckks_receipt_v1.json\nA  data/reports/PHASE2_DATASET_FINALIZATION_REPORT.md\nA  data/reports/PHASE3A_METADATA_AND_CODE_AUDIT.md\nA  data/reports/PHASE3A_METADATA_AND_CODE_AUDIT_v2.md\nA  data/reports/PHASE3A_QUALITY_SUMMARY.json\nA  data/reports/PHASE3B_SYNTHETIC_FASTA_QC_REPORT.md\nA  data/reports/PHASE3B_SYNTHETIC_FASTA_QC_REPORT_v2.md\nA  data/reports/PHASE3C2_EDGE_CASE_PATCH_REPORT.md\nA  data/reports/PHASE3C2_FINAL_CLOSURE_REPORT.md\nA  data/reports/PHASE3C2_OWNER_DECISION_RECORD_2026-11-07.md\nA  data/reports/PHASE3C_ACCESS_AUTHORIZATION_BLOCKER.md\nA  data/reports/PHASE3C_BACTERIAL_ACQUISITION_REPORT.md\nA  data/reports/PHASE3C_INDEPENDENT_QC_CLOSURE_REPORT.md\nA  data/reports/PHASE3D_NEXT_STAGE_READINESS_REVIEW_2026-11-07.md\nA  data/reports/PHASE3D_READINESS_ASSESSMENT.md\nA  data/reports/PHASE3_RESTRICTED_FINAL_REVIEW.json\nA  data/reports/PHASE3_SYNTHETIC_TEST_RESULTS.json\nA  data/reports/PHASE3_SYNTHETIC_TEST_RESULTS_v2.json\nA  data/reports/PRETRAINING_READINESS_CLOSURE_REPORT.md\nA  data/reports/TRAINING_READINESS_GATE.json\nA  data/reports/TRAINING_READINESS_GATE.md\nA  data/reports/arbitrary_bacterial_analysis_smoke_v1/regression_receipt.json\nA  data/reports/arbitrary_bacterial_analysis_smoke_v1/report.json\nA  data/reports/arbitrary_bacterial_analysis_smoke_v1/report.md\nA  data/reports/capstone_ckks_integration_receipt.json\nA  data/reports/capstone_dataset_snapshot.json\nA  data/reports/capstone_evidence_pack_manifest_v1.json\nA  data/reports/ckks_fitted_head_benchmark_v1.json\nA  data/reports/homology_audit_v1/cross_split_related_pairs.csv\nA  data/reports/homology_audit_v1/exact_sequence_groups.csv\nA  data/reports/homology_audit_v1/summary.json\nA  data/reports/nontraining_baseline_manifest_v1.json\nA  data/reports/phase2_dataset_readiness.json\nA  data/reports/phase3a_commands.jsonl\nA  data/reports/phase3c2_edge_case_validation_v3.json\nA  data/reports/phase3c2_validation.json\nA  data/reports/phase3c_independent_validation_v2.json\nA  data/reports/phase3d_readiness/DATASET_READINESS_MATRIX.csv\nA  data/reports/phase3d_readiness/EVALUATION_PROTOCOL_TEMPLATE.md\nA  data/reports/phase3d_readiness/EXPERIMENT_RECORD_TEMPLATE.json\nA  data/reports/phase3d_readiness/FEATURE_CONTRACT_REGISTER.csv\nA  data/reports/phase3d_readiness/MODEL_CARD_DRAFT.md\nA  data/reports/phase3d_readiness/MODEL_EXPERIMENT_SPECIFICATION.md\nA  data/reports/phase3d_readiness/MODEL_INTEGRATION_CONTRACT.md\nA  data/reports/phase3d_readiness/PHASE3D_CHANGELOG.md\nA  data/reports/phase3d_readiness/PHASE3D_READINESS_REPORT.md\nA  data/reports/phase3d_readiness/TRAINING_READINESS_MATRIX.csv\nA  data/reports/phase3e/DATASET_READINESS_SUMMARY.json\nA  data/reports/phase3e/DATASET_READINESS_SUMMARY.md\nA  data/reports/phase3e/NCBI_METADATA_LOOKUP_REPORT_2026-11-07.md\nA  data/reports/phase3e/PHASE3E_IMPLEMENTATION_REPORT.md\nA  data/reports/phase3e/PHASE3E_METADATA_ONLY_REVIEW_2026-11-07.md\nA  data/reports/phase3e/metadata_lookup_2026-11-07/ncbi_assembly_metadata.jsonl\nA  data/reports/phase3e/metadata_lookup_2026-11-07/ncbi_metadata_by_accession.csv\nA  data/reports/phase3e/metadata_lookup_2026-11-07/ncbi_metadata_relationships.csv\nA  data/reports/phase3e/metadata_lookup_2026-11-07/ncbi_metadata_review_queue.csv\nA  data/reports/phase3e/metadata_lookup_2026-11-07/refseq_accessions.txt\nA  data/reports/phase3f/PHASE3F_IMPLEMENTATION_REPORT.md\nA  data/reports/phase3g/CKKS_SYNTHETIC_DEMO_REPORT.md\nA  data/reports/phase3g/PHASE3G_IMPLEMENTATION_REPORT.md\nA  data/reports/phase3h/PHASE3H_IMPLEMENTATION_REPORT.md\nA  data/reports/phase3i/CKKS_IMPLEMENTATION_REPORT.md\nA  data/reports/phase3i/PHASE3I_CHANGELOG.md\nA  data/reports/phase3i/PHASE3I_IMPLEMENTATION_REPORT.md\nA  data/reports/phase3i/ckks_demo_receipt.json\nA  data/reports/pretraining/METADATA_RECONCILIATION_AND_RELATIONSHIP_REPORT.md\nA  data/reports/pretraining/metadata_reconciliation_summary.json\nA  data/reports/pretraining_readiness_closure.json\nA  data/reports/temporal_candidate_freeze_v1.json\nA  data/reports/temporal_candidate_overlap_audit_v1.csv\nA  data/reports/temporal_cohort_freeze_v1.json\nA  docs/ARCHITECTURE_TRUST_BOUNDARY.md\nA  docs/CAPSTONE_BACTERIAL_COMPLETION_PLAN.md\nA  docs/CAPSTONE_EVIDENCE_PACK.md\nA  docs/CAPSTONE_NONTRAINING_COMPLETION_STATUS.md\nA  docs/application/CLI_API_GUIDE.md\nA  docs/application/READ_ONLY_INTEGRATION.md\nA  docs/data/phase3_restricted_audit.py\nA  docs/data/phase3_restricted_audit_v2.py\nA  docs/data/phase3a_fasta_qc.py\nA  docs/data/phase3a_pilot.py\nA  docs/data/phase3c_acquisition.py\nA  docs/data/phase3c_fasta_qc_v2.py\nA  docs/data/phase3c_independent_validation_v2.py\nA  docs/data/test_phase3a_fasta_qc.py\nA  docs/data/test_phase3c_fasta_qc_v2.py\nA  docs/data/test_phase3c_fasta_qc_v2p2.py\nA  docs/data/test_phase3c_fasta_qc_v2p3.py\nA  docs/evidence/FSM_SPECIFICATION.md\nA  docs/evidence/INTEGRATION_CONTRACT.md\nA  docs/evidence/RULE_CATALOGUE.md\nA  docs/evidence/TYPED_EVIDENCE_SPECIFICATION.md\nA  docs/evidence/biological_event.schema.json\nA  docs/evidence/evidence_record.schema.json\nA  docs/privacy/CKKS_ARCHITECTURE.md\nA  docs/privacy/PRIVACY_MODEL_INTEGRATION_CONTRACT.md\nA  docs/privacy/THREAT_MODEL.md\nA  docs/references/citation_audit.csv\nA  docs/research_access/ACCESS_REVIEW_CHECKLIST.md\nA  docs/research_access/DATA_REQUIREMENTS.md\nA  docs/research_access/EXPERIMENT_SCOPE_AND_LIMITATIONS.md\nA  docs/research_access/RESEARCH_PROJECT_DESCRIPTION.md\nA  docs/schemas/analysis_report_v1.schema.json\nA  docs/schemas/analysis_request_v1.schema.json\nA  docs/training/CAPSTONE_MODEL_CARD_V1.md\nA  docs/training/TRAINING_RUNNER.md\nA  environment/ENVIRONMENT_REPORT.md\nA  environment/MODEL_SOURCE_REVIEW.md\nA  environment/PHASE2A_CHECKPOINT_RECOVERY_REPORT.md\nA  environment/PHASE2B_MODEL_SMOKE_REPORT.md\nA  environment/PHASE2_COMMAND_LOG.md\nA  environment/build_tool_install_report.json\nA  environment/complete_wheel_hashes.py\nA  environment/cuda_stack_verification.json\nA  environment/dnabert_s_smoke.py\nA  environment/download_pinned_model.py\nA  environment/finalize_phase2a_recovery.py\nA  environment/gpu_benchmark.json\nA  environment/inference_install_report.json\nA  environment/install_python311.ps1\nA  environment/lock_installed_environment.py\nA  environment/model_revision.json\nA  environment/model_smoke_test.json\nA  environment/model_source_review_receipt.json\nA  environment/package_versions.json\nA  environment/phase2_command_runner.py\nA  environment/phase2_gate_diagnostics.json\nA  environment/phase2_resume_commands.jsonl\nA  environment/phase2_resume_recon_commands.json\nA  environment/phase2_resume_validation.json\nA  environment/phase2b_validation.json\nA  environment/python311_installation.json\nA  environment/python311_installer_provenance.json\nA  environment/recover_pinned_model_weights.py\nA  environment/recovery_download_report.json\nA  environment/requirements-audit.lock.txt\nA  environment/requirements-ckks.lock.txt\nA  environment/requirements-inference.in\nA  environment/requirements-inference.lock.txt\nA  environment/run_activated_smoke.ps1\nA  environment/supplemental_wheel_hashes.json\nA  environment/torch_install_report.json\nA  environment/validate_phase2_stop.py\nA  environment/verify_cuda_stack.py\nA  frontend/README.md\nA  frontend/app.js\nA  frontend/index.html\nA  frontend/smoke-check.mjs\nA  frontend/styles.css\nA  outputs/capstone_experiment_v1/dnabert_s_logistic_normalization.npy\nA  outputs/capstone_experiment_v1/dnabert_s_logistic_validation_predictions.json\nA  outputs/capstone_experiment_v1/dnabert_s_logistic_validation_scores.npy\nA  outputs/capstone_experiment_v1/dnabert_s_logistic_weights.npy\nA  outputs/capstone_experiment_v1/kmer_logistic_normalization.npy\nA  outputs/capstone_experiment_v1/kmer_logistic_validation_predictions.json\nA  outputs/capstone_experiment_v1/kmer_logistic_validation_scores.npy\nA  outputs/capstone_experiment_v1/kmer_logistic_weights.npy\nA  outputs/capstone_experiment_v1/training_receipt.json\nA  outputs/capstone_final_evaluation_v1/final_evaluation_receipt.json\nA  outputs/capstone_final_evaluation_v1/test_predictions.json\nA  outputs/review3_demos/_conflict_neural_base.json\nA  outputs/review3_demos/ckks/report.json\nA  outputs/review3_demos/ckks/report.md\nA  outputs/review3_demos/conflict/report.json\nA  outputs/review3_demos/conflict/report.md\nA  outputs/review3_demos/incomplete/report.json\nA  outputs/review3_demos/incomplete/report.md\nA  outputs/review3_demos/suite_receipt.json\nA  outputs/review3_demos/supported/report.json\nA  outputs/review3_demos/supported/report.md\nA  outputs/temporal_evaluation_v1/evaluation_receipt.json\nA  outputs/temporal_evaluation_v1/inference_start_receipt.json\nA  outputs/temporal_evaluation_v1/predictions.csv\nA  outputs/temporal_evaluation_v1/scores.npy\nA  pyproject.toml\nA  src/helixguard/__init__.py\nA  src/helixguard/analysis/__init__.py\nA  src/helixguard/analysis/contracts.py\nA  src/helixguard/analysis/pipeline.py\nA  src/helixguard/analysis/reporting.py\nA  src/helixguard/analysis/scoring.py\nA  src/helixguard/application/__init__.py\nA  src/helixguard/application/adapters.py\nA  src/helixguard/application/server.py\nA  src/helixguard/biological/__init__.py\nA  src/helixguard/biological/amr.py\nA  src/helixguard/biological/annotations.py\nA  src/helixguard/biological/fasta.py\nA  src/helixguard/biological/pda.py\nA  src/helixguard/biological/reconcile.py\nA  src/helixguard/biological/router.py\nA  src/helixguard/biological/schema.py\nA  src/helixguard/cli.py\nA  src/helixguard/evidence/__init__.py\nA  src/helixguard/evidence/audit.py\nA  src/helixguard/evidence/governance.py\nA  src/helixguard/evidence/models.py\nA  src/helixguard/evidence/pushdown.py\nA  src/helixguard/evidence/reconcile.py\nA  src/helixguard/evidence/rules.py\nA  src/helixguard/evidence/schema.py\nA  src/helixguard/evidence/state_machine.py\nA  src/helixguard/evidence/validator.py\nA  src/helixguard/model_interface/__init__.py\nA  src/helixguard/model_interface/contracts.py\nA  src/helixguard/privacy/__init__.py\nA  src/helixguard/privacy/capstone_integration.py\nA  src/helixguard/privacy/ckks_client.py\nA  src/helixguard/privacy/ckks_server.py\nA  src/helixguard/privacy/protocol.py\nA  src/helixguard/privacy/synthetic_demo.py\nA  src/helixguard/training/__init__.py\nA  src/helixguard/training/logistic.py\nA  tests/analysis/test_analysis_pipeline.py\nA  tests/analysis/test_prevalidated_evidence.py\nA  tests/application/test_analysis_api.py\nA  tests/application/test_read_only_application.py\nA  tests/biological/test_amr_control.py\nA  tests/biological/test_biological_pipeline.py\nA  tests/biological/test_biological_reconciliation.py\nA  tests/data/test_acquire_cohort.py\nA  tests/data/test_feature_bundles.py\nA  tests/data/test_temporal_and_homology_receipts.py\nA  tests/evidence/test_evidence_engine.py\nA  tests/evidence/test_pushdown_reconciliation.py\nA  tests/model_interface/test_model_interface_contract.py\nA  tests/privacy/test_ckks_capstone.py\nA  tests/privacy/test_ckks_synthetic.py\nA  tests/training/test_logistic_training.py\nA  tools/data/acquire_cohort.py\nA  tools/data/acquire_temporal_candidate.py\nA  tools/data/audit_sequence_homology.py\nA  tools/data/build_feature_bundles.py\nA  tools/data/finalize_capstone_dataset.py\nA  tools/data/finalize_temporal_cohort.py\nA  tools/data/prepare_temporal_candidate.py\nA  tools/demo/run_arbitrary_analysis_smoke.py\nA  tools/demo/run_bacterial_vertical_slice.py\nA  tools/demo/run_capstone_ckks_integration.py\nA  tools/demo/run_review3_demos.py\nA  tools/demo/run_synthetic_vertical_slice.py\nA  tools/evidence/build_amr_control_evidence.py\nA  tools/evidence/build_bacterial_pda_evidence.py\nA  tools/evidence/evidence_cli.py\nA  tools/governance/administrative_workflow.py\nA  tools/governance/analyze_ncbi_metadata.py\nA  tools/governance/build_governance_records.py\nA  tools/governance/dataset_finalization.py\nA  tools/governance/pretraining_closure.py\nA  tools/governance/readiness_report.py\nA  tools/governance/test_administrative_workflow.py\nA  tools/governance/test_dataset_finalization.py\nA  tools/governance/test_pretraining_closure.py\nA  tools/governance/test_readiness_report.py\nA  tools/governance/test_training_readiness_gate.py\nA  tools/governance/training_readiness_gate.py\nA  tools/privacy/benchmark_fitted_ckks.py\nA  tools/release/build_baseline_manifest.py\nA  tools/release/build_evidence_pack.py\nA  tools/training/evaluate_capstone_test_once.py\nA  tools/training/evaluate_frozen_temporal_v1.py\nA  tools/training/run_capstone_experiment.py"
+  },
+  "not_a_claim_of": [
+    "institutional authorization",
+    "clinical validation",
+    "a pre-implementation Git snapshot"
+  ],
+  "purpose": "Current-state integrity baseline for immutable model, historical evaluation, evidence/privacy references and archived governance records",
+  "schema_version": "helixguard-nontraining-baseline-manifest-v1"
+}

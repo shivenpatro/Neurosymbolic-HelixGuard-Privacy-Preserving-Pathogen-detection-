@@ -1,0 +1,34 @@
+{
+  "schema_version": "helixguard-biological-rule-pack-v1",
+  "rule_id": "bacteria.amr.single-gene-control.v1",
+  "rule_version": "1.0.0",
+  "domain": "bacteria",
+  "mechanism_type": "single_gene_amr_control",
+  "organism_scope": [
+    "Bacterial assembly supported by the pinned AMRFinderPlus database release"
+  ],
+  "required_roles": [
+    "amr_gene"
+  ],
+  "supportive_roles": [
+    "amr_point_mutation"
+  ],
+  "source_policy": {
+    "allowed_databases": [
+      "NCBI_AMRFINDERPLUS"
+    ]
+  },
+  "status": "DRAFT_REQUIRES_REAL_EVIDENCE",
+  "citations": [
+    {
+      "citation_id": "NCBI-AMRFINDERPLUS",
+      "reference": "https://www.ncbi.nlm.nih.gov/pathogens/antimicrobial-resistance/AMRFinder/",
+      "supports": "AMR gene and mutation evidence generated with curated reference genes and HMMs"
+    },
+    {
+      "citation_id": "PMC8208984",
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8208984/",
+      "supports": "AMRFinderPlus and Reference Gene Catalog methodology"
+    }
+  ]
+}

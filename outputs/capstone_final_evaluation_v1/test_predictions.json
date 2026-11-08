@@ -1,0 +1,1694 @@
+[
+  {
+    "accession": "GCF_001185845.1",
+    "source_label": "No Pathogenic",
+    "label": 0,
+    "dnabert_score": 0.8394220173596887,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9990506571721014,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_017163795.1",
+    "source_label": "No Pathogenic",
+    "label": 0,
+    "dnabert_score": 0.33635116962747424,
+    "dnabert_prediction": 0,
+    "kmer_score": 0.00021085269141057867,
+    "kmer_prediction": 0
+  },
+  {
+    "accession": "GCF_003545995.1",
+    "source_label": "No Pathogenic",
+    "label": 0,
+    "dnabert_score": 0.350149589113806,
+    "dnabert_prediction": 0,
+    "kmer_score": 0.023444058560415225,
+    "kmer_prediction": 0
+  },
+  {
+    "accession": "GCF_002760615.1",
+    "source_label": "No Pathogenic",
+    "label": 0,
+    "dnabert_score": 0.001556954112915387,
+    "dnabert_prediction": 0,
+    "kmer_score": 0.00498484230858742,
+    "kmer_prediction": 0
+  },
+  {
+    "accession": "GCF_003439455.1",
+    "source_label": "No Pathogenic",
+    "label": 0,
+    "dnabert_score": 0.15154405222918216,
+    "dnabert_prediction": 0,
+    "kmer_score": 0.04485251995105646,
+    "kmer_prediction": 0
+  },
+  {
+    "accession": "GCF_001808095.1",
+    "source_label": "No Pathogenic",
+    "label": 0,
+    "dnabert_score": 0.2083186001315759,
+    "dnabert_prediction": 0,
+    "kmer_score": 0.002532103494647592,
+    "kmer_prediction": 0
+  },
+  {
+    "accession": "GCF_925291875.1",
+    "source_label": "No Pathogenic",
+    "label": 0,
+    "dnabert_score": 0.007989279458476745,
+    "dnabert_prediction": 0,
+    "kmer_score": 5.768309733220841e-10,
+    "kmer_prediction": 0
+  },
+  {
+    "accession": "GCF_019041425.1",
+    "source_label": "No Pathogenic",
+    "label": 0,
+    "dnabert_score": 0.19664437246951702,
+    "dnabert_prediction": 0,
+    "kmer_score": 0.014133857411590433,
+    "kmer_prediction": 0
+  },
+  {
+    "accession": "GCF_001836075.1",
+    "source_label": "No Pathogenic",
+    "label": 0,
+    "dnabert_score": 0.3961813749784875,
+    "dnabert_prediction": 0,
+    "kmer_score": 0.10355940933499568,
+    "kmer_prediction": 0
+  },
+  {
+    "accession": "GCF_003436945.1",
+    "source_label": "No Pathogenic",
+    "label": 0,
+    "dnabert_score": 0.12016301111574956,
+    "dnabert_prediction": 0,
+    "kmer_score": 0.016181428210882347,
+    "kmer_prediction": 0
+  },
+  {
+    "accession": "GCF_003471125.1",
+    "source_label": "No Pathogenic",
+    "label": 0,
+    "dnabert_score": 0.08229623147579103,
+    "dnabert_prediction": 0,
+    "kmer_score": 1.5828821579745928e-05,
+    "kmer_prediction": 0
+  },
+  {
+    "accession": "GCF_014905135.1",
+    "source_label": "No Pathogenic",
+    "label": 0,
+    "dnabert_score": 0.23932959779557778,
+    "dnabert_prediction": 0,
+    "kmer_score": 0.9999999999622331,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_001698145.1",
+    "source_label": "No Pathogenic",
+    "label": 0,
+    "dnabert_score": 0.09740211457391314,
+    "dnabert_prediction": 0,
+    "kmer_score": 3.7338964397860947e-07,
+    "kmer_prediction": 0
+  },
+  {
+    "accession": "GCF_000160595.1",
+    "source_label": "No Pathogenic",
+    "label": 0,
+    "dnabert_score": 0.10120205249261796,
+    "dnabert_prediction": 0,
+    "kmer_score": 0.002213966710878208,
+    "kmer_prediction": 0
+  },
+  {
+    "accession": "GCF_003346075.1",
+    "source_label": "No Pathogenic",
+    "label": 0,
+    "dnabert_score": 0.08297000040269094,
+    "dnabert_prediction": 0,
+    "kmer_score": 1.8236574332640722e-10,
+    "kmer_prediction": 0
+  },
+  {
+    "accession": "GCF_019132025.1",
+    "source_label": "No Pathogenic",
+    "label": 0,
+    "dnabert_score": 0.9518629885493117,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9999999999574707,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_020590275.1",
+    "source_label": "No Pathogenic",
+    "label": 0,
+    "dnabert_score": 0.2554852627572973,
+    "dnabert_prediction": 0,
+    "kmer_score": 0.02212267415422201,
+    "kmer_prediction": 0
+  },
+  {
+    "accession": "GCF_003990975.1",
+    "source_label": "No Pathogenic",
+    "label": 0,
+    "dnabert_score": 0.6209448761729888,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.15631752423488401,
+    "kmer_prediction": 0
+  },
+  {
+    "accession": "GCF_018308945.1",
+    "source_label": "No Pathogenic",
+    "label": 0,
+    "dnabert_score": 0.3078042975665428,
+    "dnabert_prediction": 0,
+    "kmer_score": 1.1706298166765096e-10,
+    "kmer_prediction": 0
+  },
+  {
+    "accession": "GCF_000160015.1",
+    "source_label": "No Pathogenic",
+    "label": 0,
+    "dnabert_score": 0.11355004635448851,
+    "dnabert_prediction": 0,
+    "kmer_score": 2.1733517179678633e-10,
+    "kmer_prediction": 0
+  },
+  {
+    "accession": "GCF_013302305.1",
+    "source_label": "No Pathogenic",
+    "label": 0,
+    "dnabert_score": 0.08061054346804974,
+    "dnabert_prediction": 0,
+    "kmer_score": 1.2312318518467982e-08,
+    "kmer_prediction": 0
+  },
+  {
+    "accession": "GCF_000761115.1",
+    "source_label": "No Pathogenic",
+    "label": 0,
+    "dnabert_score": 0.8379955500506363,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9999827255495266,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_902387945.1",
+    "source_label": "No Pathogenic",
+    "label": 0,
+    "dnabert_score": 0.01096780858978459,
+    "dnabert_prediction": 0,
+    "kmer_score": 0.8888311378212747,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_002013915.1",
+    "source_label": "No Pathogenic",
+    "label": 0,
+    "dnabert_score": 0.23693845617864356,
+    "dnabert_prediction": 0,
+    "kmer_score": 2.7127889499085606e-07,
+    "kmer_prediction": 0
+  },
+  {
+    "accession": "GCF_001042635.1",
+    "source_label": "No Pathogenic",
+    "label": 0,
+    "dnabert_score": 0.42866117754358574,
+    "dnabert_prediction": 0,
+    "kmer_score": 0.00016673415733271807,
+    "kmer_prediction": 0
+  },
+  {
+    "accession": "GCF_900240245.1",
+    "source_label": "No Pathogenic",
+    "label": 0,
+    "dnabert_score": 0.004762178122678802,
+    "dnabert_prediction": 0,
+    "kmer_score": 1.0898027896051842e-11,
+    "kmer_prediction": 0
+  },
+  {
+    "accession": "GCF_000156515.1",
+    "source_label": "No Pathogenic",
+    "label": 0,
+    "dnabert_score": 0.09609254349013019,
+    "dnabert_prediction": 0,
+    "kmer_score": 1.345674192193469e-07,
+    "kmer_prediction": 0
+  },
+  {
+    "accession": "GCF_003470675.1",
+    "source_label": "No Pathogenic",
+    "label": 0,
+    "dnabert_score": 0.6074051666973552,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9106931499080745,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_003459025.1",
+    "source_label": "No Pathogenic",
+    "label": 0,
+    "dnabert_score": 0.07738963022284846,
+    "dnabert_prediction": 0,
+    "kmer_score": 5.6461308402339704e-05,
+    "kmer_prediction": 0
+  },
+  {
+    "accession": "GCF_000687145.1",
+    "source_label": "No Pathogenic",
+    "label": 0,
+    "dnabert_score": 0.020178878577458433,
+    "dnabert_prediction": 0,
+    "kmer_score": 0.9976834625306487,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_017309645.1",
+    "source_label": "No Pathogenic",
+    "label": 0,
+    "dnabert_score": 0.9323230587746052,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9997678401460233,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_902387925.1",
+    "source_label": "No Pathogenic",
+    "label": 0,
+    "dnabert_score": 0.9503706893371971,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9999970199428557,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_000786755.1",
+    "source_label": "No Pathogenic",
+    "label": 0,
+    "dnabert_score": 0.8123022057198581,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9999800227819955,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_013299585.1",
+    "source_label": "No Pathogenic",
+    "label": 0,
+    "dnabert_score": 0.18615068183829625,
+    "dnabert_prediction": 0,
+    "kmer_score": 1.8552155126489096e-05,
+    "kmer_prediction": 0
+  },
+  {
+    "accession": "GCF_003020585.1",
+    "source_label": "No Pathogenic",
+    "label": 0,
+    "dnabert_score": 0.25862909641540077,
+    "dnabert_prediction": 0,
+    "kmer_score": 5.096255939989301e-06,
+    "kmer_prediction": 0
+  },
+  {
+    "accession": "GCF_003468385.1",
+    "source_label": "No Pathogenic",
+    "label": 0,
+    "dnabert_score": 0.31265158098552054,
+    "dnabert_prediction": 0,
+    "kmer_score": 0.0016857705460610057,
+    "kmer_prediction": 0
+  },
+  {
+    "accession": "GCF_003475305.1",
+    "source_label": "No Pathogenic",
+    "label": 0,
+    "dnabert_score": 0.38988511595897407,
+    "dnabert_prediction": 0,
+    "kmer_score": 0.8702815546979474,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_900231835.1",
+    "source_label": "No Pathogenic",
+    "label": 0,
+    "dnabert_score": 0.008521868399752738,
+    "dnabert_prediction": 0,
+    "kmer_score": 1.3544150263608666e-05,
+    "kmer_prediction": 0
+  },
+  {
+    "accession": "GCF_002770635.1",
+    "source_label": "No Pathogenic",
+    "label": 0,
+    "dnabert_score": 0.03648354840279422,
+    "dnabert_prediction": 0,
+    "kmer_score": 1.389162914038776e-06,
+    "kmer_prediction": 0
+  },
+  {
+    "accession": "GCF_023809725.1",
+    "source_label": "No Pathogenic",
+    "label": 0,
+    "dnabert_score": 0.19409970868400597,
+    "dnabert_prediction": 0,
+    "kmer_score": 0.00710992740529698,
+    "kmer_prediction": 0
+  },
+  {
+    "accession": "GCF_004135645.1",
+    "source_label": "No Pathogenic",
+    "label": 0,
+    "dnabert_score": 0.21935326341598768,
+    "dnabert_prediction": 0,
+    "kmer_score": 0.5221857687420087,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_005396385.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.5941807382479629,
+    "dnabert_prediction": 0,
+    "kmer_score": 0.9997227583742492,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_002895325.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9324501853430542,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9998285726872277,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_018597705.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9389022940298021,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9997592499555977,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_002164935.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.8305740228753783,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9997402116543368,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_000783635.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.7479298748361685,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9999999935835868,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_000700465.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9222553733673939,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9995728829146253,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_003982255.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9331731941783874,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9995373814258862,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_001038425.2",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.10588572376579461,
+    "dnabert_prediction": 0,
+    "kmer_score": 0.48072971211165666,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_000467975.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9062333186051004,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9986596304449046,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_022546555.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9363906716653508,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9995132198589459,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_015555905.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9833870079298023,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9999990963272476,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_009821175.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.8553207145458505,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9997543723422536,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_013358955.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9621791472288254,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9997100393663562,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_005401925.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.8830698155211705,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9997065396006763,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_907175595.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.8566078917690692,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9997590343193022,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_023572505.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.94003104694392,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9998919953539173,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_014385065.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.07270176022401907,
+    "dnabert_prediction": 0,
+    "kmer_score": 9.579812686945047e-09,
+    "kmer_prediction": 0
+  },
+  {
+    "accession": "GCF_003019035.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9432756809135212,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9997842419884352,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_004523065.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9558949463252443,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9996500349942787,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_002096765.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.969849667313874,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9994990351601357,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_002206065.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.8640275316949034,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9990617762547545,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_002946715.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9045117511242698,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9994159131837947,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_002166755.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.983955096513056,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9996199106012088,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_002142695.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.8547852285296644,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9992966012715527,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_002278355.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.932962533863676,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9998591762750977,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_009004055.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9357431378669187,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.16819012895888485,
+    "kmer_prediction": 0
+  },
+  {
+    "accession": "GCF_001069775.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.7674732712961363,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9999634280082949,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_017903455.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9195500172213104,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9994925349404639,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_003944225.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.5814675348043007,
+    "dnabert_prediction": 0,
+    "kmer_score": 0.9999780807768773,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_019050515.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9611770023782265,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.999701449233629,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_001462475.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.8957001731726134,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9999971601111975,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_017566055.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.7528893128208787,
+    "dnabert_prediction": 1,
+    "kmer_score": 2.972604856544188e-09,
+    "kmer_prediction": 0
+  },
+  {
+    "accession": "GCF_013315735.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9090426647882041,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9997870870802399,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_903936255.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.955365797525358,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9997981261434983,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_016889845.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.8272842460018034,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9997210710983102,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_015509005.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.8779587613064005,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9991309067553168,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_023526925.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.8629813183371664,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9998546504406219,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_015070665.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.34089246171960447,
+    "dnabert_prediction": 0,
+    "kmer_score": 0.008915301218627516,
+    "kmer_prediction": 0
+  },
+  {
+    "accession": "GCF_003045465.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.7119277773757932,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9604310053683527,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_005397345.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.8562902507888419,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9996922448940545,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_002535255.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.7674436567724873,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9998964432523266,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_022524575.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.7251105692889597,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9999999812440309,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_023291745.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.8356125152107287,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9996605098957125,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_021167575.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.8136624689418835,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9996857295634255,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_008016755.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.6240516427736033,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9999998082405358,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_001073005.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9579905799600064,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9935973558133562,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_010592515.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.8386752462053685,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.999330425905254,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_002461905.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9104661529005097,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9995736944205125,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_900573975.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.8920708725805,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9999999330815228,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_022968555.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9863943650400222,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9995155604513521,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_002834265.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9006162894065404,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9999999874200091,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_002002845.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9232289796862524,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.999554492057805,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_015712505.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9510535425462341,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9994936238134751,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_003892555.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9868318490399636,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9994542884327751,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_017742685.2",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.21237592391455276,
+    "dnabert_prediction": 0,
+    "kmer_score": 0.109815501099928,
+    "kmer_prediction": 0
+  },
+  {
+    "accession": "GCF_020139275.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9933115793352205,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9998889902553741,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_022525195.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.960505344717764,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9999999905041609,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_001298135.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.1594383621117204,
+    "dnabert_prediction": 0,
+    "kmer_score": 0.07988594361217387,
+    "kmer_prediction": 0
+  },
+  {
+    "accession": "GCF_008635225.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.898378279110151,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9998251660066761,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_013404345.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.8480925067470104,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9997520858980893,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_003572485.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.8940351803982146,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.999843889976148,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_001647435.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9624284014986082,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9999999994635165,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_023153355.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9474145766311894,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9994057625163233,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_905134115.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.915111774540024,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9997044393421978,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_005383665.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9802507730376918,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.999669619944149,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_008041335.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9785206962756571,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9996026882315708,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_023153935.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9190159251469959,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9998611454423628,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_021608505.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9340939734777582,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9999999996150304,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_002095315.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9684224379464557,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.999996099399808,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_002485305.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9470965276418141,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9995656598457547,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_003023875.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9985870172870576,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.999999930766354,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_003206315.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9996233428976722,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9999832812082039,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_015560685.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.8389119749104095,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9999962113161623,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_002763575.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.5492141527918475,
+    "dnabert_prediction": 0,
+    "kmer_score": 0.04452286799212023,
+    "kmer_prediction": 0
+  },
+  {
+    "accession": "GCF_014901655.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9423891066407996,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9997708184506098,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_001069445.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9260208978901908,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9925593751535444,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_002013305.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9882931290551179,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9999578422535835,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_003464445.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.670405066678683,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.999566353221552,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_020639395.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9430115838601304,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.999999979972473,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_000687125.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9495199411210586,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9997966075445398,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_006236035.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9735243211094888,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.999679335386463,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_002166285.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9461608741541155,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9996448787504707,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_003076695.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9765071479157329,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9995519810968588,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_005393725.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9558462605342365,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.999669068916195,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_022628055.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9890217794588149,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9994544093535842,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_000818965.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.8647485123621248,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.99957900441893,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_020541005.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.8178317843029566,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9994836241223639,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_009909915.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.959954685263621,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.999639233053254,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_018437525.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.06854259213120055,
+    "dnabert_prediction": 0,
+    "kmer_score": 1.0492031815461082e-07,
+    "kmer_prediction": 0
+  },
+  {
+    "accession": "GCF_009876575.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.12056695093271916,
+    "dnabert_prediction": 0,
+    "kmer_score": 0.9899090560497761,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_009938455.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9994383119645083,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9999724367753218,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_022694085.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.8152055713213711,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9997853086681746,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_001472955.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9017055126020419,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.999892373180316,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_000357265.2",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.7846798934996033,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9994891678391354,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_002537695.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.8801859634424011,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9994621699996462,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_002753835.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.48822686169865565,
+    "dnabert_prediction": 0,
+    "kmer_score": 0.04233321239470506,
+    "kmer_prediction": 0
+  },
+  {
+    "accession": "GCF_003292685.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9588423125179135,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9996404886163038,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_004000135.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.7966981492183968,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9994291325591311,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_003886095.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9322548349779868,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9997515091931302,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_000779155.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.6725838960837404,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9994044130212243,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_003628255.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9469727511824135,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9995503319185762,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_002462285.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9197917798346732,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9996447685354349,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_003291655.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.8700415224043146,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9995902784674959,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_013606435.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.8548858793288916,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9995823879593079,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_002573405.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9647619150696526,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9992269595345493,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_002794335.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.30496215098871726,
+    "dnabert_prediction": 0,
+    "kmer_score": 0.050567461970428634,
+    "kmer_prediction": 0
+  },
+  {
+    "accession": "GCF_014982545.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.7516199165222248,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9996933978760965,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_000459015.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9449328630596546,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9997412195232217,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_001444325.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9515059880105574,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9966708135750548,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_002763845.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.33039270438693685,
+    "dnabert_prediction": 0,
+    "kmer_score": 0.06740459285182074,
+    "kmer_prediction": 0
+  },
+  {
+    "accession": "GCF_002165505.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.8726898443671048,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9995495152542345,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_008016455.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9562967646154108,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9999999146779286,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_001742645.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9080074161255001,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9997789095455861,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_002521365.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.8786753184418167,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9995531569911195,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_021342955.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.8787290516118178,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9995544020165088,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_000807295.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9417234150356246,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9999999800225281,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_003297875.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9774281953389209,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9994350410294931,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_002248305.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.726620373815516,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9994618666883489,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_010588155.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.8023100856657471,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9999960185207262,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_000357365.2",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9843985305136277,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.999368968879521,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_018785775.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.8535536581267064,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9994492379966105,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_022524965.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.8140160269703222,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9999999956975121,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_023023085.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9087410537645234,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9997548164354029,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_022525425.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.8690795522691638,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9999999887915162,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_002207525.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.8709131854227883,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9993831454285272,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_001911165.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.8268414449217582,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9996305956581034,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_004004915.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9429732358751298,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.999811546600641,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_021608465.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9517359548528422,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9999999997411488,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_002536795.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9361503526315059,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9995115831256146,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_021342235.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.5319090452014847,
+    "dnabert_prediction": 0,
+    "kmer_score": 0.9996020961749873,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_003302815.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9375986271265127,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9997677165979216,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_003991155.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.7818853276018211,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9998033840191021,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_000703945.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.7015609736057611,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9995030506725916,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_003293175.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9658201155297093,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9995949049532089,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_005396025.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9847883096910295,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9996348509604865,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_023109515.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9533444655544806,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.999911054206468,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_008553725.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9685397710797876,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.999567778065729,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_000601135.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9482085713683381,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9991406086406922,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_005387385.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.6546381402494402,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9997731394807204,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_020686905.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.05502317402628011,
+    "dnabert_prediction": 0,
+    "kmer_score": 2.431881430722647e-07,
+    "kmer_prediction": 0
+  },
+  {
+    "accession": "GCF_005671165.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.8967478210504208,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9997843590105101,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_009014175.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9806865949776202,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.3855344883068636,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_005391525.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9481101784198894,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9996608240174872,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_002516545.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9726521532170886,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9995728041225566,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_013267495.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9346157121076037,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9787170785518265,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_001906995.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.9328801753614123,
+    "dnabert_prediction": 1,
+    "kmer_score": 0.9982571009401261,
+    "kmer_prediction": 1
+  },
+  {
+    "accession": "GCF_002529225.1",
+    "source_label": "Pathogenic",
+    "label": 1,
+    "dnabert_score": 0.2841556388289192,
+    "dnabert_prediction": 0,
+    "kmer_score": 0.06986374650614317,
+    "kmer_prediction": 0
+  }
+]

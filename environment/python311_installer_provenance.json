@@ -1,0 +1,13 @@
+{
+  "release": "3.11.9",
+  "selection_reason": "Last official Python 3.11 Windows installer; later 3.11 releases source-only",
+  "release_url": "https://www.python.org/downloads/release/python-3119/",
+  "installer_url": "https://www.python.org/ftp/python/3.11.9/python-3.11.9-amd64.exe",
+  "official_digest_source_url": "https://www.python.org/ftp/python/3.11.9/python-3.11.9-amd64.exe.sigstore",
+  "official_sha256": "5ee42c4eee1e6b4464bb23722f90b45303f79442df63083f05322f1785f5fdde",
+  "actual_sha256": "5ee42c4eee1e6b4464bb23722f90b45303f79442df63083f05322f1785f5fdde",
+  "checksum_match": true,
+  "bytes": 26216840,
+  "retrieved_at_utc": "2026-11-05T22:13:25.688049+00:00",
+  "installer_relative_path": ".cache\\installers\\python-3.11.9-amd64.exe"
+}

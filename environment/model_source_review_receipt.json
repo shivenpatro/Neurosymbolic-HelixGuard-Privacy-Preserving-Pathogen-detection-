@@ -1,0 +1,57 @@
+{
+  "model_id": "zhihan1996/DNABERT-S",
+  "revision": "00e47f96cdea35e4b6f5df89e5419cbe47d490c6",
+  "files": [
+    {
+      "file": "config.json",
+      "url": "https://huggingface.co/zhihan1996/DNABERT-S/resolve/00e47f96cdea35e4b6f5df89e5419cbe47d490c6/config.json",
+      "sha256": "d54c142114563aa34ef7c2b54ccc921d08e50cd7c3cd69c439d5e0d2bbcfcdee",
+      "bytes": 1025
+    },
+    {
+      "file": "tokenizer_config.json",
+      "url": "https://huggingface.co/zhihan1996/DNABERT-S/resolve/00e47f96cdea35e4b6f5df89e5419cbe47d490c6/tokenizer_config.json",
+      "sha256": "f13dbe9968de35aff25b06965f18e30449ec37ed94811bd0c7f97990f3b18ebb",
+      "bytes": 268
+    },
+    {
+      "file": "special_tokens_map.json",
+      "url": "https://huggingface.co/zhihan1996/DNABERT-S/resolve/00e47f96cdea35e4b6f5df89e5419cbe47d490c6/special_tokens_map.json",
+      "sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+      "bytes": 125
+    },
+    {
+      "file": "tokenizer.json",
+      "url": "https://huggingface.co/zhihan1996/DNABERT-S/resolve/00e47f96cdea35e4b6f5df89e5419cbe47d490c6/tokenizer.json",
+      "sha256": "667f5a0e6e9630f7052b004784dda7c7aeba395cc4ca3c01b11b02e6aa29d7b1",
+      "bytes": 168203
+    },
+    {
+      "file": "configuration_bert.py",
+      "url": "https://huggingface.co/zhihan1996/DNABERT-S/resolve/00e47f96cdea35e4b6f5df89e5419cbe47d490c6/configuration_bert.py",
+      "sha256": "d030166bd279ca81e9d2304eaff9419171f2f8c69ab419e7cd37873b72f47a22",
+      "bytes": 1017
+    },
+    {
+      "file": "bert_layers.py",
+      "url": "https://huggingface.co/zhihan1996/DNABERT-S/resolve/00e47f96cdea35e4b6f5df89e5419cbe47d490c6/bert_layers.py",
+      "sha256": "cd2fe0efbb90db624fe4e25aa96bd049513e81740ba3f980163c385e894df561",
+      "bytes": 40807
+    },
+    {
+      "file": "bert_padding.py",
+      "url": "https://huggingface.co/zhihan1996/DNABERT-S/resolve/00e47f96cdea35e4b6f5df89e5419cbe47d490c6/bert_padding.py",
+      "sha256": "44d1c68afb1f585fdc66c150d4c60f1ed44a89c006abc57d50531d71940d7421",
+      "bytes": 6099
+    },
+    {
+      "file": "flash_attn_triton.py",
+      "url": "https://huggingface.co/zhihan1996/DNABERT-S/resolve/00e47f96cdea35e4b6f5df89e5419cbe47d490c6/flash_attn_triton.py",
+      "sha256": "568d1ac3beca0b5e1df528a1f136aa19b6489a616fcf3784f33336a50bb1de81",
+      "bytes": 42737
+    }
+  ],
+  "torch_index": "https://download.pytorch.org/whl/cu132/torch/",
+  "candidate_torch_wheel": "https://download-r2.pytorch.org/whl/cu132/torch-2.14.1%2Bcu132-cp311-cp311-win_amd64.whl#sha256=fe2730eb5199a680d389045d1871762a1a296c48457869c3788574272e3b21c6",
+  "source_not_executed": true
+}

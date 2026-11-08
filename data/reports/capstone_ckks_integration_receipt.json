@@ -1,0 +1,63 @@
+{
+  "absolute_error": 2.33896034984582e-06,
+  "artifact_identity": {
+    "encoder_revision": "00e47f96cdea35e4b6f5df89e5419cbe47d490c6",
+    "feature_matrix_sha256": "dabc73c00e01bff61706ceb0e5426b8f54233556e91db1eb19491689bb2261e2",
+    "head_sha256": "09e6fbf6ba49513c0f7a5bc7e476f26c0d627b6d8efc05b6e232ffeb363d344b",
+    "normalization_sha256": "5a8b263d3b540a5e6fc895dbb17f4ce23b2556b2db71af030a4b390370ced7f6",
+    "standardized_vector_sha256": "2745c7442b22f9545c89f54aa7c56a3a399c46a39a1d9174994f120302445a35",
+    "training_receipt_sha256": "494fe64b37c980fda0d5e130a4fcbfa72579b79b08c06a796052337909fad640"
+  },
+  "ckks_decrypted_logit": -6.341828545324292,
+  "ckks_probability": 0.001757983130661803,
+  "client_process_id": 126588,
+  "created_at_utc": "2026-11-08T03:54:15.553888+00:00",
+  "data_classification": "BIOLOGICAL_DNABERT_S_REPRESENTATION",
+  "dimension": 768,
+  "head_version": "capstone-dnabert-s-logistic-v1",
+  "library": {
+    "name": "TenSEAL",
+    "version": "0.3.18"
+  },
+  "limitations": [
+    "Research integration over one precomputed validation representation, not a clinical service",
+    "DNABERT feature extraction and train-derived standardization occur on the client before encryption",
+    "The fitted linear head is plaintext on the evaluation server; the representation and result remain encrypted in transit/evaluation",
+    "Local loopback demonstration without authentication, TLS or production key lifecycle",
+    "No raw sequence, representation vector, ciphertext or secret key is persisted in the receipt"
+  ],
+  "operation": "encrypted_standardized_dnabert_vector_dot_fitted_plaintext_head_plus_bias",
+  "plaintext_logit": -6.341826206363942,
+  "plaintext_probability": 0.0017579872352908568,
+  "prediction_agreement": true,
+  "process_boundary": "SEPARATE_LOCAL_LOOPBACK_PROCESSES",
+  "protocol_version": "helixguard-ckks-capstone-v1",
+  "record": {
+    "accession": "GCF_020554465.1",
+    "source_label": "No Pathogenic",
+    "split": "validation",
+    "test_record": false
+  },
+  "schema_version": "helixguard-capstone-ckks-integration-v1",
+  "sealed_test_accessed": false,
+  "secret_or_raw_vector_persisted": false,
+  "serialized_sizes_bytes": {
+    "ciphertext_vector": 331091,
+    "encrypted_response": 235130,
+    "public_context": 33900060,
+    "request_payload": 45641938,
+    "response_payload": 314121
+  },
+  "server_decryption_attempt": "REJECTED_NO_SECRET_KEY",
+  "server_process_id": 140996,
+  "server_secret_key_present": false,
+  "status": "FITTED_DNABERT_HEAD_CKKS_INTEGRATION_PASSED",
+  "threshold": 0.6,
+  "timing_ms": {
+    "decryption": 1.2328000157140195,
+    "encrypted_evaluation": 17.413800000213087,
+    "encryption": 4.343500011600554,
+    "end_to_end_loopback": 405.3371999762021,
+    "key_generation": 552.1619000355713
+  }
+}

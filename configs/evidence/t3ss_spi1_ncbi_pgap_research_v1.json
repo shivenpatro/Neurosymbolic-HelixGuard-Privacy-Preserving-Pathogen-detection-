@@ -1,0 +1,40 @@
+{
+  "schema_version": "helixguard-biological-rule-pack-v1",
+  "rule_id": "bacteria.t3ss.spi1.ncbi-pgap.v1",
+  "rule_version": "1.0.0",
+  "domain": "bacteria",
+  "mechanism_type": "type_iii_secretion_system",
+  "organism_scope": [
+    "Salmonella enterica with exact, pinned NCBI PGAP T3SS component annotations"
+  ],
+  "required_roles": [
+    "export_apparatus",
+    "basal_body",
+    "needle_or_pilus",
+    "cytoplasmic_atpase"
+  ],
+  "supportive_roles": [
+    "translocon",
+    "effector",
+    "chaperone",
+    "regulator"
+  ],
+  "source_policy": {
+    "allowed_databases": [
+      "NCBI_PGAP"
+    ]
+  },
+  "status": "SUPPORTED_FOR_PINNED_RESEARCH_DEMO",
+  "citations": [
+    {
+      "citation_id": "NCBI-PGAP-GCF-002242285.1",
+      "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002242285.1/",
+      "supports": "Pinned assembly and NCBI PGAP annotation record used by the evidence adapter"
+    },
+    {
+      "citation_id": "PMID-25002086",
+      "reference": "https://pubmed.ncbi.nlm.nih.gov/25002086/",
+      "supports": "Hierarchical architecture of the injectisome type III secretion apparatus"
+    }
+  ]
+}

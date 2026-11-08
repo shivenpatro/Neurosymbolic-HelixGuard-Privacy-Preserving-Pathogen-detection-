@@ -1,0 +1,96 @@
+{
+  "phase": "3C.2",
+  "run_timestamp_utc": "2026-11-06T13:28:00+00:00",
+  "qc_module_version": "helixguard-phase3c-fasta-qc-v2-p2",
+  "pilot_manifest_sha256": "83ad69dffa7c64d7eeaba777e124d569281b8fb60c596fe866969ee7e536913f",
+  "pilot_manifest_verified": true,
+  "total_records": 20,
+  "defects_found_in_v2_module": 3,
+  "defects_description": [
+    {
+      "id": "D1",
+      "component": "phase3c_fasta_qc_v2.py — analyze_gz() gzip catch branch",
+      "description": "Truncated gzip streams raise EOFError in CPython's gzip module when the end-of-stream marker cannot be read. EOFError was not listed in the except clause, so truncated files were routed to FAIL_EXCEPTION instead of FAIL_GZIP. Fixed by adding EOFError to the (gzip.BadGzipFile, OSError, EOFError) catch.",
+      "test_that_exposed_defect": "TestGzipIntegrityErrors.test_truncated_gz_returns_fail_gzip",
+      "fix_location": "analyze_gz() lines 110-115 (exception catch clause)"
+    },
+    {
+      "id": "D2",
+      "component": "phase3c_fasta_qc_v2.py — _commit_contig() primary_id assignment",
+      "description": "A FASTA header line '>' (empty after stripping '>') or '> ' (whitespace only) produces primary_id=''. The parser did not flag this, so the file received a silent PASS_PARSE. Fixed by emitting EMPTY_PRIMARY_ID error when primary==\"\", which routes the file to PASS_PARSE_WITH_FLAGS.",
+      "test_that_exposed_defect": "TestEmptyHeaderAndId.test_empty_header_line",
+      "fix_location": "_commit_contig() after primary_id assignment"
+    },
+    {
+      "id": "D3",
+      "component": "phase3c_fasta_qc_v2.py — _commit_contig() primary_id assignment (whitespace variant)",
+      "description": "Same root cause as D2: whitespace-only header (e.g. '>  ') yields primary_id='' because header.split() returns []. Same fix covers both cases.",
+      "test_that_exposed_defect": "TestEmptyHeaderAndId.test_whitespace_only_header_gives_empty_primary_id",
+      "fix_location": "_commit_contig() after primary_id assignment (same edit as D2)"
+    }
+  ],
+  "v2_test_suite_regression": {
+    "suite": "test_phase3c_fasta_qc_v2.py",
+    "tests_run": 29,
+    "tests_passed": 29,
+    "tests_failed": 0,
+    "exit_code": 0,
+    "result": "PASS — no regression"
+  },
+  "v2p2_test_suite": {
+    "suite": "test_phase3c_fasta_qc_v2p2.py",
+    "tests_run": 35,
+    "tests_passed": 35,
+    "tests_failed": 0,
+    "exit_code": 0,
+    "result": "PASS"
+  },
+  "new_test_classes": [
+    {
+      "class": "TestEmptyHeaderAndId",
+      "tests": 3,
+      "coverage": "empty header string, whitespace-only header, normal header sanity"
+    },
+    {
+      "class": "TestGzipIntegrityErrors",
+      "tests": 3,
+      "coverage": "truncated gzip footer, CRC32 mismatch, bad magic bytes"
+    }
+  ],
+  "provenance_csv_change": {
+    "v2_file": "data/manifests/bacterial_pilot20_provenance_review_v2.csv",
+    "v2_sha256": "CC13CBA75B351C8F90B208F32E3D9EC9E0ED80E1D64F53AC8219D80AB9F00ED7",
+    "v2_preserved": true,
+    "v3_file": "data/manifests/bacterial_pilot20_provenance_review_v3.csv",
+    "change": "19 records with no local NCBI metadata changed from provenance_flag=OK to NOT_VERIFIED. GCF_000176475.1 provenance_note expanded to distinguish NCBI-recorded metadata from an independent species identification."
+  },
+  "dnabert_s_compatibility_note": {
+    "summary": "FASTA QC pass/fail (PASS_PARSE) is determined by the IUPAC alphabet check in this module and is separate from DNABERT-S wrapper acceptance.",
+    "phase_2b_tested_wrapper_behaviour": "Phase 2B confirmed the DNABERT-S wrapper rejects N bases during tokenisation.",
+    "pilot_records_with_n_bases": 9,
+    "pilot_records_with_n_bases_detail": "GCF_000176475.1 (N=31), GCF_001143845.1 (N=2519), GCF_015547765.1 (N=1257), GCF_000162915.1 (N=6900), GCF_022856945.1 (N=1944), GCF_019730595.1 (N=1452), GCF_001482625.1 (N=298), GCF_016428425.1 (N=3025), GCF_902387675.1 (N=551)",
+    "original_sequences_preserved": true,
+    "ambiguity_policy_status": "No N-handling, masking or replacement policy is authorized in Phase 3C.2. Policy must be decided explicitly before Phase 3D."
+  },
+  "files_not_modified": [
+    "data/manifests/bacterial_pilot20_manifest.csv",
+    "data/manifests/bacterial_pilot20_retrieval_receipt.csv",
+    "data/manifests/bacterial_pilot20_sequence_qc.csv",
+    "data/manifests/bacterial_pilot20_sequence_hashes.csv",
+    "data/manifests/bacterial_pilot20_independent_qc_v2.csv",
+    "data/manifests/bacterial_pilot20_archive_hashes_v2.csv",
+    "data/manifests/bacterial_pilot20_provenance_review_v2.csv",
+    "data/reports/PHASE3C_BACTERIAL_ACQUISITION_REPORT.md",
+    "data/reports/PHASE3C_INDEPENDENT_QC_CLOSURE_REPORT.md",
+    "data/reports/phase3c_independent_validation_v2.json",
+    "docs/data/phase3c_acquisition.py",
+    "docs/data/phase3a_fasta_qc.py",
+    "docs/data/test_phase3a_fasta_qc.py",
+    "docs/data/test_phase3c_fasta_qc_v2.py"
+  ],
+  "genome_files_modified": false,
+  "labels_modified": false,
+  "accessions_modified": false,
+  "commits_or_pushes": false
+}
+

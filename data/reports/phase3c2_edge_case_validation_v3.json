@@ -1,0 +1,116 @@
+{
+  "phase": "Phase 3C.2 documentation correction and Phase 3D readiness",
+  "receipt_version": "phase3c2-edge-case-validation-v3",
+  "run_timestamp_utc": "2026-11-06T16:42:25.7775992+00:00",
+  "run_timestamp_local": "2026-11-06T22:12:25.7826071+05:30",
+  "parser_version": "helixguard-phase3c-fasta-qc-v2-p3",
+  "python": {
+    "version": "3.11.9",
+    "venv_executable": "D:/complete CSE/projects/capstone-final/.venv/Scripts/python.exe",
+    "launcher_executable": "C:/Users/shiven/AppData/Local/Programs/Python/Python311/python.exe",
+    "dependency_lock": "environment/requirements-inference.lock.txt",
+    "dependency_lock_sha256": "210252262df2a8f7d13025e9fef5357c102de450c5ffaf826bba4e34932069d9",
+    "locked_packages": 27,
+    "installed_packages": 27,
+    "lock_match": true,
+    "pip_check_exit_code": 0
+  },
+  "test_suites": [
+    {
+      "name": "v2p3",
+      "path": "docs/data/test_phase3c_fasta_qc_v2p3.py",
+      "command": ".\\.venv\\Scripts\\python.exe -B docs\\data\\test_phase3c_fasta_qc_v2p3.py",
+      "tests_run": 38,
+      "passed": 38,
+      "failures": 0,
+      "errors": 0,
+      "exit_code": 0
+    },
+    {
+      "name": "v2p2",
+      "path": "docs/data/test_phase3c_fasta_qc_v2p2.py",
+      "command": ".\\.venv\\Scripts\\python.exe -B docs\\data\\test_phase3c_fasta_qc_v2p2.py",
+      "tests_run": 35,
+      "passed": 35,
+      "failures": 0,
+      "errors": 0,
+      "exit_code": 0
+    },
+    {
+      "name": "original_v2",
+      "path": "docs/data/test_phase3c_fasta_qc_v2.py",
+      "command": ".\\.venv\\Scripts\\python.exe -B docs\\data\\test_phase3c_fasta_qc_v2.py",
+      "tests_run": 29,
+      "passed": 29,
+      "failures": 0,
+      "errors": 0,
+      "exit_code": 0
+    }
+  ],
+  "totals": {
+    "tests_run": 102,
+    "passed": 102,
+    "failures": 0,
+    "errors": 0,
+    "all_exit_codes_zero": true
+  },
+  "documentation_corrections": [
+    {
+      "path": "docs/data/phase3c_fasta_qc_v2.py",
+      "scope": "Opening module docstring only",
+      "before_sha256": "c7471bc1aae29151c5ee091fc8d438015bcf5a77f2959120d8d21499d026ac30",
+      "after_sha256": "e70fd156d48816b88ac046b83e8843ca6cd99f7913cb9865b728f8e19a6b6979",
+      "reason": "Document actual PASS_PARSE_WITH_FLAGS causes and implemented exception routing."
+    },
+    {
+      "path": "docs/data/test_phase3c_fasta_qc_v2p3.py",
+      "scope": "Opening module docstring only",
+      "before_sha256": "4992b6826d7058b8272730e61bddcd6489329e0bb8e349d57111bd2ab88ab7cc",
+      "after_sha256": "263ab4ff32f2c94f554cab22d530cc9ce464e86fa862ff412d89c8e9bfd3e01b",
+      "reason": "Correct v2p2/v2p3 test-count explanation: 35 to 38, net increase three."
+    }
+  ],
+  "current_file_hashes": {
+    "docs/data/phase3c_fasta_qc_v2.py": "e70fd156d48816b88ac046b83e8843ca6cd99f7913cb9865b728f8e19a6b6979",
+    "docs/data/test_phase3c_fasta_qc_v2p3.py": "263ab4ff32f2c94f554cab22d530cc9ce464e86fa862ff412d89c8e9bfd3e01b",
+    "docs/data/test_phase3c_fasta_qc_v2p2.py": "412cb053dc2970c27c460fbeb4506493ea3ff67103ce228bf01aab163df4b75b",
+    "docs/data/test_phase3c_fasta_qc_v2.py": "b2cd491798708a35416a0abaf8afc428bb07ca41759b61ee0a967cfdbfed2712"
+  },
+  "pilot_manifest": {
+    "path": "data/manifests/bacterial_pilot20_manifest.csv",
+    "sha256": "83ad69dffa7c64d7eeaba777e124d569281b8fb60c596fe866969ee7e536913f",
+    "verified": true,
+    "records": 20,
+    "unique_refseq_accession_versions": 20,
+    "positive": 15,
+    "negative": 5,
+    "partitions": [1, 2, 4],
+    "cohort_training_crosscheck": "20/20 match"
+  },
+  "relevant_reports": [
+    "environment/PHASE2B_MODEL_SMOKE_REPORT.md",
+    "data/reports/PHASE3C_ACCESS_AUTHORIZATION_BLOCKER.md",
+    "data/reports/PHASE3C_BACTERIAL_ACQUISITION_REPORT.md",
+    "data/reports/PHASE3C_INDEPENDENT_QC_CLOSURE_REPORT.md",
+    "data/reports/PHASE3C2_FINAL_CLOSURE_REPORT.md",
+    "data/reports/PHASE3C2_EDGE_CASE_PATCH_REPORT.md",
+    "data/reports/PHASE3D_READINESS_ASSESSMENT.md"
+  ],
+  "scope_preservation_assertions": {
+    "parser_executable_statements_changed": false,
+    "test_logic_changed": false,
+    "historical_receipt_overwritten": false,
+    "biological_sequence_processing_performed": false,
+    "genome_archive_content_read_or_modified": false,
+    "model_loaded_or_inference_run": false,
+    "embeddings_generated": false,
+    "classifier_training_started": false,
+    "cryptographic_keys_generated": false,
+    "dependencies_changed": false,
+    "manifest_or_label_changed": false,
+    "git_commit_or_push": false,
+    "remote_changed": false,
+    "phase_3d_started": false
+  },
+  "result": "PASS_WITH_PHASE_3D_BLOCKED_PENDING_OWNER_AND_ACCESS_GATES"
+}

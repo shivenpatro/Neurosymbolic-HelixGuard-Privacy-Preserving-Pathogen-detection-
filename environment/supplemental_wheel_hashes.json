@@ -1,0 +1,16 @@
+{
+  "jinja2": {
+    "version": "3.1.6",
+    "wheel_url": "https://download.pytorch.org/whl/jinja2-3.1.6-py3-none-any.whl",
+    "sha256": "85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67",
+    "matched_official_pypi_digest": true,
+    "installed_wheel_files_verified": 30
+  },
+  "markupsafe": {
+    "version": "3.0.3",
+    "wheel_url": "https://download.pytorch.org/whl/markupsafe-3.0.3-cp311-cp311-win_amd64.whl",
+    "sha256": "de8a88e63464af587c950061a5e6a67d3632e36df62b986892331d4620a35c01",
+    "matched_official_pypi_digest": true,
+    "installed_wheel_files_verified": 10
+  }
+}

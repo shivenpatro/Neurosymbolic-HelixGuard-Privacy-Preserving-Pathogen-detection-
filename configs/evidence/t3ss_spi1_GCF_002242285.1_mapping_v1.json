@@ -1,0 +1,65 @@
+{
+  "mapping_version": "helixguard-pgap-role-mapping-v1",
+  "assembly_accession": "GCF_002242285.1",
+  "annotation_release": "GCF_002242285.1-RS_2026_08_17",
+  "contig_id": "NZ_JAMF01000019.1",
+  "source_package_sha256": "9ee1d42e669bf858c89aab7fbe059062465e5b79dac6b150d34d4f0c9410db6c",
+  "selectors": [
+    {
+      "mechanism_role": "basal_body",
+      "gene": "invG",
+      "product": "type III secretion system outer membrane ring protein InvG"
+    },
+    {
+      "mechanism_role": "export_apparatus",
+      "gene": "invA",
+      "product": "type III secretion system export apparatus protein InvA"
+    },
+    {
+      "mechanism_role": "cytoplasmic_atpase",
+      "gene": "invC",
+      "product": "SctN family type III secretion system ATPase InvC"
+    },
+    {
+      "mechanism_role": "export_apparatus",
+      "gene": "spaP",
+      "product": "SPI-1 type III secretion system export apparatus protein SpaP"
+    },
+    {
+      "mechanism_role": "export_apparatus",
+      "gene": "spaQ",
+      "product": "SPI-1 type III secretion system export apparatus protein SpaQ"
+    },
+    {
+      "mechanism_role": "export_apparatus",
+      "gene": "spaR",
+      "product": "SPI-1 type III secretion system export apparatus protein SpaR"
+    },
+    {
+      "mechanism_role": "export_apparatus",
+      "gene": "spaS",
+      "product": "SPI-1 type III secretion system export apparatus protein SpaS"
+    },
+    {
+      "mechanism_role": "basal_body",
+      "gene": "prgH",
+      "product": "type III secretion system inner membrane ring protein PrgH"
+    },
+    {
+      "mechanism_role": "needle_or_pilus",
+      "gene": "prgI",
+      "product": "type III secretion system needle filament protein PrgI"
+    },
+    {
+      "mechanism_role": "needle_or_pilus",
+      "gene": "prgJ",
+      "product": "type III secretion system inner rod protein PrgJ"
+    },
+    {
+      "mechanism_role": "basal_body",
+      "gene": "prgK",
+      "product": "type III secretion system inner membrane ring lipoprotein PrgK"
+    }
+  ],
+  "claim_boundary": "Exact product strings bind annotation features to mechanism roles; this mapping does not generate a pathogen label."
+}

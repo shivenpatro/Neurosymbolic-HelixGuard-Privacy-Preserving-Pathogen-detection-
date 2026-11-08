@@ -1,0 +1,335 @@
+{
+  "phase": "PHASE2",
+  "phase2_complete": false,
+  "status": "SAFE_STOP_AT_MODEL_WEIGHT_INTEGRITY_BLOCKER",
+  "completed_at_utc": "2026-11-05T22:49:26.758622+00:00",
+  "checks": {
+    "baseline_main_remote_unchanged_one_commit_empty_index": "PASS",
+    "protected_phase0_phase1_metadata_manifests_reports_preserved": "PASS",
+    "python311_current_user_python313_preserved_isolated_venv": "PASS",
+    "all_27_installed_package_versions_match_wheel_hash_lock": "PASS",
+    "recorded_actual_blackwell_cuda_execution": "PASS",
+    "failed_weight_preserved_unchanged_expected_hash_no_model_execution": "PASS_SAFE_STOP",
+    "no_fabricated_model_parameters_shapes_pad_or_benchmark_results": "PASS",
+    "runtime_installer_and_weights_ignored_no_genome_or_embedding_artifacts": "PASS",
+    "remote_has_no_refs_nothing_pushed": "PASS"
+  },
+  "commands": [
+    {
+      "command": "git rev-parse --show-toplevel",
+      "exit_code": 0,
+      "stdout": "D:/complete CSE/projects/capstone-final\n",
+      "stderr": ""
+    },
+    {
+      "command": "git rev-parse HEAD",
+      "exit_code": 0,
+      "stdout": "d8b35ebe24106f244c2f3f41cf30a9f8e385886f\n",
+      "stderr": ""
+    },
+    {
+      "command": "git branch --show-current",
+      "exit_code": 0,
+      "stdout": "main\n",
+      "stderr": ""
+    },
+    {
+      "command": "git remote get-url origin",
+      "exit_code": 0,
+      "stdout": "https://github.com/shivenpatro/Neurosymbolic-HelixGuard-Privacy-Preserving-Pathogen-detection-.git\n",
+      "stderr": ""
+    },
+    {
+      "command": "git remote get-url --push origin",
+      "exit_code": 0,
+      "stdout": "https://github.com/shivenpatro/Neurosymbolic-HelixGuard-Privacy-Preserving-Pathogen-detection-.git\n",
+      "stderr": ""
+    },
+    {
+      "command": "git rev-list --all --count",
+      "exit_code": 0,
+      "stdout": "1\n",
+      "stderr": ""
+    },
+    {
+      "command": "git diff --cached --name-only",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": "git diff --name-only",
+      "exit_code": 0,
+      "stdout": "PROJECT_STATE.md\n",
+      "stderr": "warning: in the working copy of 'PROJECT_STATE.md', LF will be replaced by CRLF the next time Git touches it\n"
+    },
+    {
+      "command": "C:\\Users\\shiven\\AppData\\Local\\Programs\\Python\\Python313\\python.exe --version",
+      "exit_code": 0,
+      "stdout": "Python 3.13.15\n",
+      "stderr": ""
+    },
+    {
+      "command": "py -3.11 --version",
+      "exit_code": 0,
+      "stdout": "Python 3.11.9\n",
+      "stderr": ""
+    },
+    {
+      "command": "\"D:\\complete CSE\\projects\\capstone-final\\.venv\\Scripts\\python.exe\" -m pip --isolated check",
+      "exit_code": 0,
+      "stdout": "No broken requirements found.\n",
+      "stderr": ""
+    },
+    {
+      "command": "git ls-files *.bin *.safetensors *.fasta *.fna *.npy *.npz",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": "git ls-remote origin",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": "git status --short --branch",
+      "exit_code": 0,
+      "stdout": "## main\n M PROJECT_STATE.md\n?? PHASE2_ENVIRONMENT_MODEL_REPORT.md\n?? environment/\n",
+      "stderr": ""
+    }
+  ],
+  "baseline_commit": "d8b35ebe24106f244c2f3f41cf30a9f8e385886f",
+  "model_loading_attempted": false,
+  "synthetic_model_test_run": false,
+  "dnabert_gpu_benchmark_run": false,
+  "phase3_started": false,
+  "project_file_inventory_excluding_generated_caches": [
+    {
+      "path": ".gitignore",
+      "bytes": 976
+    },
+    {
+      "path": "PHASE0_BACTERIA_DATA_AUDIT.md",
+      "bytes": 15135
+    },
+    {
+      "path": "PHASE0_MODEL_AND_CKKS_FEASIBILITY.md",
+      "bytes": 18389
+    },
+    {
+      "path": "PHASE0_REPOSITORY_AUDIT.md",
+      "bytes": 12005
+    },
+    {
+      "path": "PHASE0_SOLO_CRITICAL_PATH.md",
+      "bytes": 11650
+    },
+    {
+      "path": "PHASE1_REPOSITORY_DATA_CONTRACT.md",
+      "bytes": 11076
+    },
+    {
+      "path": "PHASE2_ENVIRONMENT_MODEL_REPORT.md",
+      "bytes": 5618
+    },
+    {
+      "path": "PROJECT_STATE.md",
+      "bytes": 21878
+    },
+    {
+      "path": "data/manifests/bacterial_cohort_proposed.csv",
+      "bytes": 532051
+    },
+    {
+      "path": "data/manifests/bacterial_main_later_overlaps.csv",
+      "bytes": 3864
+    },
+    {
+      "path": "data/manifests/bacterial_metadata_group_review.csv",
+      "bytes": 4139
+    },
+    {
+      "path": "data/manifests/bacterial_selection_audit.csv",
+      "bytes": 12218110
+    },
+    {
+      "path": "data/source_metadata/DataPF2.md",
+      "bytes": 2851
+    },
+    {
+      "path": "data/source_metadata/LICENSE.PathogenFinder2.txt",
+      "bytes": 11357
+    },
+    {
+      "path": "data/source_metadata/METADATA_2024strain.tsv",
+      "bytes": 1334964
+    },
+    {
+      "path": "data/source_metadata/METADATA_PF2DB.tsv",
+      "bytes": 7940211
+    },
+    {
+      "path": "docs/data/BACTERIAL_COHORT_SELECTION_REPORT.md",
+      "bytes": 8638
+    },
+    {
+      "path": "docs/data/BACTERIAL_DATA_CONTRACT.md",
+      "bytes": 11334
+    },
+    {
+      "path": "docs/data/DATA_SOURCE_PROVENANCE.md",
+      "bytes": 5267
+    },
+    {
+      "path": "docs/data/PHASE1_COMMAND_LOG.md",
+      "bytes": 58326
+    },
+    {
+      "path": "docs/data/PROJECT_STATE_PHASE0_BASELINE.md",
+      "bytes": 6717
+    },
+    {
+      "path": "docs/data/phase0_baseline_hashes.json",
+      "bytes": 652
+    },
+    {
+      "path": "docs/data/phase1_artifact_hashes.json",
+      "bytes": 2792
+    },
+    {
+      "path": "docs/data/phase1_data_contract.py",
+      "bytes": 17940
+    },
+    {
+      "path": "docs/data/phase1_selection_summary.json",
+      "bytes": 4610
+    },
+    {
+      "path": "docs/data/phase1_source_receipt.json",
+      "bytes": 2830
+    },
+    {
+      "path": "docs/data/phase1_validation.json",
+      "bytes": 10313
+    },
+    {
+      "path": "environment/ENVIRONMENT_REPORT.md",
+      "bytes": 8635
+    },
+    {
+      "path": "environment/MODEL_SOURCE_REVIEW.md",
+      "bytes": 3774
+    },
+    {
+      "path": "environment/PHASE2_COMMAND_LOG.md",
+      "bytes": 42922
+    },
+    {
+      "path": "environment/build_tool_install_report.json",
+      "bytes": 20058
+    },
+    {
+      "path": "environment/complete_wheel_hashes.py",
+      "bytes": 1933
+    },
+    {
+      "path": "environment/cuda_stack_verification.json",
+      "bytes": 1308
+    },
+    {
+      "path": "environment/dnabert_s_smoke.py",
+      "bytes": 13308
+    },
+    {
+      "path": "environment/download_pinned_model.py",
+      "bytes": 3573
+    },
+    {
+      "path": "environment/gpu_benchmark.json",
+      "bytes": 752
+    },
+    {
+      "path": "environment/inference_install_report.json",
+      "bytes": 404590
+    },
+    {
+      "path": "environment/install_python311.ps1",
+      "bytes": 3994
+    },
+    {
+      "path": "environment/lock_installed_environment.py",
+      "bytes": 2772
+    },
+    {
+      "path": "environment/model_revision.json",
+      "bytes": 4892
+    },
+    {
+      "path": "environment/model_smoke_test.json",
+      "bytes": 774
+    },
+    {
+      "path": "environment/model_source_review_receipt.json",
+      "bytes": 2701
+    },
+    {
+      "path": "environment/package_versions.json",
+      "bytes": 8962
+    },
+    {
+      "path": "environment/phase2_command_runner.py",
+      "bytes": 1688
+    },
+    {
+      "path": "environment/phase2_gate_diagnostics.json",
+      "bytes": 24446
+    },
+    {
+      "path": "environment/phase2_resume_commands.jsonl",
+      "bytes": 25065
+    },
+    {
+      "path": "environment/phase2_resume_recon_commands.json",
+      "bytes": 12148
+    },
+    {
+      "path": "environment/python311_installation.json",
+      "bytes": 1333
+    },
+    {
+      "path": "environment/python311_installer_provenance.json",
+      "bytes": 768
+    },
+    {
+      "path": "environment/requirements-inference.in",
+      "bytes": 370
+    },
+    {
+      "path": "environment/requirements-inference.lock.txt",
+      "bytes": 2981
+    },
+    {
+      "path": "environment/run_activated_smoke.ps1",
+      "bytes": 412
+    },
+    {
+      "path": "environment/supplemental_wheel_hashes.json",
+      "bytes": 618
+    },
+    {
+      "path": "environment/torch_install_report.json",
+      "bytes": 98007
+    },
+    {
+      "path": "environment/validate_phase2_stop.py",
+      "bytes": 8422
+    },
+    {
+      "path": "environment/verify_cuda_stack.py",
+      "bytes": 2679
+    }
+  ],
+  "inventory_excludes_this_new_validation_file_and_append_only_command_journal_changes": true
+}

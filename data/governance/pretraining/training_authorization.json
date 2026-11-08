@@ -1,0 +1,18 @@
+{
+  "approved_protocol_sha256": "",
+  "authorization_reference": "",
+  "authorization_status": "NOT_AUTHORIZED",
+  "authorized_at_utc": "",
+  "eligibility_ledger_sha256": "61e74519e0080a2cc847354c2c9ab4cc4040ddb8b881f6ffb1ad7030dc20c725",
+  "environment_lock": "environment/requirements-inference.lock.txt",
+  "environment_lock_sha256": "210252262df2a8f7d13025e9fef5357c102de450c5ffaf826bba4e34932069d9",
+  "evidence_document_reference": "",
+  "feature_contract_register_sha256": "8535b2102f8e294efc39be08a39076b503a65597cfbe551968b9cb2d46180944",
+  "manifest_sha256": "192dab046d3a609e4bf68361af015392a55fa7d459f7e1f94f6e233109edbb8a",
+  "model_interface_sha256": "6800ce69282e47e828aa3c0da92806b2e1bd0484adcff37d571bae5b63905040",
+  "model_interface_specification": "src/helixguard/model_interface/contracts.py",
+  "note": "No owner-issued training authorization has been imported.",
+  "project_owner": "",
+  "reassessment_required": false,
+  "schema_version": "helixguard-training-authorization-v2"
+}

@@ -1,0 +1,21 @@
+accession,local_ncbi_metadata_found,metadata_path,assembly_status,taxonomy_check_status,ani_match_status,ani_best_organism,ani_submitted_organism,atypical_warnings,suppression_reason,provenance_flag,provenance_note
+GCF_000176475.1,True,D:\complete CSE\projects\capstone-final\data\genomes\pilot20_v1\pf2_GCF_000176475.1\ncbi_summary.jsonl,suppressed,Failed,mismatch,Gardnerella leopoldii,Gardnerella vaginalis AMD,unverified source organism,This record was removed by RefSeq staff. Please contact info@ncbi.nlm.nih.gov for further details. Reason: unverified source organism,REVIEW_REQUIRED,assembly_status=suppressed; taxonomy_check_status=Failed; ani_match=mismatch; best_match_organism=Gardnerella leopoldii
+GCF_017142405.1,False,,NOT_CHECKED,NOT_CHECKED,NOT_CHECKED,,,,,OK,No local NCBI metadata available; status not independently verified.
+GCF_001051865.1,False,,NOT_CHECKED,NOT_CHECKED,NOT_CHECKED,,,,,OK,No local NCBI metadata available; status not independently verified.
+GCF_001143845.1,False,,NOT_CHECKED,NOT_CHECKED,NOT_CHECKED,,,,,OK,No local NCBI metadata available; status not independently verified.
+GCF_015547765.1,False,,NOT_CHECKED,NOT_CHECKED,NOT_CHECKED,,,,,OK,No local NCBI metadata available; status not independently verified.
+GCF_000162915.1,False,,NOT_CHECKED,NOT_CHECKED,NOT_CHECKED,,,,,OK,No local NCBI metadata available; status not independently verified.
+GCF_002216125.1,False,,NOT_CHECKED,NOT_CHECKED,NOT_CHECKED,,,,,OK,No local NCBI metadata available; status not independently verified.
+GCF_022856945.1,False,,NOT_CHECKED,NOT_CHECKED,NOT_CHECKED,,,,,OK,No local NCBI metadata available; status not independently verified.
+GCF_000599185.2,False,,NOT_CHECKED,NOT_CHECKED,NOT_CHECKED,,,,,OK,No local NCBI metadata available; status not independently verified.
+GCF_900407825.1,False,,NOT_CHECKED,NOT_CHECKED,NOT_CHECKED,,,,,OK,No local NCBI metadata available; status not independently verified.
+GCF_019730595.1,False,,NOT_CHECKED,NOT_CHECKED,NOT_CHECKED,,,,,OK,No local NCBI metadata available; status not independently verified.
+GCF_015712265.1,False,,NOT_CHECKED,NOT_CHECKED,NOT_CHECKED,,,,,OK,No local NCBI metadata available; status not independently verified.
+GCF_020532005.1,False,,NOT_CHECKED,NOT_CHECKED,NOT_CHECKED,,,,,OK,No local NCBI metadata available; status not independently verified.
+GCF_016107525.1,False,,NOT_CHECKED,NOT_CHECKED,NOT_CHECKED,,,,,OK,No local NCBI metadata available; status not independently verified.
+GCF_001022835.1,False,,NOT_CHECKED,NOT_CHECKED,NOT_CHECKED,,,,,OK,No local NCBI metadata available; status not independently verified.
+GCF_003584065.1,False,,NOT_CHECKED,NOT_CHECKED,NOT_CHECKED,,,,,OK,No local NCBI metadata available; status not independently verified.
+GCF_013293745.1,False,,NOT_CHECKED,NOT_CHECKED,NOT_CHECKED,,,,,OK,No local NCBI metadata available; status not independently verified.
+GCF_001482625.1,False,,NOT_CHECKED,NOT_CHECKED,NOT_CHECKED,,,,,OK,No local NCBI metadata available; status not independently verified.
+GCF_016428425.1,False,,NOT_CHECKED,NOT_CHECKED,NOT_CHECKED,,,,,OK,No local NCBI metadata available; status not independently verified.
+GCF_902387675.1,False,,NOT_CHECKED,NOT_CHECKED,NOT_CHECKED,,,,,OK,No local NCBI metadata available; status not independently verified.

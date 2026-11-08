@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "helixguard-capstone"
+version = "1.1.0"
+description = "Local privacy-preserving bacterial research screening prototype"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+  "numpy==1.26.4",
+  "tenseal==0.3.18"
+]
+
+[project.scripts]
+helixguard = "helixguard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

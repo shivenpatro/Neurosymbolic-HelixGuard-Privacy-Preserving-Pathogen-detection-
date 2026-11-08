@@ -1,0 +1,1742 @@
+{
+  "analysis_id": "review3-conflict-GCF_902386685.1-v1",
+  "artifact_hashes": {
+    "evidence_events": "256a460c4ccf0fe7cc385b681d59f08a36b00fddae774ad2fac1cf7200b450d9",
+    "evidence_rule": "44b0927f3072c7429234ff9cde04d4450421f7bc21a09d043c09f43fd11ecdad",
+    "feature_manifest": "1c2a6c80a4dce42f1ccb0a9ce10c01318f25e0c0ec53307a60aaca5ccc71cbc7",
+    "feature_vector": "d3b94064d473838c133d427203b1cd4b7e536fc8ba763adfbf488b2ee36469a4",
+    "head": "09e6fbf6ba49513c0f7a5bc7e476f26c0d627b6d8efc05b6e232ffeb363d344b",
+    "input": "b233eb60e75f991774aeac759320d0e4e6a5fb37625eac687dcff4af5d492556"
+  },
+  "ckks": {
+    "head_version": "capstone-dnabert-s-logistic-v1",
+    "parameter_id": "ckks-p8192-b60-40-40-60-scale2p40-v1",
+    "prediction_agreement": true,
+    "receipt": {
+      "absolute_error": 1.699728738202566e-06,
+      "ckks_decrypted_logit": -2.12241991051779,
+      "ckks_probability": 0.10693674602070082,
+      "client_process_id": 170580,
+      "created_at_utc": "2026-11-08T17:52:24.452513+00:00",
+      "dimension": 768,
+      "head_sha256": "09e6fbf6ba49513c0f7a5bc7e476f26c0d627b6d8efc05b6e232ffeb363d344b",
+      "head_version": "capstone-dnabert-s-logistic-v1",
+      "normalization_sha256": "5a8b263d3b540a5e6fc895dbb17f4ce23b2556b2db71af030a4b390370ced7f6",
+      "parameter_id": "ckks-p8192-b60-40-40-60-scale2p40-v1",
+      "plaintext_embedding_sent_to_server": false,
+      "plaintext_logit": -2.1224182107890517,
+      "plaintext_probability": 0.10693690834707664,
+      "plaintext_sequence_sent_to_server": false,
+      "prediction_agreement": true,
+      "process_boundary": "SEPARATE_LOCAL_LOOPBACK_PROCESSES",
+      "protocol_version": "helixguard-ckks-capstone-v1",
+      "raw_vector_sha256": "d3b94064d473838c133d427203b1cd4b7e536fc8ba763adfbf488b2ee36469a4",
+      "record": {
+        "accession": "GCF_902386685.1",
+        "record_id": "review3-conflict-GCF_902386685.1"
+      },
+      "schema_version": "helixguard-capstone-ckks-vector-score-v1",
+      "secret_key_sent_to_server": false,
+      "secret_or_raw_vector_persisted": false,
+      "serialized_sizes_bytes": {
+        "ciphertext_vector": 331540,
+        "encrypted_response": 235115,
+        "public_context": 33899225,
+        "request_payload": 45641426,
+        "response_payload": 314100
+      },
+      "server_decryption_attempt": "REJECTED_NO_SECRET_KEY",
+      "server_process_id": 183228,
+      "server_secret_key_present": false,
+      "standardized_vector_sha256": "1ba9a045d2f6e0f64615e77d6a77456e1ce24d1f864277eb93b0d103f9841752",
+      "status": "FITTED_DNABERT_HEAD_CKKS_INTEGRATION_PASSED",
+      "threshold": 0.6,
+      "timing_ms": {
+        "decryption": 2.837000007275492,
+        "encrypted_evaluation": 51.49129999335855,
+        "encryption": 14.457900018896908,
+        "end_to_end_loopback": 1178.247099975124,
+        "key_generation": 1680.1777000073344
+      }
+    },
+    "status": "SUCCESS"
+  },
+  "created_at_utc": "2026-11-08T17:52:01.559036+00:00",
+  "disposition": "CONFLICT_REVIEW",
+  "evidence": {
+    "events": [
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E001",
+        "event_type": "RECORD_BEGIN",
+        "payload": {
+          "accession": "GCF_002242285.1",
+          "biosample": "SAMN02737302",
+          "domain": "bacteria",
+          "organism": "Salmonella enterica subsp. enterica serovar Newport str. CVM75_1280",
+          "tax_id": 1399776
+        },
+        "record_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS",
+        "schema_version": "helixguard-biological-event-v1",
+        "source": {
+          "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+          "annotation_software_version": "6.11",
+          "database": "NCBI_PGAP",
+          "evidence_basis": "curated_annotation",
+          "gff_sha256": "9672b362bad2b1101d3b6a0702fd125bf6ec2815d625c50c00b8160d37742551",
+          "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002242285.1/",
+          "release": "GCF_002242285.1-RS_2026_08_17",
+          "retrieved_at": "2026-11-08T17:58:20+05:30",
+          "source_package_sha256": "9ee1d42e669bf858c89aab7fbe059062465e5b79dac6b150d34d4f0c9410db6c"
+        }
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E002",
+        "event_type": "REGION_BEGIN",
+        "payload": {
+          "genomic_location": {
+            "accession": "GCF_002242285.1",
+            "contig_id": "NZ_JAMF01000019.1",
+            "coordinate_system": "1-based-inclusive",
+            "end": 221563,
+            "start": 1,
+            "strand": "."
+          },
+          "region_id": "NZ_JAMF01000019.1"
+        },
+        "record_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS",
+        "schema_version": "helixguard-biological-event-v1",
+        "source": {
+          "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+          "annotation_software_version": "6.11",
+          "database": "NCBI_PGAP",
+          "evidence_basis": "curated_annotation",
+          "gff_sha256": "9672b362bad2b1101d3b6a0702fd125bf6ec2815d625c50c00b8160d37742551",
+          "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002242285.1/",
+          "release": "GCF_002242285.1-RS_2026_08_17",
+          "retrieved_at": "2026-11-08T17:58:20+05:30",
+          "source_package_sha256": "9ee1d42e669bf858c89aab7fbe059062465e5b79dac6b150d34d4f0c9410db6c"
+        }
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E003",
+        "event_type": "CLUSTER_BEGIN",
+        "payload": {
+          "cluster_id": "NZ_JAMF01000019.1:SPI-1",
+          "genomic_location": {
+            "accession": "GCF_002242285.1",
+            "contig_id": "NZ_JAMF01000019.1",
+            "coordinate_system": "1-based-inclusive",
+            "end": 163703,
+            "start": 135414,
+            "strand": "."
+          }
+        },
+        "record_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS",
+        "schema_version": "helixguard-biological-event-v1",
+        "source": {
+          "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+          "annotation_software_version": "6.11",
+          "database": "NCBI_PGAP",
+          "evidence_basis": "curated_annotation",
+          "gff_sha256": "9672b362bad2b1101d3b6a0702fd125bf6ec2815d625c50c00b8160d37742551",
+          "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002242285.1/",
+          "release": "GCF_002242285.1-RS_2026_08_17",
+          "retrieved_at": "2026-11-08T17:58:20+05:30",
+          "source_package_sha256": "9ee1d42e669bf858c89aab7fbe059062465e5b79dac6b150d34d4f0c9410db6c"
+        }
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E004",
+        "event_type": "MECHANISM_BEGIN",
+        "payload": {
+          "mechanism_type": "type_iii_secretion_system",
+          "rule_id": "bacteria.t3ss.spi1.ncbi-pgap.v1"
+        },
+        "record_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS",
+        "schema_version": "helixguard-biological-event-v1",
+        "source": {
+          "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+          "annotation_software_version": "6.11",
+          "database": "NCBI_PGAP",
+          "evidence_basis": "curated_annotation",
+          "gff_sha256": "9672b362bad2b1101d3b6a0702fd125bf6ec2815d625c50c00b8160d37742551",
+          "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002242285.1/",
+          "release": "GCF_002242285.1-RS_2026_08_17",
+          "retrieved_at": "2026-11-08T17:58:20+05:30",
+          "source_package_sha256": "9ee1d42e669bf858c89aab7fbe059062465e5b79dac6b150d34d4f0c9410db6c"
+        }
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E005",
+        "event_type": "SOURCE_ASSERTION",
+        "payload": {
+          "assertion": "Exact NCBI PGAP CDS annotations satisfy the pinned role mapping",
+          "mapping_file": "t3ss_spi1_GCF_002242285.1_mapping_v1.json"
+        },
+        "record_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS",
+        "schema_version": "helixguard-biological-event-v1",
+        "source": {
+          "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+          "annotation_software_version": "6.11",
+          "database": "NCBI_PGAP",
+          "evidence_basis": "curated_annotation",
+          "gff_sha256": "9672b362bad2b1101d3b6a0702fd125bf6ec2815d625c50c00b8160d37742551",
+          "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002242285.1/",
+          "release": "GCF_002242285.1-RS_2026_08_17",
+          "retrieved_at": "2026-11-08T17:58:20+05:30",
+          "source_package_sha256": "9ee1d42e669bf858c89aab7fbe059062465e5b79dac6b150d34d4f0c9410db6c"
+        }
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E006",
+        "event_type": "CONTEXT_ASSERTION",
+        "payload": {
+          "context": "human-associated bacterial research screening",
+          "host_metadata": [
+            {
+              "name": "geo_loc_name",
+              "value": "USA: Washington"
+            },
+            {
+              "name": "collection_date",
+              "value": "1975"
+            },
+            {
+              "name": "strain",
+              "value": "CVM75_1280"
+            },
+            {
+              "name": "serovar",
+              "value": "Newport"
+            },
+            {
+              "name": "host",
+              "value": "Homo sapiens"
+            }
+          ]
+        },
+        "record_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS",
+        "schema_version": "helixguard-biological-event-v1",
+        "source": {
+          "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+          "annotation_software_version": "6.11",
+          "database": "NCBI_PGAP",
+          "evidence_basis": "curated_annotation",
+          "gff_sha256": "9672b362bad2b1101d3b6a0702fd125bf6ec2815d625c50c00b8160d37742551",
+          "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002242285.1/",
+          "release": "GCF_002242285.1-RS_2026_08_17",
+          "retrieved_at": "2026-11-08T17:58:20+05:30",
+          "source_package_sha256": "9ee1d42e669bf858c89aab7fbe059062465e5b79dac6b150d34d4f0c9410db6c"
+        }
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E007",
+        "event_type": "GENE_ANNOTATION",
+        "payload": {
+          "annotation_inference": "COORDINATES: similar to AA sequence:RefSeq:NP_461819.1",
+          "gene_id": "cds-WP_000848101.1",
+          "gene_symbol": "invG",
+          "genomic_location": {
+            "accession": "GCF_002242285.1",
+            "contig_id": "NZ_JAMF01000019.1",
+            "coordinate_system": "1-based-inclusive",
+            "end": 137102,
+            "start": 135414,
+            "strand": "+"
+          },
+          "locus_tag": "P700_RS12850",
+          "mechanism_role": "basal_body",
+          "product": "type III secretion system outer membrane ring protein InvG",
+          "protein_id": "WP_000848101.1"
+        },
+        "record_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS",
+        "schema_version": "helixguard-biological-event-v1",
+        "source": {
+          "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+          "annotation_software_version": "6.11",
+          "database": "NCBI_PGAP",
+          "evidence_basis": "curated_annotation",
+          "gff_sha256": "9672b362bad2b1101d3b6a0702fd125bf6ec2815d625c50c00b8160d37742551",
+          "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002242285.1/",
+          "release": "GCF_002242285.1-RS_2026_08_17",
+          "retrieved_at": "2026-11-08T17:58:20+05:30",
+          "source_package_sha256": "9ee1d42e669bf858c89aab7fbe059062465e5b79dac6b150d34d4f0c9410db6c"
+        }
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E008",
+        "event_type": "GENE_ANNOTATION",
+        "payload": {
+          "annotation_inference": "COORDINATES: similar to AA sequence:RefSeq:NP_461817.1",
+          "gene_id": "cds-WP_000927220.1",
+          "gene_symbol": "invA",
+          "genomic_location": {
+            "accession": "GCF_002242285.1",
+            "contig_id": "NZ_JAMF01000019.1",
+            "coordinate_system": "1-based-inclusive",
+            "end": 140299,
+            "start": 138242,
+            "strand": "+"
+          },
+          "locus_tag": "P700_RS12860",
+          "mechanism_role": "export_apparatus",
+          "product": "type III secretion system export apparatus protein InvA",
+          "protein_id": "WP_000927220.1"
+        },
+        "record_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS",
+        "schema_version": "helixguard-biological-event-v1",
+        "source": {
+          "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+          "annotation_software_version": "6.11",
+          "database": "NCBI_PGAP",
+          "evidence_basis": "curated_annotation",
+          "gff_sha256": "9672b362bad2b1101d3b6a0702fd125bf6ec2815d625c50c00b8160d37742551",
+          "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002242285.1/",
+          "release": "GCF_002242285.1-RS_2026_08_17",
+          "retrieved_at": "2026-11-08T17:58:20+05:30",
+          "source_package_sha256": "9ee1d42e669bf858c89aab7fbe059062465e5b79dac6b150d34d4f0c9410db6c"
+        }
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E009",
+        "event_type": "GENE_ANNOTATION",
+        "payload": {
+          "annotation_inference": "COORDINATES: similar to AA sequence:RefSeq:NP_461815.1",
+          "gene_id": "cds-WP_000856766.1",
+          "gene_symbol": "invC",
+          "genomic_location": {
+            "accession": "GCF_002242285.1",
+            "contig_id": "NZ_JAMF01000019.1",
+            "coordinate_system": "1-based-inclusive",
+            "end": 142022,
+            "start": 140727,
+            "strand": "+"
+          },
+          "locus_tag": "P700_RS12870",
+          "mechanism_role": "cytoplasmic_atpase",
+          "product": "SctN family type III secretion system ATPase InvC",
+          "protein_id": "WP_000856766.1"
+        },
+        "record_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS",
+        "schema_version": "helixguard-biological-event-v1",
+        "source": {
+          "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+          "annotation_software_version": "6.11",
+          "database": "NCBI_PGAP",
+          "evidence_basis": "curated_annotation",
+          "gff_sha256": "9672b362bad2b1101d3b6a0702fd125bf6ec2815d625c50c00b8160d37742551",
+          "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002242285.1/",
+          "release": "GCF_002242285.1-RS_2026_08_17",
+          "retrieved_at": "2026-11-08T17:58:20+05:30",
+          "source_package_sha256": "9ee1d42e669bf858c89aab7fbe059062465e5b79dac6b150d34d4f0c9410db6c"
+        }
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E010",
+        "event_type": "GENE_ANNOTATION",
+        "payload": {
+          "annotation_inference": "COORDINATES: similar to AA sequence:RefSeq:NP_461811.1",
+          "gene_id": "cds-WP_000526016.1",
+          "gene_symbol": "spaP",
+          "genomic_location": {
+            "accession": "GCF_002242285.1",
+            "contig_id": "NZ_JAMF01000019.1",
+            "coordinate_system": "1-based-inclusive",
+            "end": 145028,
+            "start": 144354,
+            "strand": "+"
+          },
+          "locus_tag": "P700_RS12890",
+          "mechanism_role": "export_apparatus",
+          "product": "SPI-1 type III secretion system export apparatus protein SpaP",
+          "protein_id": "WP_000526016.1"
+        },
+        "record_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS",
+        "schema_version": "helixguard-biological-event-v1",
+        "source": {
+          "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+          "annotation_software_version": "6.11",
+          "database": "NCBI_PGAP",
+          "evidence_basis": "curated_annotation",
+          "gff_sha256": "9672b362bad2b1101d3b6a0702fd125bf6ec2815d625c50c00b8160d37742551",
+          "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002242285.1/",
+          "release": "GCF_002242285.1-RS_2026_08_17",
+          "retrieved_at": "2026-11-08T17:58:20+05:30",
+          "source_package_sha256": "9ee1d42e669bf858c89aab7fbe059062465e5b79dac6b150d34d4f0c9410db6c"
+        }
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E011",
+        "event_type": "GENE_ANNOTATION",
+        "payload": {
+          "annotation_inference": "COORDINATES: similar to AA sequence:RefSeq:NP_461810.1",
+          "gene_id": "cds-WP_000342503.1",
+          "gene_symbol": "spaQ",
+          "genomic_location": {
+            "accession": "GCF_002242285.1",
+            "contig_id": "NZ_JAMF01000019.1",
+            "coordinate_system": "1-based-inclusive",
+            "end": 145314,
+            "start": 145054,
+            "strand": "+"
+          },
+          "locus_tag": "P700_RS12895",
+          "mechanism_role": "export_apparatus",
+          "product": "SPI-1 type III secretion system export apparatus protein SpaQ",
+          "protein_id": "WP_000342503.1"
+        },
+        "record_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS",
+        "schema_version": "helixguard-biological-event-v1",
+        "source": {
+          "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+          "annotation_software_version": "6.11",
+          "database": "NCBI_PGAP",
+          "evidence_basis": "curated_annotation",
+          "gff_sha256": "9672b362bad2b1101d3b6a0702fd125bf6ec2815d625c50c00b8160d37742551",
+          "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002242285.1/",
+          "release": "GCF_002242285.1-RS_2026_08_17",
+          "retrieved_at": "2026-11-08T17:58:20+05:30",
+          "source_package_sha256": "9ee1d42e669bf858c89aab7fbe059062465e5b79dac6b150d34d4f0c9410db6c"
+        }
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E012",
+        "event_type": "GENE_ANNOTATION",
+        "payload": {
+          "annotation_inference": "COORDINATES: similar to AA sequence:RefSeq:NP_461809.1",
+          "gene_id": "cds-WP_000498965.1",
+          "gene_symbol": "spaR",
+          "genomic_location": {
+            "accession": "GCF_002242285.1",
+            "contig_id": "NZ_JAMF01000019.1",
+            "coordinate_system": "1-based-inclusive",
+            "end": 146109,
+            "start": 145318,
+            "strand": "+"
+          },
+          "locus_tag": "P700_RS12900",
+          "mechanism_role": "export_apparatus",
+          "product": "SPI-1 type III secretion system export apparatus protein SpaR",
+          "protein_id": "WP_000498965.1"
+        },
+        "record_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS",
+        "schema_version": "helixguard-biological-event-v1",
+        "source": {
+          "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+          "annotation_software_version": "6.11",
+          "database": "NCBI_PGAP",
+          "evidence_basis": "curated_annotation",
+          "gff_sha256": "9672b362bad2b1101d3b6a0702fd125bf6ec2815d625c50c00b8160d37742551",
+          "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002242285.1/",
+          "release": "GCF_002242285.1-RS_2026_08_17",
+          "retrieved_at": "2026-11-08T17:58:20+05:30",
+          "source_package_sha256": "9ee1d42e669bf858c89aab7fbe059062465e5b79dac6b150d34d4f0c9410db6c"
+        }
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E013",
+        "event_type": "GENE_ANNOTATION",
+        "payload": {
+          "annotation_inference": "COORDINATES: similar to AA sequence:RefSeq:NP_461808.1",
+          "gene_id": "cds-WP_000097717.1",
+          "gene_symbol": "spaS",
+          "genomic_location": {
+            "accession": "GCF_002242285.1",
+            "contig_id": "NZ_JAMF01000019.1",
+            "coordinate_system": "1-based-inclusive",
+            "end": 147166,
+            "start": 146096,
+            "strand": "+"
+          },
+          "locus_tag": "P700_RS12905",
+          "mechanism_role": "export_apparatus",
+          "product": "SPI-1 type III secretion system export apparatus protein SpaS",
+          "protein_id": "WP_000097717.1"
+        },
+        "record_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS",
+        "schema_version": "helixguard-biological-event-v1",
+        "source": {
+          "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+          "annotation_software_version": "6.11",
+          "database": "NCBI_PGAP",
+          "evidence_basis": "curated_annotation",
+          "gff_sha256": "9672b362bad2b1101d3b6a0702fd125bf6ec2815d625c50c00b8160d37742551",
+          "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002242285.1/",
+          "release": "GCF_002242285.1-RS_2026_08_17",
+          "retrieved_at": "2026-11-08T17:58:20+05:30",
+          "source_package_sha256": "9ee1d42e669bf858c89aab7fbe059062465e5b79dac6b150d34d4f0c9410db6c"
+        }
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E014",
+        "event_type": "GENE_ANNOTATION",
+        "payload": {
+          "annotation_inference": "COORDINATES: similar to AA sequence:RefSeq:NP_461795.1",
+          "gene_id": "cds-WP_000450200.1",
+          "gene_symbol": "prgH",
+          "genomic_location": {
+            "accession": "GCF_002242285.1",
+            "contig_id": "NZ_JAMF01000019.1",
+            "coordinate_system": "1-based-inclusive",
+            "end": 162357,
+            "start": 161179,
+            "strand": "+"
+          },
+          "locus_tag": "P700_RS12970",
+          "mechanism_role": "basal_body",
+          "product": "type III secretion system inner membrane ring protein PrgH",
+          "protein_id": "WP_000450200.1"
+        },
+        "record_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS",
+        "schema_version": "helixguard-biological-event-v1",
+        "source": {
+          "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+          "annotation_software_version": "6.11",
+          "database": "NCBI_PGAP",
+          "evidence_basis": "curated_annotation",
+          "gff_sha256": "9672b362bad2b1101d3b6a0702fd125bf6ec2815d625c50c00b8160d37742551",
+          "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002242285.1/",
+          "release": "GCF_002242285.1-RS_2026_08_17",
+          "retrieved_at": "2026-11-08T17:58:20+05:30",
+          "source_package_sha256": "9ee1d42e669bf858c89aab7fbe059062465e5b79dac6b150d34d4f0c9410db6c"
+        }
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E015",
+        "event_type": "GENE_ANNOTATION",
+        "payload": {
+          "annotation_inference": "COORDINATES: similar to AA sequence:RefSeq:NP_461794.1",
+          "gene_id": "cds-WP_000235228.1",
+          "gene_symbol": "prgI",
+          "genomic_location": {
+            "accession": "GCF_002242285.1",
+            "contig_id": "NZ_JAMF01000019.1",
+            "coordinate_system": "1-based-inclusive",
+            "end": 162624,
+            "start": 162382,
+            "strand": "+"
+          },
+          "locus_tag": "P700_RS12975",
+          "mechanism_role": "needle_or_pilus",
+          "product": "type III secretion system needle filament protein PrgI",
+          "protein_id": "WP_000235228.1"
+        },
+        "record_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS",
+        "schema_version": "helixguard-biological-event-v1",
+        "source": {
+          "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+          "annotation_software_version": "6.11",
+          "database": "NCBI_PGAP",
+          "evidence_basis": "curated_annotation",
+          "gff_sha256": "9672b362bad2b1101d3b6a0702fd125bf6ec2815d625c50c00b8160d37742551",
+          "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002242285.1/",
+          "release": "GCF_002242285.1-RS_2026_08_17",
+          "retrieved_at": "2026-11-08T17:58:20+05:30",
+          "source_package_sha256": "9ee1d42e669bf858c89aab7fbe059062465e5b79dac6b150d34d4f0c9410db6c"
+        }
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E016",
+        "event_type": "GENE_ANNOTATION",
+        "payload": {
+          "annotation_inference": "COORDINATES: similar to AA sequence:RefSeq:NP_461793.1",
+          "gene_id": "cds-WP_000020431.1",
+          "gene_symbol": "prgJ",
+          "genomic_location": {
+            "accession": "GCF_002242285.1",
+            "contig_id": "NZ_JAMF01000019.1",
+            "coordinate_system": "1-based-inclusive",
+            "end": 162948,
+            "start": 162643,
+            "strand": "+"
+          },
+          "locus_tag": "P700_RS12980",
+          "mechanism_role": "needle_or_pilus",
+          "product": "type III secretion system inner rod protein PrgJ",
+          "protein_id": "WP_000020431.1"
+        },
+        "record_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS",
+        "schema_version": "helixguard-biological-event-v1",
+        "source": {
+          "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+          "annotation_software_version": "6.11",
+          "database": "NCBI_PGAP",
+          "evidence_basis": "curated_annotation",
+          "gff_sha256": "9672b362bad2b1101d3b6a0702fd125bf6ec2815d625c50c00b8160d37742551",
+          "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002242285.1/",
+          "release": "GCF_002242285.1-RS_2026_08_17",
+          "retrieved_at": "2026-11-08T17:58:20+05:30",
+          "source_package_sha256": "9ee1d42e669bf858c89aab7fbe059062465e5b79dac6b150d34d4f0c9410db6c"
+        }
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E017",
+        "event_type": "GENE_ANNOTATION",
+        "payload": {
+          "annotation_inference": "COORDINATES: similar to AA sequence:RefSeq:NP_461792.1",
+          "gene_id": "cds-WP_000621238.1",
+          "gene_symbol": "prgK",
+          "genomic_location": {
+            "accession": "GCF_002242285.1",
+            "contig_id": "NZ_JAMF01000019.1",
+            "coordinate_system": "1-based-inclusive",
+            "end": 163703,
+            "start": 162945,
+            "strand": "+"
+          },
+          "locus_tag": "P700_RS12985",
+          "mechanism_role": "basal_body",
+          "product": "type III secretion system inner membrane ring lipoprotein PrgK",
+          "protein_id": "WP_000621238.1"
+        },
+        "record_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS",
+        "schema_version": "helixguard-biological-event-v1",
+        "source": {
+          "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+          "annotation_software_version": "6.11",
+          "database": "NCBI_PGAP",
+          "evidence_basis": "curated_annotation",
+          "gff_sha256": "9672b362bad2b1101d3b6a0702fd125bf6ec2815d625c50c00b8160d37742551",
+          "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002242285.1/",
+          "release": "GCF_002242285.1-RS_2026_08_17",
+          "retrieved_at": "2026-11-08T17:58:20+05:30",
+          "source_package_sha256": "9ee1d42e669bf858c89aab7fbe059062465e5b79dac6b150d34d4f0c9410db6c"
+        }
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E018",
+        "event_type": "MECHANISM_END",
+        "payload": {},
+        "record_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS",
+        "schema_version": "helixguard-biological-event-v1",
+        "source": {
+          "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+          "annotation_software_version": "6.11",
+          "database": "NCBI_PGAP",
+          "evidence_basis": "curated_annotation",
+          "gff_sha256": "9672b362bad2b1101d3b6a0702fd125bf6ec2815d625c50c00b8160d37742551",
+          "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002242285.1/",
+          "release": "GCF_002242285.1-RS_2026_08_17",
+          "retrieved_at": "2026-11-08T17:58:20+05:30",
+          "source_package_sha256": "9ee1d42e669bf858c89aab7fbe059062465e5b79dac6b150d34d4f0c9410db6c"
+        }
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E019",
+        "event_type": "CLUSTER_END",
+        "payload": {},
+        "record_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS",
+        "schema_version": "helixguard-biological-event-v1",
+        "source": {
+          "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+          "annotation_software_version": "6.11",
+          "database": "NCBI_PGAP",
+          "evidence_basis": "curated_annotation",
+          "gff_sha256": "9672b362bad2b1101d3b6a0702fd125bf6ec2815d625c50c00b8160d37742551",
+          "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002242285.1/",
+          "release": "GCF_002242285.1-RS_2026_08_17",
+          "retrieved_at": "2026-11-08T17:58:20+05:30",
+          "source_package_sha256": "9ee1d42e669bf858c89aab7fbe059062465e5b79dac6b150d34d4f0c9410db6c"
+        }
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E020",
+        "event_type": "REGION_END",
+        "payload": {},
+        "record_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS",
+        "schema_version": "helixguard-biological-event-v1",
+        "source": {
+          "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+          "annotation_software_version": "6.11",
+          "database": "NCBI_PGAP",
+          "evidence_basis": "curated_annotation",
+          "gff_sha256": "9672b362bad2b1101d3b6a0702fd125bf6ec2815d625c50c00b8160d37742551",
+          "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002242285.1/",
+          "release": "GCF_002242285.1-RS_2026_08_17",
+          "retrieved_at": "2026-11-08T17:58:20+05:30",
+          "source_package_sha256": "9ee1d42e669bf858c89aab7fbe059062465e5b79dac6b150d34d4f0c9410db6c"
+        }
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E021",
+        "event_type": "RECORD_END",
+        "payload": {},
+        "record_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS",
+        "schema_version": "helixguard-biological-event-v1",
+        "source": {
+          "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+          "annotation_software_version": "6.11",
+          "database": "NCBI_PGAP",
+          "evidence_basis": "curated_annotation",
+          "gff_sha256": "9672b362bad2b1101d3b6a0702fd125bf6ec2815d625c50c00b8160d37742551",
+          "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002242285.1/",
+          "release": "GCF_002242285.1-RS_2026_08_17",
+          "retrieved_at": "2026-11-08T17:58:20+05:30",
+          "source_package_sha256": "9ee1d42e669bf858c89aab7fbe059062465e5b79dac6b150d34d4f0c9410db6c"
+        }
+      }
+    ],
+    "source_manifest_id": "d5d1f202a2007ca5257318f96526f79614c9de73ead6226df202bee6f41d3541",
+    "status": "SOURCE_BOUND_ACCESSION_MISMATCH"
+  },
+  "features": {
+    "dimension": 768,
+    "encoder_release_id": "zhihan1996/DNABERT-S@00e47f96cdea35e4b6f5df89e5419cbe47d490c6",
+    "manifest_sha256": "1c2a6c80a4dce42f1ccb0a9ce10c01318f25e0c0ec53307a60aaca5ccc71cbc7",
+    "pooling": "equal_mean_of_masked_token_mean_window_embeddings",
+    "status": "AVAILABLE",
+    "tokenizer_release_id": "zhihan1996/DNABERT-S@00e47f96cdea35e4b6f5df89e5419cbe47d490c6",
+    "vector_sha256": "d3b94064d473838c133d427203b1cd4b7e536fc8ba763adfbf488b2ee36469a4",
+    "windows": [
+      {
+        "contig_id": "NZ_CABMJQ010000001.1",
+        "coordinate_system": "0-based-half-open",
+        "embedding_sha256": "181041512a09e555937990f0236f32de0029cccc139c4abe610373872806ea55",
+        "end": 836,
+        "length": 836,
+        "selected_bases": 836,
+        "sha256": "35bd0c5152f82310ff05748497ee44756a0fd78b9b2f364b96277d6ed90e2fff",
+        "start": 0,
+        "status": "INCLUDED",
+        "token_count": 177,
+        "window_index": 0
+      },
+      {
+        "contig_id": "NZ_CABMJQ010000010.1",
+        "coordinate_system": "0-based-half-open",
+        "embedding_sha256": "bf5f5bdd21b5a97dcda09d0d60cdf7b353f4eed29adc755f8b77ff77227966c3",
+        "end": 6000,
+        "length": 2000,
+        "selected_bases": 2000,
+        "sha256": "1f78517e9fe75d9d92deda12fc618137152dce396cf27307f5647e1e036d7195",
+        "start": 4000,
+        "status": "INCLUDED",
+        "token_count": 403,
+        "window_index": 1
+      },
+      {
+        "contig_id": "NZ_CABMJQ010000011.1",
+        "coordinate_system": "0-based-half-open",
+        "embedding_sha256": "c2f25b7d50f471b438c37730af2f3f7e6b3d8f42e622b0646dd1f9f4a77ffcd4",
+        "end": 66000,
+        "length": 2000,
+        "selected_bases": 2000,
+        "sha256": "7bff3c44d03f88d5dbab0327aab4799ad3cde457376e985f0579a7dbee8f4ad6",
+        "start": 64000,
+        "status": "INCLUDED",
+        "token_count": 405,
+        "window_index": 2
+      },
+      {
+        "contig_id": "NZ_CABMJQ010000012.1",
+        "coordinate_system": "0-based-half-open",
+        "embedding_sha256": "c920701829a736c92cbfd84fa52bed98d6bdf1070b2d07b435956b9ee5031c29",
+        "end": 51616,
+        "length": 2000,
+        "selected_bases": 2000,
+        "sha256": "ca2be22487d190d06f906d708fae5b354ac009302ad7411d9b8c2ae19f0cac35",
+        "start": 49616,
+        "status": "INCLUDED",
+        "token_count": 419,
+        "window_index": 3
+      },
+      {
+        "contig_id": "NZ_CABMJQ010000013.1",
+        "coordinate_system": "0-based-half-open",
+        "embedding_sha256": "8327f6ff730badc5baebba02a15e78f2f7c4786aed7f95de80147f0e26d58731",
+        "end": 89025,
+        "length": 2000,
+        "selected_bases": 2000,
+        "sha256": "2f3422fa14ed51568602bed82556e2ca5a9e349d87c1fad2d958212d820d7a60",
+        "start": 87025,
+        "status": "INCLUDED",
+        "token_count": 418,
+        "window_index": 4
+      },
+      {
+        "contig_id": "NZ_CABMJQ010000014.1",
+        "coordinate_system": "0-based-half-open",
+        "embedding_sha256": "6fa16a1860526a8e2664b315f0e84c659a913b7b54512820e2411472f2e58525",
+        "end": 26000,
+        "length": 2000,
+        "selected_bases": 2000,
+        "sha256": "077398bf9e7f250e9dd2b2fa52062ba2d6ab548c8610430852aa14e1bc20012f",
+        "start": 24000,
+        "status": "INCLUDED",
+        "token_count": 407,
+        "window_index": 5
+      },
+      {
+        "contig_id": "NZ_CABMJQ010000014.1",
+        "coordinate_system": "0-based-half-open",
+        "embedding_sha256": "2cf0c6df9ae35bc6071ba59d130939d335ffaff8576577d89bb5bd5c086bb61c",
+        "end": 172000,
+        "length": 2000,
+        "selected_bases": 2000,
+        "sha256": "a3c07cd9441733e846e9c82e78c07def09570b7f321b82dd962ff8771ce66512",
+        "start": 170000,
+        "status": "INCLUDED",
+        "token_count": 416,
+        "window_index": 6
+      },
+      {
+        "contig_id": "NZ_CABMJQ010000014.1",
+        "coordinate_system": "0-based-half-open",
+        "embedding_sha256": "3e95a9447778818ddf483338addc52492347b47d9ad8b7fa87be4a35018c44b3",
+        "end": 316000,
+        "length": 2000,
+        "selected_bases": 2000,
+        "sha256": "505f3d5611d0114db9a115e0c6a84bcf9071f9dd30dd2a6ef99fb910a7e72f20",
+        "start": 314000,
+        "status": "INCLUDED",
+        "token_count": 416,
+        "window_index": 7
+      },
+      {
+        "contig_id": "NZ_CABMJQ010000015.1",
+        "coordinate_system": "0-based-half-open",
+        "embedding_sha256": "649de185d5079f7b89c8ab345f18f06e575fa809c81977763a45f3c355e9b230",
+        "end": 91988,
+        "length": 2000,
+        "selected_bases": 2000,
+        "sha256": "df4970fc120ae29acce05bba7af6a202639e8859ae940fc2fdfe5a98b9da410e",
+        "start": 89988,
+        "status": "INCLUDED",
+        "token_count": 413,
+        "window_index": 8
+      },
+      {
+        "contig_id": "NZ_CABMJQ010000015.1",
+        "coordinate_system": "0-based-half-open",
+        "embedding_sha256": "099f07b0cc1cb1e82ff4394a7d963cf86e66570a554ce33a52a538bfa6ca76b8",
+        "end": 235988,
+        "length": 2000,
+        "selected_bases": 2000,
+        "sha256": "1abec27cc7287a1071bf5fa3df799aac7552a5086c8d4ac81ab261f9daa8878f",
+        "start": 233988,
+        "status": "INCLUDED",
+        "token_count": 419,
+        "window_index": 9
+      },
+      {
+        "contig_id": "NZ_CABMJQ010000016.1",
+        "coordinate_system": "0-based-half-open",
+        "embedding_sha256": "0ee85aac9f39e5a2cef347d020489e50f4a609673a1470e74845db98b98c9568",
+        "end": 89607,
+        "length": 2000,
+        "selected_bases": 2000,
+        "sha256": "560e63ef4a214c2c6ba94f22c548a24b81a04b8a24ca7606815a6f957145afa0",
+        "start": 87607,
+        "status": "INCLUDED",
+        "token_count": 410,
+        "window_index": 10
+      },
+      {
+        "contig_id": "NZ_CABMJQ010000016.1",
+        "coordinate_system": "0-based-half-open",
+        "embedding_sha256": "9d92f645d5fdb1286b169c2808872733ca3225d19e46cdb1309cb2c094da0f7b",
+        "end": 230970,
+        "length": 2000,
+        "selected_bases": 2000,
+        "sha256": "9a640762061cfdacfa1205ad4e4ee18cdd8445c688a76a149e444b93ea97c5cc",
+        "start": 228970,
+        "status": "INCLUDED",
+        "token_count": 400,
+        "window_index": 11
+      },
+      {
+        "contig_id": "NZ_CABMJQ010000016.1",
+        "coordinate_system": "0-based-half-open",
+        "embedding_sha256": "6253f4b978ef47a4bb09faea0132047c3c424f641857ef96e21832bf8b830e77",
+        "end": 372530,
+        "length": 2000,
+        "selected_bases": 2000,
+        "sha256": "88fb19634514e3f9c7cdb247d4584febb61c6464cc53a3e08035efbe70b50357",
+        "start": 370530,
+        "status": "INCLUDED",
+        "token_count": 414,
+        "window_index": 12
+      },
+      {
+        "contig_id": "NZ_CABMJQ010000016.1",
+        "coordinate_system": "0-based-half-open",
+        "embedding_sha256": "d41eb8985258ec0363da4ea77981ace6d68fdd881619d93a8746bfe6db4f8f49",
+        "end": 515616,
+        "length": 2000,
+        "selected_bases": 2000,
+        "sha256": "a7f42372ee3306591f296b95c78041cd36f534caf412ea62f7c0709a1a09d784",
+        "start": 513616,
+        "status": "INCLUDED",
+        "token_count": 403,
+        "window_index": 13
+      },
+      {
+        "contig_id": "NZ_CABMJQ010000016.1",
+        "coordinate_system": "0-based-half-open",
+        "embedding_sha256": "506a73cd1156b595fd1030f3d82333298fd928c478e7028e06277751e50a66dc",
+        "end": 657576,
+        "length": 2000,
+        "selected_bases": 2000,
+        "sha256": "fdd7a94f11238908136c39011f0c2c3683dd4a6e73d667cbb37c177886e948a0",
+        "start": 655576,
+        "status": "INCLUDED",
+        "token_count": 414,
+        "window_index": 14
+      },
+      {
+        "contig_id": "NZ_CABMJQ010000016.1",
+        "coordinate_system": "0-based-half-open",
+        "embedding_sha256": "ec8c25899e49bb49fcf0a0293a1c388058eaee49fe5352955f2a45c5f8ff4cec",
+        "end": 800367,
+        "length": 871,
+        "selected_bases": 871,
+        "sha256": "70f978dabf23ab9e330f81e983842ca17907e6fd48225e01c04c05584fa446b9",
+        "start": 799496,
+        "status": "INCLUDED",
+        "token_count": 184,
+        "window_index": 15
+      }
+    ]
+  },
+  "limitations": [
+    "Research screening prototype; not a clinical diagnosis",
+    "The frozen logistic probability is not calibrated",
+    "PDA completeness is not a pathogen label",
+    "Deliberately constructed conflict: the real neural record and real T3SS package belong to different accessions; this is not a naturally observed contradiction",
+    "T3SS PDA completeness is evidence-structure validation, not a pathogen label"
+  ],
+  "model": {
+    "calibration_status": "NOT_CALIBRATED",
+    "head_sha256": "09e6fbf6ba49513c0f7a5bc7e476f26c0d627b6d8efc05b6e232ffeb363d344b",
+    "raw_probability": 0.10693674602070082,
+    "release_id": "capstone-dnabert-s-logistic-v1",
+    "status": "AVAILABLE",
+    "threshold": 0.6,
+    "threshold_decision": "NON_PATHOGEN_CAPACITY_HUMAN_CONTEXT",
+    "uncertainty_status": "NOT_AVAILABLE"
+  },
+  "pda": {
+    "comparators": {
+      "FLAT_RULES": {
+        "events_processed": 21,
+        "findings": [],
+        "maximum_stack_depth": 0,
+        "required_roles_found": [
+          "basal_body",
+          "cytoplasmic_atpase",
+          "export_apparatus",
+          "needle_or_pilus"
+        ],
+        "required_roles_missing": [],
+        "rule_id": "bacteria.t3ss.spi1.ncbi-pgap.v1",
+        "rule_version": "1.0.0",
+        "status": "FORMALLY_COMPLETE",
+        "trace": [],
+        "variant": "FLAT_RULES"
+      },
+      "FSM": {
+        "events_processed": 21,
+        "findings": [],
+        "maximum_stack_depth": 0,
+        "required_roles_found": [
+          "basal_body",
+          "cytoplasmic_atpase",
+          "export_apparatus",
+          "needle_or_pilus"
+        ],
+        "required_roles_missing": [],
+        "rule_id": "bacteria.t3ss.spi1.ncbi-pgap.v1",
+        "rule_version": "1.0.0",
+        "status": "FORMALLY_COMPLETE",
+        "trace": [],
+        "variant": "FSM"
+      },
+      "FULL_PDA": {
+        "events_processed": 21,
+        "findings": [],
+        "maximum_stack_depth": 4,
+        "required_roles_found": [
+          "basal_body",
+          "cytoplasmic_atpase",
+          "export_apparatus",
+          "needle_or_pilus"
+        ],
+        "required_roles_missing": [],
+        "rule_id": "bacteria.t3ss.spi1.ncbi-pgap.v1",
+        "rule_version": "1.0.0",
+        "status": "FORMALLY_COMPLETE",
+        "trace": [
+          {
+            "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E001",
+            "event_index": 0,
+            "event_type": "RECORD_BEGIN",
+            "operation": "PUSH_RECORD",
+            "outcome": "PASS",
+            "stack_after": [
+              "record"
+            ],
+            "stack_before": []
+          },
+          {
+            "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E002",
+            "event_index": 1,
+            "event_type": "REGION_BEGIN",
+            "operation": "PUSH_REGION",
+            "outcome": "PASS",
+            "stack_after": [
+              "record",
+              "region"
+            ],
+            "stack_before": [
+              "record"
+            ]
+          },
+          {
+            "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E003",
+            "event_index": 2,
+            "event_type": "CLUSTER_BEGIN",
+            "operation": "PUSH_CLUSTER",
+            "outcome": "PASS",
+            "stack_after": [
+              "record",
+              "region",
+              "cluster"
+            ],
+            "stack_before": [
+              "record",
+              "region"
+            ]
+          },
+          {
+            "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E004",
+            "event_index": 3,
+            "event_type": "MECHANISM_BEGIN",
+            "operation": "PUSH_MECHANISM",
+            "outcome": "PASS",
+            "stack_after": [
+              "record",
+              "region",
+              "cluster",
+              "mechanism"
+            ],
+            "stack_before": [
+              "record",
+              "region",
+              "cluster"
+            ]
+          },
+          {
+            "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E005",
+            "event_index": 4,
+            "event_type": "SOURCE_ASSERTION",
+            "operation": "BIND_SOURCE",
+            "outcome": "PASS",
+            "stack_after": [
+              "record",
+              "region",
+              "cluster",
+              "mechanism"
+            ],
+            "stack_before": [
+              "record",
+              "region",
+              "cluster",
+              "mechanism"
+            ]
+          },
+          {
+            "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E006",
+            "event_index": 5,
+            "event_type": "CONTEXT_ASSERTION",
+            "operation": "BIND_CONTEXT",
+            "outcome": "PASS",
+            "stack_after": [
+              "record",
+              "region",
+              "cluster",
+              "mechanism"
+            ],
+            "stack_before": [
+              "record",
+              "region",
+              "cluster",
+              "mechanism"
+            ]
+          },
+          {
+            "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E007",
+            "event_index": 6,
+            "event_type": "GENE_ANNOTATION",
+            "operation": "BIND_GENE_ROLE",
+            "outcome": "PASS",
+            "stack_after": [
+              "record",
+              "region",
+              "cluster",
+              "mechanism"
+            ],
+            "stack_before": [
+              "record",
+              "region",
+              "cluster",
+              "mechanism"
+            ]
+          },
+          {
+            "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E008",
+            "event_index": 7,
+            "event_type": "GENE_ANNOTATION",
+            "operation": "BIND_GENE_ROLE",
+            "outcome": "PASS",
+            "stack_after": [
+              "record",
+              "region",
+              "cluster",
+              "mechanism"
+            ],
+            "stack_before": [
+              "record",
+              "region",
+              "cluster",
+              "mechanism"
+            ]
+          },
+          {
+            "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E009",
+            "event_index": 8,
+            "event_type": "GENE_ANNOTATION",
+            "operation": "BIND_GENE_ROLE",
+            "outcome": "PASS",
+            "stack_after": [
+              "record",
+              "region",
+              "cluster",
+              "mechanism"
+            ],
+            "stack_before": [
+              "record",
+              "region",
+              "cluster",
+              "mechanism"
+            ]
+          },
+          {
+            "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E010",
+            "event_index": 9,
+            "event_type": "GENE_ANNOTATION",
+            "operation": "BIND_GENE_ROLE",
+            "outcome": "PASS",
+            "stack_after": [
+              "record",
+              "region",
+              "cluster",
+              "mechanism"
+            ],
+            "stack_before": [
+              "record",
+              "region",
+              "cluster",
+              "mechanism"
+            ]
+          },
+          {
+            "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E011",
+            "event_index": 10,
+            "event_type": "GENE_ANNOTATION",
+            "operation": "BIND_GENE_ROLE",
+            "outcome": "PASS",
+            "stack_after": [
+              "record",
+              "region",
+              "cluster",
+              "mechanism"
+            ],
+            "stack_before": [
+              "record",
+              "region",
+              "cluster",
+              "mechanism"
+            ]
+          },
+          {
+            "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E012",
+            "event_index": 11,
+            "event_type": "GENE_ANNOTATION",
+            "operation": "BIND_GENE_ROLE",
+            "outcome": "PASS",
+            "stack_after": [
+              "record",
+              "region",
+              "cluster",
+              "mechanism"
+            ],
+            "stack_before": [
+              "record",
+              "region",
+              "cluster",
+              "mechanism"
+            ]
+          },
+          {
+            "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E013",
+            "event_index": 12,
+            "event_type": "GENE_ANNOTATION",
+            "operation": "BIND_GENE_ROLE",
+            "outcome": "PASS",
+            "stack_after": [
+              "record",
+              "region",
+              "cluster",
+              "mechanism"
+            ],
+            "stack_before": [
+              "record",
+              "region",
+              "cluster",
+              "mechanism"
+            ]
+          },
+          {
+            "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E014",
+            "event_index": 13,
+            "event_type": "GENE_ANNOTATION",
+            "operation": "BIND_GENE_ROLE",
+            "outcome": "PASS",
+            "stack_after": [
+              "record",
+              "region",
+              "cluster",
+              "mechanism"
+            ],
+            "stack_before": [
+              "record",
+              "region",
+              "cluster",
+              "mechanism"
+            ]
+          },
+          {
+            "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E015",
+            "event_index": 14,
+            "event_type": "GENE_ANNOTATION",
+            "operation": "BIND_GENE_ROLE",
+            "outcome": "PASS",
+            "stack_after": [
+              "record",
+              "region",
+              "cluster",
+              "mechanism"
+            ],
+            "stack_before": [
+              "record",
+              "region",
+              "cluster",
+              "mechanism"
+            ]
+          },
+          {
+            "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E016",
+            "event_index": 15,
+            "event_type": "GENE_ANNOTATION",
+            "operation": "BIND_GENE_ROLE",
+            "outcome": "PASS",
+            "stack_after": [
+              "record",
+              "region",
+              "cluster",
+              "mechanism"
+            ],
+            "stack_before": [
+              "record",
+              "region",
+              "cluster",
+              "mechanism"
+            ]
+          },
+          {
+            "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E017",
+            "event_index": 16,
+            "event_type": "GENE_ANNOTATION",
+            "operation": "BIND_GENE_ROLE",
+            "outcome": "PASS",
+            "stack_after": [
+              "record",
+              "region",
+              "cluster",
+              "mechanism"
+            ],
+            "stack_before": [
+              "record",
+              "region",
+              "cluster",
+              "mechanism"
+            ]
+          },
+          {
+            "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E018",
+            "event_index": 17,
+            "event_type": "MECHANISM_END",
+            "operation": "POP_MECHANISM",
+            "outcome": "PASS",
+            "stack_after": [
+              "record",
+              "region",
+              "cluster"
+            ],
+            "stack_before": [
+              "record",
+              "region",
+              "cluster",
+              "mechanism"
+            ]
+          },
+          {
+            "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E019",
+            "event_index": 18,
+            "event_type": "CLUSTER_END",
+            "operation": "POP_CLUSTER",
+            "outcome": "PASS",
+            "stack_after": [
+              "record",
+              "region"
+            ],
+            "stack_before": [
+              "record",
+              "region",
+              "cluster"
+            ]
+          },
+          {
+            "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E020",
+            "event_index": 19,
+            "event_type": "REGION_END",
+            "operation": "POP_REGION",
+            "outcome": "PASS",
+            "stack_after": [
+              "record"
+            ],
+            "stack_before": [
+              "record",
+              "region"
+            ]
+          },
+          {
+            "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E021",
+            "event_index": 20,
+            "event_type": "RECORD_END",
+            "operation": "POP_RECORD",
+            "outcome": "PASS",
+            "stack_after": [],
+            "stack_before": [
+              "record"
+            ]
+          }
+        ],
+        "variant": "FULL_PDA"
+      },
+      "STACK_DISABLED": {
+        "events_processed": 21,
+        "findings": [],
+        "maximum_stack_depth": 0,
+        "required_roles_found": [
+          "basal_body",
+          "cytoplasmic_atpase",
+          "export_apparatus",
+          "needle_or_pilus"
+        ],
+        "required_roles_missing": [],
+        "rule_id": "bacteria.t3ss.spi1.ncbi-pgap.v1",
+        "rule_version": "1.0.0",
+        "status": "FORMALLY_COMPLETE",
+        "trace": [],
+        "variant": "STACK_DISABLED"
+      }
+    },
+    "rule_id": "bacteria.t3ss.spi1.ncbi-pgap.v1",
+    "rule_pack_version": "1.0.0",
+    "status": "FORMALLY_COMPLETE",
+    "trace": [
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E001",
+        "event_index": 0,
+        "event_type": "RECORD_BEGIN",
+        "operation": "PUSH_RECORD",
+        "outcome": "PASS",
+        "stack_after": [
+          "record"
+        ],
+        "stack_before": []
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E002",
+        "event_index": 1,
+        "event_type": "REGION_BEGIN",
+        "operation": "PUSH_REGION",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region"
+        ],
+        "stack_before": [
+          "record"
+        ]
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E003",
+        "event_index": 2,
+        "event_type": "CLUSTER_BEGIN",
+        "operation": "PUSH_CLUSTER",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region",
+          "cluster"
+        ],
+        "stack_before": [
+          "record",
+          "region"
+        ]
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E004",
+        "event_index": 3,
+        "event_type": "MECHANISM_BEGIN",
+        "operation": "PUSH_MECHANISM",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ],
+        "stack_before": [
+          "record",
+          "region",
+          "cluster"
+        ]
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E005",
+        "event_index": 4,
+        "event_type": "SOURCE_ASSERTION",
+        "operation": "BIND_SOURCE",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ],
+        "stack_before": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ]
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E006",
+        "event_index": 5,
+        "event_type": "CONTEXT_ASSERTION",
+        "operation": "BIND_CONTEXT",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ],
+        "stack_before": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ]
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E007",
+        "event_index": 6,
+        "event_type": "GENE_ANNOTATION",
+        "operation": "BIND_GENE_ROLE",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ],
+        "stack_before": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ]
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E008",
+        "event_index": 7,
+        "event_type": "GENE_ANNOTATION",
+        "operation": "BIND_GENE_ROLE",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ],
+        "stack_before": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ]
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E009",
+        "event_index": 8,
+        "event_type": "GENE_ANNOTATION",
+        "operation": "BIND_GENE_ROLE",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ],
+        "stack_before": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ]
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E010",
+        "event_index": 9,
+        "event_type": "GENE_ANNOTATION",
+        "operation": "BIND_GENE_ROLE",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ],
+        "stack_before": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ]
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E011",
+        "event_index": 10,
+        "event_type": "GENE_ANNOTATION",
+        "operation": "BIND_GENE_ROLE",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ],
+        "stack_before": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ]
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E012",
+        "event_index": 11,
+        "event_type": "GENE_ANNOTATION",
+        "operation": "BIND_GENE_ROLE",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ],
+        "stack_before": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ]
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E013",
+        "event_index": 12,
+        "event_type": "GENE_ANNOTATION",
+        "operation": "BIND_GENE_ROLE",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ],
+        "stack_before": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ]
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E014",
+        "event_index": 13,
+        "event_type": "GENE_ANNOTATION",
+        "operation": "BIND_GENE_ROLE",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ],
+        "stack_before": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ]
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E015",
+        "event_index": 14,
+        "event_type": "GENE_ANNOTATION",
+        "operation": "BIND_GENE_ROLE",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ],
+        "stack_before": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ]
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E016",
+        "event_index": 15,
+        "event_type": "GENE_ANNOTATION",
+        "operation": "BIND_GENE_ROLE",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ],
+        "stack_before": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ]
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E017",
+        "event_index": 16,
+        "event_type": "GENE_ANNOTATION",
+        "operation": "BIND_GENE_ROLE",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ],
+        "stack_before": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ]
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E018",
+        "event_index": 17,
+        "event_type": "MECHANISM_END",
+        "operation": "POP_MECHANISM",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region",
+          "cluster"
+        ],
+        "stack_before": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ]
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E019",
+        "event_index": 18,
+        "event_type": "CLUSTER_END",
+        "operation": "POP_CLUSTER",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region"
+        ],
+        "stack_before": [
+          "record",
+          "region",
+          "cluster"
+        ]
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E020",
+        "event_index": 19,
+        "event_type": "REGION_END",
+        "operation": "POP_REGION",
+        "outcome": "PASS",
+        "stack_after": [
+          "record"
+        ],
+        "stack_before": [
+          "record",
+          "region"
+        ]
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E021",
+        "event_index": 20,
+        "event_type": "RECORD_END",
+        "operation": "POP_RECORD",
+        "outcome": "PASS",
+        "stack_after": [],
+        "stack_before": [
+          "record"
+        ]
+      }
+    ]
+  },
+  "record": {
+    "accession": "GCF_902386685.1",
+    "bases": 2134779,
+    "contigs": 16,
+    "host_context": "human-associated research screen",
+    "input_sha256": "b233eb60e75f991774aeac759320d0e4e6a5fb37625eac687dcff4af5d492556",
+    "record_id": "review3-conflict-GCF_902386685.1"
+  },
+  "requires_review": true,
+  "route": {
+    "preprocessing_contract": "helixguard-bacterial-dna-v1",
+    "reason": "Bacterial DNA is the only enabled capstone domain.",
+    "route": "bacterial_dna",
+    "status": "VALIDATED_BACTERIAL_ROUTE"
+  },
+  "schema_version": "helixguard-analysis-report-v1"
+}

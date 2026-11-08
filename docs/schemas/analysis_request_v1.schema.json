@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://helixguard.local/schemas/analysis_request_v1.schema.json",
+  "title": "HelixGuard bacterial analysis request v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "record_id", "domain", "molecule_type", "host_context", "fasta_text"],
+  "properties": {
+    "schema_version": {"const": "helixguard-analysis-request-v1"},
+    "record_id": {"type": "string", "minLength": 1},
+    "domain": {"enum": ["bacteria", "virus", "fungi"]},
+    "molecule_type": {"enum": ["DNA", "RNA"]},
+    "host_context": {"type": "string", "minLength": 1},
+    "fasta_text": {"type": "string", "minLength": 1},
+    "accession": {"type": ["string", "null"], "pattern": "^(GCF|GCA)_[0-9]+\\.[0-9]+$"},
+    "taxon_id": {"type": ["string", "null"], "minLength": 1},
+    "taxon_name": {"type": ["string", "null"], "minLength": 1},
+    "isolate_or_strain": {"type": ["string", "null"], "minLength": 1},
+    "pgap_gff3": {"type": ["string", "null"]},
+    "annotation_metadata": {"type": ["object", "null"]},
+    "amrfinder_tsv": {"type": ["string", "null"]},
+    "evidence_role_mapping": {"type": ["object", "null"]}
+  }
+}

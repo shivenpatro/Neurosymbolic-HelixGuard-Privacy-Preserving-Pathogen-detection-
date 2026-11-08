@@ -1,0 +1,11 @@
+{
+  "accession": "GCF_002242285.1",
+  "ckks_prediction_agreement": true,
+  "feature_maximum_absolute_error": 0.0,
+  "raw_probability": 0.993099100101003,
+  "report_hashes": {
+    "report.json": "11362362e1fd43ba67f4b1496f4bbaa6bdf4c8857dd788a769a7025e35db71e7",
+    "report.md": "850559a05520cc460b9659e58a278093bdfd1197de9fcd0a8747bd60313cdb98"
+  },
+  "status": "PASS"
+}

@@ -1,0 +1,13 @@
+{
+  "access_events": 0,
+  "blocking_reason": "No actual custodian appointment or owner custody authorization exists.",
+  "custody_status": "PROPOSED_NOT_CUSTODY_VERIFIED",
+  "eligibility_ledger_sha256": "61e74519e0080a2cc847354c2c9ab4cc4040ddb8b881f6ffb1ad7030dc20c725",
+  "eligibility_ledger_version": "helixguard-eligibility-ledger-v1",
+  "evaluation_custodian": "NOT_APPOINTED",
+  "owner_authorization": "NOT_AVAILABLE",
+  "schema_version": "helixguard-sealed-test-custody-status-v1",
+  "sealed_test_manifest_sha256": "bbfbe175aaef9f88b977ccdace4f8b1323703ddadd3262e85faddf6ce2c2a2c0",
+  "sealed_test_record_count": 200,
+  "test_outcomes_accessed": false
+}

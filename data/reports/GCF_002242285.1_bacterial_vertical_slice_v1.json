@@ -1,0 +1,587 @@
+{
+  "artifacts": {
+    "ckks_receipt_path": "data/reports/GCF_002242285.1_ckks_receipt_v1.json",
+    "ckks_receipt_sha256": "214f977c3a9a5f4922ef90b0a68ed7e53589f1d977a7d00e4f0692c385316cc6",
+    "events_path": "data/evidence/bundles/GCF_002242285.1_spi1_t3ss_events_v1.json",
+    "events_sha256": "8ed7bab74a4de2caefa932fe4c20ede29b98450b8386f9ab75f7b169a0323fbe",
+    "evidence_receipt_path": "data/evidence/bundles/GCF_002242285.1_spi1_t3ss_receipt_v1.json",
+    "evidence_receipt_sha256": "d5d1f202a2007ca5257318f96526f79614c9de73ead6226df202bee6f41d3541"
+  },
+  "ckks_receipt": {
+    "absolute_error": 1.5292699151459033e-06,
+    "artifact_identity": {
+      "encoder_revision": "00e47f96cdea35e4b6f5df89e5419cbe47d490c6",
+      "feature_matrix_sha256": "dabc73c00e01bff61706ceb0e5426b8f54233556e91db1eb19491689bb2261e2",
+      "head_sha256": "09e6fbf6ba49513c0f7a5bc7e476f26c0d627b6d8efc05b6e232ffeb363d344b",
+      "normalization_sha256": "5a8b263d3b540a5e6fc895dbb17f4ce23b2556b2db71af030a4b390370ced7f6",
+      "standardized_vector_sha256": "485194bf3cc2ef8756336926c2b1a38cc4b4c226985436c9ee62ec58bd98aabb",
+      "training_receipt_sha256": "494fe64b37c980fda0d5e130a4fcbfa72579b79b08c06a796052337909fad640"
+    },
+    "ckks_decrypted_logit": 4.969181351275105,
+    "ckks_probability": 0.9930991187196978,
+    "client_process_id": 127300,
+    "created_at_utc": "2026-11-08T12:41:52.967802+00:00",
+    "data_classification": "BIOLOGICAL_DNABERT_S_REPRESENTATION",
+    "dimension": 768,
+    "head_version": "capstone-dnabert-s-logistic-v1",
+    "library": {
+      "name": "TenSEAL",
+      "version": "0.3.18"
+    },
+    "limitations": [
+      "Research integration over one precomputed development representation, not a clinical service",
+      "This accession is a training-set member and is an architecture demonstration only, not performance evidence",
+      "DNABERT feature extraction and train-derived standardization occur on the client before encryption",
+      "The fitted linear head is plaintext on the evaluation server; the representation and result remain encrypted in transit/evaluation",
+      "Local loopback demonstration without authentication, TLS or production key lifecycle",
+      "No raw sequence, representation vector, ciphertext or secret key is persisted in the receipt"
+    ],
+    "operation": "encrypted_standardized_dnabert_vector_dot_fitted_plaintext_head_plus_bias",
+    "plaintext_logit": 4.96918288054502,
+    "plaintext_probability": 0.9930991292001727,
+    "prediction_agreement": true,
+    "process_boundary": "SEPARATE_LOCAL_LOOPBACK_PROCESSES",
+    "protocol_version": "helixguard-ckks-capstone-v1",
+    "record": {
+      "accession": "GCF_002242285.1",
+      "mapped_label": "PATHOGEN_CAPACITY_HUMAN_CONTEXT",
+      "source_label": "Pathogenic",
+      "split": "train",
+      "test_record": false,
+      "training_member": true
+    },
+    "schema_version": "helixguard-capstone-ckks-integration-v1",
+    "sealed_test_accessed": false,
+    "secret_or_raw_vector_persisted": false,
+    "serialized_sizes_bytes": {
+      "ciphertext_vector": 331392,
+      "encrypted_response": 235136,
+      "public_context": 33894733,
+      "request_payload": 45635238,
+      "response_payload": 314129
+    },
+    "server_decryption_attempt": "REJECTED_NO_SECRET_KEY",
+    "server_process_id": 145804,
+    "server_secret_key_present": false,
+    "status": "FITTED_DNABERT_HEAD_CKKS_INTEGRATION_PASSED",
+    "threshold": 0.6,
+    "timing_ms": {
+      "decryption": 1.3019999605603516,
+      "encrypted_evaluation": 17.017999954987317,
+      "encryption": 4.432299989275634,
+      "end_to_end_loopback": 419.80520001379773,
+      "key_generation": 535.123800043948
+    }
+  },
+  "model_response": {
+    "audit": {
+      "created_at": null,
+      "run_reference": "data/reports/GCF_002242285.1_bacterial_vertical_slice_v1.json"
+    },
+    "component_identity": {
+      "classifier_artifact_id": "dnabert_s_logistic_weights.npy",
+      "classifier_artifact_sha256": "09e6fbf6ba49513c0f7a5bc7e476f26c0d627b6d8efc05b6e232ffeb363d344b",
+      "classifier_family": "LOGISTIC_REGRESSION",
+      "classifier_status": "VALIDATED",
+      "component_name": "helixguard-dnabert-s-linear-head",
+      "component_version": "capstone-dnabert-s-logistic-v1",
+      "dataset_manifest_sha256": "192dab046d3a609e4bf68361af015392a55fa7d459f7e1f94f6e233109edbb8a",
+      "eligibility_ledger_reference": "data/manifests/bacterial_capstone_experiment_manifest.csv",
+      "encoder_name": "DNABERT-S",
+      "encoder_revision": "00e47f96cdea35e4b6f5df89e5419cbe47d490c6",
+      "environment_reference": "environment/requirements-inference.lock.txt",
+      "experiment_reference": "outputs/capstone_experiment_v1/training_receipt.json",
+      "feature_contract_reference": "data/features/capstone_v1/development_dnabert_s_w16/receipt.json",
+      "protocol_reference": "configs/CAPSTONE_EXPERIMENT_PROTOCOL_V1.md",
+      "representation_dimension": 768
+    },
+    "data_classification": "BIOLOGICAL_DNABERT_S_REPRESENTATION",
+    "errors": [],
+    "evidence_completeness": "COMPLETE_FOR_VALIDATION",
+    "evidence_references": [
+      "data/evidence/bundles/GCF_002242285.1_spi1_t3ss_events_v1.json",
+      "data/evidence/bundles/GCF_002242285.1_spi1_t3ss_receipt_v1.json"
+    ],
+    "limitations": [
+      "Research classifier output, not a clinical diagnosis",
+      "The raw logistic score has not yet passed the planned calibration gate",
+      "A training-member result is architecture evidence only and cannot establish performance"
+    ],
+    "model_status": "VALIDATED",
+    "output": {
+      "decision": "PATHOGEN_CAPACITY_HUMAN_CONTEXT",
+      "score": 0.9930991187196978,
+      "score_semantics": "RAW_FITTED_LOGISTIC_PROBABILITY_NOT_CALIBRATED_FOR_CLINICAL_USE",
+      "threshold_reference": "validation-selected threshold in training_receipt.json"
+    },
+    "record_reference": {
+      "accession": "GCF_002242285.1",
+      "sequence_sha256": "cd186df6673202d067ea7169bb7f7c4f333e598b103c634b69d933dbb61f5495",
+      "split": "train",
+      "training_member": true
+    },
+    "request_id": "HELIXGUARD-GCF_002242285.1-V1",
+    "result_status": "AVAILABLE",
+    "review_status": "REVIEW_REQUIRED",
+    "schema_version": "helixguard-model-interface-v1"
+  },
+  "pda_result": {
+    "events_processed": 21,
+    "findings": [],
+    "maximum_stack_depth": 4,
+    "required_roles_found": [
+      "basal_body",
+      "cytoplasmic_atpase",
+      "export_apparatus",
+      "needle_or_pilus"
+    ],
+    "required_roles_missing": [],
+    "rule_id": "bacteria.t3ss.spi1.ncbi-pgap.v1",
+    "rule_version": "1.0.0",
+    "status": "FORMALLY_COMPLETE",
+    "trace": [
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E001",
+        "event_index": 0,
+        "event_type": "RECORD_BEGIN",
+        "operation": "PUSH_RECORD",
+        "outcome": "PASS",
+        "stack_after": [
+          "record"
+        ],
+        "stack_before": []
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E002",
+        "event_index": 1,
+        "event_type": "REGION_BEGIN",
+        "operation": "PUSH_REGION",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region"
+        ],
+        "stack_before": [
+          "record"
+        ]
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E003",
+        "event_index": 2,
+        "event_type": "CLUSTER_BEGIN",
+        "operation": "PUSH_CLUSTER",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region",
+          "cluster"
+        ],
+        "stack_before": [
+          "record",
+          "region"
+        ]
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E004",
+        "event_index": 3,
+        "event_type": "MECHANISM_BEGIN",
+        "operation": "PUSH_MECHANISM",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ],
+        "stack_before": [
+          "record",
+          "region",
+          "cluster"
+        ]
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E005",
+        "event_index": 4,
+        "event_type": "SOURCE_ASSERTION",
+        "operation": "BIND_SOURCE",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ],
+        "stack_before": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ]
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E006",
+        "event_index": 5,
+        "event_type": "CONTEXT_ASSERTION",
+        "operation": "BIND_CONTEXT",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ],
+        "stack_before": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ]
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E007",
+        "event_index": 6,
+        "event_type": "GENE_ANNOTATION",
+        "operation": "BIND_GENE_ROLE",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ],
+        "stack_before": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ]
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E008",
+        "event_index": 7,
+        "event_type": "GENE_ANNOTATION",
+        "operation": "BIND_GENE_ROLE",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ],
+        "stack_before": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ]
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E009",
+        "event_index": 8,
+        "event_type": "GENE_ANNOTATION",
+        "operation": "BIND_GENE_ROLE",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ],
+        "stack_before": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ]
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E010",
+        "event_index": 9,
+        "event_type": "GENE_ANNOTATION",
+        "operation": "BIND_GENE_ROLE",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ],
+        "stack_before": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ]
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E011",
+        "event_index": 10,
+        "event_type": "GENE_ANNOTATION",
+        "operation": "BIND_GENE_ROLE",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ],
+        "stack_before": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ]
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E012",
+        "event_index": 11,
+        "event_type": "GENE_ANNOTATION",
+        "operation": "BIND_GENE_ROLE",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ],
+        "stack_before": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ]
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E013",
+        "event_index": 12,
+        "event_type": "GENE_ANNOTATION",
+        "operation": "BIND_GENE_ROLE",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ],
+        "stack_before": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ]
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E014",
+        "event_index": 13,
+        "event_type": "GENE_ANNOTATION",
+        "operation": "BIND_GENE_ROLE",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ],
+        "stack_before": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ]
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E015",
+        "event_index": 14,
+        "event_type": "GENE_ANNOTATION",
+        "operation": "BIND_GENE_ROLE",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ],
+        "stack_before": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ]
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E016",
+        "event_index": 15,
+        "event_type": "GENE_ANNOTATION",
+        "operation": "BIND_GENE_ROLE",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ],
+        "stack_before": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ]
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E017",
+        "event_index": 16,
+        "event_type": "GENE_ANNOTATION",
+        "operation": "BIND_GENE_ROLE",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ],
+        "stack_before": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ]
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E018",
+        "event_index": 17,
+        "event_type": "MECHANISM_END",
+        "operation": "POP_MECHANISM",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region",
+          "cluster"
+        ],
+        "stack_before": [
+          "record",
+          "region",
+          "cluster",
+          "mechanism"
+        ]
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E019",
+        "event_index": 18,
+        "event_type": "CLUSTER_END",
+        "operation": "POP_CLUSTER",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region"
+        ],
+        "stack_before": [
+          "record",
+          "region",
+          "cluster"
+        ]
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E020",
+        "event_index": 19,
+        "event_type": "REGION_END",
+        "operation": "POP_REGION",
+        "outcome": "PASS",
+        "stack_after": [
+          "record"
+        ],
+        "stack_before": [
+          "record",
+          "region"
+        ]
+      },
+      {
+        "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E021",
+        "event_index": 20,
+        "event_type": "RECORD_END",
+        "operation": "POP_RECORD",
+        "outcome": "PASS",
+        "stack_after": [],
+        "stack_before": [
+          "record"
+        ]
+      }
+    ],
+    "variant": "FULL_PDA"
+  },
+  "pipeline": [
+    "real bacterial genome artifact",
+    "cached pinned DNABERT-S 16-window representation",
+    "train-derived standardization",
+    "CKKS-encrypted fitted linear-head evaluation in a separate process",
+    "client decryption and fidelity check",
+    "independent NCBI PGAP annotation event bundle",
+    "full mechanism-aware PDA",
+    "channel-preserving research reconciliation"
+  ],
+  "reconciliation": {
+    "automatic_clinical_decision": false,
+    "biological_evidence_channel": {
+      "annotation_release": "GCF_002242285.1-RS_2026_08_17",
+      "assembly_accession": "GCF_002242285.1",
+      "claim": "source-supported T3SS annotation hierarchy",
+      "not_a_label": true,
+      "selected_feature_count": 11,
+      "source_package_sha256": "9ee1d42e669bf858c89aab7fbe059062465e5b79dac6b150d34d4f0c9410db6c",
+      "status": "SOURCE_BOUND_COMPLETE"
+    },
+    "claim_boundary": "Capstone research demonstration only. A complete T3SS hierarchy is supporting mechanistic evidence, not a pathogen label or clinical diagnosis.",
+    "disposition": "SUPPORTED_RESEARCH_SIGNAL_REVIEW_REQUIRED",
+    "formal_verifier_channel": {
+      "events_processed": 21,
+      "findings": [],
+      "maximum_stack_depth": 4,
+      "required_roles_found": [
+        "basal_body",
+        "cytoplasmic_atpase",
+        "export_apparatus",
+        "needle_or_pilus"
+      ],
+      "rule_id": "bacteria.t3ss.spi1.ncbi-pgap.v1",
+      "rule_version": "1.0.0",
+      "status": "FORMALLY_COMPLETE",
+      "variant": "FULL_PDA"
+    },
+    "neural_channel": {
+      "calibration_status": "NOT_YET_CALIBRATED",
+      "decision": "PATHOGEN_CAPACITY_HUMAN_CONTEXT",
+      "score": 0.9930991187196978,
+      "score_semantics": "RAW_FITTED_LOGISTIC_PROBABILITY_NOT_CALIBRATED_FOR_CLINICAL_USE",
+      "status": "AVAILABLE",
+      "threshold_reference": "validation-selected threshold in training_receipt.json"
+    },
+    "privacy_channel": {
+      "absolute_logit_error": 1.5292699151459033e-06,
+      "decrypted_probability": 0.9930991187196978,
+      "plaintext_probability": 0.9930991292001727,
+      "prediction_agreement": true,
+      "scheme": "CKKS",
+      "server_secret_key_present": false,
+      "status": "PASSED"
+    },
+    "reason": "The fitted neural head and independently sourced T3SS hierarchy provide concordant research signals; calibration and human review remain required.",
+    "record": {
+      "accession": "GCF_002242285.1",
+      "split": "train",
+      "training_member": true
+    },
+    "schema_version": "helixguard-biological-reconciliation-v1"
+  },
+  "record": {
+    "accession": "GCF_002242285.1",
+    "biosample": "SAMN02737302",
+    "feature_matrix_sha256": "dabc73c00e01bff61706ceb0e5426b8f54233556e91db1eb19491689bb2261e2",
+    "mapped_label": "PATHOGEN_CAPACITY_HUMAN_CONTEXT",
+    "organism": "Salmonella enterica subsp. enterica serovar Newport str. CVM75_1280",
+    "sequence_sha256": "cd186df6673202d067ea7169bb7f7c4f333e598b103c634b69d933dbb61f5495",
+    "source_label": "Pathogenic",
+    "split": "train",
+    "training_member": true
+  },
+  "schema_version": "helixguard-real-bacterial-vertical-slice-v1",
+  "scope": "bacteria_only_capstone_research_demonstration"
+}

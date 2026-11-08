@@ -1,0 +1,138 @@
+{
+  "bootstrap_group_unit": "normalized strain when available, otherwise accession",
+  "calibration_status": "NOT_CALIBRATED",
+  "claim_boundary": "Overlap-reduced temporal research evaluation, not independent clinical validation.",
+  "class_counts": {
+    "No Pathogenic": 46,
+    "Pathogenic": 154
+  },
+  "cohort": "OVERLAP_REDUCED_PATHOGENFINDER2_2024",
+  "confidence_intervals_95_group_bootstrap": {
+    "accuracy": [
+      0.7810945273631841,
+      0.8743718592964824
+    ],
+    "auprc": [
+      0.8324114571546956,
+      0.9298978556369315
+    ],
+    "auroc": [
+      0.6460922478345752,
+      0.8424716658732003
+    ],
+    "macro_f1": [
+      0.652570151914664,
+      0.8071771774551918
+    ],
+    "mcc": [
+      0.32477462316375255,
+      0.6219555697091652
+    ],
+    "precision": [
+      0.8265895953757225,
+      0.8988235624438454
+    ],
+    "recall": [
+      0.8838709677419355,
+      0.9612903225806452
+    ],
+    "specificity": [
+      0.34782608695652173,
+      0.6521739130434783
+    ]
+  },
+  "created_at_utc": "2026-11-08T18:08:28.534165+00:00",
+  "head_sha256": "09e6fbf6ba49513c0f7a5bc7e476f26c0d627b6d8efc05b6e232ffeb363d344b",
+  "manifest_sha256": "c60d31c0d141b5476a9703529809c9687144daca04118e2fb8f5cf82743fe25e",
+  "metrics": {
+    "accuracy": 0.83,
+    "auprc": 0.8840456570268626,
+    "auroc": 0.7470355731225297,
+    "brier_score": 0.13851770566203242,
+    "confusion_matrix": {
+      "fn": 11,
+      "fp": 23,
+      "tn": 23,
+      "tp": 143
+    },
+    "ece_10_bin": 0.10179554708367106,
+    "macro_f1": 0.7343750000000001,
+    "mcc": 0.4801412164447742,
+    "precision": 0.8614457831325302,
+    "recall": 0.9285714285714286,
+    "specificity": 0.5,
+    "threshold": 0.6
+  },
+  "model_changed": false,
+  "normalization_sha256": "5a8b263d3b540a5e6fc895dbb17f4ce23b2556b2db71af030a4b390370ced7f6",
+  "per_genus_minimum_n_10": {
+    "Enterobacter": {
+      "accuracy": 0.95,
+      "auprc": 0.96480150509603,
+      "auroc": 0.47368421052631576,
+      "brier_score": 0.049730812398675585,
+      "confusion_matrix": {
+        "fn": 0,
+        "fp": 1,
+        "tn": 0,
+        "tp": 19
+      },
+      "ece_10_bin": 0.02473045600746271,
+      "macro_f1": 0.48717948717948717,
+      "mcc": 0.0,
+      "n": 20,
+      "precision": 0.95,
+      "recall": 1.0,
+      "specificity": 0.0,
+      "threshold": 0.6
+    },
+    "Enterococcus": {
+      "accuracy": 0.36363636363636365,
+      "auprc": 0.47053872053872053,
+      "auroc": 0.26666666666666666,
+      "brier_score": 0.35819362036897867,
+      "confusion_matrix": {
+        "fn": 2,
+        "fp": 5,
+        "tn": 0,
+        "tp": 4
+      },
+      "ece_10_bin": 0.3494911132988445,
+      "macro_f1": 0.26666666666666666,
+      "mcc": -0.43033148291193524,
+      "n": 11,
+      "precision": 0.4444444444444444,
+      "recall": 0.6666666666666666,
+      "specificity": 0.0,
+      "threshold": 0.6
+    },
+    "Pseudomonas": {
+      "accuracy": 0.75,
+      "auprc": 0.8436387686387685,
+      "auroc": 0.5925925925925926,
+      "brier_score": 0.24230674997480994,
+      "confusion_matrix": {
+        "fn": 0,
+        "fp": 3,
+        "tn": 0,
+        "tp": 9
+      },
+      "ece_10_bin": 0.24546642070177657,
+      "macro_f1": 0.42857142857142855,
+      "mcc": 0.0,
+      "n": 12,
+      "precision": 0.75,
+      "recall": 1.0,
+      "specificity": 0.0,
+      "threshold": 0.6
+    }
+  },
+  "plaintext_scoring_scope": "evaluation benchmark only; production analysis uses CKKS",
+  "predictions_sha256": "2fbb83742ebb184ee34d0ed39920f2f3668f35e0e3c948468947fa09067d975f",
+  "record_count": 200,
+  "requires_review": true,
+  "schema_version": "helixguard-frozen-temporal-evaluation-v1",
+  "status": "ONE_TIME_FROZEN_TEMPORAL_EVALUATION_COMPLETE",
+  "threshold_changed": false,
+  "uncertainty_status": "NOT_AVAILABLE"
+}

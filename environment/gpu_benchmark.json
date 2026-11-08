@@ -1,0 +1,110 @@
+{
+  "phase": "PHASE2B",
+  "status": "PASS",
+  "synthetic_only": true,
+  "gpu_name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+  "compute_capability": [
+    12,
+    0
+  ],
+  "pytorch_version": "2.14.1+cu132",
+  "pytorch_cuda_runtime": "13.2",
+  "dtype": "float32",
+  "measurements": [
+    {
+      "batch_size": 1,
+      "input_shape": [
+        1,
+        512
+      ],
+      "nonpadding_tokens_including_specials": 512,
+      "latency_mean_ms": 20.77440999855753,
+      "latency_median_ms": 20.5520500021521,
+      "latency_min_ms": 18.19540001451969,
+      "tokens_per_second": 24645.705944744073,
+      "sequences_per_second": 48.13614442332827,
+      "allocated_before_bytes": 525020160,
+      "peak_allocated_gpu_memory_bytes": 577460736,
+      "peak_reserved_gpu_memory_bytes": 683671552,
+      "samples": 20,
+      "warmup_runs": 3,
+      "individual_latency_ms": [
+        18.51829997031018,
+        22.177299950271845,
+        20.82130004419014,
+        18.556699971668422,
+        18.55999999679625,
+        21.912399970460683,
+        18.285600002855062,
+        18.19540001451969,
+        20.826500025577843,
+        23.09069997863844,
+        21.666500018909574,
+        25.670899951364845,
+        20.994000020436943,
+        19.288600014988333,
+        18.722500011790544,
+        20.047000027261674,
+        27.049700031057,
+        19.55900003667921,
+        20.282799960114062,
+        21.262999973259866
+      ]
+    },
+    {
+      "batch_size": 2,
+      "input_shape": [
+        2,
+        512
+      ],
+      "nonpadding_tokens_including_specials": 531,
+      "latency_mean_ms": 30.654820005293004,
+      "latency_median_ms": 29.967999988002703,
+      "latency_min_ms": 24.39169998979196,
+      "tokens_per_second": 17321.90891704192,
+      "sequences_per_second": 65.24259479111835,
+      "allocated_before_bytes": 525036544,
+      "peak_allocated_gpu_memory_bytes": 624670208,
+      "peak_reserved_gpu_memory_bytes": 683671552,
+      "samples": 20,
+      "warmup_runs": 3,
+      "individual_latency_ms": [
+        24.466400034725666,
+        24.39169998979196,
+        26.121900009457022,
+        26.34290000423789,
+        28.835300006903708,
+        35.178299993276596,
+        37.34660003101453,
+        35.08860000874847,
+        36.33919998537749,
+        38.4419999900274,
+        36.5070000407286,
+        37.84760000417009,
+        33.62240002024919,
+        31.44560003420338,
+        31.100699969101697,
+        26.696499960962683,
+        25.37839999422431,
+        26.499299972783774,
+        24.751400051172823,
+        26.694600004702806
+      ]
+    }
+  ],
+  "gpu_memory_before_loading": {
+    "allocated_bytes": 0,
+    "reserved_bytes": 0,
+    "device_free_bytes": 15798894592,
+    "device_total_bytes": 17066360832
+  },
+  "gpu_memory_after_loading_on_cuda": {
+    "allocated_bytes": 468278272,
+    "reserved_bytes": 513802240,
+    "device_free_bytes": 15236857856,
+    "device_total_bytes": 17066360832
+  },
+  "timing_scope": "synchronized CUDA model forward plus masked pooling; excludes tokenization, host/device input transfer, file access, loading and external finite checks; upstream model may internally synchronize",
+  "memory_scope": "process allocated/reserved peaks include loaded model and live test tensors; not total device usage",
+  "completed_at_utc": "2026-11-05T23:21:04.280743+00:00"
+}

@@ -1,0 +1,9 @@
+requirement_id,requirement,status,blocks_training,evidence_reference,required_action
+EV-01,Qualified protocol owner/reviewer assigned,NOT_AVAILABLE,TRUE,data/reports/phase3d_readiness/EVALUATION_PROTOCOL_TEMPLATE.md,Assign accountable owner and qualified reviewer.
+EV-02,Eligibility population frozen,NOT_AVAILABLE,TRUE,data/governance/eligibility_ledger.csv,"Complete provenance, terms, taxonomy, relationship, homology and eligibility decisions."
+EV-03,Feature Contract closed,OPEN_6_ITEMS,TRUE,data/governance/pretraining/feature_contract_closure_tracker.json,Obtain specialist decisions and owner approval.
+EV-04,Training/validation selection rules frozen,NOT_AVAILABLE,TRUE,data/reports/phase3d_readiness/EVALUATION_PROTOCOL_TEMPLATE.md,"Predeclare regularization, class weighting, seed and validation selection."
+EV-05,Threshold and calibration protocol frozen,NOT_AVAILABLE,TRUE,data/reports/phase3d_readiness/EVALUATION_PROTOCOL_TEMPLATE.md,Predeclare threshold/calibration using validation only.
+EV-06,Metric and confidence-interval definitions frozen,NOT_AVAILABLE,TRUE,data/reports/phase3d_readiness/EVALUATION_PROTOCOL_TEMPLATE.md,"Qualified reviewer approves metric, CI and grouping unit."
+EV-07,K-mer baseline configuration frozen,NOT_AVAILABLE,TRUE,data/reports/phase3d_readiness/MODEL_EXPERIMENT_SPECIFICATION.md,Specify comparator on the same eligible population.
+EV-08,Sealed-test custodian and one-time authorization,NOT_APPOINTED,FALSE,data/governance/pretraining/sealed_test/custody_status.json,Appoint custodian and authorize access before final evaluation; no test outcomes for development.

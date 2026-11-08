@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:helixguard:schema:biological-event:v1",
+  "title": "HelixGuard Biological Evidence Event",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "event_id", "record_id", "event_type", "payload", "source"],
+  "properties": {
+    "schema_version": {"const": "helixguard-biological-event-v1"},
+    "event_id": {"type": "string", "minLength": 1},
+    "record_id": {"type": "string", "minLength": 1},
+    "event_type": {
+      "enum": [
+        "RECORD_BEGIN", "REGION_BEGIN", "REGION_END", "GENE_ANNOTATION",
+        "CLUSTER_BEGIN", "CLUSTER_END", "MECHANISM_BEGIN", "MECHANISM_END",
+        "SOURCE_ASSERTION", "CONTEXT_ASSERTION", "CONTRADICTION",
+        "EVIDENCE_UNKNOWN", "RECORD_END"
+      ]
+    },
+    "payload": {"type": "object"},
+    "source": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": ["database", "release", "reference", "retrieved_at"],
+      "properties": {
+        "database": {"type": "string", "minLength": 1},
+        "release": {"type": "string", "minLength": 1},
+        "reference": {"type": "string", "minLength": 1},
+        "retrieved_at": {"type": "string", "minLength": 1}
+      }
+    }
+  }
+}

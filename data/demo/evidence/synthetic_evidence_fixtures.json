@@ -1,0 +1,192 @@
+{
+  "schema_version": "helixguard-demo-evidence-fixtures-v1",
+  "data_classification": "DEMONSTRATION DATA",
+  "notice": "FICTIONAL NON-BIOLOGICAL ADMINISTRATIVE RECORDS. NOT TRAINING, EVALUATION, OR PREDICTION DATA.",
+  "fixtures": [
+    {
+      "fixture_id": "DEMO-COMPLETE-001",
+      "scenario": "Complete administrative evidence for a fictional document package",
+      "subject_reference": "DEMO-SUBJECT-COMPLETE",
+      "data_classification": "DEMONSTRATION DATA",
+      "current_state": "APPROVED_FOR_STATED_SCOPE",
+      "acquisition_status": "ACQUIRED",
+      "acquisition_receipt_reference": "DEMO-RECEIPT-001",
+      "provenance_status": "VERIFIED",
+      "provenance_approval_reference": "DEMO-DECISION-PROV-001",
+      "eligibility_status": "ELIGIBLE",
+      "governance_fields": {"source_terms": "APPROVED", "metadata_review": "COMPLETE", "feature_contract": "CLOSED"},
+      "approval_reference": "DEMO-OWNER-APPROVAL-001",
+      "reviewer_reference": "DEMO-REVIEWER-ROLE",
+      "model_output_status": "NOT_APPLICABLE",
+      "interpreted_result": "NO_RESULT",
+      "evidence_records": [
+        {
+          "evidence_id": "DEMO-EVIDENCE-001",
+          "schema_version": "helixguard-evidence-v1",
+          "subject_reference": "DEMO-SUBJECT-COMPLETE",
+          "evidence_type": "OWNER_APPROVAL",
+          "evidence_status": "APPROVED",
+          "source_reference": "data/demo/evidence/synthetic_evidence_fixtures.json",
+          "source_version": "helixguard-demo-evidence-fixtures-v1",
+          "evidence_reference": "DEMO-OWNER-APPROVAL-001",
+          "reviewer_reference": "DEMO-REVIEWER-ROLE",
+          "decision_timestamp": "2026-11-07T12:00:00+00:00",
+          "uncertainty_status": "NONE_RECORDED",
+          "limitation_notes": "Fictional administrative approval for software demonstration only.",
+          "data_classification": "DEMONSTRATION DATA"
+        }
+      ]
+    },
+    {
+      "fixture_id": "DEMO-MISSING-PROVENANCE-002",
+      "scenario": "Missing provenance evidence",
+      "subject_reference": "DEMO-SUBJECT-MISSING-PROVENANCE",
+      "data_classification": "DEMONSTRATION DATA",
+      "current_state": "EVIDENCE_PENDING",
+      "acquisition_status": "ACQUIRED",
+      "acquisition_receipt_reference": "DEMO-RECEIPT-002",
+      "provenance_status": "NOT_VERIFIED",
+      "provenance_approval_reference": "",
+      "eligibility_status": "PENDING",
+      "governance_fields": {"provenance_review": "PENDING"},
+      "approval_reference": "",
+      "reviewer_reference": "",
+      "model_output_status": "NOT_RUN",
+      "interpreted_result": "NO_RESULT",
+      "evidence_records": [
+        {
+          "evidence_id": "DEMO-EVIDENCE-002",
+          "schema_version": "helixguard-evidence-v1",
+          "subject_reference": "DEMO-SUBJECT-MISSING-PROVENANCE",
+          "evidence_type": "PROVENANCE_REVIEW",
+          "evidence_status": "MISSING",
+          "source_reference": "data/demo/evidence/synthetic_evidence_fixtures.json",
+          "source_version": "helixguard-demo-evidence-fixtures-v1",
+          "evidence_reference": "DEMO-MISSING-PROVENANCE",
+          "reviewer_reference": "",
+          "decision_timestamp": "",
+          "uncertainty_status": "UNRESOLVED",
+          "limitation_notes": "No fictional provenance approval is present.",
+          "data_classification": "DEMONSTRATION DATA"
+        }
+      ]
+    },
+    {
+      "fixture_id": "DEMO-CONFLICT-003",
+      "scenario": "Conflicting administrative evidence",
+      "subject_reference": "DEMO-SUBJECT-CONFLICT",
+      "data_classification": "DEMONSTRATION DATA",
+      "current_state": "REVIEW_REQUIRED",
+      "acquisition_status": "ACQUIRED",
+      "acquisition_receipt_reference": "DEMO-RECEIPT-003",
+      "provenance_status": "REVIEW_REQUIRED",
+      "provenance_approval_reference": "DEMO-CONFLICT-REFERENCE",
+      "eligibility_status": "PENDING",
+      "governance_fields": {"provenance_review": "REVIEW_REQUIRED"},
+      "approval_reference": "",
+      "reviewer_reference": "DEMO-REVIEWER-ROLE",
+      "model_output_status": "MISSING",
+      "interpreted_result": "NEGATIVE",
+      "evidence_records": [
+        {
+          "evidence_id": "DEMO-EVIDENCE-003A",
+          "schema_version": "helixguard-evidence-v1",
+          "subject_reference": "DEMO-SUBJECT-CONFLICT",
+          "evidence_type": "SOURCE_TERMS_REVIEW",
+          "evidence_status": "APPROVED",
+          "source_reference": "data/demo/evidence/synthetic_evidence_fixtures.json",
+          "source_version": "helixguard-demo-evidence-fixtures-v1",
+          "evidence_reference": "DEMO-TERMS-A",
+          "reviewer_reference": "DEMO-REVIEWER-ROLE",
+          "decision_timestamp": "2026-11-07T12:05:00+00:00",
+          "uncertainty_status": "NONE_RECORDED",
+          "limitation_notes": "Fictional approval half of a deliberate conflict.",
+          "data_classification": "DEMONSTRATION DATA"
+        },
+        {
+          "evidence_id": "DEMO-EVIDENCE-003B",
+          "schema_version": "helixguard-evidence-v1",
+          "subject_reference": "DEMO-SUBJECT-CONFLICT",
+          "evidence_type": "SOURCE_TERMS_REVIEW",
+          "evidence_status": "REJECTED",
+          "source_reference": "data/demo/evidence/synthetic_evidence_fixtures.json",
+          "source_version": "helixguard-demo-evidence-fixtures-v1",
+          "evidence_reference": "DEMO-TERMS-B",
+          "reviewer_reference": "DEMO-REVIEWER-ROLE",
+          "decision_timestamp": "2026-11-07T12:06:00+00:00",
+          "uncertainty_status": "CONFLICTING",
+          "limitation_notes": "Fictional rejection half of a deliberate conflict.",
+          "data_classification": "DEMONSTRATION DATA"
+        }
+      ]
+    },
+    {
+      "fixture_id": "DEMO-QUARANTINED-004",
+      "scenario": "Quarantined fictional administrative record",
+      "subject_reference": "DEMO-SUBJECT-QUARANTINED",
+      "data_classification": "DEMONSTRATION DATA",
+      "current_state": "QUARANTINED",
+      "acquisition_status": "ACQUIRED",
+      "acquisition_receipt_reference": "DEMO-RECEIPT-004",
+      "provenance_status": "REVIEW_REQUIRED",
+      "provenance_approval_reference": "DEMO-REVIEW-REQUIRED-004",
+      "eligibility_status": "QUARANTINED",
+      "governance_fields": {"provenance_review": "REVIEW_REQUIRED"},
+      "approval_reference": "DEMO-QUARANTINE-DECISION-004",
+      "reviewer_reference": "DEMO-REVIEWER-ROLE",
+      "model_output_status": "NOT_RUN",
+      "interpreted_result": "NO_RESULT",
+      "evidence_records": [
+        {
+          "evidence_id": "DEMO-EVIDENCE-004",
+          "schema_version": "helixguard-evidence-v1",
+          "subject_reference": "DEMO-SUBJECT-QUARANTINED",
+          "evidence_type": "PROVENANCE_REVIEW",
+          "evidence_status": "QUARANTINED",
+          "source_reference": "data/demo/evidence/synthetic_evidence_fixtures.json",
+          "source_version": "helixguard-demo-evidence-fixtures-v1",
+          "evidence_reference": "DEMO-QUARANTINE-DECISION-004",
+          "reviewer_reference": "DEMO-REVIEWER-ROLE",
+          "decision_timestamp": "2026-11-07T12:10:00+00:00",
+          "uncertainty_status": "UNRESOLVED",
+          "limitation_notes": "Fictional quarantine used only to test fail-closed behavior.",
+          "data_classification": "DEMONSTRATION DATA"
+        }
+      ]
+    },
+    {
+      "fixture_id": "DEMO-APPROVAL-PENDING-005",
+      "scenario": "Administrative approval is pending",
+      "subject_reference": "DEMO-SUBJECT-APPROVAL-PENDING",
+      "data_classification": "DEMONSTRATION DATA",
+      "current_state": "APPROVAL_PENDING",
+      "acquisition_status": "ACQUIRED",
+      "acquisition_receipt_reference": "DEMO-RECEIPT-005",
+      "provenance_status": "VERIFIED",
+      "provenance_approval_reference": "DEMO-PROVENANCE-005",
+      "eligibility_status": "PENDING",
+      "governance_fields": {"owner_approval": "PENDING"},
+      "approval_reference": "",
+      "reviewer_reference": "DEMO-REVIEWER-ROLE",
+      "model_output_status": "UNAVAILABLE",
+      "interpreted_result": "NO_RESULT",
+      "evidence_records": [
+        {
+          "evidence_id": "DEMO-EVIDENCE-005",
+          "schema_version": "helixguard-evidence-v1",
+          "subject_reference": "DEMO-SUBJECT-APPROVAL-PENDING",
+          "evidence_type": "OWNER_APPROVAL",
+          "evidence_status": "PENDING",
+          "source_reference": "data/demo/evidence/synthetic_evidence_fixtures.json",
+          "source_version": "helixguard-demo-evidence-fixtures-v1",
+          "evidence_reference": "DEMO-OWNER-PENDING-005",
+          "reviewer_reference": "DEMO-REVIEWER-ROLE",
+          "decision_timestamp": "",
+          "uncertainty_status": "UNRESOLVED",
+          "limitation_notes": "Fictional approval has not been recorded.",
+          "data_classification": "DEMONSTRATION DATA"
+        }
+      ]
+    }
+  ]
+}

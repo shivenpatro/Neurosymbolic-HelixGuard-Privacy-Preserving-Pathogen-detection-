@@ -1,0 +1,124 @@
+{
+  "phase": "PHASE2",
+  "status": "LOADED_AND_SYNTHETIC_CUDA_SMOKE_PASSED",
+  "model_id": "zhihan1996/DNABERT-S",
+  "requested_revision": "00e47f96cdea35e4b6f5df89e5419cbe47d490c6",
+  "revision": "00e47f96cdea35e4b6f5df89e5419cbe47d490c6",
+  "upstream_revision_verified": true,
+  "metadata_url": "https://huggingface.co/api/models/zhihan1996/DNABERT-S/revision/00e47f96cdea35e4b6f5df89e5419cbe47d490c6?blobs=true",
+  "observed_at_utc": "2026-11-05T22:43:13.202274+00:00",
+  "model_directory": "D:\\complete CSE\\projects\\capstone-final\\.model_cache\\DNABERT-S\\00e47f96cdea35e4b6f5df89e5419cbe47d490c6",
+  "files": [
+    {
+      "name": "bert_layers.py",
+      "bytes": 40807,
+      "expected_bytes": 40807,
+      "sha256": "cd2fe0efbb90db624fe4e25aa96bd049513e81740ba3f980163c385e894df561",
+      "upstream_expected_digest": "d2867625ba3298fff657a880a8b40f1315905879",
+      "upstream_verification_method": "upstream_git_blob_sha1_plus_recorded_sha256",
+      "upstream_hash_matches": true
+    },
+    {
+      "name": "bert_padding.py",
+      "bytes": 6099,
+      "expected_bytes": 6099,
+      "sha256": "44d1c68afb1f585fdc66c150d4c60f1ed44a89c006abc57d50531d71940d7421",
+      "upstream_expected_digest": "4da59be166036b2df98589a0e0b5d01a7044747d",
+      "upstream_verification_method": "upstream_git_blob_sha1_plus_recorded_sha256",
+      "upstream_hash_matches": true
+    },
+    {
+      "name": "config.json",
+      "bytes": 1025,
+      "expected_bytes": 1025,
+      "sha256": "d54c142114563aa34ef7c2b54ccc921d08e50cd7c3cd69c439d5e0d2bbcfcdee",
+      "upstream_expected_digest": "5b8ca215a13a421bec6e7707caf84442013c8e83",
+      "upstream_verification_method": "upstream_git_blob_sha1_plus_recorded_sha256",
+      "upstream_hash_matches": true
+    },
+    {
+      "name": "configuration_bert.py",
+      "bytes": 1017,
+      "expected_bytes": 1017,
+      "sha256": "d030166bd279ca81e9d2304eaff9419171f2f8c69ab419e7cd37873b72f47a22",
+      "upstream_expected_digest": "0ac372b22840fb69918a9eb842afe15190232768",
+      "upstream_verification_method": "upstream_git_blob_sha1_plus_recorded_sha256",
+      "upstream_hash_matches": true
+    },
+    {
+      "name": "flash_attn_triton.py",
+      "bytes": 42737,
+      "expected_bytes": 42737,
+      "sha256": "568d1ac3beca0b5e1df528a1f136aa19b6489a616fcf3784f33336a50bb1de81",
+      "upstream_expected_digest": "b2b946c06f8430153de15227b232d070e0fd62c9",
+      "upstream_verification_method": "upstream_git_blob_sha1_plus_recorded_sha256",
+      "upstream_hash_matches": true
+    },
+    {
+      "name": "pytorch_model.bin",
+      "bytes": 468320053,
+      "expected_bytes": 468320053,
+      "sha256": "f3cfc3d0541859df64759e758cc4bc40fe1d5760799a7d098a9f9f09501c1e5f",
+      "upstream_expected_digest": "f3cfc3d0541859df64759e758cc4bc40fe1d5760799a7d098a9f9f09501c1e5f",
+      "upstream_verification_method": "upstream_lfs_sha256",
+      "upstream_hash_matches": true,
+      "recovered_in_phase": "PHASE2A"
+    },
+    {
+      "name": "README.md",
+      "bytes": 54,
+      "expected_bytes": 54,
+      "sha256": "d58d735f6173814aab198c1e7e0f620809f85e37e0af8dab1330329692075e98",
+      "upstream_expected_digest": "68bb71e4bbdc20572750cb09f4dd76f2c8c2fe54",
+      "upstream_verification_method": "upstream_git_blob_sha1_plus_recorded_sha256",
+      "upstream_hash_matches": true
+    },
+    {
+      "name": "special_tokens_map.json",
+      "bytes": 125,
+      "expected_bytes": 125,
+      "sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+      "upstream_expected_digest": "a8b3208c2884c4efb86e49300fdd3dc877220cdf",
+      "upstream_verification_method": "upstream_git_blob_sha1_plus_recorded_sha256",
+      "upstream_hash_matches": true
+    },
+    {
+      "name": "tokenizer.json",
+      "bytes": 168203,
+      "expected_bytes": 168203,
+      "sha256": "667f5a0e6e9630f7052b004784dda7c7aeba395cc4ca3c01b11b02e6aa29d7b1",
+      "upstream_expected_digest": "7c018841331b6eb4e6cfebb7cf5ef319d277f8c4",
+      "upstream_verification_method": "upstream_git_blob_sha1_plus_recorded_sha256",
+      "upstream_hash_matches": true
+    },
+    {
+      "name": "tokenizer_config.json",
+      "bytes": 268,
+      "expected_bytes": 268,
+      "sha256": "f13dbe9968de35aff25b06965f18e30449ec37ed94811bd0c7f97990f3b18ebb",
+      "upstream_expected_digest": "1f37bf67538d1a99271a0555bf553d327bdab94d",
+      "upstream_verification_method": "upstream_git_blob_sha1_plus_recorded_sha256",
+      "upstream_hash_matches": true
+    }
+  ],
+  "all_upstream_hashes_verified": true,
+  "pinned_custom_source_review_completed_this_phase": true,
+  "remote_model_code_executed": true,
+  "model_loaded": true,
+  "actual_loaded_parameter_count": 117068544,
+  "actual_hidden_dimension": 768,
+  "retry_or_substitution_performed": true,
+  "license_from_hub_metadata": "apache-2.0",
+  "recovery_phase": "PHASE2A",
+  "recovery_performed": true,
+  "model_substitution_performed": false,
+  "recovered_at_utc": "2026-11-05T23:05:05.472035+00:00",
+  "recovery_report": "environment/recovery_download_report.json",
+  "rejected_artifact": {
+    "path": "D:\\complete CSE\\projects\\capstone-final\\.model_cache\\DNABERT-S\\00e47f96cdea35e4b6f5df89e5419cbe47d490c6\\pytorch_model.rejected-sha256-44a46912571a97f1a348c9a6a737adb68ac3575b479e50f7b44b6d5c72ddc6de.bin",
+    "bytes": 384811184,
+    "sha256": "44a46912571a97f1a348c9a6a737adb68ac3575b479e50f7b44b6d5c72ddc6de"
+  },
+  "phase2b_owner_approval_required": false,
+  "phase2b_owner_approval_received": true
+}

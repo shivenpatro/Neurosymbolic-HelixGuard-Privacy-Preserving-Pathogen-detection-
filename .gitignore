@@ -1,5 +1,6 @@
 # Isolated Python environments and generated Python/tool caches
 .venv/
+.venv-ckks/
 venv/
 env/
 __pycache__/
@@ -8,6 +9,7 @@ __pycache__/
 .mypy_cache/
 .ruff_cache/
 .cache/
+.tmp/
 
 # Local credentials and environment files
 .env
@@ -54,6 +56,7 @@ data/raw_sequences/
 embeddings/
 embedding_cache/
 data/embeddings/
+data/features/
 *.npy
 *.npz
 *.hdf5
@@ -75,3 +78,22 @@ crypto_keys/
 *.pfx
 *.der
 *.ciphertext
+
+# Preserve the small, frozen capstone model/evaluation artifacts. Large feature
+# matrices, genome archives and unrelated runtime outputs remain ignored.
+!outputs/
+outputs/*
+!outputs/capstone_experiment_v1/
+!outputs/capstone_experiment_v1/*
+!outputs/capstone_final_evaluation_v1/
+!outputs/capstone_final_evaluation_v1/*
+!outputs/review3_demos/
+!outputs/review3_demos/**
+!outputs/temporal_evaluation_v1/
+!outputs/temporal_evaluation_v1/*
+
+# The pinned T3SS annotation package is reproducibly identified by receipts
+# and a public NCBI source. Keep bulky downloaded/extracted source material
+# local; track only the typed events, mappings and hashes derived from it.
+data/evidence/source_packages/GCF_002242285.1_annotation/
+data/evidence/source_packages/GCF_002242285.1_annotation.zip

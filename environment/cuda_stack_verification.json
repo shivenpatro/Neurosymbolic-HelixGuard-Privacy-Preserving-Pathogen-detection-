@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "python_executable": "D:\\complete CSE\\projects\\capstone-final\\.venv\\Scripts\\python.exe",
+  "python_version": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "architecture_bits": 64,
+  "virtual_environment": "D:\\complete CSE\\projects\\capstone-final\\.venv",
+  "base_prefix": "C:\\Users\\shiven\\AppData\\Local\\Programs\\Python\\Python311",
+  "packages": {
+    "torch": "2.14.1+cu132",
+    "transformers": "4.28.1",
+    "tokenizers": "0.13.3",
+    "numpy": "1.26.4",
+    "einops": "0.8.1",
+    "huggingface-hub": "0.25.2"
+  },
+  "cuda_available": true,
+  "cuda_runtime_from_torch_wheel": "13.2",
+  "gpu_name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+  "compute_capability": [
+    12,
+    0
+  ],
+  "compiled_architectures": [
+    "sm_75",
+    "sm_80",
+    "sm_86",
+    "sm_90",
+    "sm_100",
+    "sm_120"
+  ],
+  "total_gpu_memory_bytes": 17066360832,
+  "cuda_matrix_operation": "PASS",
+  "torch_wheel_sha256": "fe2730eb5199a680d389045d1871762a1a296c48457869c3788574272e3b21c6",
+  "torch_wheel_url": "https://download-r2.pytorch.org/whl/cu132/torch-2.14.1%2Bcu132-cp311-cp311-win_amd64.whl",
+  "torch_index": "https://download.pytorch.org/whl/cu132",
+  "system_cuda_toolkit_installed_or_assumed": false
+}

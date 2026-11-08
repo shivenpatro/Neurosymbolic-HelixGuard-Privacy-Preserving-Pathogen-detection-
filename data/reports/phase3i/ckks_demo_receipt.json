@@ -1,0 +1,170 @@
+{
+  "biological_classifier_integration_status": "BIOLOGICAL_CLASSIFIER_INTEGRATION_NOT_IMPLEMENTED",
+  "biological_result_status": "NO_RESULT",
+  "classifier_status": "NOT_TRAINED",
+  "created_at_utc": "2026-11-07T12:46:43.331656+00:00",
+  "data_classification": "SYNTHETIC_TEST_DATA",
+  "encrypted_computation_passed": true,
+  "fresh_key_repetitions": 3,
+  "head_version": "synthetic-linear-head-v1",
+  "library": {
+    "license": "Apache-2.0",
+    "name": "TenSEAL",
+    "version": "0.3.18"
+  },
+  "limitations": [
+    "Synthetic numerical data and a fictional linear head only",
+    "Local loopback research demonstration without authentication or TLS",
+    "No formal security certification or malicious-server protection",
+    "No persistent key lifecycle, rotation, revocation or secure erasure implementation",
+    "No biological representation, trained classifier, threshold or prediction"
+  ],
+  "numerical_fidelity": {
+    "maximum_absolute_error": 5.922347889777968e-06,
+    "mean_absolute_error": 3.2138920177994987e-06,
+    "rmse": 3.7413343903672206e-06
+  },
+  "observations": [
+    {
+      "absolute_error": 5.922347889777968e-06,
+      "ciphertext_vector_bytes": 330906,
+      "context_id": "69c8e529e5f4dabef219fa47a06872c1d947355a50632cff5b5a17a89739d9ac",
+      "decrypted_score": 0.12004845060451566,
+      "decryption_ms": 1.3151999446563423,
+      "encrypted_evaluation_ms": 17.46790000470355,
+      "encrypted_response_bytes": 235115,
+      "encryption_ms": 4.221400013193488,
+      "end_to_end_loopback_ms": 398.3902999898419,
+      "key_generation_ms": 543.4462999692187,
+      "plaintext_reference": 0.12004252825662588,
+      "public_context_bytes": 33899077,
+      "request_id": "9b7376cb-6cc4-4d5a-8694-f0cb2cfd95a3",
+      "request_payload_bytes": 45640361,
+      "response_payload_bytes": 314079,
+      "server_context_has_secret_key": false,
+      "server_decryption_attempt": "REJECTED_NO_SECRET_KEY",
+      "server_process_id": 131624
+    },
+    {
+      "absolute_error": 1.8900247448910834e-06,
+      "ciphertext_vector_bytes": 331663,
+      "context_id": "89680a500538e228157017d756c92094779c0ee8545deca28647278df3cff541",
+      "decrypted_score": 0.12004063823188099,
+      "decryption_ms": 1.298599992878735,
+      "encrypted_evaluation_ms": 17.061700054910034,
+      "encrypted_response_bytes": 235055,
+      "encryption_ms": 4.442400007974356,
+      "end_to_end_loopback_ms": 408.34730002097785,
+      "key_generation_ms": 527.0644999691285,
+      "plaintext_reference": 0.12004252825662588,
+      "public_context_bytes": 33892945,
+      "request_id": "7f69cc03-2ae2-4125-b100-ff7dec9534aa",
+      "request_payload_bytes": 45633197,
+      "response_payload_bytes": 314000,
+      "server_context_has_secret_key": false,
+      "server_decryption_attempt": "REJECTED_NO_SECRET_KEY",
+      "server_process_id": 139000
+    },
+    {
+      "absolute_error": 1.8293034187294444e-06,
+      "ciphertext_vector_bytes": 331456,
+      "context_id": "0093e8fa562222c7245ac8b53bd90d65013158082419ca0dd371ea2cfa8c0715",
+      "decrypted_score": 0.12004435756004461,
+      "decryption_ms": 1.3031999696977437,
+      "encrypted_evaluation_ms": 17.343999992590398,
+      "encrypted_response_bytes": 235135,
+      "encryption_ms": 4.638399987015873,
+      "end_to_end_loopback_ms": 401.4813000103459,
+      "key_generation_ms": 523.9515000139363,
+      "plaintext_reference": 0.12004252825662588,
+      "public_context_bytes": 33899904,
+      "request_id": "e110aa71-4a50-4fe9-b416-99df207cda6c",
+      "request_payload_bytes": 45642197,
+      "response_payload_bytes": 314108,
+      "server_context_has_secret_key": false,
+      "server_decryption_attempt": "REJECTED_NO_SECRET_KEY",
+      "server_process_id": 128208
+    }
+  ],
+  "operation": "encrypted_vector_dot_plaintext_synthetic_weights_plus_plaintext_bias",
+  "parameters": {
+    "coeff_mod_bit_sizes": [
+      60,
+      40,
+      40,
+      60
+    ],
+    "dimension": 768,
+    "galois_keys": true,
+    "global_scale": 1099511627776,
+    "poly_modulus_degree": 8192,
+    "relinearization_keys": false,
+    "scheme": "CKKS"
+  },
+  "phase": "3I",
+  "production_encrypted_scoring_status": "NOT_IMPLEMENTED",
+  "protocol_version": "helixguard-ckks-synthetic-v1",
+  "runtime": {
+    "platform": "win32",
+    "process_boundary": "SEPARATE_LOCAL_LOOPBACK_PROCESSES",
+    "python": "3.11.9"
+  },
+  "schema_version": "helixguard-ckks-demo-receipt-v1",
+  "serialized_sizes_bytes": {
+    "ciphertext_vector": [
+      330906,
+      331663,
+      331456
+    ],
+    "encrypted_response": [
+      235115,
+      235055,
+      235135
+    ],
+    "public_context": [
+      33899077,
+      33892945,
+      33899904
+    ],
+    "request_payload": [
+      45640361,
+      45633197,
+      45642197
+    ],
+    "response_payload": [
+      314079,
+      314000,
+      314108
+    ]
+  },
+  "server_decryption_attempt": "REJECTED_NO_SECRET_KEY",
+  "server_secret_key_present": false,
+  "status": "SYNTHETIC_CKKS_DEMONSTRATION_PASSED",
+  "timing_ms": {
+    "decryption_ms": {
+      "max": 1.3151999446563423,
+      "mean": 1.3056666357442737,
+      "min": 1.298599992878735
+    },
+    "encrypted_evaluation_ms": {
+      "max": 17.46790000470355,
+      "mean": 17.291200017401327,
+      "min": 17.061700054910034
+    },
+    "encryption_ms": {
+      "max": 4.638399987015873,
+      "mean": 4.434066669394572,
+      "min": 4.221400013193488
+    },
+    "end_to_end_loopback_ms": {
+      "max": 408.34730002097785,
+      "mean": 402.73963334038854,
+      "min": 398.3902999898419
+    },
+    "key_generation_ms": {
+      "max": 543.4462999692187,
+      "mean": 531.4874333174279,
+      "min": 523.9515000139363
+    }
+  }
+}

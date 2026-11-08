@@ -1,0 +1,2 @@
+decision_event_id,previous_decision_event_id,action,custodian,custodian_role,appointment_accepted,project_owner,owner_authorization_reference,sealed_test_manifest_sha256,purpose,maximum_evaluation_count,evidence_reference,decision_timestamp,artifact_identity,outcomes_accessed,incident_description
+,,,,,FALSE,,,bbfbe175aaef9f88b977ccdace4f8b1323703ddadd3262e85faddf6ce2c2a2c0,,,,,,FALSE,

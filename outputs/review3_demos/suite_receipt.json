@@ -1,0 +1,53 @@
+{
+  "cases": {
+    "ckks": {
+      "analysis_id": "review3-ckks-GCF_002242285.1-v1",
+      "disposition": "EVIDENCE_ALIGNED_RESEARCH_SCREEN_REVIEW",
+      "pda_status": "FORMALLY_COMPLETE",
+      "prediction_agreement": true,
+      "raw_probability": 0.993099100101003,
+      "report_hashes": {
+        "report.json": "68bffdc75f8026ac79d4d275ddd95b8c3b3b3828c2cd1f22574acf8eb306dfb8",
+        "report.md": "6988c5e0199766e1678b23b2a1da1ef490868eee6227db71aeada5abe90503f7"
+      },
+      "threshold_decision": "PATHOGEN_CAPACITY_HUMAN_CONTEXT"
+    },
+    "conflict": {
+      "analysis_id": "review3-conflict-GCF_902386685.1-v1",
+      "disposition": "CONFLICT_REVIEW",
+      "pda_status": "FORMALLY_COMPLETE",
+      "prediction_agreement": true,
+      "raw_probability": 0.10693674602070082,
+      "report_hashes": {
+        "report.json": "3fbd1f05721dba9303f678a1584dca420f02893fac3a1776b858007c530a1011",
+        "report.md": "94d4774f4f3f81c6ace3bbda66e11994fb41b5e4a32addd2437741d168543a84"
+      },
+      "threshold_decision": "NON_PATHOGEN_CAPACITY_HUMAN_CONTEXT"
+    },
+    "incomplete": {
+      "analysis_id": "review3-incomplete-GCF_002242285.1-v1",
+      "disposition": "INCOMPLETE_EVIDENCE_REVIEW",
+      "pda_status": "INCOMPLETE",
+      "prediction_agreement": true,
+      "raw_probability": 0.993099100101003,
+      "report_hashes": {
+        "report.json": "38a4bb09ee918961e970c87ee13a498d8935b07d0a7b6742e4ae153d9f6b5cfc",
+        "report.md": "f7a30c1e22de5ebfee359d17b39502ead553da35539cc4556be0d78ce8761860"
+      },
+      "threshold_decision": "PATHOGEN_CAPACITY_HUMAN_CONTEXT"
+    },
+    "supported": {
+      "analysis_id": "review3-supported-GCF_002242285.1-v1",
+      "disposition": "EVIDENCE_ALIGNED_RESEARCH_SCREEN_REVIEW",
+      "pda_status": "FORMALLY_COMPLETE",
+      "prediction_agreement": true,
+      "raw_probability": 0.993099100101003,
+      "report_hashes": {
+        "report.json": "eeab6e9a1fe08736ca50c33146c425362e482b070dd8e05ddfa4a47a9111a3c1",
+        "report.md": "bcfb524031193f9b77991b565f248e02fe6152bf32de82cf5a851b50b024743f"
+      },
+      "threshold_decision": "PATHOGEN_CAPACITY_HUMAN_CONTEXT"
+    }
+  },
+  "schema_version": "helixguard-review3-demo-suite-v1"
+}

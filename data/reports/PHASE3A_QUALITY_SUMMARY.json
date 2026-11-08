@@ -1,0 +1,499 @@
+{
+  "phase": "PHASE3A",
+  "status": "SELECTION_FIXED_BEFORE_RETRIEVAL",
+  "created_at_utc": "2026-11-06T07:21:16.775738+00:00",
+  "pilot_algorithm": "helixguard-phase3a-pilot20-v1",
+  "pilot_seed": "20261107",
+  "quotas": {
+    "1": {
+      "PATHOGEN_CAPACITY_HUMAN_CONTEXT": 5,
+      "NON_PATHOGEN_CAPACITY_HUMAN_CONTEXT": 2
+    },
+    "2": {
+      "PATHOGEN_CAPACITY_HUMAN_CONTEXT": 5,
+      "NON_PATHOGEN_CAPACITY_HUMAN_CONTEXT": 2
+    },
+    "4": {
+      "PATHOGEN_CAPACITY_HUMAN_CONTEXT": 5,
+      "NON_PATHOGEN_CAPACITY_HUMAN_CONTEXT": 1
+    }
+  },
+  "ranking_input": "helixguard-phase3a-pilot20-v1|20261107|<original_partition>|<mapped_project_label>|<record_id>",
+  "ranking_order": "ascending SHA-256 hex, record_id collision tie; partition 1/2/4, positive then negative",
+  "source_manifest_sha256": "192dab046d3a609e4bf68361af015392a55fa7d459f7e1f94f6e233109edbb8a",
+  "pilot_manifest_sha256": "83ad69dffa7c64d7eeaba777e124d569281b8fb60c596fe866969ee7e536913f",
+  "pilot_record_ids": [
+    "pf2_GCF_000176475.1",
+    "pf2_GCF_017142405.1",
+    "pf2_GCF_001051865.1",
+    "pf2_GCF_001143845.1",
+    "pf2_GCF_015547765.1",
+    "pf2_GCF_000162915.1",
+    "pf2_GCF_002216125.1",
+    "pf2_GCF_022856945.1",
+    "pf2_GCF_000599185.2",
+    "pf2_GCF_900407825.1",
+    "pf2_GCF_019730595.1",
+    "pf2_GCF_015712265.1",
+    "pf2_GCF_020532005.1",
+    "pf2_GCF_016107525.1",
+    "pf2_GCF_001022835.1",
+    "pf2_GCF_003584065.1",
+    "pf2_GCF_013293745.1",
+    "pf2_GCF_001482625.1",
+    "pf2_GCF_016428425.1",
+    "pf2_GCF_902387675.1"
+  ],
+  "selection_reversed_input_reproduction": "PASS",
+  "training_records_considered": 600,
+  "frozen_before": {
+    ".gitignore": {
+      "bytes": 976,
+      "sha256": "6e341bfef8e26baba951690f875385ed12989fb818f94ed767b70c1431ea0e9a"
+    },
+    "PHASE0_BACTERIA_DATA_AUDIT.md": {
+      "bytes": 15135,
+      "sha256": "969253c0f23598a51ce1d05aad098f5be1ac0ea120654fa12bc509dbd7ce0905"
+    },
+    "PHASE0_MODEL_AND_CKKS_FEASIBILITY.md": {
+      "bytes": 18389,
+      "sha256": "c02be8eba6fcecc6a83dbc4ba552bd06680d691af7fd4cd8a23451e3cd9df0e6"
+    },
+    "PHASE0_REPOSITORY_AUDIT.md": {
+      "bytes": 12005,
+      "sha256": "f72d534aceb8dbf7878165fceb6f7cc0611afa8c1eb2d6b6b2be685aff80827c"
+    },
+    "PHASE0_SOLO_CRITICAL_PATH.md": {
+      "bytes": 11650,
+      "sha256": "2a3afbb9d0ad0d03c229280259ff3a1921b5ba51d3858ffa9f652f0181acff3d"
+    },
+    "PHASE1_REPOSITORY_DATA_CONTRACT.md": {
+      "bytes": 11076,
+      "sha256": "7f67273c8198b73b6bd397e25c3a7abcfa6047db74c8f27df2f09966293b292f"
+    },
+    "PHASE2_ENVIRONMENT_MODEL_REPORT.md": {
+      "bytes": 5618,
+      "sha256": "e97b3d307773332680af68eec13b0a5864a07493a9f87bcd7ec05e1439554e99"
+    },
+    "PROJECT_STATE.md": {
+      "bytes": 28805,
+      "sha256": "655bf94878aea4b3380716c1e930315b6d392e675475909a6972de07923c74a5"
+    },
+    "data/manifests/bacterial_cohort_proposed.csv": {
+      "bytes": 532051,
+      "sha256": "192dab046d3a609e4bf68361af015392a55fa7d459f7e1f94f6e233109edbb8a"
+    },
+    "data/manifests/bacterial_main_later_overlaps.csv": {
+      "bytes": 3864,
+      "sha256": "a60d712ce040f229ddaf710e751cf6da65897eb49a791425560f8f6f13c1709d"
+    },
+    "data/manifests/bacterial_metadata_group_review.csv": {
+      "bytes": 4139,
+      "sha256": "d8d597f476b499302666c6976d9e7d4e4fc602d2983414d5e024708555f2ca2c"
+    },
+    "data/manifests/bacterial_selection_audit.csv": {
+      "bytes": 12218110,
+      "sha256": "968fbf90558f8be118e1c0585ece0a9718ffe92042ce526a86627ddc05cc818e"
+    },
+    "data/source_metadata/DataPF2.md": {
+      "bytes": 2851,
+      "sha256": "638919f49b0cb237e21c3e9898beae8e315e2a779a5c7893913c944b8ab15f7e"
+    },
+    "data/source_metadata/LICENSE.PathogenFinder2.txt": {
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    "data/source_metadata/METADATA_2024strain.tsv": {
+      "bytes": 1334964,
+      "sha256": "7b5364022c5325ea0e466cc41a6b3bfc8fae63b49a2b29c45892a4e7052c19bc"
+    },
+    "data/source_metadata/METADATA_PF2DB.tsv": {
+      "bytes": 7940211,
+      "sha256": "a82e392804f706b21196115c0c6c7134b60ebb0ff387ab0210dac4a36be8b645"
+    },
+    "docs/data/BACTERIAL_COHORT_SELECTION_REPORT.md": {
+      "bytes": 8638,
+      "sha256": "641455b1e63f1a81b9cf3ad3eaae9396c62e770adf163b208c958f8712d1c163"
+    },
+    "docs/data/BACTERIAL_DATA_CONTRACT.md": {
+      "bytes": 11334,
+      "sha256": "3633a48cf4394adb70d20e077b389e9bd5632e87897a58922f0f20713e5965c7"
+    },
+    "docs/data/DATA_SOURCE_PROVENANCE.md": {
+      "bytes": 5267,
+      "sha256": "7caef87f311a420a42b7a036e1fe9dd07f0821d1338c2ce0332c6dd982170d14"
+    },
+    "docs/data/phase0_baseline_hashes.json": {
+      "bytes": 652,
+      "sha256": "369b86f1efd8d7797bfaa4af2675bb50ed99e854d34170094eb1cc34501cab8d"
+    },
+    "docs/data/phase1_artifact_hashes.json": {
+      "bytes": 2792,
+      "sha256": "22eae98b521553c31d9746fbe1948837acea1f2131af6c81b0b88b88dbca02d7"
+    },
+    "docs/data/PHASE1_COMMAND_LOG.md": {
+      "bytes": 58326,
+      "sha256": "eb14a642f8094303ec0097b2a533fc7bee1709ce4a731b47efc3557f6d295da0"
+    },
+    "docs/data/phase1_data_contract.py": {
+      "bytes": 17940,
+      "sha256": "11ecb4702807e0c6e485551a9156b3f2594d262ff38ef80697e55c40545f629a"
+    },
+    "docs/data/phase1_selection_summary.json": {
+      "bytes": 4610,
+      "sha256": "bb2af54c5038af1dc624144cc46171e844e4de9077b5f4ef1e137094adf5c0b2"
+    },
+    "docs/data/phase1_source_receipt.json": {
+      "bytes": 2830,
+      "sha256": "ce4e51f05e0d88a1e92bd6cc1778f741bf828f254c6c8c5426f5abe5ee099617"
+    },
+    "docs/data/phase1_validation.json": {
+      "bytes": 10313,
+      "sha256": "e94e92e3d841c1a4e3d89d18746d7136136462b5745ea42d0da0b2ac31dda354"
+    },
+    "docs/data/phase3a_fasta_qc.py": {
+      "bytes": 6174,
+      "sha256": "8c59451b787d2e2a061aef5907ebc7c206cbbdbf45f422bf5894b8123c9a109c"
+    },
+    "docs/data/phase3a_pilot.py": {
+      "bytes": 11244,
+      "sha256": "5c5325ecc580a8d27b4be898eac09b7223b2d94421cf57716347779ceb2b612b"
+    },
+    "docs/data/PROJECT_STATE_PHASE0_BASELINE.md": {
+      "bytes": 6717,
+      "sha256": "5603cbc3b01fcd36b828d2829d6780d25de5607eb21f12fe82a59d8a75db58af"
+    },
+    "docs/data/test_phase3a_fasta_qc.py": {
+      "bytes": 2534,
+      "sha256": "8bc99d7949179c44bcfeb607884b82dee20cb944e5d5dd138dacc7e1877b7452"
+    },
+    "environment/build_tool_install_report.json": {
+      "bytes": 20058,
+      "sha256": "f89827543d5cd089dd6fad19e3bd65b1e96a49179bf247a56980fb8a84057594"
+    },
+    "environment/complete_wheel_hashes.py": {
+      "bytes": 1933,
+      "sha256": "10111a4bcf01b746fd90606d0acfae23b9750831238428e1f4a9f57f2760cff5"
+    },
+    "environment/cuda_stack_verification.json": {
+      "bytes": 1308,
+      "sha256": "9d98ce4825df05a8b322d84b219420977a47b2dd58969a47ef723d54ec38ee27"
+    },
+    "environment/dnabert_s_smoke.py": {
+      "bytes": 24137,
+      "sha256": "b68f7ea57b5d06c17082c3aefdc5ac45bf5d575492c018b7946d7a1eaf8e353e"
+    },
+    "environment/download_pinned_model.py": {
+      "bytes": 3573,
+      "sha256": "94637e829fbf0931af9efde768f969e9e93099152529457c5011bd58e60c6d49"
+    },
+    "environment/ENVIRONMENT_REPORT.md": {
+      "bytes": 8635,
+      "sha256": "075dcfc29dba3e301f28d2a1272b05cd04648e0abeb667d9d41509dd9cb760d3"
+    },
+    "environment/finalize_phase2a_recovery.py": {
+      "bytes": 15293,
+      "sha256": "4c8d4e1de924662f9f5e0ae7b86a1f6163cc2df82d097520896a9fd31a4cffcb"
+    },
+    "environment/gpu_benchmark.json": {
+      "bytes": 3445,
+      "sha256": "599fab89c998192b8ee00a87fe8af01f0fe80c14cdb2d3ea62e6670ce0bb1666"
+    },
+    "environment/inference_install_report.json": {
+      "bytes": 404590,
+      "sha256": "8d73d52151bdd0b8aa344167c05f39d3c912c422e3dfa1f474c2cc8e533e90f4"
+    },
+    "environment/install_python311.ps1": {
+      "bytes": 3994,
+      "sha256": "9cc992916199b6250f577d0d81f9d9db68b3508c148d8e2b900294cfb3d1035f"
+    },
+    "environment/lock_installed_environment.py": {
+      "bytes": 2772,
+      "sha256": "c69aa37866c290fa9fb38e4e598cd83f14834b9bd6188570c5f0b9207719dc30"
+    },
+    "environment/model_revision.json": {
+      "bytes": 5616,
+      "sha256": "c5bf3224cd92c16e21da73bebcfa9ad5f0616f3327634fcbc45e307ca0bf1986"
+    },
+    "environment/model_smoke_test.json": {
+      "bytes": 54542,
+      "sha256": "84c6ef8109df4db7962bb675a025d23e99b5405fd201517364ef4ddd624a39be"
+    },
+    "environment/MODEL_SOURCE_REVIEW.md": {
+      "bytes": 3774,
+      "sha256": "c208e2b64f140b44152b65542aad343ddb5c38f0900c2a8291644a029312055a"
+    },
+    "environment/model_source_review_receipt.json": {
+      "bytes": 2701,
+      "sha256": "d0788f4c5e9eb5ea539496bebd3e3d2b16244cacfc145f06792ac35a3738a84d"
+    },
+    "environment/package_versions.json": {
+      "bytes": 8962,
+      "sha256": "e7ce21045647ad79569b671eb8e0715461c4831bda2a9e2dc46e81dd91679635"
+    },
+    "environment/PHASE2A_CHECKPOINT_RECOVERY_REPORT.md": {
+      "bytes": 6500,
+      "sha256": "419f322a1d32e4add834b3d355706dcf117379a9eab5c3b0cc3482201568f9ed"
+    },
+    "environment/PHASE2B_MODEL_SMOKE_REPORT.md": {
+      "bytes": 11781,
+      "sha256": "1ec74bf9f30989c52acd0c8edf0d3981262a0f6d2bde8cdd6688baf4001b5371"
+    },
+    "environment/phase2b_validation.json": {
+      "bytes": 253908,
+      "sha256": "69b900818ce1a7e25a8a2cbd2c1619e1af4c757218b7434f78450b3a2970b30c"
+    },
+    "environment/PHASE2_COMMAND_LOG.md": {
+      "bytes": 42922,
+      "sha256": "5d90367f0ac7db17aff71c174823755feaa724fc741d6ccf719122b7d97307fa"
+    },
+    "environment/phase2_command_runner.py": {
+      "bytes": 1688,
+      "sha256": "63949c4d6ce066ee1eb90f819611a4edcfef0aac465a0852baade102347c652e"
+    },
+    "environment/phase2_gate_diagnostics.json": {
+      "bytes": 24446,
+      "sha256": "0274930352e11ca77cc5245229c71b87f00cfce85a80296e223cf12c7dec8c7e"
+    },
+    "environment/phase2_resume_commands.jsonl": {
+      "bytes": 26282,
+      "sha256": "73ab7a7611642308b232a4c6b5b124d84ccb2b0a263025d28ef43da413d7d618"
+    },
+    "environment/phase2_resume_recon_commands.json": {
+      "bytes": 12148,
+      "sha256": "e75300aa98447bd87f038eab15d639d3f7d953fcfa5ff9212ca750f36c034dc1"
+    },
+    "environment/phase2_resume_validation.json": {
+      "bytes": 8880,
+      "sha256": "f5129f45514bc1dff25d7e75a788fe7f64c13c71da10201caa9e6eefdbde6859"
+    },
+    "environment/python311_installation.json": {
+      "bytes": 1333,
+      "sha256": "254c99af0093632014f07429b901b3c8694a57b9fcba93e20937eb8e0ed99bb0"
+    },
+    "environment/python311_installer_provenance.json": {
+      "bytes": 768,
+      "sha256": "2e558c590e16261a62b221a645d135eacf6ae2c56093a02fba47c5a638d578f7"
+    },
+    "environment/recovery_download_report.json": {
+      "bytes": 150717,
+      "sha256": "e915bfbadefd7a5731722d9bca8308ad7bb763afeef0e439e16e1e956f1d1e60"
+    },
+    "environment/recover_pinned_model_weights.py": {
+      "bytes": 24952,
+      "sha256": "a0447210791f5da8dab12799834eed2f61c2847d349cd73059f00f11f2ec07ab"
+    },
+    "environment/requirements-inference.in": {
+      "bytes": 370,
+      "sha256": "a208ded5b4df7130b24a1359a3ce51bedc5d40c987394bf51d3420d1ef2de829"
+    },
+    "environment/requirements-inference.lock.txt": {
+      "bytes": 2981,
+      "sha256": "210252262df2a8f7d13025e9fef5357c102de450c5ffaf826bba4e34932069d9"
+    },
+    "environment/run_activated_smoke.ps1": {
+      "bytes": 412,
+      "sha256": "d21992f6e410143ee3d476d0a4f17089847557ab3e15c0a095df2ccf13ec2749"
+    },
+    "environment/supplemental_wheel_hashes.json": {
+      "bytes": 618,
+      "sha256": "ebacb573c5447940eb6d56593d8848e1ba9c2d33718ff976b8753ccb17f9011f"
+    },
+    "environment/torch_install_report.json": {
+      "bytes": 98007,
+      "sha256": "4b8d895f8f76d27ff188141386a5ccf3c0b9b569cc769c0d9581145565f6aa1a"
+    },
+    "environment/validate_phase2_stop.py": {
+      "bytes": 8422,
+      "sha256": "68a9de3647c9be2cee448ea13942c772426ae319a560ba3bf5bbbedc19bb1898"
+    },
+    "environment/verify_cuda_stack.py": {
+      "bytes": 2679,
+      "sha256": "d1bc2b04c3294eac0b9ad62ac7decb3b3ab6affe466d1c18039081bced8400ad"
+    }
+  },
+  "inference_environment_before": {
+    "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "executable": "D:\\complete CSE\\projects\\capstone-final\\.venv\\Scripts\\python.exe",
+    "base_prefix": "C:\\Users\\shiven\\AppData\\Local\\Programs\\Python\\Python311",
+    "packages": {
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "colorama": "0.4.6",
+      "einops": "0.8.1",
+      "filelock": "4.2.4",
+      "fsspec": "2026.9.0",
+      "huggingface-hub": "0.25.2",
+      "idna": "3.20",
+      "Jinja2": "3.1.6",
+      "MarkupSafe": "3.0.3",
+      "mpmath": "1.3.0",
+      "networkx": "3.6.1",
+      "numpy": "1.26.4",
+      "packaging": "26.3",
+      "pip": "26.3",
+      "PyYAML": "6.0.3",
+      "regex": "2026.9.29",
+      "requests": "2.34.2",
+      "setuptools": "84.2.1",
+      "sympy": "1.14.0",
+      "tokenizers": "0.13.3",
+      "torch": "2.14.1+cu132",
+      "tqdm": "4.70.1",
+      "transformers": "4.28.1",
+      "typing_extensions": "4.16.0",
+      "urllib3": "2.8.0",
+      "wheel": "0.48.0"
+    }
+  },
+  "model_files_before": [
+    {
+      "name": "bert_layers.py",
+      "bytes": 40807,
+      "expected_bytes": 40807,
+      "sha256": "cd2fe0efbb90db624fe4e25aa96bd049513e81740ba3f980163c385e894df561",
+      "upstream_expected_digest": "d2867625ba3298fff657a880a8b40f1315905879",
+      "upstream_verification_method": "upstream_git_blob_sha1_plus_recorded_sha256",
+      "upstream_hash_matches": true
+    },
+    {
+      "name": "bert_padding.py",
+      "bytes": 6099,
+      "expected_bytes": 6099,
+      "sha256": "44d1c68afb1f585fdc66c150d4c60f1ed44a89c006abc57d50531d71940d7421",
+      "upstream_expected_digest": "4da59be166036b2df98589a0e0b5d01a7044747d",
+      "upstream_verification_method": "upstream_git_blob_sha1_plus_recorded_sha256",
+      "upstream_hash_matches": true
+    },
+    {
+      "name": "config.json",
+      "bytes": 1025,
+      "expected_bytes": 1025,
+      "sha256": "d54c142114563aa34ef7c2b54ccc921d08e50cd7c3cd69c439d5e0d2bbcfcdee",
+      "upstream_expected_digest": "5b8ca215a13a421bec6e7707caf84442013c8e83",
+      "upstream_verification_method": "upstream_git_blob_sha1_plus_recorded_sha256",
+      "upstream_hash_matches": true
+    },
+    {
+      "name": "configuration_bert.py",
+      "bytes": 1017,
+      "expected_bytes": 1017,
+      "sha256": "d030166bd279ca81e9d2304eaff9419171f2f8c69ab419e7cd37873b72f47a22",
+      "upstream_expected_digest": "0ac372b22840fb69918a9eb842afe15190232768",
+      "upstream_verification_method": "upstream_git_blob_sha1_plus_recorded_sha256",
+      "upstream_hash_matches": true
+    },
+    {
+      "name": "flash_attn_triton.py",
+      "bytes": 42737,
+      "expected_bytes": 42737,
+      "sha256": "568d1ac3beca0b5e1df528a1f136aa19b6489a616fcf3784f33336a50bb1de81",
+      "upstream_expected_digest": "b2b946c06f8430153de15227b232d070e0fd62c9",
+      "upstream_verification_method": "upstream_git_blob_sha1_plus_recorded_sha256",
+      "upstream_hash_matches": true
+    },
+    {
+      "name": "pytorch_model.bin",
+      "bytes": 468320053,
+      "expected_bytes": 468320053,
+      "sha256": "f3cfc3d0541859df64759e758cc4bc40fe1d5760799a7d098a9f9f09501c1e5f",
+      "upstream_expected_digest": "f3cfc3d0541859df64759e758cc4bc40fe1d5760799a7d098a9f9f09501c1e5f",
+      "upstream_verification_method": "upstream_lfs_sha256",
+      "upstream_hash_matches": true,
+      "recovered_in_phase": "PHASE2A"
+    },
+    {
+      "name": "README.md",
+      "bytes": 54,
+      "expected_bytes": 54,
+      "sha256": "d58d735f6173814aab198c1e7e0f620809f85e37e0af8dab1330329692075e98",
+      "upstream_expected_digest": "68bb71e4bbdc20572750cb09f4dd76f2c8c2fe54",
+      "upstream_verification_method": "upstream_git_blob_sha1_plus_recorded_sha256",
+      "upstream_hash_matches": true
+    },
+    {
+      "name": "special_tokens_map.json",
+      "bytes": 125,
+      "expected_bytes": 125,
+      "sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+      "upstream_expected_digest": "a8b3208c2884c4efb86e49300fdd3dc877220cdf",
+      "upstream_verification_method": "upstream_git_blob_sha1_plus_recorded_sha256",
+      "upstream_hash_matches": true
+    },
+    {
+      "name": "tokenizer.json",
+      "bytes": 168203,
+      "expected_bytes": 168203,
+      "sha256": "667f5a0e6e9630f7052b004784dda7c7aeba395cc4ca3c01b11b02e6aa29d7b1",
+      "upstream_expected_digest": "7c018841331b6eb4e6cfebb7cf5ef319d277f8c4",
+      "upstream_verification_method": "upstream_git_blob_sha1_plus_recorded_sha256",
+      "upstream_hash_matches": true
+    },
+    {
+      "name": "tokenizer_config.json",
+      "bytes": 268,
+      "expected_bytes": 268,
+      "sha256": "f13dbe9968de35aff25b06965f18e30449ec37ed94811bd0c7f97990f3b18ebb",
+      "upstream_expected_digest": "1f37bf67538d1a99271a0555bf553d327bdab94d",
+      "upstream_verification_method": "upstream_git_blob_sha1_plus_recorded_sha256",
+      "upstream_hash_matches": true
+    }
+  ],
+  "model_directory": "D:\\complete CSE\\projects\\capstone-final\\.model_cache\\DNABERT-S\\00e47f96cdea35e4b6f5df89e5419cbe47d490c6",
+  "qa_policy": {
+    "accepted_nucleotide_alphabet": "ACGTNRYSWKMBDHV",
+    "long_nonACGT_run_reporting_minimum": 10,
+    "normalization": "uppercase for hash/statistics only; preserve every original FASTA byte; no base substitution/deletion",
+    "quality_cutoffs": "none; parse/alphabet/identity discrepancies are explicit flags",
+    "window_proxy_bases": 2390,
+    "eight_window_proxy_is_sufficient": false
+  },
+  "records": [],
+  "no_model_execution_this_phase": true,
+  "no_embeddings_or_training": true,
+  "phase3b_started": false,
+  "tool": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/datasets/command-line/v2/win64/datasets.exe",
+    "final_url": "https://ftp.ncbi.nlm.nih.gov/pub/datasets/command-line/v2/win64/datasets.exe",
+    "http_status": 200,
+    "headers": {
+      "Date": "Fri, 06 Nov 2026 07:21:43 GMT",
+      "Server": "Apache",
+      "Last-Modified": "Wed, 04 Nov 2026 22:57:54 GMT",
+      "Accept-Ranges": "bytes",
+      "Content-Length": "20813824",
+      "Cache-Control": "public, max-age=86400",
+      "Expires": "Fri, 13 Nov 2026 07:21:43 GMT",
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
+      "Access-Control-Allow-Origin": "*",
+      "Access-Control-Allow-Methods": "GET,POST,PUT,OPTIONS",
+      "Access-Control-Allow-Headers": "RANGE, Cache-control, If-None-Match, Content-Type",
+      "Access-Control-Expose-Headers": "Content-Length, Content-Range, Content-Type",
+      "Connection": "close",
+      "Content-Type": "application/octet-stream"
+    },
+    "retrieved_at_utc": "2026-11-06T07:24:22.026912+00:00",
+    "bytes": 20813824,
+    "sha256": "b01701dc4c72ae5c3bbc962c630a3dcd2b5f28d0e883682aa4109d21416ee79b",
+    "elapsed_seconds": 162.18300610000733,
+    "path": "D:\\complete CSE\\projects\\capstone-final\\.cache\\tools\\ncbi-datasets\\datasets.exe",
+    "version": "datasets version: 18.41.0",
+    "authenticode": {
+      "command": [
+        "pwsh",
+        "-NoProfile",
+        "-Command",
+        "Get-AuthenticodeSignature -LiteralPath 'D:\\complete CSE\\projects\\capstone-final\\.cache\\tools\\ncbi-datasets\\datasets.exe' | Select-Object Status,StatusMessage,@{Name='Subject';Expression={$_.SignerCertificate.Subject}} | ConvertTo-Json -Compress"
+      ],
+      "started_at_utc": "2026-11-06T07:24:22.077933+00:00",
+      "display_command": "pwsh -NoProfile -Command \"Get-AuthenticodeSignature -LiteralPath 'D:\\complete CSE\\projects\\capstone-final\\.cache\\tools\\ncbi-datasets\\datasets.exe' | Select-Object Status,StatusMessage,@{Name='Subject';Expression={$_.SignerCertificate.Subject}} | ConvertTo-Json -Compress\"",
+      "exit_code": 0,
+      "stdout": "{\"Status\":2,\"StatusMessage\":\"The file D:\\\\complete CSE\\\\projects\\\\capstone-final\\\\.cache\\\\tools\\\\ncbi-datasets\\\\datasets.exe is not digitally signed. You cannot run this script on the current system. For more information about running scripts and setting execution policy, see about_Execution_Policies at https://go.microsoft.com/fwlink/?LinkID=135170\",\"Subject\":null}\n",
+      "stderr": "",
+      "elapsed_seconds": 0.5851397999795154
+    },
+    "integrity_limit": "Official HTTPS URL, transport Content-Length and locally computed SHA-256; directory lists no published checksum/signature file. No independent upstream SHA-256 claimed.",
+    "summary_help": "\nPrint a data report containing assembled genome metadata by Assembly or BioProject accession. The data report is returned in JSON format.\n\nUsage\n  datasets summary genome accession <accession ...> [flags]\n\nSample Commands\n  datasets summary genome accession GCF_000001405.40\n  datasets summary genome accession GCA_003774525.2 GCA_000001635\n  datasets summary genome accession GCF_000001405.40 --report sequence --as-json-lines\n  datasets summary genome accession PRJNA31257\n\nFlags\n      --inputfile string   Read a list of NCBI Assembly or BioProject accessions from a file to use as input\n\n\nGlobal Flags\n      --annotated                 Limit to annotated genomes\n      --api-key string            Specify an NCBI API key\n      --as-json-lines             Output results in JSON Lines format\n      --assembly-level string     Limit to genomes at one or more assembly levels (comma-separated):\n                                    * chromosome\n                                    * complete\n                                    * contig\n                                    * scaffold\n                                     (default \"[]\")\n      --assembly-source string    Limit to 'RefSeq' (GCF_) or 'GenBank' (GCA_) genomes (default \"all\")\n      --assembly-version string   Optionally return \"all\" assembly accession versions\n                                    * all: current assembly versions + all previous versions\n                                    * current: current assembly versions, plus previous versions only if paired with a current version (default)\n                                  \t\t\n      --debug                     Emit debugging info\n      --exclude-atypical          Exclude atypical assemblies\n      --exclude-multi-isolate     Exclude assemblies from multi-isolate projects\n      --from-type                 Only return records with type material\n      --help                      Print detailed help about a datasets command\n      --limit string              Limit the number of genome summaries returned\n                                    * all:      returns all matching genome summaries\n                                    * a number: returns the specified number of matching genome summaries\n                                       (default \"all\")\n      --mag string                Limit to metagenome assembled genomes (only) or remove them from the results (exclude) (default \"all\")\n      --pretty                    Pretty-print the JSON output\n      --reference                 Limit to reference genomes\n      --released-after string     Limit to genomes released on or after a specified date (free format, ISO 8601 YYYY-MM-DD recommended)\n      --released-before string    Limit to genomes released on or before a specified date (free format, ISO 8601 YYYY-MM-DD recommended)\n      --report string             Choose the output type:\n                                    * genome:   Retrieve the primary genome report\n                                    * sequence: Retrieve the sequence report\n                                    * ids_only: Retrieve only the genome identifiers\n                                     (default \"genome\")\n      --search strings            Limit results to genomes with specified text in the searchable fields:\n                                  species and infraspecies, assembly name and submitter.\n                                  To search multiple strings, use the flag multiple times.\n      --version                   Print version of datasets",
+    "download_help": "\nDownload a genome data package by Assembly or BioProject accession. Genome data packages may include assembled genome, transcript and protein sequences, annotation and one or more data reports. Data packages are downloaded as a zip archive.\n\nThe default genome data package includes the following files:\n  * <accession>_<assembly_name>_genomic.fna (genomic sequences)\n  * assembly_data_report.jsonl (data report with genome assembly and annotation metadata)\n  * dataset_catalog.json (a list of files and file types included in the data package)\n\nUsage\n  datasets download genome accession <accession ...> [flags]\n\nSample Commands\n  datasets download genome accession GCF_000001405.40 --chromosomes X,Y --include protein,cds\n  datasets download genome accession GCA_003774525.2 GCA_000001635 --chromosomes X,Y,Un.9\n  datasets download genome accession GCA_003774525.2 --preview\n  datasets download genome accession PRJNA289059 --include none\n\nFlags\n      --inputfile string   Read a list of NCBI Assembly or BioProject accessions from a file to use as input\n\n\nGlobal Flags\n      --annotated                 Limit to annotated genomes\n      --api-key string            Specify an NCBI API key\n      --assembly-level string     Limit to genomes at one or more assembly levels (comma-separated):\n                                    * chromosome\n                                    * complete\n                                    * contig\n                                    * scaffold\n                                     (default \"[]\")\n      --assembly-source string    Limit to 'RefSeq' (GCF_) or 'GenBank' (GCA_) genomes (default \"all\")\n      --assembly-version string   Optionally return \"all\" assembly accession versions\n                                    * all: current assembly versions + all previous versions\n                                    * current: current assembly versions, plus previous versions only if paired with a current version (default)\n                                  \t\t\n      --chromosomes strings       Limit to a specified, comma-delimited list of chromosomes, or 'all' for all chromosomes\n      --debug                     Emit debugging info\n      --dehydrated                Download a dehydrated zip archive including the data report and locations of data files (use the rehydrate command to retrieve data files).\n      --exclude-atypical          Exclude atypical assemblies\n      --exclude-multi-isolate     Exclude assemblies from multi-isolate projects\n      --fast-zip-validation       Skip zip checksum validation after download\n      --filename string           Specify a custom file name for the downloaded data package (default \"ncbi_dataset.zip\")\n      --from-type                 Only return records with type material\n      --help                      Print detailed help about a datasets command\n      --include string(,string)   Specify the data files to include (comma-separated).\n                                    * genome:     genomic sequence\n                                    * rna:        transcript\n                                    * protein:    amino acid sequences\n                                    * cds:        nucleotide coding sequences\n                                    * gff3:       general feature file\n                                    * gtf:        gene transfer format\n                                    * gbff:       GenBank flat file\n                                    * seq-report: sequence report file\n                                    * all:        include all available file types (equivalent to genome,protein,cds,gff3,gtf,gbff,rna,seq-report)\n                                    * none:       do not retrieve any sequence files\n                                     (default [genome])\n      --mag string                Limit to metagenome assembled genomes (only) or remove them from the results (exclude) (default \"all\")\n      --no-progressbar            Hide progress bar\n      --preview                   Show information about the requested data package\n      --reference                 Limit to reference genomes\n      --released-after string     Limit to genomes released on or after a specified date (free format, ISO 8601 YYYY-MM-DD recommended)\n      --released-before string    Limit to genomes released on or before a specified date (free format, ISO 8601 YYYY-MM-DD recommended)\n      --search strings            Limit results to genomes with specified text in the searchable fields:\n                                  species and infraspecies, assembly name and submitter.\n                                  To search multiple strings, use the flag multiple times.\n      --version                   Print version of datasets"
+  }
+}

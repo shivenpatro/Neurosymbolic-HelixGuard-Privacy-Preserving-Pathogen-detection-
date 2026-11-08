@@ -1,0 +1,612 @@
+[
+  {
+    "schema_version": "helixguard-biological-event-v1",
+    "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E001",
+    "record_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS",
+    "event_type": "RECORD_BEGIN",
+    "payload": {
+      "accession": "GCF_002242285.1",
+      "domain": "bacteria",
+      "organism": "Salmonella enterica subsp. enterica serovar Newport str. CVM75_1280",
+      "tax_id": 1399776,
+      "biosample": "SAMN02737302"
+    },
+    "source": {
+      "database": "NCBI_PGAP",
+      "release": "GCF_002242285.1-RS_2026_08_17",
+      "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002242285.1/",
+      "retrieved_at": "2026-11-08T17:58:20+05:30",
+      "evidence_basis": "curated_annotation",
+      "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+      "annotation_software_version": "6.11",
+      "source_package_sha256": "9ee1d42e669bf858c89aab7fbe059062465e5b79dac6b150d34d4f0c9410db6c",
+      "gff_sha256": "9672b362bad2b1101d3b6a0702fd125bf6ec2815d625c50c00b8160d37742551"
+    }
+  },
+  {
+    "schema_version": "helixguard-biological-event-v1",
+    "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E002",
+    "record_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS",
+    "event_type": "REGION_BEGIN",
+    "payload": {
+      "region_id": "NZ_JAMF01000019.1",
+      "genomic_location": {
+        "accession": "GCF_002242285.1",
+        "contig_id": "NZ_JAMF01000019.1",
+        "coordinate_system": "1-based-inclusive",
+        "start": 1,
+        "end": 221563,
+        "strand": "."
+      }
+    },
+    "source": {
+      "database": "NCBI_PGAP",
+      "release": "GCF_002242285.1-RS_2026_08_17",
+      "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002242285.1/",
+      "retrieved_at": "2026-11-08T17:58:20+05:30",
+      "evidence_basis": "curated_annotation",
+      "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+      "annotation_software_version": "6.11",
+      "source_package_sha256": "9ee1d42e669bf858c89aab7fbe059062465e5b79dac6b150d34d4f0c9410db6c",
+      "gff_sha256": "9672b362bad2b1101d3b6a0702fd125bf6ec2815d625c50c00b8160d37742551"
+    }
+  },
+  {
+    "schema_version": "helixguard-biological-event-v1",
+    "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E003",
+    "record_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS",
+    "event_type": "CLUSTER_BEGIN",
+    "payload": {
+      "cluster_id": "NZ_JAMF01000019.1:SPI-1",
+      "genomic_location": {
+        "accession": "GCF_002242285.1",
+        "contig_id": "NZ_JAMF01000019.1",
+        "coordinate_system": "1-based-inclusive",
+        "start": 135414,
+        "end": 163703,
+        "strand": "."
+      }
+    },
+    "source": {
+      "database": "NCBI_PGAP",
+      "release": "GCF_002242285.1-RS_2026_08_17",
+      "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002242285.1/",
+      "retrieved_at": "2026-11-08T17:58:20+05:30",
+      "evidence_basis": "curated_annotation",
+      "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+      "annotation_software_version": "6.11",
+      "source_package_sha256": "9ee1d42e669bf858c89aab7fbe059062465e5b79dac6b150d34d4f0c9410db6c",
+      "gff_sha256": "9672b362bad2b1101d3b6a0702fd125bf6ec2815d625c50c00b8160d37742551"
+    }
+  },
+  {
+    "schema_version": "helixguard-biological-event-v1",
+    "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E004",
+    "record_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS",
+    "event_type": "MECHANISM_BEGIN",
+    "payload": {
+      "rule_id": "bacteria.t3ss.spi1.ncbi-pgap.v1",
+      "mechanism_type": "type_iii_secretion_system"
+    },
+    "source": {
+      "database": "NCBI_PGAP",
+      "release": "GCF_002242285.1-RS_2026_08_17",
+      "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002242285.1/",
+      "retrieved_at": "2026-11-08T17:58:20+05:30",
+      "evidence_basis": "curated_annotation",
+      "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+      "annotation_software_version": "6.11",
+      "source_package_sha256": "9ee1d42e669bf858c89aab7fbe059062465e5b79dac6b150d34d4f0c9410db6c",
+      "gff_sha256": "9672b362bad2b1101d3b6a0702fd125bf6ec2815d625c50c00b8160d37742551"
+    }
+  },
+  {
+    "schema_version": "helixguard-biological-event-v1",
+    "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E005",
+    "record_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS",
+    "event_type": "SOURCE_ASSERTION",
+    "payload": {
+      "assertion": "Exact NCBI PGAP CDS annotations satisfy the pinned role mapping",
+      "mapping_file": "t3ss_spi1_GCF_002242285.1_mapping_v1.json"
+    },
+    "source": {
+      "database": "NCBI_PGAP",
+      "release": "GCF_002242285.1-RS_2026_08_17",
+      "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002242285.1/",
+      "retrieved_at": "2026-11-08T17:58:20+05:30",
+      "evidence_basis": "curated_annotation",
+      "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+      "annotation_software_version": "6.11",
+      "source_package_sha256": "9ee1d42e669bf858c89aab7fbe059062465e5b79dac6b150d34d4f0c9410db6c",
+      "gff_sha256": "9672b362bad2b1101d3b6a0702fd125bf6ec2815d625c50c00b8160d37742551"
+    }
+  },
+  {
+    "schema_version": "helixguard-biological-event-v1",
+    "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E006",
+    "record_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS",
+    "event_type": "CONTEXT_ASSERTION",
+    "payload": {
+      "context": "human-associated bacterial research screening",
+      "host_metadata": [
+        {
+          "name": "geo_loc_name",
+          "value": "USA: Washington"
+        },
+        {
+          "name": "collection_date",
+          "value": "1975"
+        },
+        {
+          "name": "strain",
+          "value": "CVM75_1280"
+        },
+        {
+          "name": "serovar",
+          "value": "Newport"
+        },
+        {
+          "name": "host",
+          "value": "Homo sapiens"
+        }
+      ]
+    },
+    "source": {
+      "database": "NCBI_PGAP",
+      "release": "GCF_002242285.1-RS_2026_08_17",
+      "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002242285.1/",
+      "retrieved_at": "2026-11-08T17:58:20+05:30",
+      "evidence_basis": "curated_annotation",
+      "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+      "annotation_software_version": "6.11",
+      "source_package_sha256": "9ee1d42e669bf858c89aab7fbe059062465e5b79dac6b150d34d4f0c9410db6c",
+      "gff_sha256": "9672b362bad2b1101d3b6a0702fd125bf6ec2815d625c50c00b8160d37742551"
+    }
+  },
+  {
+    "schema_version": "helixguard-biological-event-v1",
+    "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E007",
+    "record_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS",
+    "event_type": "GENE_ANNOTATION",
+    "payload": {
+      "gene_id": "cds-WP_000848101.1",
+      "gene_symbol": "invG",
+      "locus_tag": "P700_RS12850",
+      "protein_id": "WP_000848101.1",
+      "product": "type III secretion system outer membrane ring protein InvG",
+      "annotation_inference": "COORDINATES: similar to AA sequence:RefSeq:NP_461819.1",
+      "mechanism_role": "basal_body",
+      "genomic_location": {
+        "accession": "GCF_002242285.1",
+        "contig_id": "NZ_JAMF01000019.1",
+        "coordinate_system": "1-based-inclusive",
+        "start": 135414,
+        "end": 137102,
+        "strand": "+"
+      }
+    },
+    "source": {
+      "database": "NCBI_PGAP",
+      "release": "GCF_002242285.1-RS_2026_08_17",
+      "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002242285.1/",
+      "retrieved_at": "2026-11-08T17:58:20+05:30",
+      "evidence_basis": "curated_annotation",
+      "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+      "annotation_software_version": "6.11",
+      "source_package_sha256": "9ee1d42e669bf858c89aab7fbe059062465e5b79dac6b150d34d4f0c9410db6c",
+      "gff_sha256": "9672b362bad2b1101d3b6a0702fd125bf6ec2815d625c50c00b8160d37742551"
+    }
+  },
+  {
+    "schema_version": "helixguard-biological-event-v1",
+    "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E008",
+    "record_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS",
+    "event_type": "GENE_ANNOTATION",
+    "payload": {
+      "gene_id": "cds-WP_000927220.1",
+      "gene_symbol": "invA",
+      "locus_tag": "P700_RS12860",
+      "protein_id": "WP_000927220.1",
+      "product": "type III secretion system export apparatus protein InvA",
+      "annotation_inference": "COORDINATES: similar to AA sequence:RefSeq:NP_461817.1",
+      "mechanism_role": "export_apparatus",
+      "genomic_location": {
+        "accession": "GCF_002242285.1",
+        "contig_id": "NZ_JAMF01000019.1",
+        "coordinate_system": "1-based-inclusive",
+        "start": 138242,
+        "end": 140299,
+        "strand": "+"
+      }
+    },
+    "source": {
+      "database": "NCBI_PGAP",
+      "release": "GCF_002242285.1-RS_2026_08_17",
+      "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002242285.1/",
+      "retrieved_at": "2026-11-08T17:58:20+05:30",
+      "evidence_basis": "curated_annotation",
+      "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+      "annotation_software_version": "6.11",
+      "source_package_sha256": "9ee1d42e669bf858c89aab7fbe059062465e5b79dac6b150d34d4f0c9410db6c",
+      "gff_sha256": "9672b362bad2b1101d3b6a0702fd125bf6ec2815d625c50c00b8160d37742551"
+    }
+  },
+  {
+    "schema_version": "helixguard-biological-event-v1",
+    "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E009",
+    "record_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS",
+    "event_type": "GENE_ANNOTATION",
+    "payload": {
+      "gene_id": "cds-WP_000856766.1",
+      "gene_symbol": "invC",
+      "locus_tag": "P700_RS12870",
+      "protein_id": "WP_000856766.1",
+      "product": "SctN family type III secretion system ATPase InvC",
+      "annotation_inference": "COORDINATES: similar to AA sequence:RefSeq:NP_461815.1",
+      "mechanism_role": "cytoplasmic_atpase",
+      "genomic_location": {
+        "accession": "GCF_002242285.1",
+        "contig_id": "NZ_JAMF01000019.1",
+        "coordinate_system": "1-based-inclusive",
+        "start": 140727,
+        "end": 142022,
+        "strand": "+"
+      }
+    },
+    "source": {
+      "database": "NCBI_PGAP",
+      "release": "GCF_002242285.1-RS_2026_08_17",
+      "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002242285.1/",
+      "retrieved_at": "2026-11-08T17:58:20+05:30",
+      "evidence_basis": "curated_annotation",
+      "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+      "annotation_software_version": "6.11",
+      "source_package_sha256": "9ee1d42e669bf858c89aab7fbe059062465e5b79dac6b150d34d4f0c9410db6c",
+      "gff_sha256": "9672b362bad2b1101d3b6a0702fd125bf6ec2815d625c50c00b8160d37742551"
+    }
+  },
+  {
+    "schema_version": "helixguard-biological-event-v1",
+    "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E010",
+    "record_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS",
+    "event_type": "GENE_ANNOTATION",
+    "payload": {
+      "gene_id": "cds-WP_000526016.1",
+      "gene_symbol": "spaP",
+      "locus_tag": "P700_RS12890",
+      "protein_id": "WP_000526016.1",
+      "product": "SPI-1 type III secretion system export apparatus protein SpaP",
+      "annotation_inference": "COORDINATES: similar to AA sequence:RefSeq:NP_461811.1",
+      "mechanism_role": "export_apparatus",
+      "genomic_location": {
+        "accession": "GCF_002242285.1",
+        "contig_id": "NZ_JAMF01000019.1",
+        "coordinate_system": "1-based-inclusive",
+        "start": 144354,
+        "end": 145028,
+        "strand": "+"
+      }
+    },
+    "source": {
+      "database": "NCBI_PGAP",
+      "release": "GCF_002242285.1-RS_2026_08_17",
+      "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002242285.1/",
+      "retrieved_at": "2026-11-08T17:58:20+05:30",
+      "evidence_basis": "curated_annotation",
+      "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+      "annotation_software_version": "6.11",
+      "source_package_sha256": "9ee1d42e669bf858c89aab7fbe059062465e5b79dac6b150d34d4f0c9410db6c",
+      "gff_sha256": "9672b362bad2b1101d3b6a0702fd125bf6ec2815d625c50c00b8160d37742551"
+    }
+  },
+  {
+    "schema_version": "helixguard-biological-event-v1",
+    "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E011",
+    "record_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS",
+    "event_type": "GENE_ANNOTATION",
+    "payload": {
+      "gene_id": "cds-WP_000342503.1",
+      "gene_symbol": "spaQ",
+      "locus_tag": "P700_RS12895",
+      "protein_id": "WP_000342503.1",
+      "product": "SPI-1 type III secretion system export apparatus protein SpaQ",
+      "annotation_inference": "COORDINATES: similar to AA sequence:RefSeq:NP_461810.1",
+      "mechanism_role": "export_apparatus",
+      "genomic_location": {
+        "accession": "GCF_002242285.1",
+        "contig_id": "NZ_JAMF01000019.1",
+        "coordinate_system": "1-based-inclusive",
+        "start": 145054,
+        "end": 145314,
+        "strand": "+"
+      }
+    },
+    "source": {
+      "database": "NCBI_PGAP",
+      "release": "GCF_002242285.1-RS_2026_08_17",
+      "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002242285.1/",
+      "retrieved_at": "2026-11-08T17:58:20+05:30",
+      "evidence_basis": "curated_annotation",
+      "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+      "annotation_software_version": "6.11",
+      "source_package_sha256": "9ee1d42e669bf858c89aab7fbe059062465e5b79dac6b150d34d4f0c9410db6c",
+      "gff_sha256": "9672b362bad2b1101d3b6a0702fd125bf6ec2815d625c50c00b8160d37742551"
+    }
+  },
+  {
+    "schema_version": "helixguard-biological-event-v1",
+    "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E012",
+    "record_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS",
+    "event_type": "GENE_ANNOTATION",
+    "payload": {
+      "gene_id": "cds-WP_000498965.1",
+      "gene_symbol": "spaR",
+      "locus_tag": "P700_RS12900",
+      "protein_id": "WP_000498965.1",
+      "product": "SPI-1 type III secretion system export apparatus protein SpaR",
+      "annotation_inference": "COORDINATES: similar to AA sequence:RefSeq:NP_461809.1",
+      "mechanism_role": "export_apparatus",
+      "genomic_location": {
+        "accession": "GCF_002242285.1",
+        "contig_id": "NZ_JAMF01000019.1",
+        "coordinate_system": "1-based-inclusive",
+        "start": 145318,
+        "end": 146109,
+        "strand": "+"
+      }
+    },
+    "source": {
+      "database": "NCBI_PGAP",
+      "release": "GCF_002242285.1-RS_2026_08_17",
+      "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002242285.1/",
+      "retrieved_at": "2026-11-08T17:58:20+05:30",
+      "evidence_basis": "curated_annotation",
+      "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+      "annotation_software_version": "6.11",
+      "source_package_sha256": "9ee1d42e669bf858c89aab7fbe059062465e5b79dac6b150d34d4f0c9410db6c",
+      "gff_sha256": "9672b362bad2b1101d3b6a0702fd125bf6ec2815d625c50c00b8160d37742551"
+    }
+  },
+  {
+    "schema_version": "helixguard-biological-event-v1",
+    "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E013",
+    "record_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS",
+    "event_type": "GENE_ANNOTATION",
+    "payload": {
+      "gene_id": "cds-WP_000097717.1",
+      "gene_symbol": "spaS",
+      "locus_tag": "P700_RS12905",
+      "protein_id": "WP_000097717.1",
+      "product": "SPI-1 type III secretion system export apparatus protein SpaS",
+      "annotation_inference": "COORDINATES: similar to AA sequence:RefSeq:NP_461808.1",
+      "mechanism_role": "export_apparatus",
+      "genomic_location": {
+        "accession": "GCF_002242285.1",
+        "contig_id": "NZ_JAMF01000019.1",
+        "coordinate_system": "1-based-inclusive",
+        "start": 146096,
+        "end": 147166,
+        "strand": "+"
+      }
+    },
+    "source": {
+      "database": "NCBI_PGAP",
+      "release": "GCF_002242285.1-RS_2026_08_17",
+      "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002242285.1/",
+      "retrieved_at": "2026-11-08T17:58:20+05:30",
+      "evidence_basis": "curated_annotation",
+      "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+      "annotation_software_version": "6.11",
+      "source_package_sha256": "9ee1d42e669bf858c89aab7fbe059062465e5b79dac6b150d34d4f0c9410db6c",
+      "gff_sha256": "9672b362bad2b1101d3b6a0702fd125bf6ec2815d625c50c00b8160d37742551"
+    }
+  },
+  {
+    "schema_version": "helixguard-biological-event-v1",
+    "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E014",
+    "record_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS",
+    "event_type": "GENE_ANNOTATION",
+    "payload": {
+      "gene_id": "cds-WP_000450200.1",
+      "gene_symbol": "prgH",
+      "locus_tag": "P700_RS12970",
+      "protein_id": "WP_000450200.1",
+      "product": "type III secretion system inner membrane ring protein PrgH",
+      "annotation_inference": "COORDINATES: similar to AA sequence:RefSeq:NP_461795.1",
+      "mechanism_role": "basal_body",
+      "genomic_location": {
+        "accession": "GCF_002242285.1",
+        "contig_id": "NZ_JAMF01000019.1",
+        "coordinate_system": "1-based-inclusive",
+        "start": 161179,
+        "end": 162357,
+        "strand": "+"
+      }
+    },
+    "source": {
+      "database": "NCBI_PGAP",
+      "release": "GCF_002242285.1-RS_2026_08_17",
+      "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002242285.1/",
+      "retrieved_at": "2026-11-08T17:58:20+05:30",
+      "evidence_basis": "curated_annotation",
+      "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+      "annotation_software_version": "6.11",
+      "source_package_sha256": "9ee1d42e669bf858c89aab7fbe059062465e5b79dac6b150d34d4f0c9410db6c",
+      "gff_sha256": "9672b362bad2b1101d3b6a0702fd125bf6ec2815d625c50c00b8160d37742551"
+    }
+  },
+  {
+    "schema_version": "helixguard-biological-event-v1",
+    "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E015",
+    "record_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS",
+    "event_type": "GENE_ANNOTATION",
+    "payload": {
+      "gene_id": "cds-WP_000235228.1",
+      "gene_symbol": "prgI",
+      "locus_tag": "P700_RS12975",
+      "protein_id": "WP_000235228.1",
+      "product": "type III secretion system needle filament protein PrgI",
+      "annotation_inference": "COORDINATES: similar to AA sequence:RefSeq:NP_461794.1",
+      "mechanism_role": "needle_or_pilus",
+      "genomic_location": {
+        "accession": "GCF_002242285.1",
+        "contig_id": "NZ_JAMF01000019.1",
+        "coordinate_system": "1-based-inclusive",
+        "start": 162382,
+        "end": 162624,
+        "strand": "+"
+      }
+    },
+    "source": {
+      "database": "NCBI_PGAP",
+      "release": "GCF_002242285.1-RS_2026_08_17",
+      "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002242285.1/",
+      "retrieved_at": "2026-11-08T17:58:20+05:30",
+      "evidence_basis": "curated_annotation",
+      "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+      "annotation_software_version": "6.11",
+      "source_package_sha256": "9ee1d42e669bf858c89aab7fbe059062465e5b79dac6b150d34d4f0c9410db6c",
+      "gff_sha256": "9672b362bad2b1101d3b6a0702fd125bf6ec2815d625c50c00b8160d37742551"
+    }
+  },
+  {
+    "schema_version": "helixguard-biological-event-v1",
+    "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E016",
+    "record_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS",
+    "event_type": "GENE_ANNOTATION",
+    "payload": {
+      "gene_id": "cds-WP_000020431.1",
+      "gene_symbol": "prgJ",
+      "locus_tag": "P700_RS12980",
+      "protein_id": "WP_000020431.1",
+      "product": "type III secretion system inner rod protein PrgJ",
+      "annotation_inference": "COORDINATES: similar to AA sequence:RefSeq:NP_461793.1",
+      "mechanism_role": "needle_or_pilus",
+      "genomic_location": {
+        "accession": "GCF_002242285.1",
+        "contig_id": "NZ_JAMF01000019.1",
+        "coordinate_system": "1-based-inclusive",
+        "start": 162643,
+        "end": 162948,
+        "strand": "+"
+      }
+    },
+    "source": {
+      "database": "NCBI_PGAP",
+      "release": "GCF_002242285.1-RS_2026_08_17",
+      "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002242285.1/",
+      "retrieved_at": "2026-11-08T17:58:20+05:30",
+      "evidence_basis": "curated_annotation",
+      "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+      "annotation_software_version": "6.11",
+      "source_package_sha256": "9ee1d42e669bf858c89aab7fbe059062465e5b79dac6b150d34d4f0c9410db6c",
+      "gff_sha256": "9672b362bad2b1101d3b6a0702fd125bf6ec2815d625c50c00b8160d37742551"
+    }
+  },
+  {
+    "schema_version": "helixguard-biological-event-v1",
+    "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E017",
+    "record_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS",
+    "event_type": "GENE_ANNOTATION",
+    "payload": {
+      "gene_id": "cds-WP_000621238.1",
+      "gene_symbol": "prgK",
+      "locus_tag": "P700_RS12985",
+      "protein_id": "WP_000621238.1",
+      "product": "type III secretion system inner membrane ring lipoprotein PrgK",
+      "annotation_inference": "COORDINATES: similar to AA sequence:RefSeq:NP_461792.1",
+      "mechanism_role": "basal_body",
+      "genomic_location": {
+        "accession": "GCF_002242285.1",
+        "contig_id": "NZ_JAMF01000019.1",
+        "coordinate_system": "1-based-inclusive",
+        "start": 162945,
+        "end": 163703,
+        "strand": "+"
+      }
+    },
+    "source": {
+      "database": "NCBI_PGAP",
+      "release": "GCF_002242285.1-RS_2026_08_17",
+      "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002242285.1/",
+      "retrieved_at": "2026-11-08T17:58:20+05:30",
+      "evidence_basis": "curated_annotation",
+      "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+      "annotation_software_version": "6.11",
+      "source_package_sha256": "9ee1d42e669bf858c89aab7fbe059062465e5b79dac6b150d34d4f0c9410db6c",
+      "gff_sha256": "9672b362bad2b1101d3b6a0702fd125bf6ec2815d625c50c00b8160d37742551"
+    }
+  },
+  {
+    "schema_version": "helixguard-biological-event-v1",
+    "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E018",
+    "record_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS",
+    "event_type": "MECHANISM_END",
+    "payload": {},
+    "source": {
+      "database": "NCBI_PGAP",
+      "release": "GCF_002242285.1-RS_2026_08_17",
+      "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002242285.1/",
+      "retrieved_at": "2026-11-08T17:58:20+05:30",
+      "evidence_basis": "curated_annotation",
+      "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+      "annotation_software_version": "6.11",
+      "source_package_sha256": "9ee1d42e669bf858c89aab7fbe059062465e5b79dac6b150d34d4f0c9410db6c",
+      "gff_sha256": "9672b362bad2b1101d3b6a0702fd125bf6ec2815d625c50c00b8160d37742551"
+    }
+  },
+  {
+    "schema_version": "helixguard-biological-event-v1",
+    "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E019",
+    "record_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS",
+    "event_type": "CLUSTER_END",
+    "payload": {},
+    "source": {
+      "database": "NCBI_PGAP",
+      "release": "GCF_002242285.1-RS_2026_08_17",
+      "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002242285.1/",
+      "retrieved_at": "2026-11-08T17:58:20+05:30",
+      "evidence_basis": "curated_annotation",
+      "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+      "annotation_software_version": "6.11",
+      "source_package_sha256": "9ee1d42e669bf858c89aab7fbe059062465e5b79dac6b150d34d4f0c9410db6c",
+      "gff_sha256": "9672b362bad2b1101d3b6a0702fd125bf6ec2815d625c50c00b8160d37742551"
+    }
+  },
+  {
+    "schema_version": "helixguard-biological-event-v1",
+    "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E020",
+    "record_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS",
+    "event_type": "REGION_END",
+    "payload": {},
+    "source": {
+      "database": "NCBI_PGAP",
+      "release": "GCF_002242285.1-RS_2026_08_17",
+      "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002242285.1/",
+      "retrieved_at": "2026-11-08T17:58:20+05:30",
+      "evidence_basis": "curated_annotation",
+      "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+      "annotation_software_version": "6.11",
+      "source_package_sha256": "9ee1d42e669bf858c89aab7fbe059062465e5b79dac6b150d34d4f0c9410db6c",
+      "gff_sha256": "9672b362bad2b1101d3b6a0702fd125bf6ec2815d625c50c00b8160d37742551"
+    }
+  },
+  {
+    "schema_version": "helixguard-biological-event-v1",
+    "event_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS:E021",
+    "record_id": "GCF_002242285.1:NZ_JAMF01000019.1:SPI-1-T3SS",
+    "event_type": "RECORD_END",
+    "payload": {},
+    "source": {
+      "database": "NCBI_PGAP",
+      "release": "GCF_002242285.1-RS_2026_08_17",
+      "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_002242285.1/",
+      "retrieved_at": "2026-11-08T17:58:20+05:30",
+      "evidence_basis": "curated_annotation",
+      "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+      "annotation_software_version": "6.11",
+      "source_package_sha256": "9ee1d42e669bf858c89aab7fbe059062465e5b79dac6b150d34d4f0c9410db6c",
+      "gff_sha256": "9672b362bad2b1101d3b6a0702fd125bf6ec2815d625c50c00b8160d37742551"
+    }
+  }
+]

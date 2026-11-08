@@ -1,0 +1,136 @@
+{
+  "configuration_sha256": "119a66915a0f38579dbe06c5a56bd6728562a6cc13433ce164af7f6e60ff21ea",
+  "created_at_utc": "2026-11-08T03:27:46.425042+00:00",
+  "dnabert_test_metrics": {
+    "accuracy": 0.8723404255319149,
+    "auprc": 0.9631830947879731,
+    "auroc": 0.8977932636469221,
+    "brier_score": 0.09370001136390088,
+    "confidence_intervals": {
+      "accuracy": [
+        0.824468085106383,
+        0.9202127659574468
+      ],
+      "auprc": [
+        0.9347357040270508,
+        0.9864160751960058
+      ],
+      "auroc": [
+        0.8320557491289199,
+        0.953048780487805
+      ],
+      "brier_score": [
+        0.06600518984238961,
+        0.12485112445842264
+      ],
+      "macro_f1": [
+        0.7603148196591463,
+        0.8860816705783492
+      ],
+      "mcc": [
+        0.5279465407839471,
+        0.7787442853763401
+      ],
+      "precision": [
+        0.9054054054054054,
+        0.9714285714285714
+      ],
+      "recall": [
+        0.8367346938775511,
+        0.9387755102040817
+      ],
+      "specificity": [
+        0.6585365853658537,
+        0.9024390243902439
+      ]
+    },
+    "confusion_matrix": {
+      "fn": 16,
+      "fp": 8,
+      "tn": 33,
+      "tp": 131
+    },
+    "ece_10_bin": 0.06646384126926443,
+    "macro_f1": 0.8247086247086248,
+    "mcc": 0.6547506365046799,
+    "precision": 0.9424460431654677,
+    "recall": 0.891156462585034,
+    "specificity": 0.8048780487804879,
+    "threshold": 0.6
+  },
+  "dnabert_threshold_frozen_from_validation": 0.6,
+  "experiment_id": "helixguard-capstone-frozen-representations-v1",
+  "kmer_test_metrics": {
+    "accuracy": 0.8670212765957447,
+    "auprc": 0.8935839312602416,
+    "auroc": 0.8349095735855318,
+    "brier_score": 0.1229264254269992,
+    "confidence_intervals": {
+      "accuracy": [
+        0.8191489361702128,
+        0.9148936170212766
+      ],
+      "auprc": [
+        0.8351881637185034,
+        0.9604765598187176
+      ],
+      "auroc": [
+        0.7381574581051933,
+        0.920383275261324
+      ],
+      "brier_score": [
+        0.08148648985459912,
+        0.165322476281062
+      ],
+      "macro_f1": [
+        0.7403124141211704,
+        0.8748864193526136
+      ],
+      "mcc": [
+        0.48080347865216977,
+        0.7542471347605201
+      ],
+      "precision": [
+        0.8807947019867549,
+        0.9558904036066982
+      ],
+      "recall": [
+        0.8639455782312925,
+        0.9523809523809523
+      ],
+      "specificity": [
+        0.5609756097560976,
+        0.8536585365853658
+      ]
+    },
+    "confusion_matrix": {
+      "fn": 13,
+      "fp": 12,
+      "tn": 29,
+      "tp": 134
+    },
+    "ece_10_bin": 0.12846876091735984,
+    "macro_f1": 0.8067354743204902,
+    "mcc": 0.6135601754798513,
+    "precision": 0.9178082191780822,
+    "recall": 0.9115646258503401,
+    "specificity": 0.7073170731707317,
+    "threshold": 0.3
+  },
+  "kmer_threshold_frozen_from_validation": 0.3,
+  "limitations": [
+    "Validation metrics are development evidence and are not final held-out performance.",
+    "Unavailable or suppressed exact assemblies are excluded without accession substitution.",
+    "The source labels are context-dependent PathogenFinder2 research labels.",
+    "Independent sequence-homology separation has not yet been established."
+  ],
+  "one_time_evaluation": true,
+  "post_test_tuning_permitted": false,
+  "predictions_sha256": "605c47a14f2ea485d586f9261a56ce73f17f409985638d39a0fef77916b3673a",
+  "schema_version": "helixguard-capstone-final-evaluation-v1",
+  "status": "FINAL_TEST_EVALUATION_COMPLETE",
+  "test_negative": 41,
+  "test_population": 188,
+  "test_positive": 147,
+  "training_receipt_sha256": "494fe64b37c980fda0d5e130a4fcbfa72579b79b08c06a796052337909fad640"
+}

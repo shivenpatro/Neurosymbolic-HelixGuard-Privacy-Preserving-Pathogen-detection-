@@ -1,0 +1,216 @@
+[
+  {
+    "event_id": "GCF_000147475.1:AMR-CONTROL:E001",
+    "event_type": "RECORD_BEGIN",
+    "payload": {
+      "accession": "GCF_000147475.1",
+      "domain": "bacteria"
+    },
+    "record_id": "GCF_000147475.1:AMR-CONTROL",
+    "schema_version": "helixguard-biological-event-v1",
+    "source": {
+      "database": "NCBI_AMRFINDERPLUS",
+      "evidence_assembly_accession": "GCA_000147475.1",
+      "export_sha256": "309e695767568fba205ba8d4f4bb368a947f09f7004d88d8c656898cb26ee974",
+      "reference": "https://www.ncbi.nlm.nih.gov/pathogens/antimicrobial-resistance/AMRFinder/",
+      "release": "2026-05-15.1",
+      "retrieved_at": "2026-11-08T18:19:05Z",
+      "software_version": "4.2.7",
+      "source_query": "GCA_000147475.1 AND type:AMR"
+    }
+  },
+  {
+    "event_id": "GCF_000147475.1:AMR-CONTROL:E002",
+    "event_type": "REGION_BEGIN",
+    "payload": {
+      "genomic_location": {
+        "accession": "GCF_000147475.1",
+        "contig_id": "NZ_GL454584.1",
+        "coordinate_system": "1-based-inclusive",
+        "end": 56254,
+        "start": 1,
+        "strand": "."
+      },
+      "region_id": "NZ_GL454584.1"
+    },
+    "record_id": "GCF_000147475.1:AMR-CONTROL",
+    "schema_version": "helixguard-biological-event-v1",
+    "source": {
+      "database": "NCBI_AMRFINDERPLUS",
+      "evidence_assembly_accession": "GCA_000147475.1",
+      "export_sha256": "309e695767568fba205ba8d4f4bb368a947f09f7004d88d8c656898cb26ee974",
+      "reference": "https://www.ncbi.nlm.nih.gov/pathogens/antimicrobial-resistance/AMRFinder/",
+      "release": "2026-05-15.1",
+      "retrieved_at": "2026-11-08T18:19:05Z",
+      "software_version": "4.2.7",
+      "source_query": "GCA_000147475.1 AND type:AMR"
+    }
+  },
+  {
+    "event_id": "GCF_000147475.1:AMR-CONTROL:E003",
+    "event_type": "CLUSTER_BEGIN",
+    "payload": {
+      "cluster_id": "NZ_GL454584.1:lsa(A)",
+      "genomic_location": {
+        "accession": "GCF_000147475.1",
+        "contig_id": "NZ_GL454584.1",
+        "coordinate_system": "1-based-inclusive",
+        "end": 56254,
+        "start": 54758,
+        "strand": "+"
+      }
+    },
+    "record_id": "GCF_000147475.1:AMR-CONTROL",
+    "schema_version": "helixguard-biological-event-v1",
+    "source": {
+      "database": "NCBI_AMRFINDERPLUS",
+      "evidence_assembly_accession": "GCA_000147475.1",
+      "export_sha256": "309e695767568fba205ba8d4f4bb368a947f09f7004d88d8c656898cb26ee974",
+      "reference": "https://www.ncbi.nlm.nih.gov/pathogens/antimicrobial-resistance/AMRFinder/",
+      "release": "2026-05-15.1",
+      "retrieved_at": "2026-11-08T18:19:05Z",
+      "software_version": "4.2.7",
+      "source_query": "GCA_000147475.1 AND type:AMR"
+    }
+  },
+  {
+    "event_id": "GCF_000147475.1:AMR-CONTROL:E004",
+    "event_type": "MECHANISM_BEGIN",
+    "payload": {
+      "mechanism_type": "single_gene_amr_control",
+      "rule_id": "bacteria.amr.GCF_000147475.1.microbigge-control.v1"
+    },
+    "record_id": "GCF_000147475.1:AMR-CONTROL",
+    "schema_version": "helixguard-biological-event-v1",
+    "source": {
+      "database": "NCBI_AMRFINDERPLUS",
+      "evidence_assembly_accession": "GCA_000147475.1",
+      "export_sha256": "309e695767568fba205ba8d4f4bb368a947f09f7004d88d8c656898cb26ee974",
+      "reference": "https://www.ncbi.nlm.nih.gov/pathogens/antimicrobial-resistance/AMRFinder/",
+      "release": "2026-05-15.1",
+      "retrieved_at": "2026-11-08T18:19:05Z",
+      "software_version": "4.2.7",
+      "source_query": "GCA_000147475.1 AND type:AMR"
+    }
+  },
+  {
+    "event_id": "GCF_000147475.1:AMR-CONTROL:E005",
+    "event_type": "SOURCE_ASSERTION",
+    "payload": {
+      "assertion": "Versioned AMRFinderPlus core AMR annotation"
+    },
+    "record_id": "GCF_000147475.1:AMR-CONTROL",
+    "schema_version": "helixguard-biological-event-v1",
+    "source": {
+      "database": "NCBI_AMRFINDERPLUS",
+      "evidence_assembly_accession": "GCA_000147475.1",
+      "export_sha256": "309e695767568fba205ba8d4f4bb368a947f09f7004d88d8c656898cb26ee974",
+      "reference": "https://www.ncbi.nlm.nih.gov/pathogens/antimicrobial-resistance/AMRFinder/",
+      "release": "2026-05-15.1",
+      "retrieved_at": "2026-11-08T18:19:05Z",
+      "software_version": "4.2.7",
+      "source_query": "GCA_000147475.1 AND type:AMR"
+    }
+  },
+  {
+    "event_id": "GCF_000147475.1:AMR-CONTROL:E006",
+    "event_type": "GENE_ANNOTATION",
+    "payload": {
+      "coverage": 1.0,
+      "gene_id": "lsa(A)",
+      "gene_symbol": "lsa(A)",
+      "genomic_location": {
+        "accession": "GCF_000147475.1",
+        "contig_id": "NZ_GL454584.1",
+        "coordinate_system": "1-based-inclusive",
+        "end": 56254,
+        "start": 54758,
+        "strand": "+"
+      },
+      "identity": 0.9940000000000001,
+      "mechanism_role": "amr_gene",
+      "method": "BLASTP",
+      "product": "ABC-F type ribosomal protection protein Lsa(A)"
+    },
+    "record_id": "GCF_000147475.1:AMR-CONTROL",
+    "schema_version": "helixguard-biological-event-v1",
+    "source": {
+      "database": "NCBI_AMRFINDERPLUS",
+      "evidence_assembly_accession": "GCA_000147475.1",
+      "export_sha256": "309e695767568fba205ba8d4f4bb368a947f09f7004d88d8c656898cb26ee974",
+      "reference": "https://www.ncbi.nlm.nih.gov/pathogens/antimicrobial-resistance/AMRFinder/",
+      "release": "2026-05-15.1",
+      "retrieved_at": "2026-11-08T18:19:05Z",
+      "software_version": "4.2.7",
+      "source_query": "GCA_000147475.1 AND type:AMR"
+    }
+  },
+  {
+    "event_id": "GCF_000147475.1:AMR-CONTROL:E007",
+    "event_type": "MECHANISM_END",
+    "payload": {},
+    "record_id": "GCF_000147475.1:AMR-CONTROL",
+    "schema_version": "helixguard-biological-event-v1",
+    "source": {
+      "database": "NCBI_AMRFINDERPLUS",
+      "evidence_assembly_accession": "GCA_000147475.1",
+      "export_sha256": "309e695767568fba205ba8d4f4bb368a947f09f7004d88d8c656898cb26ee974",
+      "reference": "https://www.ncbi.nlm.nih.gov/pathogens/antimicrobial-resistance/AMRFinder/",
+      "release": "2026-05-15.1",
+      "retrieved_at": "2026-11-08T18:19:05Z",
+      "software_version": "4.2.7",
+      "source_query": "GCA_000147475.1 AND type:AMR"
+    }
+  },
+  {
+    "event_id": "GCF_000147475.1:AMR-CONTROL:E008",
+    "event_type": "CLUSTER_END",
+    "payload": {},
+    "record_id": "GCF_000147475.1:AMR-CONTROL",
+    "schema_version": "helixguard-biological-event-v1",
+    "source": {
+      "database": "NCBI_AMRFINDERPLUS",
+      "evidence_assembly_accession": "GCA_000147475.1",
+      "export_sha256": "309e695767568fba205ba8d4f4bb368a947f09f7004d88d8c656898cb26ee974",
+      "reference": "https://www.ncbi.nlm.nih.gov/pathogens/antimicrobial-resistance/AMRFinder/",
+      "release": "2026-05-15.1",
+      "retrieved_at": "2026-11-08T18:19:05Z",
+      "software_version": "4.2.7",
+      "source_query": "GCA_000147475.1 AND type:AMR"
+    }
+  },
+  {
+    "event_id": "GCF_000147475.1:AMR-CONTROL:E009",
+    "event_type": "REGION_END",
+    "payload": {},
+    "record_id": "GCF_000147475.1:AMR-CONTROL",
+    "schema_version": "helixguard-biological-event-v1",
+    "source": {
+      "database": "NCBI_AMRFINDERPLUS",
+      "evidence_assembly_accession": "GCA_000147475.1",
+      "export_sha256": "309e695767568fba205ba8d4f4bb368a947f09f7004d88d8c656898cb26ee974",
+      "reference": "https://www.ncbi.nlm.nih.gov/pathogens/antimicrobial-resistance/AMRFinder/",
+      "release": "2026-05-15.1",
+      "retrieved_at": "2026-11-08T18:19:05Z",
+      "software_version": "4.2.7",
+      "source_query": "GCA_000147475.1 AND type:AMR"
+    }
+  },
+  {
+    "event_id": "GCF_000147475.1:AMR-CONTROL:E010",
+    "event_type": "RECORD_END",
+    "payload": {},
+    "record_id": "GCF_000147475.1:AMR-CONTROL",
+    "schema_version": "helixguard-biological-event-v1",
+    "source": {
+      "database": "NCBI_AMRFINDERPLUS",
+      "evidence_assembly_accession": "GCA_000147475.1",
+      "export_sha256": "309e695767568fba205ba8d4f4bb368a947f09f7004d88d8c656898cb26ee974",
+      "reference": "https://www.ncbi.nlm.nih.gov/pathogens/antimicrobial-resistance/AMRFinder/",
+      "release": "2026-05-15.1",
+      "retrieved_at": "2026-11-08T18:19:05Z",
+      "software_version": "4.2.7",
+      "source_query": "GCA_000147475.1 AND type:AMR"
+    }
+  }
+]

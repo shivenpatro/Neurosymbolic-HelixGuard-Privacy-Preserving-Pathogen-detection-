@@ -1,0 +1,45 @@
+{
+  "algorithm": "training records only; lexical RefSeq accession; first public core AMR hit",
+  "considered_until_first_eligible": [
+    {
+      "accession": "GCF_000092125.1",
+      "core_amr_hits": 0,
+      "paired_genbank": "GCA_000092125.1",
+      "rank": 1
+    },
+    {
+      "accession": "GCF_000092625.1",
+      "core_amr_hits": 0,
+      "paired_genbank": "GCA_000092625.1",
+      "rank": 2
+    },
+    {
+      "accession": "GCF_000143645.1",
+      "core_amr_hits": 0,
+      "paired_genbank": "GCA_000143645.1",
+      "rank": 3
+    },
+    {
+      "accession": "GCF_000144085.1",
+      "core_amr_hits": 0,
+      "paired_genbank": "GCA_000144085.1",
+      "rank": 4
+    },
+    {
+      "accession": "GCF_000147475.1",
+      "core_amr_hits": 2,
+      "paired_genbank": "GCA_000147475.1",
+      "rank": 5
+    }
+  ],
+  "export_sha256": "309e695767568fba205ba8d4f4bb368a947f09f7004d88d8c656898cb26ee974",
+  "exported_at": "2026-11-08T18:19:05Z",
+  "model_scores_consulted": false,
+  "query_template": "{paired_genbank_accession} AND type:AMR",
+  "schema_version": "helixguard-amr-selection-manifest-v1",
+  "selected_accession": "GCF_000147475.1",
+  "selected_paired_genbank": "GCA_000147475.1",
+  "source_query": "GCA_000147475.1 AND type:AMR",
+  "source_url": "https://www.ncbi.nlm.nih.gov/pathogens/microbigge/",
+  "training_record_count": 554
+}

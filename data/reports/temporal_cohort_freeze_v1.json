@@ -1,0 +1,30 @@
+{
+  "candidate_records": 300,
+  "claim_boundary": "Overlap-reduced temporal evaluation; not an independent clinical benchmark.",
+  "class_counts": {
+    "No Pathogenic": 46,
+    "Pathogenic": 154
+  },
+  "created_at_utc": "2026-11-08T18:03:57.144396+00:00",
+  "exclusion_counts": {
+    "ELIGIBLE": 286,
+    "EXCLUDED_HIGH_RISK_CURRENT_OVERLAP": 14
+  },
+  "final_records": 200,
+  "high_risk_thresholds": {
+    "estimated_ani": 0.99,
+    "max_containment": 0.9
+  },
+  "inference_started": false,
+  "manifest_sha256": "c60d31c0d141b5476a9703529809c9687144daca04118e2fb8f5cf82743fe25e",
+  "model_scores_consulted": false,
+  "overlap_audit_sha256": "bd02e4d40fd7c8f9d06f28634b3b54bb7a893959d4c807c7992413ac28bf24b9",
+  "schema_version": "helixguard-temporal-cohort-freeze-v1",
+  "status": "OVERLAP_REDUCED_TEMPORAL_COHORT_FROZEN_BEFORE_INFERENCE",
+  "tool": {
+    "ksize": 31,
+    "name": "sourmash",
+    "scaled": 1000,
+    "version": "4.9.4"
+  }
+}

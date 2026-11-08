@@ -1,0 +1,21 @@
+{
+  "candidate_records": 300,
+  "class_counts": {
+    "No Pathogenic": 69,
+    "Pathogenic": 231
+  },
+  "created_at_utc": "2026-11-08T17:41:10.853365+00:00",
+  "exact_main_accession_overlaps_excluded": 14,
+  "inference_started": false,
+  "manifest_sha256": "b63a276e26efc29bf73c4f7a295f083af15d8eadf41b5daa916c2b4a43f38b2c",
+  "metadata_group_overlaps_excluded": 1,
+  "schema_version": "helixguard-temporal-candidate-freeze-v1",
+  "seed": "20261108",
+  "selection_consulted_model_scores": false,
+  "source_rows": 3877,
+  "source_sha256": {
+    "METADATA_2024strain.tsv": "7b5364022c5325ea0e466cc41a6b3bfc8fae63b49a2b29c45892a4e7052c19bc",
+    "METADATA_PF2DB.tsv": "a82e392804f706b21196115c0c6c7134b60ebb0ff387ab0210dac4a36be8b645"
+  },
+  "status": "CANDIDATE_POOL_FROZEN_BEFORE_INFERENCE"
+}

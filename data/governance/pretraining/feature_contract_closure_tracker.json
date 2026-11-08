@@ -1,0 +1,78 @@
+{
+  "closed_count": 0,
+  "closure_sequence": [
+    "FC-01",
+    "FC-04",
+    "FC-06",
+    "FC-07",
+    "FC-05",
+    "FC-09"
+  ],
+  "items": [
+    {
+      "blocks_biological_execution": true,
+      "closure_status": "OPEN",
+      "dependencies": "None; predecessor for FC-07",
+      "owner_approval_status": "PRINCIPLE_APPROVED_DETAIL_OPEN",
+      "required_next_evidence": "Exact deterministic N-affected eligibility and coverage rule.",
+      "required_specialist_role": "Qualified bioinformatics and ML reviewer",
+      "requirement_id": "FC-01",
+      "specialist_review_status": "NOT_RECORDED"
+    },
+    {
+      "blocks_biological_execution": true,
+      "closure_status": "OPEN",
+      "dependencies": "Precedes FC-07",
+      "owner_approval_status": "PRINCIPLE_APPROVED_DETAIL_OPEN",
+      "required_next_evidence": "Exact allocation, ordering, tie-breaking and zero-capacity behavior.",
+      "required_specialist_role": "Qualified bioinformatics/ML reviewer",
+      "requirement_id": "FC-04",
+      "specialist_review_status": "NOT_RECORDED"
+    },
+    {
+      "blocks_biological_execution": true,
+      "closure_status": "OPEN",
+      "dependencies": "Must share accepted-window and coordinate definitions with FC-01/04/06",
+      "owner_approval_status": "PRINCIPLE_APPROVED_DETAIL_OPEN",
+      "required_next_evidence": "Exact denominator and overlapping-window treatment.",
+      "required_specialist_role": "Qualified bioinformatics/ML reviewer",
+      "requirement_id": "FC-05",
+      "specialist_review_status": "NOT_RECORDED"
+    },
+    {
+      "blocks_biological_execution": true,
+      "closure_status": "OPEN",
+      "dependencies": "Precedes FC-07",
+      "owner_approval_status": "PRINCIPLE_APPROVED_DETAIL_OPEN",
+      "required_next_evidence": "Exact non-fabricating short-tail disposition and receipt fields.",
+      "required_specialist_role": "Qualified bioinformatics and ML reviewer",
+      "requirement_id": "FC-06",
+      "specialist_review_status": "NOT_RECORDED"
+    },
+    {
+      "blocks_biological_execution": true,
+      "closure_status": "OPEN",
+      "dependencies": "Depends on FC-01, FC-04 and FC-06",
+      "owner_approval_status": "PRINCIPLE_APPROVED_DETAIL_OPEN",
+      "required_next_evidence": "Eligibility and aggregation behavior for variable window counts.",
+      "required_specialist_role": "Qualified bioinformatics/ML reviewer",
+      "requirement_id": "FC-07",
+      "specialist_review_status": "NOT_RECORDED"
+    },
+    {
+      "blocks_biological_execution": true,
+      "closure_status": "OPEN",
+      "dependencies": "Consumes FC-01/04/05/06/07 outputs",
+      "owner_approval_status": "DETAIL_OPEN",
+      "required_next_evidence": "One predeclared aggregation formula, weighting and invalid-window treatment.",
+      "required_specialist_role": "Qualified ML reviewer with bioinformatics input",
+      "requirement_id": "FC-09",
+      "specialist_review_status": "NOT_RECORDED"
+    }
+  ],
+  "open_count": 6,
+  "reference_orientation": "OWNER_APPROVED_INITIAL_SCOPE",
+  "schema_version": "helixguard-feature-contract-closure-tracker-v1",
+  "version": "helixguard-pretraining-governance-v1-2026-11-07",
+  "windows_per_record": "64_CAP_NOT_COMPLETE_COVERAGE"
+}

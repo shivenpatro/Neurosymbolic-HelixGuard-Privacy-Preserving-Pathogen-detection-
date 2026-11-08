@@ -1,0 +1,55 @@
+{
+  "approvals": [],
+  "artifacts": {
+    "model_hash": "NOT_AVAILABLE",
+    "prediction_hash": "NOT_AVAILABLE",
+    "result_report": "NOT_AVAILABLE"
+  },
+  "configuration": {
+    "baseline": "K_MER_COMPARATOR_RETAINED_CONFIGURATION_NOT_AVAILABLE",
+    "confidence_interval_method": "NOT_AVAILABLE",
+    "configuration_identity": "NOT_AVAILABLE",
+    "grouping_resampling_unit": "NOT_AVAILABLE",
+    "metric_definitions": "NOT_AVAILABLE",
+    "threshold_calibration_protocol": "NOT_AVAILABLE",
+    "training_seed": "NOT_AVAILABLE"
+  },
+  "dataset": {
+    "acquisition_register_version": "helixguard-governance-register-v1",
+    "admitted_counts": {
+      "test": "NOT_AVAILABLE",
+      "train": "NOT_AVAILABLE",
+      "validation": "NOT_AVAILABLE"
+    },
+    "class_counts": "NOT_AVAILABLE",
+    "eligibility_ledger_sha256": "61e74519e0080a2cc847354c2c9ab4cc4040ddb8b881f6ffb1ad7030dc20c725",
+    "eligibility_ledger_version": "helixguard-eligibility-ledger-v1",
+    "feature_contract_version": "NOT_AVAILABLE",
+    "manifest_path": "data/manifests/bacterial_cohort_proposed.csv",
+    "manifest_sha256": "192dab046d3a609e4bf68361af015392a55fa7d459f7e1f94f6e233109edbb8a",
+    "provenance_workflow_version": "helixguard-pretraining-governance-v1-2026-11-07"
+  },
+  "deviations": [],
+  "environment": {
+    "dependency_lock": "environment/requirements-inference.lock.txt",
+    "dependency_lock_sha256": "210252262df2a8f7d13025e9fef5357c102de450c5ffaf826bba4e34932069d9",
+    "hardware_runtime_identity": "NOT_AVAILABLE"
+  },
+  "experiment_identifier": "NOT_AVAILABLE",
+  "model": {
+    "artifact_hash": "NOT_AVAILABLE",
+    "checkpoint_hash": "NOT_AVAILABLE",
+    "downstream_classifier": "REGULARIZED_LINEAR_OR_LOGISTIC_HEAD_NOT_TRAINED",
+    "encoder": "DNABERT-S",
+    "revision": "00e47f96cdea35e4b6f5df89e5419cbe47d490c6"
+  },
+  "owner": "NOT_AVAILABLE",
+  "partition_roles": {
+    "test": "SEALED_ONE_TIME_EVALUATION_ONLY",
+    "train": "MODEL_FITTING",
+    "validation": "PREDECLARED_SELECTION_ONLY"
+  },
+  "qualified_reviewer": "NOT_AVAILABLE",
+  "schema_version": "helixguard-experiment-record-v1",
+  "status": "UNPOPULATED_BLOCKED"
+}

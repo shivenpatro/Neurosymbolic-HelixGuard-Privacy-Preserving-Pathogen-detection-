@@ -1,0 +1,1001 @@
+accession,proposed_split,source_taxonomy_id,ncbi_taxonomy_id,ncbi_organism_name,assembly_status,assembly_level,biosample_accession,bioproject_accession,submitter,current_accession,paired_accession,taxonomy_check_status,ani_match_status
+GCF_000011905.1,validation,243164,243164,Dehalococcoides mccartyi 195,current,Complete Genome,SAMN02603990,PRJNA214,TIGR,GCF_000011905.1,GCA_000011905.1,OK,low_coverage
+GCF_000092125.1,train,526227,526227,Allomeiothermus silvanus DSM 9946,current,Complete Genome,SAMN02598469,PRJNA29551,US DOE Joint Genome Institute (JGI-PGF),GCF_000092125.1,GCA_000092125.1,OK,below_threshold_mismatch
+GCF_000092625.1,train,423212,423212,Legionella pneumophila 2300/99 Alcoy,current,Complete Genome,SAMN02604292,PRJNA18743,"Valencia University and Public Health Research Superior Center (CSISP) of Valencia's Goverment, Spain",GCF_000092625.1,GCA_000092625.1,OK,derived_species_match
+GCF_000143645.1,train,525326,525326,Lactobacillus paragasseri JV-V03,current,Scaffold,SAMN00001501,PRJNA31487,Baylor College of Medecine,GCF_000143645.1,GCA_000143645.1,OK,species_match
+GCF_000144085.1,train,765109,765109,Cutibacterium modestum HL044PA1,current,Scaffold,SAMN00189218,PRJNA49253,Genome Sequencing Center (GSC) at Washington University (WashU) School of Medicine,GCF_000144085.1,GCA_000144085.1,OK,species_match
+GCF_000147475.1,train,749515,749515,Enterococcus faecalis TX1342,current,Scaffold,SAMN00189125,PRJNA47185,Genome Sequencing Center (GSC) at Washington University (WashU) School of Medicine,GCF_000147475.1,GCA_000147475.1,OK,species_match
+GCF_000154365.1,validation,411902,411902,Enterocloster bolteae ATCC BAA-613,current,Scaffold,SAMN00627070,PRJNA18165,Washington University Genome Sequencing Center,GCF_000154365.1,GCA_000154365.1,OK,species_match
+GCF_000156515.1,test,553973,553973,[Clostridium] hylemonae DSM 15053,current,Scaffold,SAMN00008808,PRJNA30369,Washington University Genome Sequencing Center,GCF_000156515.1,GCA_000156515.1,OK,species_match
+GCF_000156555.1,train,525244,525244,Acinetobacter sp. ATCC 27244,current,Scaffold,SAMN00000625,PRJNA30949,Baylor College of Medicine,GCF_000156555.1,GCA_000156555.1,OK,genus_match
+GCF_000157975.1,validation,476272,476272,Blautia hydrogenotrophica DSM 10507,current,Scaffold,SAMN02415620,PRJNA21007,Washington University Genome Sequencing Center,GCF_000157975.1,GCA_000157975.1,OK,species_match
+GCF_000159315.1,train,1423757,1423757,Lentilactobacillus hilgardii DSM 20176 = ATCC 8290,current,Scaffold,SAMN00001467,PRJNA31489,Baylor College of Medicine,GCF_000159315.1,GCA_000159315.1,OK,species_match
+GCF_000160015.1,test,546273,546273,Veillonella dispar ATCC 17748,current,Scaffold,SAMN00008863,PRJNA30491,Washington University Genome Sequencing Center,GCF_000160015.1,GCA_000160015.1,OK,species_match
+GCF_000160235.1,train,525376,525376,Staphylococcus epidermidis W23144,current,Scaffold,SAMN00002221,PRJNA34655,Baylor College of Medicine,GCF_000160235.1,GCA_000160235.1,OK,species_match
+GCF_000160595.1,test,586220,586220,Leuconostoc mesenteroides subsp. cremoris ATCC 19254,current,Scaffold,SAMN00139187,PRJNA34629,Baylor College of Medicine,GCF_000160595.1,GCA_000160595.1,OK,derived_species_match
+GCF_000162035.1,validation,575585,575585,Acinetobacter calcoaceticus RUH2202,current,Scaffold,SAMN02463728,PRJNA38337,Broad Institute,GCF_000162035.1,GCA_000162035.1,OK,species_match
+GCF_000162355.2,validation,469603,469603,Fusobacterium animalis 3_1_33,current,Scaffold,SAMN02463746,PRJNA38519,Broad Institute,GCF_000162355.2,GCA_000162355.2,OK,species_match
+GCF_000162915.1,train,649760,649760,Segatella oris F0302,current,Scaffold,SAMN00008848,PRJNA38329,WUGSC,GCF_000162915.1,GCA_000162915.1,OK,species_match
+GCF_000163295.1,train,655811,655811,Anaerococcus vaginalis ATCC 51170,current,Scaffold,SAMN00120584,PRJNA38727,Baylor College of Medicine,GCF_000163295.1,GCA_000163295.1,OK,species_match
+GCF_000176475.1,train,682147,682147,Gardnerella vaginalis AMD,suppressed,Contig,SAMN02472072,PRJNA40893,"Center for the Study of Biological Complexity, Virginia Commonwealth University",GCF_000176475.1,GCA_000176475.1,Failed,mismatch
+GCF_000180015.1,train,908339,908339,Limosilactobacillus oris PB013-T2-3,current,Contig,SAMN00116776,PRJNA54025,J. Craig Venter Institute,GCF_000180015.1,GCA_000180015.1,OK,species_match
+GCF_000185425.1,validation,887326,887326,Mobiluncus curtisii ATCC 51333,current,Scaffold,SAMN00217011,PRJNA52983,Baylor College of Medicine,GCF_000185425.1,GCA_000185425.1,OK,derived_species_match
+GCF_000191105.1,train,888817,888817,Streptococcus sanguinis SK405,current,Scaffold,SAMN00253311,PRJNA53175,Baylor College of Medicine,GCF_000191105.1,GCA_000191105.1,OK,species_match
+GCF_000195595.1,validation,762963,762963,Actinomyces sp. oral taxon 170 str. F0386,current,Scaffold,SAMN00189093,PRJNA48493,Genome Sequencing Center (GSC) at Washington University (WashU) School of Medicine,GCF_000195595.1,GCA_000195595.1,OK,genus_match
+GCF_000205025.1,train,762966,762966,Parasutterella excrementihominis YIT 11859,current,Scaffold,SAMN00189152,PRJNA48497,Genome Sequencing Center (GSC) at Washington University (WashU) School of Medicine,GCF_000205025.1,GCA_000205025.1,OK,low_coverage
+GCF_000213885.1,test,913847,913847,Lactococcus garvieae 8831,suppressed,Contig,SAMN02469657,PRJNA59787,"Animal Health Department, Complutense University of Madrid",GCF_000213885.1,GCA_000213885.2,Failed,mismatch
+GCF_000214295.1,validation,944559,944559,Paenibacillus sp. HGF7,current,Contig,SAMN00195299,PRJNA61827,J. Craig Venter Institute,GCF_000214295.1,GCA_000214295.2,OK,genus_match
+GCF_000218365.1,validation,457387,457387,Bacteroides sp. 1_1_30,current,Scaffold,SAMN02463820,PRJNA41955,Broad Institute,GCF_000218365.1,GCA_000218365.1,OK,genus_match
+GCF_000218655.1,validation,457403,457403,Fusobacterium animalis 11_3_2,current,Scaffold,SAMN02595348,PRJNA39559,Broad Institute,GCF_000218655.1,GCA_000218655.1,OK,species_match
+GCF_000224655.1,train,693988,693988,Bilophila sp. 4_1_30,current,Scaffold,SAMN02463823,PRJNA41961,Broad Institute,GCF_000224655.1,GCA_000224655.1,OK,genus_match
+GCF_000225825.1,train,1074488,1074488,Brachybacterium squillarum M-6-3,current,Contig,SAMN02470219,PRJNA71501,Kyung Hee University,GCF_000225825.1,GCA_000225825.2,OK,below_threshold_mismatch
+GCF_000242295.1,validation,762965,762965,Haemophilus sp. oral taxon 851 str. F0397,current,Scaffold,SAMN02299433,PRJNA48495,Genome Sequencing Center (GSC) at Washington University (WashU) School of Medicine,GCF_000242295.1,GCA_000242295.1,OK,genus_match
+GCF_000244235.2,train,1049936,1049936,Leptospira interrogans str. UI 09600,current,Contig,SAMN02436377,PRJNA74111,J. Craig Venter Institute,GCF_000244235.2,GCA_000244235.3,OK,species_match
+GCF_000254615.1,train,889251,889251,Campylobacter jejuni subsp. jejuni 2008-894,current,Contig,SAMN02429047,PRJNA52927,Cornell University,GCF_000254615.1,GCA_000254615.2,OK,derived_species_match
+GCF_000261205.1,train,1161745,1161745,Bifidobacterium longum subsp. longum 2-2B,current,Contig,SAMN00829155,PRJNA89651,JCVI,GCF_000261205.1,GCA_000261205.1,OK,derived_species_match
+GCF_000273175.1,train,997884,997884,Bacteroides nordii CL02T12C05,current,Scaffold,SAMN02463927,PRJNA64823,Broad Institute,GCF_000273175.1,GCA_000273175.1,OK,species_match
+GCF_000274645.2,validation,992022,992022,Helicobacter pylori CPY6311,current,Contig,SAMN00777266,PRJNA64071,Institute for Genome Sciences,GCF_000274645.2,GCA_000274645.2,OK,species_match
+GCF_000274805.1,validation,992073,992073,Helicobacter pylori Hp P-2,current,Contig,SAMN00778901,PRJNA64173,Institute for Genome Sciences,GCF_000274805.1,GCA_000274805.1,OK,species_match
+GCF_000275325.1,validation,992063,992063,Helicobacter pylori Hp H-10,current,Contig,SAMN00778859,PRJNA64153,Institute for Genome Sciences,GCF_000275325.1,GCA_000275325.1,OK,species_match
+GCF_000285335.1,train,940285,940285,Komagataeibacter europaeus 5P3,current,Scaffold,SAMEA2272389,PRJEA61329,Vital-IT - Swiss Institute of Bioinformatics,GCF_000285335.1,GCA_000285335.1,OK,species_match
+GCF_000285575.1,validation,1033737,1033737,Clostridium senegalense JC122,current,Scaffold,SAMEA2272503,PRJEA70833,laboratoire URMITE CNRS 6236,GCF_000285575.1,GCA_000285575.1,OK,below_threshold_mismatch
+GCF_000295995.2,validation,1191281,1191281,Helicobacter pylori FD506,current,Contig,SAMN00996394,PRJNA165757,University of Malaya-Malaysian Genomics Resource Centre Berhad-University of New South Wales,GCF_000295995.2,GCA_000295995.2,OK,species_match
+GCF_000297775.1,validation,742823,742823,Sutterella wadsworthensis 2_1_59BFAA,current,Scaffold,SAMN02463870,PRJNA46431,Broad Institute,GCF_000297775.1,GCA_000297775.1,Inconclusive,below_threshold_mismatch
+GCF_000300955.1,train,1203547,1203547,Klebsiella pneumoniae subsp. pneumoniae WGLW5,current,Scaffold,SAMN02463959,PRJNA169456,Broad Institute,GCF_000300955.1,GCA_000300955.1,OK,derived_species_match
+GCF_000306785.1,train,477641,2732864,Modestobacter italicus,current,Complete Genome,SAMEA2272685,PRJEA82845,CEA-IG Genoscope,GCF_000306785.1,GCA_000306785.1,OK,below_threshold_mismatch
+GCF_000318355.2,train,1128111,1128111,Veillonella atypica KON,current,Scaffold,SAMN02436795,PRJNA80237,Washington University,GCF_000318355.2,GCA_000318355.2,OK,species_match
+GCF_000338475.1,train,999437,999437,Treponema denticola SP33,current,Scaffold,SAMN02596725,PRJNA64925,Broad Institute,GCF_000338475.1,GCA_000338475.1,OK,species_match
+GCF_000339275.1,train,857142,857142,Streptococcus mutans 5SM3,current,Contig,SAMN02428985,PRJNA49779,Cornell University,GCF_000339275.1,GCA_000339275.1,OK,species_match
+GCF_000339335.1,train,857138,857138,Streptococcus mutans N29,current,Contig,SAMN02429072,PRJNA49787,Cornell University,GCF_000339335.1,GCA_000339335.1,OK,species_match
+GCF_000339495.1,train,857115,857115,Streptococcus mutans NLML8,current,Contig,SAMN02429068,PRJNA49833,Cornell University,GCF_000339495.1,GCA_000339495.1,OK,species_match
+GCF_000350465.1,validation,1288492,1288492,Enterococcus durans IPLA 655,current,Contig,SAMN02470053,PRJNA188163,Instituto de Productos Lacteos de Asturias (IPLA-CSIC),GCF_000350465.1,GCA_000350465.1,OK,species_match
+GCF_000357265.2,test,1116043,1116043,Escherichia coli P0299438.8,current,Contig,SAMN00829359,PRJNA77321,IGS,GCF_000357265.2,GCA_000357265.2,OK,species_match
+GCF_000357365.2,test,1116053,1116053,Escherichia coli P0299917.7,current,Contig,SAMN00829369,PRJNA77341,IGS,GCF_000357365.2,GCA_000357365.2,OK,species_match
+GCF_000364325.1,validation,997872,997872,Atopobium minutum 10063974,current,Scaffold,SAMN02596754,PRJNA64799,Broad Institute,GCF_000364325.1,GCA_000364325.1,OK,species_match
+GCF_000380065.1,train,1123307,1123307,Streptococcus massiliensis DSM 18628,current,Scaffold,SAMN02256435,PRJNA165443,DOE Joint Genome Institute,GCF_000380065.1,GCA_000380065.1,OK,species_match
+GCF_000401335.1,validation,1287062,1287062,Helicobacter pylori UM054,current,Contig,SAMN02471804,PRJNA187433,University of Hyderabad,GCF_000401335.1,GCA_000401335.1,OK,species_match
+GCF_000411115.1,train,641143,641143,Capnocytophaga granulosa ATCC 51502,current,Scaffold,SAMN02595375,PRJNA41985,Broad Institute,GCF_000411115.1,GCA_000411115.1,OK,species_match
+GCF_000411175.1,train,883161,883161,Propionimicrobium lymphophilum ACS-093-V-SCH5,current,Scaffold,SAMN02596778,PRJNA52123,Broad Institute,GCF_000411175.1,GCA_000411175.1,OK,species_match
+GCF_000411215.1,train,883100,883100,Delftia acidovorans CCUG 15835,current,Scaffold,SAMN02596774,PRJNA52169,Broad Institute,GCF_000411215.1,GCA_000411215.1,Failed,mismatch
+GCF_000414425.1,validation,1261071,1261071,Gardnerella vaginalis JCP8522,suppressed,Scaffold,SAMN02436909,PRJNA181326,Washington University,GCF_000414425.1,GCA_000414425.1,Failed,mismatch
+GCF_000421665.1,validation,1255705,1255705,Bavariicoccus seileri WCC 4188,current,Contig,SAMN02440893,PRJNA188834,DOE Joint Genome Institute,GCF_000421665.1,GCA_000421665.1,OK,low_coverage
+GCF_000444325.1,validation,1365636,1365636,Helicobacter pylori UM023,current,Contig,SAMN02230262,PRJNA212345,UM-UNSW-MGRC,GCF_000444325.1,GCA_000444325.1,OK,species_match
+GCF_000452005.1,train,1151428,1151428,Clostridioides difficile P59,current,Contig,SAMN01766718,PRJNA86033,Institute for Genome Sciences,GCF_000452005.1,GCA_000452005.1,OK,species_match
+GCF_000455325.1,train,1341646,1341646,Mycolicibacterium septicum DSM 44393,suppressed,Scaffold,SAMEA2272699,PRJEB4006,ebi,GCF_000455325.1,GCA_000455325.1,OK,species_match
+GCF_000459015.1,test,1281125,1281125,Escherichia coli HVH 198 (4-3206106),current,Scaffold,SAMN01885837,PRJNA186224,Broad Institute,GCF_000459015.1,GCA_000459015.1,OK,species_match
+GCF_000466335.1,train,1321772,1321772,Aggregatibacter sp. oral taxon 458 str. W10330,current,Scaffold,SAMN02436891,PRJNA198875,Washington University,GCF_000466335.1,GCA_000466335.1,OK,genus_match
+GCF_000467975.1,test,1321822,1321822,Porphyromonas gingivalis F0566,current,Scaffold,SAMN02436881,PRJNA198892,Washington University,GCF_000467975.1,GCA_000467975.1,OK,species_match
+GCF_000477935.1,train,1203624,1203624,Corynebacterium sp. KPL1995,current,Scaffold,SAMN02596997,PRJNA170364,Broad Institute,GCF_000477935.1,GCA_000477935.1,OK,genus_match
+GCF_000477995.1,validation,1203567,1203567,Corynebacterium sp. KPL1860,current,Scaffold,SAMN02597000,PRJNA169447,Broad Institute,GCF_000477995.1,GCA_000477995.1,OK,genus_match
+GCF_000481345.1,train,1402518,1402518,Pseudomonas aeruginosa BWHPSA018,current,Scaffold,SAMN02360690,PRJNA219879,Broad Institute,GCF_000481345.1,GCA_000481345.1,OK,species_match
+GCF_000493735.1,train,1266845,1266845,Carnobacterium inhibens subsp. gilichinskyi,current,Complete Genome,SAMN02604179,PRJNA222287,University of Florida,GCF_000493735.1,GCA_000493735.1,OK,derived_species_match
+GCF_000517825.1,validation,1161412,1161412,Prevotella sp. ICM33,current,Contig,SAMN02597447,PRJNA165919,JCVI,GCF_000517825.1,GCA_000517825.1,OK,genus_match
+GCF_000521945.1,validation,1639133,1639133,Citrobacter portucalensis,current,Scaffold,SAMN02356612,PRJNA219282,Broad Institute,GCF_000521945.1,GCA_000521945.1,OK,species_match
+GCF_000530795.1,train,1215070,1215070,Clostridioides difficile T23,current,Scaffold,SAMEA3138892,PRJEB200,LPBA,GCF_000530795.1,GCA_000530795.1,OK,species_match
+GCF_000567005.1,train,244366,244366,Klebsiella variicola,current,Scaffold,SAMN02356598,PRJNA219268,Broad Institute,GCF_000567005.1,GCA_000567005.1,OK,species_match
+GCF_000599125.1,train,1339327,1339327,Bacteroides fragilis str. S36L11,current,Contig,SAMN02315066,PRJNA206170,IGS,GCF_000599125.1,GCA_000599125.1,OK,species_match
+GCF_000599185.2,train,1339314,1339314,Bacteroides fragilis str. 3976T8,current,Contig,SAMN02314538,PRJNA206157,IGS,GCF_000599185.2,GCA_000599185.2,OK,species_match
+GCF_000601135.1,test,1444133,1444133,Escherichia coli 1-176-05_S3_C1,current,Contig,SAMN02680233,PRJNA233790,IGS,GCF_000601135.1,GCA_000601135.1,OK,species_match
+GCF_000628085.1,train,1439211,1439211,Streptococcus pyogenes ABC020052309,current,Contig,SAMN02567372,PRJNA233023,Broad Institute,GCF_000628085.1,GCA_000628085.1,OK,species_match
+GCF_000629485.1,train,1418241,1418241,Pseudomonas aeruginosa BWH055,current,Scaffold,SAMN02402439,PRJNA227538,Broad Institute,GCF_000629485.1,GCA_000629485.1,OK,species_match
+GCF_000661085.1,validation,1324261,1324261,Mycobacterium [tuberculosis] TKK-01-0051,current,Scaffold,SAMN02053784,PRJNA198146,Broad Institute,GCF_000661085.1,GCA_000661085.1,OK,species_match
+GCF_000682155.1,train,1310678,1310678,Acinetobacter sp. 263903-1,current,Contig,SAMN02692953,PRJNA194754,Institute for Genome Sciences,GCF_000682155.1,GCA_000682155.1,OK,genus_match
+GCF_000687125.1,test,1444037,1444037,Escherichia coli 2-011-08_S1_C1,current,Contig,SAMN02680263,PRJNA233694,IGS,GCF_000687125.1,GCA_000687125.1,OK,species_match
+GCF_000687145.1,test,1312852,1312852,Thermoanaerobaculum aquaticum,current,Scaffold,SAMN02732492,PRJNA245240,University of Oklahoma,GCF_000687145.1,GCA_000687145.1,OK,low_coverage
+GCF_000693815.1,train,1438749,1438749,Klebsiella pneumoniae CHS 43,current,Scaffold,SAMN02581345,PRJNA234212,Broad Institute,GCF_000693815.1,GCA_000693815.1,OK,derived_species_match
+GCF_000700465.1,test,1444252,1444252,Escherichia coli 3-373-03_S4_C2,current,Contig,SAMN02680095,PRJNA233909,IGS,GCF_000700465.1,GCA_000700465.1,OK,species_match
+GCF_000703945.1,test,1444152,1444152,Escherichia coli 2-210-07_S3_C2,current,Contig,SAMN02680129,PRJNA233809,IGS,GCF_000703945.1,GCA_000703945.1,OK,species_match
+GCF_000724445.2,train,1443121,1443121,Clostridium novyi A str. 4540,current,Contig,SAMN02593762,PRJNA233476,National Veterinary Institute (SVA),GCF_000724445.2,GCA_000724445.2,OK,species_match
+GCF_000731965.1,train,470,470,Acinetobacter baumannii,current,Contig,SAMN02821219,PRJNA251418,Walter Reed Army Institute of Research,GCF_000731965.1,GCA_000731965.1,OK,species_match
+GCF_000733145.1,validation,1284702,1284702,Mageeibacillus indolicus 0009-5,current,Contig,SAMN02850928,PRJNA187463,JCVI,GCF_000733145.1,GCA_000733145.1,Inconclusive,low_coverage
+GCF_000735355.1,train,1006004,1006004,Buttiauxella agrestis ATCC 33320,current,Contig,SAMN02742621,PRJNA65521,UW-GEL,GCF_000735355.1,GCA_000735355.1,OK,species_match
+GCF_000738185.1,train,38289,38289,Corynebacterium jeikeium,suppressed,Scaffold,SAMN02641050,PRJNA238244,University of Washington,GCF_000738185.1,GCA_000738185.1,Failed,mismatch
+GCF_000738305.1,train,38289,38289,Corynebacterium jeikeium,suppressed,Scaffold,SAMN02641057,PRJNA238244,University of Washington,GCF_000738305.1,GCA_000738305.1,Failed,mismatch
+GCF_000758145.1,train,60520,60520,Lactiplantibacillus paraplantarum,current,Scaffold,SAMN02893814,PRJNA253765,China Agricultural University,GCF_000758145.1,GCA_000758145.1,OK,species_match
+GCF_000758465.1,validation,40324,40324,Stenotrophomonas maltophilia,current,Contig,SAMN03067892,PRJNA260977,University of Huddersfield,GCF_000758465.1,GCA_000758465.1,Failed,mismatch
+GCF_000759225.1,validation,1401075,1401075,Prevotella disiens DNF00882,current,Contig,SAMN02850974,PRJNA219674,J. Craig Venter Institute,GCF_000759225.1,GCA_000759225.1,OK,species_match
+GCF_000761115.1,test,1358,1358,Lactococcus lactis,current,Complete Genome,SAMN03025289,PRJNA260691,Universidade de Sao Paulo,GCF_000761115.1,GCA_000761115.1,OK,species_match
+GCF_000762865.1,train,1287488,1287488,Prevotella sp. S7 MS 2,current,Contig,SAMN02850950,PRJNA219649,J. Craig Venter Institute,GCF_000762865.1,GCA_000762865.1,OK,genus_match
+GCF_000763315.1,train,1329516,1329516,Thermoactinomyces daqus,current,Contig,SAMN02949508,PRJNA257229,CICC,GCF_000763315.1,GCA_000763315.1,OK,low_coverage
+GCF_000765235.1,validation,1519439,1519439,Oscillibacter sp. ER4,current,Contig,SAMN02903324,PRJNA253252,Technical University of Denmark,GCF_000765235.1,GCA_000765235.1,Inconclusive,low_coverage
+GCF_000775415.1,train,1450519,1450519,Dermabacter hominis 1368,current,Scaffold,SAMN02614628,PRJNA235370,Bielefeld University,GCF_000775415.1,GCA_000775415.1,OK,synonym_match
+GCF_000775995.1,train,1539298,1539298,Treponema sp. OMZ 838,current,Complete Genome,SAMN02980916,PRJNA257944,The University of Hong Kong,GCF_000775995.1,GCA_000775995.1,OK,genus_match
+GCF_000779155.1,test,562,562,Escherichia coli,current,Scaffold,SAMN02801903,PRJNA248737,University of Washington,GCF_000779155.1,GCA_000779155.1,OK,species_match
+GCF_000783635.1,test,644,644,Aeromonas hydrophila,current,Contig,SAMN02934532,PRJNA231221,University of Maryland School of Medicine Institute for Genome Sciences (IGS) - sequencing center,GCF_000783635.1,GCA_000783635.2,OK,species_match
+GCF_000786195.1,train,136273,136273,Kocuria rosea subsp. polaris,current,Contig,SAMN02863078,PRJNA252796,Centre for Cellular and Molecular Biology,GCF_000786195.1,GCA_000786195.1,OK,species_match
+GCF_000786755.1,test,1379274,1379274,Lactococcus lactis subsp. lactis 1AA59,current,Contig,SAMN03220318,PRJNA213570,Instituto de Productos Lacteos de Asturias (IPLA-CSIC),GCF_000786755.1,GCA_000786755.1,OK,derived_species_match
+GCF_000790145.1,train,287,287,Pseudomonas aeruginosa,current,Scaffold,SAMN03105562,PRJNA264310,AstraZeneca,GCF_000790145.1,GCA_000790145.1,OK,species_match
+GCF_000793905.1,train,287,287,Pseudomonas aeruginosa,current,Scaffold,SAMN03105632,PRJNA264310,AstraZeneca,GCF_000793905.1,GCA_000793905.1,OK,species_match
+GCF_000795385.1,train,287,287,Pseudomonas aeruginosa,current,Scaffold,SAMN03105529,PRJNA264310,AstraZeneca,GCF_000795385.1,GCA_000795385.1,OK,species_match
+GCF_000796425.1,train,287,287,Pseudomonas aeruginosa,current,Scaffold,SAMN03105456,PRJNA264310,AstraZeneca,GCF_000796425.1,GCA_000796425.1,OK,species_match
+GCF_000802645.1,validation,210,210,Helicobacter pylori,current,Scaffold,SAMN03153510,PRJNA265846,"National Institute of Health, Portugal",GCF_000802645.1,GCA_000802645.1,OK,species_match
+GCF_000807295.1,test,47466,47466,Borrelia miyamotoi,current,Complete Genome,SAMN03255733,PRJNA269604,University of California Irvine,GCF_000807295.1,GCA_000807295.1,OK,species_match
+GCF_000811005.3,train,470,470,Acinetobacter baumannii,current,Contig,SAMN03084874,PRJNA262565,JCVI,GCF_000811005.3,GCA_000811005.3,OK,species_match
+GCF_000817365.1,train,48296,48296,Acinetobacter pittii,current,Contig,SAMN03274155,PRJNA271368,Institute of Genomics and Integrative Biology,GCF_000817365.1,GCA_000817365.1,OK,species_match
+GCF_000818965.1,test,1010817,1010817,Escherichia coli C691-71 (14b),current,Contig,SAMN00623092,PRJNA66221,JCVI,GCF_000818965.1,GCA_000818965.1,OK,species_match
+GCF_000832325.1,train,1313,1313,Streptococcus pneumoniae,current,Contig,SAMEA1023802,PRJEB2357,SC,GCF_000832325.1,GCA_000832325.1,OK,species_match
+GCF_000962755.1,train,1561,1561,Clostridium baratii,current,Scaffold,SAMN03344100,PRJNA275411,Institut Pasteur,GCF_000962755.1,GCA_000962755.1,OK,species_match
+GCF_000965815.1,train,299766,299766,Enterobacter hormaechei subsp. steigerwaltii,current,Contig,SAMN03277190,PRJNA271006,JCVI,GCF_000965815.1,GCA_000965815.1,OK,subspecies_match
+GCF_001008225.1,validation,726,726,Haemophilus haemolyticus,current,Contig,SAMN03573809,PRJNA282678,University of Iowa,GCF_001008225.1,GCA_001008225.1,OK,species_match
+GCF_001011915.1,train,548,548,Klebsiella aerogenes,current,Contig,SAMN03495962,PRJNA259658,JCVI,GCF_001011915.1,GCA_001011915.1,OK,species_match
+GCF_001022445.2,train,299767,299767,Enterobacter ludwigii,current,Contig,SAMN03732707,PRJNA259658,JCVI,GCF_001022445.2,GCA_001022445.2,OK,species_match
+GCF_001022595.1,validation,881260,881260,Enterobacter bugandensis,current,Contig,SAMN03732713,PRJNA259658,JCVI,GCF_001022595.1,GCA_001022595.1,OK,species_match
+GCF_001022835.1,train,299766,299766,Enterobacter hormaechei subsp. steigerwaltii,current,Contig,SAMN03732725,PRJNA259658,JCVI,GCF_001022835.1,GCA_001022835.1,OK,subspecies_match
+GCF_001033765.1,train,573,573,Klebsiella pneumoniae,current,Scaffold,SAMN03280401,PRJNA271899,Broad Institute,GCF_001033765.1,GCA_001033765.1,OK,derived_species_match
+GCF_001038425.2,test,694055,694055,Ornithinibacillus contaminans,current,Contig,SAMN02947408,PRJNA257115,Zhejiang University,GCF_001038425.2,GCA_001038425.2,OK,below_threshold_mismatch
+GCF_001038445.1,validation,119602,119602,Streptococcus dysgalactiae subsp. equisimilis,current,Contig,SAMN03268887,PRJNA418684,"West China Hospital, Sichuan University",GCF_001038445.1,GCA_001038445.1,OK,subspecies_match
+GCF_001042635.1,test,1150461,1150461,Bifidobacterium scardovii JCM 12489 = DSM 13734,current,Complete Genome,SAMD00061046,PRJDB62,"Graduate School of Frontier Sciences, University of Tokyo",GCF_001042635.1,GCA_001042635.1,OK,species_match
+GCF_001051485.1,validation,210,210,Helicobacter pylori,current,Contig,SAMN03770940,PRJNA286837,University of Malaya-University of Western Australia,GCF_001051485.1,GCA_001051485.1,OK,species_match
+GCF_001051865.1,train,615,615,Serratia marcescens,current,Contig,SAMN03769462,PRJNA286707,University of Melbourne,GCF_001051865.1,GCA_001051865.1,OK,species_match
+GCF_001057375.1,train,299766,299766,Enterobacter hormaechei subsp. steigerwaltii,current,Scaffold,SAMN03197770,PRJNA267549,University of Washington,GCF_001057375.1,GCA_001057375.1,OK,subspecies_match
+GCF_001060185.1,train,287,287,Pseudomonas aeruginosa,current,Contig,SAMN03197012,PRJNA267549,University of Washington,GCF_001060185.1,GCA_001060185.1,OK,species_match
+GCF_001063175.1,train,615,615,Serratia marcescens,current,Scaffold,SAMN03197480,PRJNA267549,University of Washington,GCF_001063175.1,GCA_001063175.1,OK,species_match
+GCF_001066745.1,validation,582,582,Morganella morganii,current,Scaffold,SAMN03197841,PRJNA267549,University of Washington,GCF_001066745.1,GCA_001066745.1,OK,derived_species_match
+GCF_001069445.1,test,1304,1304,Streptococcus salivarius,current,Contig,SAMN03197239,PRJNA267549,University of Washington,GCF_001069445.1,GCA_001069445.1,OK,species_match
+GCF_001069775.1,test,45634,45634,Streptococcus cristatus,current,Contig,SAMN03197332,PRJNA267549,University of Washington,GCF_001069775.1,GCA_001069775.1,OK,species_match
+GCF_001069865.1,train,257758,257758,Streptococcus pseudopneumoniae,current,Contig,SAMN03197334,PRJNA267549,University of Washington,GCF_001069865.1,GCA_001069865.1,Inconclusive,below_threshold_mismatch
+GCF_001070265.1,train,1302,1302,Streptococcus gordonii,suppressed,Contig,SAMN03197070,PRJNA267549,University of Washington,GCF_001070265.1,GCA_001070265.1,Failed,below_threshold_mismatch
+GCF_001072435.1,train,1318,1318,Streptococcus parasanguinis,current,Scaffold,SAMN03197539,PRJNA267549,University of Washington,GCF_001072435.1,GCA_001072435.1,OK,species_match
+GCF_001073005.1,test,1579339,1579339,Streptococcus sp. 449_SSPC,current,Scaffold,SAMN03197641,PRJNA267549,University of Washington,GCF_001073005.1,GCA_001073005.1,OK,genus_match
+GCF_001097865.1,train,1313,1313,Streptococcus pneumoniae,current,Scaffold,SAMEA1888683,PRJEB2357,SC,GCF_001097865.1,GCA_001097865.1,OK,species_match
+GCF_001102565.1,train,1313,1313,Streptococcus pneumoniae,current,Scaffold,SAMEA1028680,PRJEB2479,SC,GCF_001102565.1,GCA_001102565.1,OK,species_match
+GCF_001110265.1,train,1313,1313,Streptococcus pneumoniae,current,Scaffold,SAMEA1024190,PRJEB2357,SC,GCF_001110265.1,GCA_001110265.1,OK,species_match
+GCF_001113365.1,train,1313,1313,Streptococcus pneumoniae,suppressed,Scaffold,SAMEA1026083,PRJEB2397,SC,GCF_001113365.1,GCA_001113365.1,Failed,below_threshold_mismatch
+GCF_001123085.1,train,1313,1313,Streptococcus pneumoniae,current,Scaffold,SAMEA1025623,PRJEB2395,SC,GCF_001123085.1,GCA_001123085.1,OK,species_match
+GCF_001127785.1,train,1313,1313,Streptococcus pneumoniae,current,Scaffold,SAMEA1025956,PRJEB2397,SC,GCF_001127785.1,GCA_001127785.1,OK,species_match
+GCF_001132485.1,train,1313,1313,Streptococcus pneumoniae,current,Scaffold,SAMEA974677,PRJEB2357,SC,GCF_001132485.1,GCA_001132485.1,OK,species_match
+GCF_001143845.1,train,1313,1313,Streptococcus pneumoniae,current,Scaffold,SAMEA1028913,PRJEB2479,SC,GCF_001143845.1,GCA_001143845.1,OK,species_match
+GCF_001152645.1,train,1313,1313,Streptococcus pneumoniae,current,Scaffold,SAMEA1023891,PRJEB2357,SC,GCF_001152645.1,GCA_001152645.1,OK,species_match
+GCF_001167565.1,train,1313,1313,Streptococcus pneumoniae,current,Scaffold,SAMEA1029371,PRJEB2480,SC,GCF_001167565.1,GCA_001167565.1,OK,species_match
+GCF_001185845.1,test,457389,457389,Bacteroides sp. 3_1_13,current,Scaffold,SAMN00103198,PRJNA38769,Broad Institute,GCF_001185845.1,GCA_001185845.1,OK,genus_match
+GCF_001193635.1,train,1313,1313,Streptococcus pneumoniae,current,Scaffold,SAMEA1024698,PRJEB2393,SC,GCF_001193635.1,GCA_001193635.1,OK,species_match
+GCF_001225745.1,train,197,197,Campylobacter jejuni,current,Contig,SAMEA1010451,PRJEB2075,SC,GCF_001225745.1,GCA_001225745.1,OK,species_match
+GCF_001231205.1,train,197,197,Campylobacter jejuni,current,Contig,SAMEA1010569,PRJEB2075,SC,GCF_001231205.1,GCA_001231205.1,OK,species_match
+GCF_001298135.1,test,405946,405946,Oceanobacillus caeni,current,Contig,SAMN03891616,PRJNA290433,Maharshi Dayanand University,GCF_001298135.1,GCA_001298135.1,OK,species_match
+GCF_001304675.1,train,61652,61652,Serratia rubidaea,current,Contig,SAMN04100244,PRJNA296548,"Faculte de Medecine, Universite Paris-Sud",GCF_001304675.1,GCA_001304675.1,OK,species_match
+GCF_001308145.2,validation,137591,137591,Weissella cibaria,current,Complete Genome,SAMN04120644,PRJNA297257,CSIR-Institute of Himalayan Bioresource Technology,GCF_001308145.2,GCA_001308145.2,OK,species_match
+GCF_001319325.1,train,630,630,Yersinia enterocolitica,current,Scaffold,SAMEA980130,PRJEB2116,SC,GCF_001319325.1,GCA_001319325.1,OK,species_match
+GCF_001319995.1,train,1661693,1661693,Pseudomonas sp. GTC 16482,current,Contig,SAMD00031684,PRJDB3001,National Institute of Technology and Evaluation,GCF_001319995.1,GCA_001319995.1,OK,genus_match
+GCF_001334315.1,train,1313,1313,Streptococcus pneumoniae,current,Scaffold,SAMEA1023660,PRJEB2357,SC,GCF_001334315.1,GCA_001334315.1,OK,species_match
+GCF_001336775.1,train,1313,1313,Streptococcus pneumoniae,current,Scaffold,SAMEA974680,PRJEB2357,SC,GCF_001336775.1,GCA_001336775.1,OK,species_match
+GCF_001372995.1,train,1505,1505,Paraclostridium sordellii,current,Contig,SAMEA1572071,PRJEB8156,SC,GCF_001372995.1,GCA_001372995.1,OK,species_match
+GCF_001398895.1,validation,1311,1311,Streptococcus agalactiae,current,Contig,SAMEA2780164,PRJEB6691,INSTITUT PASTEUR,GCF_001398895.1,GCA_001398895.1,OK,species_match
+GCF_001444325.1,test,1403338,1403338,Porphyromonas gingivalis A7A1-28,current,Complete Genome,SAMN03653671,PRJNA276132,University of Florida,GCF_001444325.1,GCA_001444325.1,OK,species_match
+GCF_001456355.1,train,1578165,1578165,Mycobacteroides saopaulense,current,Complete Genome,SAMN03225541,PRJNA268854,Universidade de Sao Paulo,GCF_001456355.1,GCA_001456355.1,OK,species_match
+GCF_001462475.1,test,584,584,Proteus mirabilis,current,Contig,SAMN03154481,PRJNA266008,Trinity College Dublin,GCF_001462475.1,GCA_001462475.1,OK,species_match
+GCF_001471305.2,train,672,672,Vibrio vulnificus,current,Contig,SAMN03996331,PRJNA231221,University of Maryland School of Medicine Institute for Genome Sciences (IGS) - sequencing center,GCF_001471305.2,GCA_001471305.2,OK,species_match
+GCF_001472295.1,train,299766,299766,Enterobacter hormaechei subsp. steigerwaltii,current,Contig,SAMN04252908,PRJNA259658,JCVI,GCF_001472295.1,GCA_001472295.1,OK,subspecies_match
+GCF_001472515.1,train,1812934,1812934,Enterobacter hormaechei subsp. hoffmannii,current,Contig,SAMN04252917,PRJNA259658,JCVI,GCF_001472515.1,GCA_001472515.1,OK,subspecies_match
+GCF_001472955.1,test,336306,336306,Enterobacter cloacae subsp. cloacae,current,Contig,SAMN04252941,PRJNA259658,JCVI,GCF_001472955.1,GCA_001472955.1,OK,subspecies_match
+GCF_001473355.1,train,28901,28901,Salmonella enterica,current,Contig,SAMN02911922,PRJNA242614,FDA,GCF_001473355.1,GCA_001473355.1,OK,species_match
+GCF_001482625.1,train,61645,61645,Enterobacter asburiae,current,Scaffold,SAMN04124433,PRJNA297498,Anette M. Hammerum,GCF_001482625.1,GCA_001482625.1,OK,species_match
+GCF_001487305.1,train,195,195,Campylobacter coli,suppressed,Contig,SAMEA3683438,PRJEB11972,INSTITUTE OF FOOD RESEARCH,GCF_001487305.1,GCA_001487305.1,Failed,below_threshold_match
+GCF_001536725.1,train,615,615,Serratia marcescens,current,Scaffold,SAMEA2273979,PRJEB5065,SC,GCF_001536725.1,GCA_001536725.1,OK,species_match
+GCF_001539045.1,train,615,615,Serratia marcescens,current,Scaffold,SAMEA2274007,PRJEB5065,SC,GCF_001539045.1,GCA_001539045.1,OK,species_match
+GCF_001539445.1,train,615,615,Serratia marcescens,current,Scaffold,SAMEA2274037,PRJEB5065,SC,GCF_001539445.1,GCA_001539445.1,OK,species_match
+GCF_001546145.1,train,419015,419015,Alloscardovia omnicolens,current,Scaffold,SAMN03842032,PRJNA272106,The Genome Institute at Washington University,GCF_001546145.1,GCA_001546145.1,OK,species_match
+GCF_001546435.1,validation,851,851,Fusobacterium nucleatum,suppressed,Scaffold,SAMN03851012,PRJNA272113,The Genome Institute at Washington University,GCF_001546435.1,GCA_001546435.1,Inconclusive,mismatch
+GCF_001546855.1,train,1603888,1603888,Megasphaera sp. MJR8396C,current,Scaffold,SAMN03854353,PRJNA272093,The Genome Institute at Washington University,GCF_001546855.1,GCA_001546855.1,OK,genus_match
+GCF_001552965.1,train,1384076,1384076,Corynebacterium sp. DNF00584,current,Scaffold,SAMN04324902,PRJNA257375,The Genome Institute at Washington University,GCF_001552965.1,GCA_001552965.1,OK,genus_match
+GCF_001558915.1,test,85698,85698,Achromobacter xylosoxidans,suppressed,Complete Genome,SAMN03996305,PRJNA231221,University of Maryland School of Medicine Institute for Genome Sciences (IGS) - sequencing center,GCF_001558915.1,GCA_001558915.2,Failed,mismatch
+GCF_001567905.1,train,173,173,Leptospira interrogans,current,Contig,SAMN02949540,PRJNA257237,Chinese National Human Genome Center at Shanghai,GCF_001567905.1,GCA_001567905.1,OK,species_match
+GCF_001570705.1,train,197,197,Campylobacter jejuni,current,Contig,SAMD00044346,PRJDB4440,Nagoya University Graduate School of Medicine,GCF_001570705.1,GCA_001570705.1,OK,derived_species_match
+GCF_001574405.1,train,28125,28125,Prevotella bivia,current,Scaffold,SAMN03854509,PRJNA272094,The Genome Institute at Washington University,GCF_001574405.1,GCA_001574405.1,OK,species_match
+GCF_001578585.1,validation,1574262,1574262,Sutterella sp. KLE1602,current,Scaffold,SAMN03956216,PRJNA268322,The Genome Institute at Washington University,GCF_001578585.1,GCA_001578585.1,OK,genus_match
+GCF_001580535.1,train,178900,178900,Acetobacter cerevisiae,current,Contig,SAMN03799256,PRJNA288385,Ghent University,GCF_001580535.1,GCA_001580535.1,OK,species_match
+GCF_001588615.1,train,1302,1302,Streptococcus gordonii,current,Contig,SAMN03480641,PRJNA280670,University of Malaya,GCF_001588615.1,GCA_001588615.1,OK,species_match
+GCF_001609445.1,train,670,670,Vibrio parahaemolyticus,current,Contig,SAMN04358136,PRJNA304021,Health Canada,GCF_001609445.1,GCA_001609445.1,OK,species_match
+GCF_001647435.1,test,654,654,Aeromonas veronii,current,Contig,SAMN03455937,PRJNA279618,NHGRI,GCF_001647435.1,GCA_001647435.1,OK,species_match
+GCF_001648335.1,train,539,539,Eikenella corrodens,current,Contig,SAMN04931634,PRJNA310649,Public Health Agency of Canada,GCF_001648335.1,GCA_001648335.1,OK,species_match
+GCF_001653015.1,train,1736693,1736693,Rickettsia sp. Tenjiku01,current,Contig,SAMD00043251,PRJDB4357,"Laboratory of Bacterial Genomics, Pathogen Genomics Center, National Institute of Infectious Diseases",GCF_001653015.1,GCA_001653015.1,OK,genus_match
+GCF_001655995.1,train,34105,34105,Streptobacillus moniliformis,current,Scaffold,SAMN04892914,PRJNA319313,Robert Koch Institute,GCF_001655995.1,GCA_001655995.1,OK,species_match
+GCF_001675245.1,train,672,672,Vibrio vulnificus,current,Complete Genome,SAMN03956906,PRJNA291949,"Food-borne Pathogen Omics Research Center, FORC",GCF_001675245.1,GCA_001675245.1,OK,species_match
+GCF_001682745.1,validation,119602,119602,Streptococcus dysgalactiae subsp. equisimilis,current,Contig,SAMN05327337,PRJNA327242,The UT MD Anderson Cancer Center,GCF_001682745.1,GCA_001682745.1,OK,subspecies_match
+GCF_001694725.1,validation,1311,1311,Streptococcus agalactiae,current,Contig,SAMN04481637,PRJNA311314,Novartis Vaccines,GCF_001694725.1,GCA_001694725.1,OK,species_match
+GCF_001698145.1,test,1246,1246,Leuconostoc lactis,current,Complete Genome,SAMN05300424,PRJNA327015,world institute of kimchi,GCF_001698145.1,GCA_001698145.1,OK,species_match
+GCF_001699865.1,train,817,817,Bacteroides fragilis,current,Contig,SAMN03839333,PRJNA288885,NIH/ NIDDK,GCF_001699865.1,GCA_001699865.1,OK,species_match
+GCF_001706555.2,train,48296,48296,Acinetobacter pittii,current,Contig,SAMN05022862,PRJNA322121,University of Cologne,GCF_001706555.2,GCA_001706555.2,OK,species_match
+GCF_001718775.1,train,60552,60552,Burkholderia vietnamiensis,current,Complete Genome,SAMN03449402,PRJNA279182,Northern Arizona University,GCF_001718775.1,GCA_001718775.1,OK,species_match
+GCF_001727395.1,train,670,670,Vibrio parahaemolyticus,current,Contig,SAMN02368318,PRJNA273159,FDA Center for Food Safety and Applied Nutrition,GCF_001727395.1,GCA_001727395.1,OK,species_match
+GCF_001742645.1,test,562,562,Escherichia coli,current,Contig,SAMN05200894,PRJNA285020,"University of Groningen, University Medical Center Groningen",GCF_001742645.1,GCA_001742645.1,OK,species_match
+GCF_001765395.1,train,197,197,Campylobacter jejuni,current,Contig,SAMN04532286,PRJNA203445,University of California at Davis,GCF_001765395.1,GCA_001765395.1,OK,derived_species_match
+GCF_001765725.1,train,287,287,Pseudomonas aeruginosa,current,Contig,SAMN05272439,PRJNA326244,University of Trento,GCF_001765725.1,GCA_001765725.1,OK,species_match
+GCF_001806945.1,train,1581072,1581072,Corynebacterium sp. HMSC30G07,current,Scaffold,SAMN03436229,PRJNA269841,The Genome Institute at Washington University,GCF_001806945.1,GCA_001806945.1,OK,genus_match
+GCF_001806955.1,train,1581083,1581083,Burkholderia sp. HMSC10F09,current,Scaffold,SAMN03287022,PRJNA269852,The Genome Institute at Washington University,GCF_001806955.1,GCA_001806955.1,OK,genus_match
+GCF_001807205.1,train,1581115,1581115,Corynebacterium sp. HMSC05D03,current,Scaffold,SAMN03433347,PRJNA269884,The Genome Institute at Washington University,GCF_001807205.1,GCA_001807205.1,OK,genus_match
+GCF_001808095.1,test,1581100,1581100,Staphylococcus sp. HMSC14C08,current,Scaffold,SAMN03287016,PRJNA269869,The Genome Institute at Washington University,GCF_001808095.1,GCA_001808095.1,OK,genus_match
+GCF_001809605.1,test,1715118,1715118,Staphylococcus sp. HMSC078D05,suppressed,Scaffold,SAMN04477519,PRJNA296246,The Genome Institute at Washington University,GCF_001809605.1,GCA_001809605.1,OK,genus_match
+GCF_001809935.1,train,287,287,Pseudomonas aeruginosa,current,Scaffold,SAMN04477555,PRJNA296291,The Genome Institute at Washington University,GCF_001809935.1,GCA_001809935.1,OK,species_match
+GCF_001810085.1,train,1715177,1715177,Corynebacterium sp. HMSC072A02,current,Scaffold,SAMN04477542,PRJNA296305,The Genome Institute at Washington University,GCF_001810085.1,GCA_001810085.1,OK,genus_match
+GCF_001811135.1,train,1739288,2976809,Aerococcus loyolae,current,Scaffold,SAMN04477609,PRJNA299938,The Genome Institute at Washington University,GCF_001811135.1,GCA_001811135.1,OK,species_match
+GCF_001812365.1,train,1739356,1739356,Anaerococcus sp. HMSC065G05,current,Scaffold,SAMN04477661,PRJNA300006,The Genome Institute at Washington University,GCF_001812365.1,GCA_001812365.1,OK,genus_match
+GCF_001813195.1,train,1739401,1739401,Staphylococcus sp. HMSC065D05,current,Scaffold,SAMN04480067,PRJNA300051,The Genome Institute at Washington University,GCF_001813195.1,GCA_001813195.1,OK,genus_match
+GCF_001813525.1,train,1739422,1739422,Streptococcus sp. HMSC065C01,current,Scaffold,SAMN04480358,PRJNA300072,The Genome Institute at Washington University,GCF_001813525.1,GCA_001813525.1,OK,genus_match
+GCF_001813675.1,train,1739430,1739430,Streptococcus sp. HMSC078D09,current,Scaffold,SAMN04480352,PRJNA300080,The Genome Institute at Washington University,GCF_001813675.1,GCA_001813675.1,OK,genus_match
+GCF_001814605.1,train,1739482,1739482,Corynebacterium sp. HMSC074C01,current,Scaffold,SAMN04480403,PRJNA300132,The Genome Institute at Washington University,GCF_001814605.1,GCA_001814605.1,OK,genus_match
+GCF_001814765.1,train,1739492,1739492,Enterococcus sp. HMSC061C05,current,Scaffold,SAMN04480409,PRJNA300142,The Genome Institute at Washington University,GCF_001814765.1,GCA_001814765.1,OK,genus_match
+GCF_001814805.1,train,1739493,1739493,Staphylococcus sp. HMSC062B11,suppressed,Scaffold,SAMN04480410,PRJNA300143,The Genome Institute at Washington University,GCF_001814805.1,GCA_001814805.1,OK,genus_match
+GCF_001815585.1,train,1739537,1739537,Anaerococcus sp. HMSC075B03,current,Scaffold,SAMN04480451,PRJNA300188,The Genome Institute at Washington University,GCF_001815585.1,GCA_001815585.1,OK,genus_match
+GCF_001815935.1,train,1581050,1581050,Corynebacterium sp. HMSC04H06,current,Scaffold,SAMN03436206,PRJNA269804,The Genome Institute at Washington University,GCF_001815935.1,GCA_001815935.1,OK,genus_match
+GCF_001836075.1,test,1715126,1715126,Staphylococcus sp. HMSC035D11,current,Scaffold,SAMN04498624,PRJNA296254,The Genome Institute at Washington University,GCF_001836075.1,GCA_001836075.1,OK,genus_match
+GCF_001838175.1,train,1739295,1739295,Corynebacterium sp. HMSC034A01,current,Scaffold,SAMN04498677,PRJNA299945,The Genome Institute at Washington University,GCF_001838175.1,GCA_001838175.1,OK,genus_match
+GCF_001838635.1,train,1608898,1608898,Haemophilus sp. HMSC71H05,current,Scaffold,SAMN04498897,PRJNA274550,The Genome Institute at Washington University,GCF_001838635.1,GCA_001838635.1,Inconclusive,below_threshold_mismatch
+GCF_001856905.1,train,197,197,Campylobacter jejuni,current,Contig,SAMN04532297,PRJNA203445,University of California at Davis,GCF_001856905.1,GCA_001856905.1,OK,species_match
+GCF_001885585.1,train,1798805,1798805,Pararhizobium antarcticum,current,Contig,SAMN04486996,PRJNA311629,University of Copenhagen,GCF_001885585.1,GCA_001885585.1,OK,below_threshold_mismatch
+GCF_001889775.1,train,1717,1717,Corynebacterium diphtheriae,current,Contig,SAMN05877637,PRJNA345527,Institute for Medical Research,GCF_001889775.1,GCA_001889775.1,OK,species_match
+GCF_001891205.1,train,470,470,Acinetobacter baumannii,current,Contig,SAMN06041134,PRJNA354075,CBIB-UNAL Colombia NIH Friburg University,GCF_001891205.1,GCA_001891205.1,OK,species_match
+GCF_001906995.1,test,1304,1304,Streptococcus salivarius,current,Contig,SAMN04933504,PRJNA320256,State University of Campinas,GCF_001906995.1,GCA_001906995.1,OK,species_match
+GCF_001911165.1,test,562,562,Escherichia coli,current,Contig,SAMN04420710,PRJNA287625,University of Maryland School of Medicine,GCF_001911165.1,GCA_001911165.1,OK,species_match
+GCF_001979195.1,train,28450,28450,Burkholderia pseudomallei,current,Contig,SAMN04208707,PRJNA285704,Northern Arizona University,GCF_001979195.1,GCA_001979195.1,OK,species_match
+GCF_001997995.1,validation,210,210,Helicobacter pylori,current,Scaffold,SAMN06246771,PRJNA360417,Vanderbilt University Medical Center,GCF_001997995.1,GCA_001997995.1,OK,species_match
+GCF_001998165.1,validation,210,210,Helicobacter pylori,current,Scaffold,SAMN06251087,PRJNA360417,Vanderbilt University Medical Center,GCF_001998165.1,GCA_001998165.1,OK,species_match
+GCF_002002845.1,test,562,562,Escherichia coli,current,Contig,SAMN05567359,PRJNA335932,The University of Sydney,GCF_002002845.1,GCA_002002845.1,OK,species_match
+GCF_002013205.1,validation,210,210,Helicobacter pylori,current,Scaffold,SAMN06187458,PRJNA352848,"Escuela Nacional de Ciencias Biologicas, Instituto Politecnico Nacional",GCF_002013205.1,GCA_002013205.1,OK,species_match
+GCF_002013305.1,test,1774,1774,Mycobacteroides chelonae,current,Contig,SAMN05186771,PRJNA323571,LNCC,GCF_002013305.1,GCA_002013305.1,OK,derived_species_match
+GCF_002013915.1,test,1792845,1792845,Mucilaginibacter pedocola,current,Contig,SAMN05436731,PRJNA331061,"College of Life Science and Technology, Huazhong Agricultural University",GCF_002013915.1,GCA_002013915.1,OK,below_threshold_mismatch
+GCF_002025875.1,train,1561,1561,Clostridium baratii,current,Scaffold,SAMN05788128,PRJNA343447,Institut Pasteur,GCF_002025875.1,GCA_002025875.1,Inconclusive,below_threshold_match
+GCF_002026825.1,validation,210,210,Helicobacter pylori,current,Contig,SAMN05569592,PRJNA338771,"Escuela Nacional de Ciencias Biologicas, Instituto Politecnico Nacional",GCF_002026825.1,GCA_002026825.1,OK,species_match
+GCF_002026925.1,validation,210,210,Helicobacter pylori,current,Contig,SAMN05569566,PRJNA338771,"Escuela Nacional de Ciencias Biologicas, Instituto Politecnico Nacional",GCF_002026925.1,GCA_002026925.1,OK,species_match
+GCF_002027045.1,validation,210,210,Helicobacter pylori,current,Contig,SAMN05569591,PRJNA338771,"Escuela Nacional de Ciencias Biologicas, Instituto Politecnico Nacional",GCF_002027045.1,GCA_002027045.1,OK,species_match
+GCF_002060175.1,train,363569,363569,Salmonella enterica subsp. enterica serovar Javiana,current,Contig,SAMN02368399,PRJNA203445,University of California at Davis,GCF_002060175.1,GCA_002060175.1,OK,species_match
+GCF_002064355.1,train,596,596,Salmonella enterica subsp. enterica serovar Muenchen,current,Contig,SAMN02368613,PRJNA203445,University of California at Davis,GCF_002064355.1,GCA_002064355.1,OK,derived_species_match
+GCF_002072975.1,train,670,670,Vibrio parahaemolyticus,current,Contig,SAMN03465090,PRJNA280664,"Technische Universitaet Dresden, Medical Faculty 'Carl Gustav Carus'",GCF_002072975.1,GCA_002072975.1,OK,species_match
+GCF_002073185.1,train,672,672,Vibrio vulnificus,current,Contig,SAMN03486932,PRJNA281283,"Technische Universitaet Dresden, Medical Faculty 'Carl Gustav Carus'",GCF_002073185.1,GCA_002073185.1,OK,species_match
+GCF_002088145.1,train,287,287,Pseudomonas aeruginosa,current,Contig,SAMN05915705,PRJNA348795,UQCCR,GCF_002088145.1,GCA_002088145.1,OK,species_match
+GCF_002089455.1,train,439334,439334,Mycobacterium avium subsp. hominissuis,current,Contig,SAMD00076664,PRJDB502,Meijo University faculty of pharmacy,GCF_002089455.1,GCA_002089455.1,OK,derived_species_match
+GCF_002089775.1,train,439334,439334,Mycobacterium avium subsp. hominissuis,current,Contig,SAMD00076692,PRJDB502,Meijo University faculty of pharmacy,GCF_002089775.1,GCA_002089775.1,OK,derived_species_match
+GCF_002095315.1,test,472705,472705,Pantoea conspicua,current,Contig,SAMN05757366,PRJNA252986,University of Pretoria,GCF_002095315.1,GCA_002095315.1,OK,below_threshold_mismatch
+GCF_002096525.1,train,1891914,1891914,Streptococcus oralis subsp. oralis,current,Contig,SAMN06705622,PRJNA304678,Slagelse Hospital,GCF_002096525.1,GCA_002096525.1,OK,subspecies_match
+GCF_002096765.1,test,28037,28037,Streptococcus mitis,current,Scaffold,SAMN06705605,PRJNA304678,Slagelse Hospital,GCF_002096765.1,GCA_002096765.1,OK,species_match
+GCF_002115145.1,train,1717,1717,Corynebacterium diphtheriae,current,Contig,SAMN06311218,PRJNA345527,Institute for Medical Research,GCF_002115145.1,GCA_002115145.1,OK,species_match
+GCF_002142695.1,test,562,562,Escherichia coli,current,Complete Genome,SAMN06828737,PRJNA384104,"Centers for Disease Control, Tawian",GCF_002142695.1,GCA_002142695.1,OK,species_match
+GCF_002150465.1,train,670,670,Vibrio parahaemolyticus,current,Contig,SAMN06169655,PRJNA358262,Guangdong Institute of Microbiology,GCF_002150465.1,GCA_002150465.1,OK,species_match
+GCF_002152295.1,train,244366,244366,Klebsiella variicola,current,Scaffold,SAMN04521850,PRJNA271899,Broad Institute,GCF_002152295.1,GCA_002152295.1,OK,species_match
+GCF_002164935.1,test,562,562,Escherichia coli,current,Scaffold,SAMN06909179,PRJNA418674,"West China Hospital, Sichuan University",GCF_002164935.1,GCA_002164935.1,OK,species_match
+GCF_002165505.1,test,208224,208224,Enterobacter kobei,current,Scaffold,SAMN05176179,PRJNA322832,zhejiang University,GCF_002165505.1,GCA_002165505.1,OK,species_match
+GCF_002166285.1,test,562,562,Escherichia coli,current,Scaffold,SAMN06856393,PRJNA269984,Broad Institute,GCF_002166285.1,GCA_002166285.1,OK,species_match
+GCF_002166755.1,test,562,562,Escherichia coli,current,Scaffold,SAMN06856416,PRJNA269984,Broad Institute,GCF_002166755.1,GCA_002166755.1,OK,species_match
+GCF_002179245.1,train,197,197,Campylobacter jejuni,current,Contig,SAMN06888305,PRJNA312235,Swansea University,GCF_002179245.1,GCA_002179245.1,OK,derived_species_match
+GCF_002187105.1,train,573,573,Klebsiella pneumoniae,current,Contig,SAMN05960943,PRJNA351846,JCVI,GCF_002187105.1,GCA_002187105.1,OK,derived_species_match
+GCF_002205295.1,validation,40324,40324,Stenotrophomonas maltophilia,current,Contig,SAMN07237141,PRJNA390523,JCVI,GCF_002205295.1,GCA_002205295.1,OK,species_match
+GCF_002206065.1,test,1297565,1297565,Porphyromonas gingivalis SJD5,current,Contig,SAMN07255460,PRJNA205614,Shanghai Jiao Tong University School of Medicine,GCF_002206065.1,GCA_002206065.1,OK,species_match
+GCF_002207525.1,test,562,562,Escherichia coli,current,Contig,SAMEA1317863,PRJEB2796,SC,GCF_002207525.1,GCA_002207525.1,OK,species_match
+GCF_002208885.2,validation,40324,40324,Stenotrophomonas maltophilia,current,Complete Genome,SAMN06173338,PRJNA231221,University of Maryland School of Medicine Institute for Genome Sciences (IGS) - sequencing center,GCF_002208885.2,GCA_002208885.2,OK,species_match
+GCF_002212995.1,train,1309,1309,Streptococcus mutans,current,Scaffold,SAMN06464161,PRJNA377637,Peking University School of Stomatology,GCF_002212995.1,GCA_002212995.1,OK,species_match
+GCF_002215215.1,validation,1192854,1192854,Granulosicoccus antarcticus IMCC3135,current,Complete Genome,SAMN06112367,PRJNA167143,Inha University,GCF_002215215.1,GCA_002215215.1,OK,low_coverage
+GCF_002216125.1,train,1396,1396,Bacillus cereus,current,Complete Genome,SAMN05300194,PRJNA326984,Korea Food Research Institute,GCF_002216125.1,GCA_002216125.1,OK,species_match
+GCF_002223325.1,validation,2015345,2015345,Burkholderia sp. AU15512,current,Contig,SAMN07257380,PRJNA391085,University of Michigan,GCF_002223325.1,GCA_002223325.1,OK,genus_match
+GCF_002233615.1,train,1972845,1972845,Bacillus sp. KbaB1,current,Contig,SAMN06646345,PRJNA380691,UCDavis,GCF_002233615.1,GCA_002233615.1,OK,genus_match
+GCF_002238015.1,validation,93218,93218,Pandoraea apista,current,Contig,SAMN06677536,PRJNA381452,Public Health England,GCF_002238015.1,GCA_002238015.1,OK,species_match
+GCF_002242285.1,train,1399776,1399776,Salmonella enterica subsp. enterica serovar Newport str. CVM75_1280,current,Scaffold,SAMN02737302,PRJNA218813,"University of Maryland, College Park",GCF_002242285.1,GCA_002242285.1,OK,derived_species_match
+GCF_002248305.1,test,624,624,Shigella sonnei,current,Contig,SAMN07450656,PRJNA389557,JCVI,GCF_002248305.1,GCA_002248305.1,OK,synonym_match
+GCF_002257935.4,train,573,573,Klebsiella pneumoniae,current,Complete Genome,SAMN06671956,PRJNA353728,"West China Hospital, Sichuan University",GCF_002257935.4,GCA_002257935.4,OK,species_match
+GCF_002258215.1,train,355591,355591,Marinobacter vinifirmus,current,Contig,SAMN06827974,PRJNA384071,University of Houston,GCF_002258215.1,GCA_002258215.1,OK,below_threshold_mismatch
+GCF_002276555.1,train,483199,483199,Acetobacter fabarum,current,Contig,SAMN06718501,PRJNA375758,SysMilk,GCF_002276555.1,GCA_002276555.1,OK,species_match
+GCF_002278355.1,test,550,550,Enterobacter cloacae,current,Scaffold,SAMN07448197,PRJNA393769,National University of Singapore and Genome Institute of Singapore,GCF_002278355.1,GCA_002278355.1,OK,species_match
+GCF_002285115.1,train,2026255,2041036,Corynebacterium gottingense,current,Contig,SAMN07539807,PRJNA399534,National Microbiology Laboratory/ Public Health Agency of Canada,GCF_002285115.1,GCA_002285115.1,OK,species_match
+GCF_002292435.1,train,1764,1764,Mycobacterium avium,current,Contig,SAMN07528792,PRJNA315990,University of Michigan Medical School,GCF_002292435.1,GCA_002292435.1,OK,derived_species_match
+GCF_002292735.1,train,1764,1764,Mycobacterium avium,current,Contig,SAMN07528793,PRJNA315990,University of Michigan Medical School,GCF_002292735.1,GCA_002292735.1,OK,derived_species_match
+GCF_002300865.1,train,1496,1496,Clostridioides difficile,current,Contig,SAMN05710835,PRJNA340238,Ann & Robert H. Lurie Children's Hospital of Chicago,GCF_002300865.1,GCA_002300865.1,OK,species_match
+GCF_002357735.1,validation,210,210,Helicobacter pylori,current,Chromosome,SAMD00042482,PRJDB4296,"Department of Bioscience, Faculty of Applied Bioscience, Tokyo University of Agriculture",GCF_002357735.1,GCA_002357735.1,OK,species_match
+GCF_002411925.1,train,573,573,Klebsiella pneumoniae,current,Contig,SAMN07692768,PRJNA411997,Norwegian National Advisory Unit on Detection of Antimicrobial Resistance,GCF_002411925.1,GCA_002411925.1,OK,derived_species_match
+GCF_002461905.1,test,562,562,Escherichia coli,current,Contig,SAMN05591717,PRJNA230969,FDA/CFSAN,GCF_002461905.1,GCA_002461905.1,OK,species_match
+GCF_002462285.1,test,562,562,Escherichia coli,current,Contig,SAMN05296550,PRJNA230969,FDA/CFSAN,GCF_002462285.1,GCA_002462285.1,OK,species_match
+GCF_002485305.1,test,562,562,Escherichia coli,current,Contig,SAMN04992453,PRJNA230969,FDA/CFSAN,GCF_002485305.1,GCA_002485305.1,OK,species_match
+GCF_002516545.1,test,562,562,Escherichia coli,current,Contig,SAMN04279471,PRJNA230969,FDA/CFSAN,GCF_002516545.1,GCA_002516545.1,OK,species_match
+GCF_002521365.1,test,562,562,Escherichia coli,current,Contig,SAMN04992578,PRJNA230969,FDA/CFSAN,GCF_002521365.1,GCA_002521365.1,OK,species_match
+GCF_002529225.1,test,28131,28131,Prevotella intermedia,current,Contig,SAMN07602649,PRJNA401301,University of Leicester,GCF_002529225.1,GCA_002529225.1,OK,species_match
+GCF_002532615.1,validation,210,210,Helicobacter pylori,current,Contig,SAMN05407970,PRJNA329249,Universidad de Ciencias Aplicadas y Ambientales UDCA,GCF_002532615.1,GCA_002532615.1,OK,species_match
+GCF_002532915.1,validation,210,210,Helicobacter pylori,current,Contig,SAMN05410596,PRJNA329331,Universidad de Ciencias Aplicadas y Ambientales UDCA,GCF_002532915.1,GCA_002532915.1,OK,species_match
+GCF_002534175.1,validation,210,210,Helicobacter pylori,current,Contig,SAMN05410682,PRJNA329355,Universidad de Ciencias Aplicadas y Ambientales UDCA,GCF_002534175.1,GCA_002534175.1,OK,species_match
+GCF_002534235.1,validation,210,210,Helicobacter pylori,current,Contig,SAMN05410721,PRJNA329361,Universidad de Ciencias Aplicadas y Ambientales UDCA,GCF_002534235.1,GCA_002534235.1,OK,species_match
+GCF_002535255.1,test,562,562,Escherichia coli,current,Contig,SAMN04902859,PRJNA230969,FDA/CFSAN,GCF_002535255.1,GCA_002535255.1,OK,species_match
+GCF_002536795.1,test,562,562,Escherichia coli,current,Contig,SAMN04881294,PRJNA230969,FDA/CFSAN,GCF_002536795.1,GCA_002536795.1,OK,species_match
+GCF_002537695.1,test,562,562,Escherichia coli,current,Contig,SAMN05439498,PRJNA230969,FDA/CFSAN,GCF_002537695.1,GCA_002537695.1,OK,species_match
+GCF_002553785.1,train,2042032,2042032,Lactobacillus sp. UMNPBX15,current,Contig,SAMN07702366,PRJNA412075,University of Minnesota,GCF_002553785.1,GCA_002553785.1,OK,genus_match
+GCF_002553895.1,train,2042036,2042036,Lactobacillus sp. UMNPBX11,current,Contig,SAMN07702362,PRJNA412075,University of Minnesota,GCF_002553895.1,GCA_002553895.1,OK,genus_match
+GCF_002562865.1,train,1352,1352,Enterococcus faecium,current,Scaffold,SAMN07725775,PRJNA412735,Institute of Experimental Medicine,GCF_002562865.1,GCA_002562865.1,OK,species_match
+GCF_002573405.1,test,562,562,Escherichia coli,current,Scaffold,SAMN05977338,PRJNA352198,University Medical Center Groningen,GCF_002573405.1,GCA_002573405.1,OK,species_match
+GCF_002588265.1,validation,582,582,Morganella morganii,current,Contig,SAMN07312482,PRJNA231221,University of Maryland School of Medicine Institute for Genome Sciences (IGS) - sequencing center,GCF_002588265.1,GCA_002588265.1,OK,derived_species_match
+GCF_002588345.1,validation,571,571,Klebsiella oxytoca,current,Contig,SAMN07312476,PRJNA231221,University of Maryland School of Medicine Institute for Genome Sciences (IGS) - sequencing center,GCF_002588345.1,GCA_002588345.1,OK,species_match
+GCF_002631225.1,train,1352,1352,Enterococcus faecium,current,Contig,SAMN07728626,PRJNA412824,Federal Research and Clinical Centre of Physical-Chemical Medicine,GCF_002631225.1,GCA_002631225.1,OK,synonym_match
+GCF_002635365.1,validation,54291,54291,Klebsiella ornithinolytica,current,Chromosome,SAMN07312475,PRJNA231221,University of Maryland School of Medicine Institute for Genome Sciences (IGS) - sequencing center,GCF_002635365.1,GCA_002635365.1,OK,species_match
+GCF_002705865.1,validation,1768,1768,Mycobacterium kansasii,current,Scaffold,SAMN07193077,PRJNA374853,"Forschungszentrum Borstel, Germany",GCF_002705865.1,GCA_002705865.1,OK,species_match
+GCF_002753835.1,test,28131,28131,Prevotella intermedia,current,Contig,SAMN07945748,PRJNA416232,Korean Collection for Oral Microbiology,GCF_002753835.1,GCA_002753835.1,OK,species_match
+GCF_002760615.1,test,1206336,1206336,Puniceibacterium antarcticum,current,Contig,SAMN07981259,PRJNA219146,Shandong University,GCF_002760615.1,GCA_002760615.1,OK,below_threshold_mismatch
+GCF_002762005.1,validation,76859,76859,Fusobacterium animalis,current,Contig,SAMN07448031,PRJNA362951,Dana-Farber Cancer Institute,GCF_002762005.1,GCA_002762005.1,OK,species_match
+GCF_002763575.1,test,28131,28131,Prevotella intermedia,current,Complete Genome,SAMN07956007,PRJNA416409,Korean Collection for Oral Microbiology,GCF_002763575.1,GCA_002763575.1,OK,species_match
+GCF_002763845.1,test,28131,28131,Prevotella intermedia,current,Complete Genome,SAMN07955950,PRJNA416381,Korean Collection for Oral Microbiology,GCF_002763845.1,GCA_002763845.1,OK,species_match
+GCF_002770635.1,test,51663,51663,Pediococcus damnosus,current,Scaffold,SAMN06053759,PRJNA354877,University of Saskatchewan,GCF_002770635.1,GCA_002770635.1,OK,species_match
+GCF_002794275.1,train,1613,1613,Limosilactobacillus fermentum,current,Contig,SAMN08014151,PRJNA417365,Vavilov Institute of General Genetics,GCF_002794275.1,GCA_002794275.1,OK,species_match
+GCF_002794335.1,test,28131,28131,Prevotella intermedia,current,Contig,SAMN07980927,PRJNA417205,Korean Collection for Oral Microbiology,GCF_002794335.1,GCA_002794335.1,OK,species_match
+GCF_002804705.1,train,32022,32022,Campylobacter jejuni subsp. jejuni,current,Contig,SAMN08054948,PRJNA258022,FDA/CFSAN,GCF_002804705.1,GCA_002804705.1,OK,species_match
+GCF_002806365.1,train,32022,32022,Campylobacter jejuni subsp. jejuni,current,Scaffold,SAMN08054669,PRJNA258022,FDA/CFSAN,GCF_002806365.1,GCA_002806365.1,OK,species_match
+GCF_002807505.1,train,1396,1396,Bacillus cereus,suppressed,Scaffold,SAMN07351953,PRJNA394239,St. Jude Children's Research Hospital,GCF_002807505.1,GCA_002807505.1,Failed,mismatch
+GCF_002832415.1,validation,210,210,Helicobacter pylori,current,Contig,SAMN08093259,PRJNA419585,University of Western Australia,GCF_002832415.1,GCA_002832415.1,OK,species_match
+GCF_002834265.1,test,644,644,Aeromonas hydrophila,current,Scaffold,SAMN03742454,PRJNA297179,University of Connecticut,GCF_002834265.1,GCA_002834265.1,OK,derived_species_match
+GCF_002848255.1,train,1351,1351,Enterococcus faecalis,current,Contig,SAMN08211909,PRJNA423145,University of Copenhagen,GCF_002848255.1,GCA_002848255.1,OK,species_match
+GCF_002851525.1,train,573,573,Klebsiella pneumoniae,current,Contig,SAMN06629600,PRJNA378654,Universidad El Bosque,GCF_002851525.1,GCA_002851525.1,OK,derived_species_match
+GCF_002852865.1,train,548,548,Klebsiella aerogenes,current,Scaffold,SAMN07609119,PRJNA353728,"West China Hospital, Sichuan University",GCF_002852865.1,GCA_002852865.1,OK,species_match
+GCF_002854055.1,train,573,573,Klebsiella pneumoniae,current,Contig,SAMN06629686,PRJNA378654,Universidad El Bosque,GCF_002854055.1,GCA_002854055.1,OK,derived_species_match
+GCF_002855355.1,train,1463165,1463165,Klebsiella quasipneumoniae,current,Contig,SAMN06629626,PRJNA378654,Universidad El Bosque,GCF_002855355.1,GCA_002855355.1,OK,derived_species_match
+GCF_002884915.1,train,239935,239935,Akkermansia muciniphila,current,Scaffold,SAMN08162557,PRJNA331216,Shenzhen Puensum Genetech Institute,GCF_002884915.1,GCA_002884915.1,Inconclusive,below_threshold_mismatch
+GCF_002889195.1,train,1313,1313,Streptococcus pneumoniae,current,Scaffold,SAMEA1024720,PRJEB2393,SC,GCF_002889195.1,GCA_002889195.1,OK,species_match
+GCF_002895325.1,test,562,562,Escherichia coli,current,Contig,SAMN05283707,PRJNA325878,DTU,GCF_002895325.1,GCA_002895325.1,OK,species_match
+GCF_002899315.1,train,28901,28901,Salmonella enterica,current,Contig,SAMN08127021,PRJNA335586,University of Copenhagen,GCF_002899315.1,GCA_002899315.1,OK,derived_species_match
+GCF_002902605.1,train,1281,1281,Staphylococcus carnosus,current,Scaffold,SAMN05977996,PRJNA339206,Modernising Medical Microbiology,GCF_002902605.1,GCA_002902605.1,OK,species_match
+GCF_002927295.1,train,1203599,1203599,Mycobacterium intracellulare subsp. yongonense,current,Contig,SAMN08498595,PRJNA433503,DELTAS Africa Initiative (Afrique One-ASPIRE),GCF_002927295.1,GCA_002927295.1,OK,subspecies_match
+GCF_002930775.1,train,747,747,Pasteurella multocida,current,Contig,SAMN07109565,PRJNA386627,"School of Medicine, University of Crete",GCF_002930775.1,GCA_002930775.1,OK,derived_species_match
+GCF_002933465.1,train,37330,37330,Nocardia nova,current,Contig,SAMN08458269,PRJNA432572,Rice University,GCF_002933465.1,GCA_002933465.1,Inconclusive,below_threshold_match
+GCF_002935555.2,train,72407,72407,Klebsiella pneumoniae subsp. pneumoniae,current,Contig,SAMN08513433,PRJNA433394,JCVI,GCF_002935555.2,GCA_002935555.2,OK,subspecies_match
+GCF_002946715.1,test,562,562,Escherichia coli,current,Complete Genome,SAMN08498861,PRJNA315192,Health Protection Agency,GCF_002946715.1,GCA_002946715.1,OK,species_match
+GCF_002980785.1,train,87883,87883,Burkholderia multivorans,current,Contig,SAMN08628012,PRJNA434393,JCVI,GCF_002980785.1,GCA_002980785.1,OK,species_match
+GCF_002985065.1,train,727,727,Haemophilus influenzae,suppressed,Contig,SAMN06203541,PRJNA358390,"Institute for Genome Sciences, University of Maryland, Baltimore",GCF_002985065.1,GCA_002985065.1,NOT_REPORTED,NOT_REPORTED
+GCF_002989415.1,train,727,727,Haemophilus influenzae,suppressed,Contig,SAMN06203489,PRJNA358390,"Institute for Genome Sciences, University of Maryland, Baltimore",GCF_002989415.1,GCA_002989415.1,Inconclusive,below_threshold_match
+GCF_002999555.1,train,1328,1328,Streptococcus anginosus,current,Contig,SAMN08611358,PRJNA436026,Oregon Health and Science University,GCF_002999555.1,GCA_002999555.1,OK,species_match
+GCF_003019035.1,test,562,562,Escherichia coli,current,Complete Genome,SAMN08579581,PRJNA218110,CDC,GCF_003019035.1,GCA_003019035.1,OK,species_match
+GCF_003020585.1,test,2116499,2116499,Chryseobacterium aurantiacum,current,Contig,SAMN08685503,PRJNA437840,Fujian Academy of Agricultural Sciences,GCF_003020585.1,GCA_003020585.1,OK,below_threshold_mismatch
+GCF_003023875.1,test,2135448,2135448,Nocardia sp. MDA0666,current,Contig,SAMN08458268,PRJNA432572,Rice University,GCF_003023875.1,GCA_003023875.1,OK,genus_match
+GCF_003031575.1,train,648995,648995,Agrobacterium pusense,current,Contig,SAMN08637633,PRJNA437009,Stanford University,GCF_003031575.1,GCA_003031575.1,OK,species_match
+GCF_003044525.1,train,28449,28449,Neisseria subflava,current,Contig,SAMN08299208,PRJNA428750,Centers for Disease Control and Prevention,GCF_003044525.1,GCA_003044525.1,Inconclusive,mismatch
+GCF_003045465.1,test,1639,1639,Listeria monocytogenes,current,Chromosome,SAMN08693632,PRJNA261392,IZSAM,GCF_003045465.1,GCA_003045465.1,OK,species_match
+GCF_003048475.1,train,199,199,Campylobacter concisus,current,Contig,SAMN08042493,PRJNA388128,University of New South Wales,GCF_003048475.1,GCA_003048475.1,Inconclusive,below_threshold_match
+GCF_003048495.1,train,199,199,Campylobacter concisus,current,Scaffold,SAMN08042478,PRJNA388128,University of New South Wales,GCF_003048495.1,GCA_003048495.1,Inconclusive,below_threshold_match
+GCF_003048615.2,train,199,199,Campylobacter concisus,current,Complete Genome,SAMN08042471,PRJNA388128,University of New South Wales,GCF_003048615.2,GCA_003048615.2,Inconclusive,below_threshold_match
+GCF_003055325.1,train,287,287,Pseudomonas aeruginosa,current,Contig,SAMN08913634,PRJNA449616,Aarhus University,GCF_003055325.1,GCA_003055325.1,OK,species_match
+GCF_003057525.1,train,470,470,Acinetobacter baumannii,current,Contig,SAMN08667448,PRJNA437535,Lebanese American University,GCF_003057525.1,GCA_003057525.1,OK,species_match
+GCF_003060165.1,validation,210,210,Helicobacter pylori,current,Scaffold,SAMN08381202,PRJNA395900,University of Bath,GCF_003060165.1,GCA_003060165.1,OK,species_match
+GCF_003072625.1,train,1598,1598,Limosilactobacillus reuteri,suppressed,Complete Genome,SAMN08382659,PRJNA431039,"Hangzhou Wahaha Group Co., LTD.",GCF_003072625.1,GCA_003072625.1,OK,derived_species_match
+GCF_003076695.1,test,562,562,Escherichia coli,current,Contig,SAMN08985454,PRJNA453674,Institute for Infectious Diseases,GCF_003076695.1,GCA_003076695.1,OK,species_match
+GCF_003086135.1,train,2041079,2041079,Enterobacter sp. HN503E2II,current,Scaffold,SAMN07714120,PRJNA412434,National Institute for Communicable Diseases,GCF_003086135.1,GCA_003086135.1,OK,genus_match
+GCF_003197035.1,train,573,573,Klebsiella pneumoniae,current,Contig,SAMN09266841,PRJNA473122,Washington University,GCF_003197035.1,GCA_003197035.1,OK,derived_species_match
+GCF_003197195.1,train,244366,244366,Klebsiella variicola,current,Contig,SAMN09266827,PRJNA473122,Washington University,GCF_003197195.1,GCA_003197195.1,OK,species_match
+GCF_003197275.1,train,244366,244366,Klebsiella variicola,current,Contig,SAMN09266814,PRJNA473122,Washington University,GCF_003197275.1,GCA_003197275.1,OK,species_match
+GCF_003204205.1,train,1547597,1547597,Sanguibacteroides justesenii,current,Contig,SAMN09280960,PRJNA473661,Odense University Hospital,GCF_003204205.1,GCA_003204205.1,OK,species_match
+GCF_003206315.1,test,28141,28141,Cronobacter sakazakii,current,Scaffold,SAMN09273092,PRJNA473381,Shanghai Entry-Exit Inspection and Quarantine Bureau,GCF_003206315.1,GCA_003206315.1,OK,species_match
+GCF_003225795.1,train,573,573,Klebsiella pneumoniae,current,Contig,SAMN09104659,PRJNA470769,Hospital Universitari Vall d'Hebron,GCF_003225795.1,GCA_003225795.1,OK,species_match
+GCF_003244855.1,train,40324,40324,Stenotrophomonas maltophilia,current,Contig,SAMN04978500,PRJNA321249,CSIR-Institute of Microbial Technology,GCF_003244855.1,GCA_003244855.1,Failed,mismatch
+GCF_003289265.1,train,158836,158836,Enterobacter hormaechei,suppressed,Scaffold,SAMN09435826,PRJNA472443,CHU de Bicetre,GCF_003289265.1,GCA_003289265.1,Failed,mismatch
+GCF_003289825.1,train,550,550,Enterobacter cloacae,current,Scaffold,SAMN09435809,PRJNA472443,CHU de Bicetre,GCF_003289825.1,GCA_003289825.1,Inconclusive,mismatch
+GCF_003291655.1,test,562,562,Escherichia coli,current,Scaffold,SAMN08148395,PRJNA400107,China Agricultural University,GCF_003291655.1,GCA_003291655.1,OK,species_match
+GCF_003292685.1,test,562,562,Escherichia coli,current,Scaffold,SAMN07556662,PRJNA400107,China Agricultural University,GCF_003292685.1,GCA_003292685.1,OK,species_match
+GCF_003293175.1,test,562,562,Escherichia coli,current,Scaffold,SAMN07556632,PRJNA400107,China Agricultural University,GCF_003293175.1,GCA_003293175.1,OK,species_match
+GCF_003297875.1,test,562,562,Escherichia coli,current,Contig,SAMD00126373,PRJDB7087,Toho University,GCF_003297875.1,GCA_003297875.1,OK,species_match
+GCF_003302815.1,test,562,562,Escherichia coli,current,Scaffold,SAMN07556543,PRJNA400107,China Agricultural University,GCF_003302815.1,GCA_003302815.1,OK,species_match
+GCF_003304205.1,test,562,562,Escherichia coli,suppressed,Scaffold,SAMN07556598,PRJNA400107,China Agricultural University,GCF_003304205.1,GCA_003304205.1,OK,species_match
+GCF_003326125.1,train,2098,2098,Metamycoplasma hominis,current,Scaffold,SAMN09580369,PRJNA479569,"Blokhina Research Institute of Epidemiology and Microbiology, Nizhny Novgorod, Russia",GCF_003326125.1,GCA_003326125.1,OK,species_match
+GCF_003335205.1,validation,2024478,2024478,Brachybacterium sp. JB7,current,Contig,SAMN07141172,PRJNA387187,"Dutton Lab, UCSD",GCF_003335205.1,GCA_003335205.1,OK,genus_match
+GCF_003335415.1,validation,47845,47845,Brachybacterium alimentarium,current,Scaffold,SAMN07141160,PRJNA387187,"Dutton Lab, UCSD",GCF_003335415.1,GCA_003335415.1,OK,species_match
+GCF_003346075.1,test,1590,1590,Lactiplantibacillus plantarum,current,Contig,SAMN09398953,PRJNA474823,Faculty of Natural Sciences of the Comenius University in Bratislava,GCF_003346075.1,GCA_003346075.1,OK,derived_species_match
+GCF_003351605.1,train,727,727,Haemophilus influenzae,current,Complete Genome,SAMN09704892,PRJNA428178,Centers for Disease Control and Prevention,GCF_003351605.1,GCA_003351605.1,OK,species_match
+GCF_003351805.1,train,1585,1585,Lactobacillus delbrueckii subsp. bulgaricus,current,Complete Genome,SAMN05751687,PRJNA331039,Chinese National Human Genome Center at Shanghai,GCF_003351805.1,GCA_003351805.1,OK,subspecies_match
+GCF_003363255.1,train,89061,89061,Weissella thailandensis,current,Contig,SAMN09736161,PRJNA483368,ChunLab,GCF_003363255.1,GCA_003363255.1,OK,species_match
+GCF_003368105.1,train,197,197,Campylobacter jejuni,current,Complete Genome,SAMN05831994,PRJNA344714,University of Helsinki,GCF_003368105.1,GCA_003368105.1,OK,derived_species_match
+GCF_003401015.1,train,573,573,Klebsiella pneumoniae,current,Contig,SAMN08623788,PRJNA436373,Stanford Healthcare,GCF_003401015.1,GCA_003401015.1,OK,derived_species_match
+GCF_003414335.1,train,727,727,Haemophilus influenzae,previous,Contig,SAMN07421870,PRJNA282520,Institute of Agrobiotechnology,GCF_003414335.2,GCA_003414335.1,NOT_REPORTED,NOT_REPORTED
+GCF_003434055.1,train,358742,358742,Enterocloster aldenensis,current,Scaffold,SAMN09734406,PRJNA482748,BGI,GCF_003434055.1,GCA_003434055.1,Inconclusive,below_threshold_mismatch
+GCF_003434415.1,train,1547,1547,Thomasclavelia ramosa,current,Scaffold,SAMN09734889,PRJNA482748,BGI,GCF_003434415.1,GCA_003434415.1,OK,species_match
+GCF_003435205.1,validation,2302925,2302925,Bacteroides sp. AF32-8BH,current,Scaffold,SAMN09734594,PRJNA482748,BGI,GCF_003435205.1,GCA_003435205.1,OK,genus_match
+GCF_003435485.1,train,1720294,1720294,Eisenbergiella massiliensis,current,Scaffold,SAMN09736885,PRJNA482748,BGI,GCF_003435485.1,GCA_003435485.1,OK,species_match
+GCF_003436475.1,validation,820,820,Bacteroides uniformis,current,Scaffold,SAMN09736974,PRJNA482748,BGI,GCF_003436475.1,GCA_003436475.1,OK,species_match
+GCF_003436485.1,train,437897,437897,Megamonas funiformis,current,Scaffold,SAMN09736972,PRJNA482748,BGI,GCF_003436485.1,GCA_003436485.1,OK,species_match
+GCF_003436635.1,validation,1681,1681,Bifidobacterium bifidum,current,Scaffold,SAMN09736965,PRJNA482748,BGI,GCF_003436635.1,GCA_003436635.1,OK,species_match
+GCF_003436935.1,train,817,817,Bacteroides fragilis,current,Scaffold,SAMN09736920,PRJNA482748,BGI,GCF_003436935.1,GCA_003436935.1,OK,species_match
+GCF_003436945.1,test,39486,39486,Dorea formicigenerans,current,Scaffold,SAMN09736927,PRJNA482748,BGI,GCF_003436945.1,GCA_003436945.1,OK,species_match
+GCF_003439455.1,test,39486,39486,Dorea formicigenerans,current,Scaffold,SAMN09736746,PRJNA482748,BGI,GCF_003439455.1,GCA_003439455.1,OK,species_match
+GCF_003454715.1,train,35790,35790,Rickettsia japonica,current,Complete Genome,SAMN09862435,PRJNA486884,Zhejiang Province Center for Disease Control and Prevention,GCF_003454715.1,GCA_003454715.1,OK,species_match
+GCF_003458215.1,train,817,817,Bacteroides fragilis,current,Scaffold,SAMN09734520,PRJNA482748,BGI,GCF_003458215.1,GCA_003458215.1,OK,species_match
+GCF_003459025.1,test,40520,40520,Blautia obeum,current,Scaffold,SAMN09734493,PRJNA482748,BGI,GCF_003459025.1,GCA_003459025.1,OK,species_match
+GCF_003459675.1,train,626929,626929,Bacteroides clarus,current,Scaffold,SAMN09734385,PRJNA482748,BGI,GCF_003459675.1,GCA_003459675.1,OK,species_match
+GCF_003460955.1,validation,2292966,2292966,Blautia sp. AF26-2,current,Scaffold,SAMN09734510,PRJNA482748,BGI,GCF_003460955.1,GCA_003460955.1,Inconclusive,mismatch
+GCF_003462465.1,train,2293235,2293235,Ruminococcus sp. OM08-13AT,suppressed,Scaffold,SAMN09736849,PRJNA482748,BGI,GCF_003462465.1,GCA_003462465.1,Inconclusive,mismatch
+GCF_003463065.1,validation,2292287,2292287,Blautia sp. OF03-15BH,current,Scaffold,SAMN09736691,PRJNA482748,BGI,GCF_003463065.1,GCA_003463065.1,Inconclusive,below_threshold_mismatch
+GCF_003464445.1,test,371601,371601,Bacteroides xylanisolvens,current,Scaffold,SAMN09734272,PRJNA482748,BGI,GCF_003464445.1,GCA_003464445.1,OK,species_match
+GCF_003465455.1,train,216816,216816,Bifidobacterium longum,current,Scaffold,SAMN09734206,PRJNA482748,BGI,GCF_003465455.1,GCA_003465455.1,OK,derived_species_match
+GCF_003465865.1,train,1735,1735,Holdemanella biformis,current,Scaffold,SAMN09734203,PRJNA482748,BGI,GCF_003465865.1,GCA_003465865.1,OK,species_match
+GCF_003465965.1,train,29466,29466,Veillonella parvula,current,Scaffold,SAMN09734183,PRJNA482748,BGI,GCF_003465965.1,GCA_003465965.1,OK,species_match
+GCF_003466185.1,train,39488,39488,Anaerobutyricum hallii,current,Contig,SAMN09737025,PRJNA482748,BGI,GCF_003466185.1,GCA_003466185.1,OK,species_match
+GCF_003466845.1,validation,39496,39496,Eubacterium ventriosum,current,Scaffold,SAMN09736578,PRJNA482748,BGI,GCF_003466845.1,GCA_003466845.1,OK,species_match
+GCF_003467545.1,train,2292318,2292318,Collinsella sp. AM38-1BH,current,Scaffold,SAMN09736504,PRJNA482748,BGI,GCF_003467545.1,GCA_003467545.1,OK,genus_match
+GCF_003467705.1,train,39485,39485,Lachnospira eligens,current,Scaffold,SAMN09736492,PRJNA482748,BGI,GCF_003467705.1,GCA_003467705.1,OK,species_match
+GCF_003468325.1,validation,820,820,Bacteroides uniformis,current,Scaffold,SAMN09736495,PRJNA482748,BGI,GCF_003468325.1,GCA_003468325.1,OK,species_match
+GCF_003468385.1,test,1680,1680,Bifidobacterium adolescentis,current,Scaffold,SAMN09736483,PRJNA482748,BGI,GCF_003468385.1,GCA_003468385.1,OK,species_match
+GCF_003470305.1,train,46506,46506,Bacteroides stercoris,current,Scaffold,SAMN09736302,PRJNA482748,BGI,GCF_003470305.1,GCA_003470305.1,OK,species_match
+GCF_003470675.1,test,46503,46503,Parabacteroides merdae,current,Scaffold,SAMN09734838,PRJNA482748,BGI,GCF_003470675.1,GCA_003470675.1,OK,species_match
+GCF_003471125.1,test,40520,40520,Blautia obeum,current,Scaffold,SAMN09734919,PRJNA482748,BGI,GCF_003471125.1,GCA_003471125.1,OK,species_match
+GCF_003471465.1,train,817,817,Bacteroides fragilis,suppressed,Scaffold,SAMN09734875,PRJNA482748,BGI,GCF_003471465.1,GCA_003471465.1,Failed,mismatch
+GCF_003473495.1,train,2293189,2293189,Ruminococcus sp. AM23-1LB,suppressed,Scaffold,SAMN09736282,PRJNA482748,BGI,GCF_003473495.1,GCA_003473495.1,Inconclusive,mismatch
+GCF_003475305.1,test,46503,46503,Parabacteroides merdae,current,Scaffold,SAMN09734606,PRJNA482748,BGI,GCF_003475305.1,GCA_003475305.1,OK,species_match
+GCF_003477535.1,validation,2292043,2292043,Eubacterium sp. AM05-23,current,Scaffold,SAMN09734738,PRJNA482748,BGI,GCF_003477535.1,GCA_003477535.1,OK,genus_match
+GCF_003478145.1,validation,2293009,2293009,Clostridium sp. AF29-8BH,current,Scaffold,SAMN09734563,PRJNA482748,BGI,GCF_003478145.1,GCA_003478145.1,OK,genus_match
+GCF_003478285.1,test,2293036,2293036,Clostridium sp. AM51-4,suppressed,Scaffold,SAMN09736627,PRJNA482748,BGI,GCF_003478285.1,GCA_003478285.1,Inconclusive,low_coverage
+GCF_003478665.1,train,2293006,2293006,Clostridium sp. AF23-8,suppressed,Scaffold,SAMN09734455,PRJNA482748,BGI,GCF_003478665.1,GCA_003478665.1,Inconclusive,mismatch
+GCF_003479155.1,validation,2292960,2292960,Blautia sp. AF19-1,current,Scaffold,SAMN09734373,PRJNA482748,BGI,GCF_003479155.1,GCA_003479155.1,Inconclusive,mismatch
+GCF_003480225.1,validation,2293030,2293030,Clostridium sp. AM34-9AC,current,Scaffold,SAMN09736469,PRJNA482748,BGI,GCF_003480225.1,GCA_003480225.1,Inconclusive,mismatch
+GCF_003480915.1,train,2292363,2292363,Parabacteroides sp. TM07-1AC,current,Scaffold,SAMN09737002,PRJNA482748,BGI,GCF_003480915.1,GCA_003480915.1,OK,genus_match
+GCF_003481065.1,validation,2293053,2293053,Clostridium sp. TF11-13AC,current,Scaffold,SAMN09736946,PRJNA482748,BGI,GCF_003481065.1,GCA_003481065.1,OK,genus_match
+GCF_003481425.1,validation,2292984,2292984,Blautia sp. OM06-15AC,current,Scaffold,SAMN09736817,PRJNA482748,BGI,GCF_003481425.1,GCA_003481425.1,Inconclusive,mismatch
+GCF_003492385.1,train,486,486,Neisseria lactamica,current,Contig,SAMN09704857,PRJNA428178,Centers for Disease Control and Prevention,GCF_003492385.1,GCA_003492385.1,OK,species_match
+GCF_003493645.1,train,727,727,Haemophilus influenzae,current,Contig,SAMN09704875,PRJNA428178,Centers for Disease Control and Prevention,GCF_003493645.1,GCA_003493645.1,OK,species_match
+GCF_003493835.1,train,727,727,Haemophilus influenzae,current,Contig,SAMN09704882,PRJNA428178,Centers for Disease Control and Prevention,GCF_003493835.1,GCA_003493835.1,OK,species_match
+GCF_003493855.1,train,486,486,Neisseria lactamica,current,Contig,SAMN09704856,PRJNA428178,Centers for Disease Control and Prevention,GCF_003493855.1,GCA_003493855.1,OK,species_match
+GCF_003495425.1,train,487,487,Neisseria meningitidis,current,Contig,SAMN09704788,PRJNA428178,Centers for Disease Control and Prevention,GCF_003495425.1,GCA_003495425.1,OK,species_match
+GCF_003495955.1,train,487,487,Neisseria meningitidis,current,Contig,SAMN09704778,PRJNA428178,Centers for Disease Control and Prevention,GCF_003495955.1,GCA_003495955.1,OK,species_match
+GCF_003496665.1,train,486,486,Neisseria lactamica,current,Contig,SAMN09704837,PRJNA428178,Centers for Disease Control and Prevention,GCF_003496665.1,GCA_003496665.1,OK,species_match
+GCF_003496895.1,train,727,727,Haemophilus influenzae,current,Contig,SAMN09704937,PRJNA428178,Centers for Disease Control and Prevention,GCF_003496895.1,GCA_003496895.1,OK,species_match
+GCF_003545995.1,test,1587,1587,Lactobacillus helveticus,current,Contig,SAMN09604019,PRJNA479758,Max Rubner-Institut,GCF_003545995.1,GCA_003545995.1,OK,species_match
+GCF_003569515.1,train,48296,48296,Acinetobacter pittii,current,Scaffold,SAMD00134839,PRJDB5156,"Department of Bacteriology, Osaka City University Graduate School of Medicine",GCF_003569515.1,GCA_003569515.1,OK,species_match
+GCF_003570845.1,train,39950,39950,Dialister pneumosintes,current,Scaffold,SAMN09767654,PRJNA484675,Korean Collection for Oral Microbiology,GCF_003570845.1,GCA_003570845.1,Inconclusive,low_coverage
+GCF_003572485.1,test,621,621,Shigella boydii,current,Contig,SAMN03291468,PRJNA273284,FDA Center for Food Safety and Applied Nutrition,GCF_003572485.1,GCA_003572485.1,OK,species_match
+GCF_003582405.1,train,36809,36809,Mycobacteroides abscessus,current,Contig,SAMN09917546,PRJNA488058,"Shanghai Pulmonary Hospital, Tongji University School of Medicine",GCF_003582405.1,GCA_003582405.1,OK,species_match
+GCF_003582705.1,train,36809,36809,Mycobacteroides abscessus,current,Contig,SAMN09917525,PRJNA488058,"Shanghai Pulmonary Hospital, Tongji University School of Medicine",GCF_003582705.1,GCA_003582705.1,OK,species_match
+GCF_003584065.1,train,28450,28450,Burkholderia pseudomallei,current,Contig,SAMN09941298,PRJNA488733,Centers for Disease Control and Prevention - Zoonoses and Select Agent Laboratory,GCF_003584065.1,GCA_003584065.1,OK,species_match
+GCF_003585225.1,train,287,287,Pseudomonas aeruginosa,current,Contig,SAMN04452274,PRJNA310413,HKU,GCF_003585225.1,GCA_003585225.1,OK,species_match
+GCF_003585755.1,validation,2702,2702,Gardnerella vaginalis,current,Scaffold,SAMN07490631,PRJNA394757,University of Saskatchewan,GCF_003585755.1,GCA_003585755.1,OK,species_match
+GCF_003602765.1,train,2293251,2293251,Veillonella sp. AF36-20BH,current,Scaffold,SAMN09734647,PRJNA482748,BGI,GCF_003602765.1,GCA_003602765.1,OK,genus_match
+GCF_003604105.1,train,2302955,2302955,Faecalibacterium sp. AF10-46,current,Scaffold,SAMN09734204,PRJNA482748,BGI,GCF_003604105.1,GCA_003604105.1,OK,genus_match
+GCF_003614185.1,train,1820010,1820010,Paenibacillus aceti,current,Scaffold,SAMN05554319,PRJNA338379,South China University of Technology,GCF_003614185.1,GCA_003614185.1,OK,species_match
+GCF_003625715.1,train,480,480,Moraxella catarrhalis,current,Contig,SAMN09947523,PRJNA488991,University of Leicester,GCF_003625715.1,GCA_003625715.1,OK,species_match
+GCF_003628255.1,test,562,562,Escherichia coli,current,Contig,SAMN10160262,PRJNA494290,Christian Medical College,GCF_003628255.1,GCA_003628255.1,OK,species_match
+GCF_003629795.1,train,287,287,Pseudomonas aeruginosa,current,Contig,SAMN09478124,PRJNA244279,University of Tartu,GCF_003629795.1,GCA_003629795.1,OK,species_match
+GCF_003631235.1,train,287,287,Pseudomonas aeruginosa,current,Contig,SAMN09478052,PRJNA244279,University of Tartu,GCF_003631235.1,GCA_003631235.1,OK,species_match
+GCF_003632005.1,train,287,287,Pseudomonas aeruginosa,current,Contig,SAMN09478006,PRJNA244279,University of Tartu,GCF_003632005.1,GCA_003632005.1,OK,species_match
+GCF_003635595.1,validation,210,210,Helicobacter pylori,current,Contig,SAMN06329602,PRJNA374603,University of Western Australia,GCF_003635595.1,GCA_003635595.1,OK,species_match
+GCF_003635715.1,validation,210,210,Helicobacter pylori,current,Contig,SAMN06329587,PRJNA374603,University of Western Australia,GCF_003635715.1,GCA_003635715.1,OK,species_match
+GCF_003636085.1,validation,210,210,Helicobacter pylori,current,Contig,SAMN06329555,PRJNA374603,University of Western Australia,GCF_003636085.1,GCA_003636085.1,OK,species_match
+GCF_003636525.1,validation,210,210,Helicobacter pylori,current,Contig,SAMN06329571,PRJNA374603,University of Western Australia,GCF_003636525.1,GCA_003636525.1,OK,species_match
+GCF_003636725.1,validation,210,210,Helicobacter pylori,current,Contig,SAMN06329545,PRJNA374603,University of Western Australia,GCF_003636725.1,GCA_003636725.1,OK,species_match
+GCF_003637775.1,validation,210,210,Helicobacter pylori,current,Contig,SAMN06329478,PRJNA374603,University of Western Australia,GCF_003637775.1,GCA_003637775.1,OK,species_match
+GCF_003637865.1,validation,210,210,Helicobacter pylori,current,Contig,SAMN06329473,PRJNA374603,University of Western Australia,GCF_003637865.1,GCA_003637865.1,OK,species_match
+GCF_003637875.1,validation,210,210,Helicobacter pylori,current,Contig,SAMN06329472,PRJNA374603,University of Western Australia,GCF_003637875.1,GCA_003637875.1,OK,species_match
+GCF_003638485.1,validation,210,210,Helicobacter pylori,current,Contig,SAMN06329466,PRJNA374603,University of Western Australia,GCF_003638485.1,GCA_003638485.1,OK,species_match
+GCF_003638625.1,validation,210,210,Helicobacter pylori,current,Contig,SAMN06329445,PRJNA374603,University of Western Australia,GCF_003638625.1,GCA_003638625.1,OK,species_match
+GCF_003639615.1,validation,210,210,Helicobacter pylori,current,Scaffold,SAMN08999425,PRJNA449871,Facultat de Farmacia i Ciencies de l'Alimentacio; Universitat de Barcelona,GCF_003639615.1,GCA_003639615.1,OK,species_match
+GCF_003639935.1,validation,210,210,Helicobacter pylori,current,Scaffold,SAMN08999402,PRJNA449871,Facultat de Farmacia i Ciencies de l'Alimentacio; Universitat de Barcelona,GCF_003639935.1,GCA_003639935.1,OK,species_match
+GCF_003716465.1,train,666,666,Vibrio cholerae,current,Contig,SAMN10360550,PRJNA266293,CDC,GCF_003716465.1,GCA_003716465.1,OK,species_match
+GCF_003724375.1,train,487,487,Neisseria meningitidis,current,Contig,SAMN07656436,PRJNA407579,Universidad El Bosque,GCF_003724375.1,GCA_003724375.1,OK,species_match
+GCF_003798445.1,validation,633,633,Yersinia pseudotuberculosis,current,Complete Genome,SAMN10228560,PRJNA231221,US Food and Drug Administration,GCF_003798445.1,GCA_003798445.1,OK,species_match
+GCF_003839285.1,train,287,287,Pseudomonas aeruginosa,current,Contig,SAMN07423957,PRJNA325248,International Pseudomonas aeruginosa Consortium,GCF_003839285.1,GCA_003839285.1,OK,species_match
+GCF_003842945.1,train,487,487,Neisseria meningitidis,current,Contig,SAMN07656350,PRJNA407579,Universidad El Bosque,GCF_003842945.1,GCA_003842945.1,OK,species_match
+GCF_003859075.1,test,562,562,Escherichia coli,suppressed,Scaffold,SAMN10476556,PRJNA506899,Sun Yat-sen University,GCF_003859075.1,GCA_003859075.1,OK,species_match
+GCF_003886095.1,test,562,562,Escherichia coli,current,Contig,SAMN09665205,PRJNA316969,Loyola University Chicago,GCF_003886095.1,GCA_003886095.1,OK,species_match
+GCF_003892555.1,test,562,562,Escherichia coli,current,Contig,SAMN09665165,PRJNA316969,Loyola University Chicago,GCF_003892555.1,GCA_003892555.1,OK,species_match
+GCF_003938945.1,train,303,303,Pseudomonas putida,current,Contig,SAMN10163210,PRJNA231221,US Food and Drug Administration,GCF_003938945.1,GCA_003938945.1,Inconclusive,mismatch
+GCF_003944115.1,train,1302,1302,Streptococcus gordonii,current,Contig,SAMN09631703,PRJNA480251,Clemson University,GCF_003944115.1,GCA_003944115.1,OK,species_match
+GCF_003944225.1,test,45634,45634,Streptococcus cristatus,current,Contig,SAMN09631689,PRJNA480251,Clemson University,GCF_003944225.1,GCA_003944225.1,OK,species_match
+GCF_003944485.1,train,1305,1305,Streptococcus sanguinis,current,Contig,SAMN09631782,PRJNA480251,Clemson University,GCF_003944485.1,GCA_003944485.1,OK,species_match
+GCF_003944645.1,validation,2494702,2494702,Enterobacter huaxiensis,current,Contig,SAMN10525001,PRJNA415108,"West China Hospital, Sichuan University",GCF_003944645.1,GCA_003944645.1,OK,species_match
+GCF_003946215.1,train,2485999,2485999,Lapidilactobacillus mulanensis,current,Contig,SAMN10357342,PRJNA503273,Northeast Agricultural University,GCF_003946215.1,GCA_003946215.1,OK,species_match
+GCF_003946305.1,train,1123687,1123687,Lacticaseibacillus porcinae,current,Contig,SAMN10357372,PRJNA503273,Northeast Agricultural University,GCF_003946305.1,GCA_003946305.1,OK,below_threshold_mismatch
+GCF_003953005.1,validation,38504,38504,Ureaplasma parvum serovar 3,current,Complete Genome,SAMD00111973,PRJDB6718,"Department of Developmental Medicine, Research Institute, Osaka WomenΓÇÖs and ChildrenΓÇÖs Hospital",GCF_003953005.1,GCA_003953005.1,OK,species_match
+GCF_003955985.1,train,38289,38289,Corynebacterium jeikeium,suppressed,Complete Genome,SAMN10163223,PRJNA231221,US Food and Drug Administration,GCF_003955985.1,GCA_003955985.1,Failed,mismatch
+GCF_003962645.1,train,1351,1351,Enterococcus faecalis,current,Contig,SAMN09521582,PRJNA478627,"Zhejiang Provincial People's Hospital, People's Hospital of Hangzhou Medical College",GCF_003962645.1,GCA_003962645.1,OK,species_match
+GCF_003978965.1,train,48296,48296,Acinetobacter pittii,current,Contig,SAMN10261637,PRJNA497581,Northern Arizona University,GCF_003978965.1,GCA_003978965.1,OK,species_match
+GCF_003982255.1,test,562,562,Escherichia coli,current,Contig,SAMN08161171,PRJNA421191,"University of Maryland, School of Medicine",GCF_003982255.1,GCA_003982255.1,OK,species_match
+GCF_003990975.1,test,648716,648716,Cohnella sp. AR92,current,Contig,SAMN10642420,PRJNA511672,Proimi,GCF_003990975.1,GCA_003990975.1,OK,genus_match
+GCF_003991155.1,test,562,562,Escherichia coli,current,Complete Genome,SAMN09717320,PRJNA482900,Pasteur Institute in Ho Chi Minh City,GCF_003991155.1,GCA_003991155.1,OK,species_match
+GCF_003995145.1,train,487,487,Neisseria meningitidis,current,Scaffold,SAMN03267214,PRJNA270379,"National Institute for Communicable Disease Control and Prevention, Chinese Center for Disease Control and Prevention",GCF_003995145.1,GCA_003995145.1,OK,species_match
+GCF_003996425.1,train,487,487,Neisseria meningitidis,current,Scaffold,SAMN03268344,PRJNA270379,"National Institute for Communicable Disease Control and Prevention, Chinese Center for Disease Control and Prevention",GCF_003996425.1,GCA_003996425.1,OK,species_match
+GCF_004000135.1,test,562,562,Escherichia coli,current,Contig,SAMN07436527,PRJNA396780,Harbin Medical University,GCF_004000135.1,GCA_004000135.1,OK,species_match
+GCF_004004915.1,test,562,562,Escherichia coli,current,Contig,SAMN10644692,PRJNA511880,Universite Paris Sud,GCF_004004915.1,GCA_004004915.1,OK,species_match
+GCF_004010835.2,validation,2259623,2259623,Oenococcus sp. UCMA 16435,suppressed,Complete Genome,SAMN09602975,PRJNA479717,Universite de Caen Normandie,GCF_004010835.2,GCA_004010835.2,OK,genus_match
+GCF_004012325.1,validation,210,210,Helicobacter pylori,current,Contig,SAMN10335714,PRJNA498824,University Hospital Basel,GCF_004012325.1,GCA_004012325.1,OK,species_match
+GCF_004012445.1,validation,210,210,Helicobacter pylori,current,Contig,SAMN10334316,PRJNA498776,University Hospital Basel,GCF_004012445.1,GCA_004012445.1,OK,species_match
+GCF_004012655.1,validation,210,210,Helicobacter pylori,current,Contig,SAMN10335774,PRJNA498842,University Hospital Basel,GCF_004012655.1,GCA_004012655.1,OK,species_match
+GCF_004012775.1,validation,210,210,Helicobacter pylori,current,Contig,SAMN10335783,PRJNA498851,University Hospital Basel,GCF_004012775.1,GCA_004012775.1,OK,species_match
+GCF_004013505.1,validation,210,210,Helicobacter pylori,current,Contig,SAMN10339038,PRJNA498958,University Hospital Basel,GCF_004013505.1,GCA_004013505.1,OK,species_match
+GCF_004013875.1,validation,210,210,Helicobacter pylori,current,Contig,SAMN10339070,PRJNA498975,University Hospital Basel,GCF_004013875.1,GCA_004013875.1,OK,species_match
+GCF_004013905.1,validation,210,210,Helicobacter pylori,current,Contig,SAMN10339068,PRJNA498973,University Hospital Basel,GCF_004013905.1,GCA_004013905.1,OK,species_match
+GCF_004013945.1,validation,210,210,Helicobacter pylori,current,Contig,SAMN10339069,PRJNA498974,University Hospital Basel,GCF_004013945.1,GCA_004013945.1,OK,species_match
+GCF_004013965.1,validation,210,210,Helicobacter pylori,current,Contig,SAMN10339071,PRJNA498976,University Hospital Basel,GCF_004013965.1,GCA_004013965.1,OK,species_match
+GCF_004014335.1,validation,210,210,Helicobacter pylori,current,Contig,SAMN10345082,PRJNA500297,University Hospital Basel,GCF_004014335.1,GCA_004014335.1,OK,species_match
+GCF_004088155.1,validation,210,210,Helicobacter pylori,current,Complete Genome,SAMN10663081,PRJNA512253,BGI,GCF_004088155.1,GCA_004088155.1,OK,species_match
+GCF_004103125.1,train,1351,1351,Enterococcus faecalis,current,Contig,SAMN10424964,PRJNA505538,Nanjing Drum Tower Hospital,GCF_004103125.1,GCA_004103125.1,OK,species_match
+GCF_004117075.1,train,310769,310769,Fervidobacterium changbaicum,current,Chromosome,SAMN08398973,PRJNA431709,Kyungpook National University,GCF_004117075.1,GCA_004117075.1,OK,species_match
+GCF_004123065.1,train,1585,1585,Lactobacillus delbrueckii subsp. bulgaricus,current,Scaffold,SAMN10782524,PRJNA513828,Beijing Technology and Business University,GCF_004123065.1,GCA_004123065.1,OK,derived_species_match
+GCF_004135645.1,test,2509433,2509433,Senegalimassilia faecalis,current,Contig,SAMN10817701,PRJNA516977,Korea Research Institute of Bioscience and Biotechnology,GCF_004135645.1,GCA_004135645.1,OK,below_threshold_mismatch
+GCF_004166885.1,train,2478956,2478956,Streptococcus sp. bf_0095,current,Contig,SAMN10239558,PRJNA496358,Broad Institute,GCF_004166885.1,GCA_004166885.1,OK,genus_match
+GCF_004167565.1,validation,28026,28026,Bifidobacterium pseudocatenulatum,current,Contig,SAMN10239588,PRJNA496358,Broad Institute,GCF_004167565.1,GCA_004167565.1,OK,species_match
+GCF_004295405.1,train,573,573,Klebsiella pneumoniae,current,Complete Genome,SAMN10956502,PRJNA522836,Christian Medical College,GCF_004295405.1,GCA_004295405.1,OK,derived_species_match
+GCF_004300395.1,train,1352,1352,Enterococcus faecium,current,Scaffold,SAMN10869098,PRJNA520878,University of Arkansas for Medial Sciences,GCF_004300395.1,GCA_004300395.1,OK,species_match
+GCF_004311945.1,train,573,573,Klebsiella pneumoniae,current,Contig,SAMD00129565,PRJDB7163,Fujita Health University School of Medicine,GCF_004311945.1,GCA_004311945.1,OK,derived_species_match
+GCF_004312065.1,validation,54291,54291,Klebsiella ornithinolytica,suppressed,Contig,SAMD00129571,PRJDB7163,Fujita Health University School of Medicine,GCF_004312065.1,GCA_004312065.1,Failed,mismatch
+GCF_004312685.1,train,1463165,1463165,Klebsiella quasipneumoniae,current,Scaffold,SAMD00129602,PRJDB7163,Fujita Health University School of Medicine,GCF_004312685.1,GCA_004312685.1,OK,derived_species_match
+GCF_004312865.1,train,244366,244366,Klebsiella variicola,current,Contig,SAMD00129611,PRJDB7163,Fujita Health University School of Medicine,GCF_004312865.1,GCA_004312865.1,OK,species_match
+GCF_004323305.1,validation,210,210,Helicobacter pylori,current,Contig,SAMN07540333,PRJNA374603,University of Western Australia,GCF_004323305.1,GCA_004323305.1,OK,species_match
+GCF_004323455.1,validation,210,210,Helicobacter pylori,current,Contig,SAMN07540331,PRJNA374603,University of Western Australia,GCF_004323455.1,GCA_004323455.1,OK,species_match
+GCF_004361345.1,train,47770,47770,Lactobacillus crispatus,current,Scaffold,SAMN07213187,PRJNA390079,TNO,GCF_004361345.1,GCA_004361345.1,OK,species_match
+GCF_004362455.1,validation,726,726,Haemophilus haemolyticus,current,Scaffold,SAMN10405313,PRJNA504773,UMC Utrecht,GCF_004362455.1,GCA_004362455.1,OK,species_match
+GCF_004371005.1,train,287,287,Pseudomonas aeruginosa,suppressed,Scaffold,SAMN10478383,PRJNA325248,International Pseudomonas aeruginosa Consortium,GCF_004371005.1,GCA_004371005.1,OK,species_match
+GCF_004522525.1,train,40324,40324,Stenotrophomonas maltophilia,current,Contig,SAMN10819966,PRJNA517126,Lebanese American University,GCF_004522525.1,GCA_004522525.1,Failed,mismatch
+GCF_004523065.1,test,562,562,Escherichia coli,current,Contig,SAMN11023832,PRJNA524349,"Institute for Genome Sciences, University of Maryland, Baltimore",GCF_004523065.1,GCA_004523065.1,OK,species_match
+GCF_004683795.1,train,1613,1613,Limosilactobacillus fermentum,current,Scaffold,SAMN11119341,PRJNA526935,University of Alberta,GCF_004683795.1,GCA_004683795.1,OK,species_match
+GCF_004745485.1,train,2483794,2483794,Brevibacterium sp. S22,current,Contig,SAMN10290150,PRJNA498327,Iowa State University,GCF_004745485.1,GCA_004745485.1,OK,genus_match
+GCF_004801105.1,validation,546,546,Citrobacter freundii,current,Scaffold,SAMN09204089,PRJNA471164,Imperial College London,GCF_004801105.1,GCA_004801105.1,OK,species_match
+GCF_004801115.1,validation,546,546,Citrobacter freundii,current,Scaffold,SAMN09204104,PRJNA471164,Imperial College London,GCF_004801115.1,GCA_004801115.1,OK,species_match
+GCF_004801135.1,validation,54291,54291,Klebsiella ornithinolytica,current,Scaffold,SAMN09204091,PRJNA471164,Imperial College London,GCF_004801135.1,GCA_004801135.1,OK,species_match
+GCF_005347505.1,train,33945,33945,Enterococcus avium,current,Complete Genome,SAMN10475309,PRJNA506876,shandong University,GCF_005347505.1,GCA_005347505.1,OK,species_match
+GCF_005383665.1,test,562,562,Escherichia coli,current,Scaffold,SAMD00077053,PRJDB5579,"Microbiology, Graduate School of Medical Sciences, Kyushu University",GCF_005383665.1,GCA_005383665.1,OK,species_match
+GCF_005387385.1,test,562,562,Escherichia coli,current,Scaffold,SAMD00077240,PRJDB5579,"Microbiology, Graduate School of Medical Sciences, Kyushu University",GCF_005387385.1,GCA_005387385.1,OK,species_match
+GCF_005391525.1,test,562,562,Escherichia coli,current,Scaffold,SAMD00077445,PRJDB5579,"Microbiology, Graduate School of Medical Sciences, Kyushu University",GCF_005391525.1,GCA_005391525.1,OK,species_match
+GCF_005393725.1,test,562,562,Escherichia coli,current,Scaffold,SAMD00077553,PRJDB5579,"Microbiology, Graduate School of Medical Sciences, Kyushu University",GCF_005393725.1,GCA_005393725.1,OK,species_match
+GCF_005396025.1,test,562,562,Escherichia coli,current,Scaffold,SAMD00077648,PRJDB5579,"Microbiology, Graduate School of Medical Sciences, Kyushu University",GCF_005396025.1,GCA_005396025.1,OK,species_match
+GCF_005396385.1,test,562,562,Escherichia coli,current,Scaffold,SAMD00077666,PRJDB5579,"Microbiology, Graduate School of Medical Sciences, Kyushu University",GCF_005396385.1,GCA_005396385.1,OK,species_match
+GCF_005397345.1,test,562,562,Escherichia coli,current,Scaffold,SAMD00077711,PRJDB5579,"Microbiology, Graduate School of Medical Sciences, Kyushu University",GCF_005397345.1,GCA_005397345.1,OK,species_match
+GCF_005401925.1,test,562,562,Escherichia coli,current,Scaffold,SAMD00148651,PRJDB5579,"Microbiology, Graduate School of Medical Sciences, Kyushu University",GCF_005401925.1,GCA_005401925.1,OK,species_match
+GCF_005671165.1,test,941280,941280,Escherichia coli O25b:H4,current,Contig,SAMN10839615,PRJNA517648,Public Health Agency of Sweden,GCF_005671165.1,GCA_005671165.1,OK,species_match
+GCF_005707595.1,train,1396,1396,Bacillus cereus,current,Complete Genome,SAMN09212614,PRJNA471204,"Food-borne Pathogen Omics Research Center, FORC",GCF_005707595.1,GCA_005707595.1,OK,species_match
+GCF_005845105.1,validation,2559704,2559704,Clostridium sp. BSD2780061688st1 E8,suppressed,Scaffold,SAMN10863275,PRJNA518912,Icahn School of Medicine at Mount Sinai,GCF_005845105.1,GCA_005845105.1,Failed,below_threshold_mismatch
+GCF_006151945.1,train,1463165,1463165,Klebsiella quasipneumoniae,current,Contig,SAMN11919472,PRJNA545744,USP,GCF_006151945.1,GCA_006151945.1,OK,derived_species_match
+GCF_006236035.1,test,562,562,Escherichia coli,current,Scaffold,SAMN11232774,PRJNA528606,University of Tartu,GCF_006236035.1,GCA_006236035.1,OK,species_match
+GCF_006378125.1,train,964,964,Herbaspirillum seropedicae,current,Complete Genome,SAMN10532542,PRJNA508889,UFPR - Universidade Federal do Parana,GCF_006378125.1,GCA_006378125.1,OK,species_match
+GCF_006439715.1,validation,210,210,Helicobacter pylori,current,Contig,SAMN12011833,PRJNA547954,Oita university,GCF_006439715.1,GCA_006439715.1,OK,species_match
+GCF_006542225.2,train,573,573,Klebsiella pneumoniae,current,Scaffold,SAMN11125717,PRJNA527021,Ares Genetics GmbH,GCF_006542225.2,GCA_006542225.2,OK,derived_species_match
+GCF_006543405.1,validation,1311,1311,Streptococcus agalactiae,current,Contig,SAMN08803857,PRJNA445939,Aarhus University,GCF_006543405.1,GCA_006543405.1,OK,species_match
+GCF_006681765.1,train,573,573,Klebsiella pneumoniae,current,Contig,SAMN12154279,PRJNA551518,School of Laboratory Medicine and Life Sciences,GCF_006681765.1,GCA_006681765.1,OK,derived_species_match
+GCF_006874665.1,train,1598,1598,Limosilactobacillus reuteri,current,Complete Genome,SAMN09453118,PRJNA476683,Northeast Agricultral University,GCF_006874665.1,GCA_006874665.1,OK,derived_species_match
+GCF_007097425.1,train,169292,3139423,Corynebacterium hiratae,current,Contig,SAMN12257092,PRJNA510229,Federal University of Bahia,GCF_007097425.1,GCA_007097425.1,OK,species_match
+GCF_007341395.1,validation,1912894,28116,Bacteroides ovatus,current,Contig,SAMN12235768,PRJNA553353,Chinese Center for Disease Control and Prevention,GCF_007341395.1,GCA_007341395.1,OK,species_match
+GCF_007636455.1,train,38313,38313,Shewanella algae,current,Scaffold,SAMN04492224,PRJNA312015,National Chung Cheng University,GCF_007636455.1,GCA_007636455.1,OK,species_match
+GCF_007954145.1,train,1812935,1812935,Enterobacter roggenkampii,current,Contig,SAMN12438177,PRJNA558366,University of Florida,GCF_007954145.1,GCA_007954145.1,OK,species_match
+GCF_008016455.1,test,29522,29522,Brachyspira aalborgi,current,Scaffold,SAMN10696518,PRJNA513011,Karolinska Institutet,GCF_008016455.1,GCA_008016455.1,OK,below_threshold_mismatch
+GCF_008016755.1,test,29522,29522,Brachyspira aalborgi,current,Scaffold,SAMN10696502,PRJNA513011,Karolinska Institutet,GCF_008016755.1,GCA_008016755.1,OK,species_match
+GCF_008033805.1,train,287,287,Pseudomonas aeruginosa,current,Scaffold,SAMN12034933,PRJNA548476,French National Center for Antibiotics Resistance,GCF_008033805.1,GCA_008033805.1,OK,species_match
+GCF_008041335.1,test,562,562,Escherichia coli,current,Contig,SAMN12571354,PRJNA560176,Kazan Federal University,GCF_008041335.1,GCA_008041335.1,OK,species_match
+GCF_008082875.1,train,1463165,1463165,Klebsiella quasipneumoniae,current,Contig,SAMN09981266,PRJNA489090,Washington University in St. Louis,GCF_008082875.1,GCA_008082875.1,OK,derived_species_match
+GCF_008373885.1,train,511,511,Alcaligenes faecalis,current,Contig,SAMN10134346,PRJNA506988,University of Pennsylvania,GCF_008373885.1,GCA_008373885.1,OK,derived_species_match
+GCF_008416325.1,validation,649756,649756,Anaerostipes hadrus,current,Contig,SAMN11943385,PRJNA544527,Massachusetts Institute of Technology,GCF_008416325.1,GCA_008416325.1,OK,species_match
+GCF_008553725.1,test,562,562,Escherichia coli,current,Contig,SAMN12353732,PRJNA556430,University of Nebraska - Lincoln,GCF_008553725.1,GCA_008553725.1,OK,species_match
+GCF_008572235.1,validation,246787,246787,Bacteroides cellulosilyticus,current,Contig,SAMN11943424,PRJNA544527,Massachusetts Institute of Technology,GCF_008572235.1,GCA_008572235.1,OK,species_match
+GCF_008580825.1,train,487316,487316,Acinetobacter soli,current,Contig,SAMD00182653,PRJDB8689,Toho University,GCF_008580825.1,GCA_008580825.1,OK,species_match
+GCF_008580945.1,train,1148157,1148157,Acinetobacter oleivorans,current,Contig,SAMD00182659,PRJDB8689,Toho University,GCF_008580945.1,GCA_008580945.1,Inconclusive,below_threshold_match
+GCF_008581715.1,train,470,470,Acinetobacter baumannii,current,Contig,SAMD00182667,PRJDB8689,Toho University,GCF_008581715.1,GCA_008581715.1,OK,species_match
+GCF_008633005.1,train,184246,184246,Streptococcus constellatus subsp. constellatus,current,Scaffold,SAMD00149544,PRJDB7095,Sunstar Inc.,GCF_008633005.1,GCA_008633005.1,OK,species_match
+GCF_008633405.1,train,184250,184250,Streptococcus constellatus subsp. pharyngis,current,Scaffold,SAMD00149551,PRJDB7095,Sunstar Inc.,GCF_008633405.1,GCA_008633405.1,OK,subspecies_match
+GCF_008635225.1,test,1078034,1078034,Escherichia coli O145:H28,current,Scaffold,SAMD00166660,PRJDB8147,"Department of Bacteriology, Faculty of Medical Sciences, Kyushu University",GCF_008635225.1,GCA_008635225.1,OK,species_match
+GCF_008693925.1,train,1630135,1630135,Dermabacter vaginalis,current,Complete Genome,SAMN11056355,PRJNA231221,US Food and Drug Administration,GCF_008693925.1,GCA_008693925.1,Inconclusive,below_threshold_match
+GCF_008693985.1,validation,40324,40324,Stenotrophomonas maltophilia,current,Complete Genome,SAMN11056364,PRJNA231221,US Food and Drug Administration,GCF_008693985.1,GCA_008693985.1,OK,species_match
+GCF_008802955.1,train,1748967,1748967,Citrobacter cronae,current,Contig,SAMN12512809,PRJNA559071,University Clinics Tuebingen,GCF_008802955.1,GCA_008802955.1,Inconclusive,mismatch
+GCF_008868575.1,train,47770,47770,Lactobacillus crispatus,current,Contig,SAMN12856537,PRJNA574342,Bioprox,GCF_008868575.1,GCA_008868575.1,OK,species_match
+GCF_008986845.1,train,1530123,1530123,Acinetobacter seifertii,current,Contig,SAMD00174918,PRJDB8127,Toho University,GCF_008986845.1,GCA_008986845.1,OK,species_match
+GCF_008986925.1,train,106654,106654,Acinetobacter nosocomialis,current,Contig,SAMD00174922,PRJDB8127,Toho University,GCF_008986925.1,GCA_008986925.1,OK,species_match
+GCF_008990045.1,train,487316,487316,Acinetobacter soli,current,Contig,SAMD00174969,PRJDB8127,Toho University,GCF_008990045.1,GCA_008990045.1,OK,species_match
+GCF_008995815.1,train,106648,106648,Acinetobacter bereziniae,current,Contig,SAMD00175037,PRJDB8127,Toho University,GCF_008995815.1,GCA_008995815.1,OK,species_match
+GCF_009004055.1,test,40215,40215,Acinetobacter junii,current,Contig,SAMD00175145,PRJDB8127,Toho University,GCF_009004055.1,GCA_009004055.1,OK,species_match
+GCF_009011315.1,validation,108980,108980,Acinetobacter ursingii,current,Contig,SAMD00175223,PRJDB8127,Toho University,GCF_009011315.1,GCA_009011315.1,OK,species_match
+GCF_009014175.1,test,40215,40215,Acinetobacter junii,current,Contig,SAMD00175300,PRJDB8127,Toho University,GCF_009014175.1,GCA_009014175.1,OK,species_match
+GCF_009024815.1,train,46506,46506,Bacteroides stercoris,current,Contig,SAMN11943830,PRJNA544527,Massachusetts Institute of Technology,GCF_009024815.1,GCA_009024815.1,OK,species_match
+GCF_009378185.1,train,480,480,Moraxella catarrhalis,current,Contig,SAMN07672477,PRJNA408200,University of Western Australia,GCF_009378185.1,GCA_009378185.1,OK,species_match
+GCF_009647855.1,validation,582,582,Morganella morganii,current,Scaffold,SAMN13028213,PRJNA577515,South China Agricultural University,GCF_009647855.1,GCA_009647855.1,OK,species_match
+GCF_009689695.1,validation,210,210,Helicobacter pylori,current,Contig,SAMN08866527,PRJNA445941,University of Western Australia,GCF_009689695.1,GCA_009689695.1,OK,species_match
+GCF_009689995.1,validation,210,210,Helicobacter pylori,current,Contig,SAMN08866510,PRJNA445941,University of Western Australia,GCF_009689995.1,GCA_009689995.1,OK,species_match
+GCF_009720645.1,train,1313,1313,Streptococcus pneumoniae,current,Contig,SAMN13335471,PRJNA590574,Yale School of Public Health,GCF_009720645.1,GCA_009720645.1,OK,species_match
+GCF_009721035.1,train,1313,1313,Streptococcus pneumoniae,current,Contig,SAMN13335545,PRJNA590574,Yale School of Public Health,GCF_009721035.1,GCA_009721035.1,OK,species_match
+GCF_009730875.1,validation,119602,119602,Streptococcus dysgalactiae subsp. equisimilis,current,Scaffold,SAMD00191549,PRJDB8919,Kanazawa University,GCF_009730875.1,GCA_009730875.1,OK,subspecies_match
+GCF_009733875.1,train,1463165,1463165,Klebsiella quasipneumoniae,current,Contig,SAMN13381581,PRJNA591409,National University of Singapore,GCF_009733875.1,GCA_009733875.1,OK,derived_species_match
+GCF_009740485.1,validation,210,210,Helicobacter pylori,current,Contig,SAMN12783500,PRJNA566177,Albert Einstein college of Medicine,GCF_009740485.1,GCA_009740485.1,OK,species_match
+GCF_009740905.1,validation,210,210,Helicobacter pylori,current,Contig,SAMN12783480,PRJNA566177,Albert Einstein college of Medicine,GCF_009740905.1,GCA_009740905.1,OK,species_match
+GCF_009807515.1,train,287,287,Pseudomonas aeruginosa,current,Contig,SAMN13634701,PRJNA316969,Loyola University Chicago,GCF_009807515.1,GCA_009807515.1,OK,species_match
+GCF_009821175.1,test,562,562,Escherichia coli,current,Scaffold,SAMN11928099,PRJNA545690,Sichuan University,GCF_009821175.1,GCA_009821175.1,OK,species_match
+GCF_009829585.1,train,1932,1932,Streptomyces tendae,current,Scaffold,SAMN10485464,PRJNA507186,University of Tehran,GCF_009829585.1,GCA_009829585.1,OK,species_match
+GCF_009831415.1,train,2607663,2607663,Yersinia canariae,current,Complete Genome,SAMN12676035,PRJNA563543,University College Dublin,GCF_009831415.1,GCA_009831415.1,OK,below_threshold_mismatch
+GCF_009875425.1,train,33945,33945,Enterococcus avium,current,Scaffold,SAMN11945359,PRJNA544527,Massachusetts Institute of Technology,GCF_009875425.1,GCA_009875425.1,OK,species_match
+GCF_009876575.1,test,1520,1520,Clostridium beijerinckii,current,Scaffold,SAMN11945289,PRJNA544527,Massachusetts Institute of Technology,GCF_009876575.1,GCA_009876575.1,OK,species_match
+GCF_009888085.1,train,158836,158836,Enterobacter hormaechei,current,Contig,SAMN13701838,PRJNA598234,Walter Reed Army Institute of Research,GCF_009888085.1,GCA_009888085.1,OK,derived_species_match
+GCF_009901525.1,train,1218801,1218801,Kordia antarctica,current,Complete Genome,SAMN06214045,PRJNA360649,Inha University,GCF_009901525.1,GCA_009901525.1,OK,below_threshold_mismatch
+GCF_009909915.1,test,562,562,Escherichia coli,current,Contig,SAMN12261843,PRJNA554273,Saint-Louis Hospital,GCF_009909915.1,GCA_009909915.1,OK,species_match
+GCF_009930795.1,train,674079,674079,Marisediminicola antarctica,current,Complete Genome,SAMN05727966,PRJNA341757,Polar Research Institute of China,GCF_009930795.1,GCA_009930795.1,OK,below_threshold_mismatch
+GCF_009938455.1,test,28141,28141,Cronobacter sakazakii,current,Scaffold,SAMN10274158,PRJNA498360,"Capital Institute of Pediatrics,Beijing, China",GCF_009938455.1,GCA_009938455.1,OK,species_match
+GCF_010365865.1,validation,69710,69710,Treponema vincentii,current,Complete Genome,SAMN11253843,PRJNA602574,The University of Hong Kong,GCF_010365865.1,GCA_010365865.1,Inconclusive,below_threshold_mismatch
+GCF_010578135.1,train,1423,1423,Bacillus subtilis,current,Scaffold,SAMN07267346,PRJNA390877,China Agricultural University,GCF_010578135.1,GCA_010578135.1,OK,derived_species_match
+GCF_010588155.1,test,584,584,Proteus mirabilis,current,Scaffold,SAMN12250814,PRJNA553678,Ares Genetics,GCF_010588155.1,GCA_010588155.1,OK,species_match
+GCF_010590605.1,validation,61645,61645,Enterobacter asburiae,suppressed,Scaffold,SAMN12250766,PRJNA553678,Ares Genetics,GCF_010590605.1,GCA_010590605.1,Failed,below_threshold_mismatch
+GCF_010592515.1,test,208224,208224,Enterobacter kobei,current,Scaffold,SAMN12250720,PRJNA553678,Ares Genetics,GCF_010592515.1,GCA_010592515.1,OK,species_match
+GCF_010607455.1,train,470,470,Acinetobacter baumannii,current,Scaffold,SAMN12251044,PRJNA553678,Ares Genetics,GCF_010607455.1,GCA_010607455.1,OK,species_match
+GCF_010883215.1,train,1507806,1507806,Campylobacter fetus subsp. testudinum,current,Contig,SAMN13037973,PRJNA577809,Guangzhou University of Chinese Medicine,GCF_010883215.1,GCA_010883215.1,Inconclusive,below_threshold_match
+GCF_011017415.1,train,1492,1492,Clostridium butyricum,current,Contig,SAMN11521329,PRJNA517184,University of Surrey,GCF_011017415.1,GCA_011017415.1,OK,species_match
+GCF_011030295.1,validation,546,546,Citrobacter freundii,current,Contig,SAMN14120186,PRJNA607022,Lebanese American University,GCF_011030295.1,GCA_011030295.1,OK,species_match
+GCF_011058105.1,validation,210,210,Helicobacter pylori,current,Contig,SAMN14080455,PRJNA352848,"Escuela Nacional de Ciencias Biologicas, Instituto Politecnico Nacional",GCF_011058105.1,GCA_011058105.1,OK,species_match
+GCF_011140595.1,validation,210,210,Helicobacter pylori,current,Scaffold,SAMN10881964,PRJNA203445,University of California at Davis,GCF_011140595.1,GCA_011140595.1,OK,species_match
+GCF_011141055.1,validation,210,210,Helicobacter pylori,current,Scaffold,SAMN10881939,PRJNA203445,University of California at Davis,GCF_011141055.1,GCA_011141055.1,OK,species_match
+GCF_011175085.1,validation,210,210,Helicobacter pylori,current,Scaffold,SAMN10919730,PRJNA521871,University of Gothenburg,GCF_011175085.1,GCA_011175085.1,OK,species_match
+GCF_011290325.1,train,2681497,2681497,Pseudomonas sp. AU8050,current,Contig,SAMN13413002,PRJNA592160,University of Michigan,GCF_011290325.1,GCA_011290325.1,OK,genus_match
+GCF_011317135.1,train,358742,358742,Enterocloster aldenensis,current,Contig,SAMN13616507,PRJNA596270,University of Chicago,GCF_011317135.1,GCA_011317135.1,Inconclusive,below_threshold_mismatch
+GCF_011516885.1,train,1332824,1332824,Acetobacter lambici,current,Contig,SAMN13343651,PRJNA590951,Ghent University,GCF_011516885.1,GCA_011516885.1,OK,below_threshold_mismatch
+GCF_012053325.1,train,286783,286783,Salmonella enterica subsp. enterica serovar Indiana,current,Complete Genome,SAMN14450155,PRJNA615288,University of Maryland,GCF_012053325.1,GCA_012053325.1,OK,derived_species_match
+GCF_012102985.1,train,244366,244366,Klebsiella variicola,current,Contig,SAMN14364334,PRJNA612181,UNAERP,GCF_012102985.1,GCA_012102985.1,OK,species_match
+GCF_012273235.1,train,2545798,2545798,Cedecea sp. FDAARGOS_727,current,Chromosome,SAMN11056442,PRJNA231221,US Food and Drug Administration,GCF_012273235.1,GCA_012273235.1,OK,genus_match
+GCF_012689215.1,train,569,569,Hafnia alvei,current,Contig,SAMN13198066,PRJNA578621,INRA,GCF_012689215.1,GCA_012689215.1,Inconclusive,below_threshold_match
+GCF_012955965.1,train,1496,1496,Clostridioides difficile,suppressed,Contig,SAMN14595376,PRJNA598327,University of Sao Paulo,GCF_012955965.1,GCA_012955965.1,Failed,below_threshold_match
+GCF_012978375.1,test,562,562,Escherichia coli,suppressed,Contig,SAMN14642970,PRJNA625505,Rennes Hospital,GCF_012978375.1,GCA_012978375.1,OK,species_match
+GCF_013178765.1,train,287,287,Pseudomonas aeruginosa,current,Contig,SAMN14970729,PRJNA547626,Northwestern University Feinberg School of Medicine,GCF_013178765.1,GCA_013178765.1,OK,species_match
+GCF_013267495.1,test,1304,1304,Streptococcus salivarius,current,Complete Genome,SAMN11056486,PRJNA231221,US Food and Drug Administration,GCF_013267495.1,GCA_013267495.1,OK,species_match
+GCF_013276485.1,train,2582682,2582682,Streptococcus sp. 4886,current,Scaffold,SAMN11665911,PRJNA556140,National Medicines Institute,GCF_013276485.1,GCA_013276485.1,OK,genus_match
+GCF_013276645.1,train,2582675,2582675,Streptococcus sp. 8854,current,Scaffold,SAMN11665904,PRJNA556140,National Medicines Institute,GCF_013276645.1,GCA_013276645.1,OK,genus_match
+GCF_013276855.1,train,2582666,2582666,Streptococcus sp. 716,current,Scaffold,SAMN11665894,PRJNA556140,National Medicines Institute,GCF_013276855.1,GCA_013276855.1,OK,genus_match
+GCF_013277075.1,train,2582655,2582655,Streptococcus sp. 959,current,Scaffold,SAMN11665883,PRJNA556140,National Medicines Institute,GCF_013277075.1,GCA_013277075.1,OK,genus_match
+GCF_013277125.1,train,2582652,2582652,Streptococcus sp. 4094,current,Scaffold,SAMN11665880,PRJNA556140,National Medicines Institute,GCF_013277125.1,GCA_013277125.1,OK,genus_match
+GCF_013277235.1,train,2582647,2582647,Streptococcus sp. 563,current,Scaffold,SAMN11665875,PRJNA556140,National Medicines Institute,GCF_013277235.1,GCA_013277235.1,OK,genus_match
+GCF_013277415.1,train,2582637,2582637,Streptococcus sp. 68,current,Scaffold,SAMN11665865,PRJNA556140,National Medicines Institute,GCF_013277415.1,GCA_013277415.1,OK,genus_match
+GCF_013293745.1,train,195,195,Campylobacter coli,current,Contig,SAMN14126081,PRJNA607058,"University of Maryland, School of Medicine",GCF_013293745.1,GCA_013293745.1,OK,species_match
+GCF_013299585.1,test,40520,40520,Blautia obeum,current,Contig,SAMN14067796,PRJNA596270,University of Chicago,GCF_013299585.1,GCA_013299585.1,OK,species_match
+GCF_013300015.1,train,33038,33038,Mediterraneibacter gnavus,current,Contig,SAMN14067749,PRJNA596270,University of Chicago,GCF_013300015.1,GCA_013300015.1,OK,species_match
+GCF_013300255.1,validation,1150298,1150298,Fusicatenibacter saccharivorans,current,Contig,SAMN14067727,PRJNA596270,University of Chicago,GCF_013300255.1,GCA_013300255.1,OK,species_match
+GCF_013301435.1,validation,33043,33043,Coprococcus eutactus,current,Contig,SAMN14067707,PRJNA596270,University of Chicago,GCF_013301435.1,GCA_013301435.1,Failed,mismatch
+GCF_013301985.1,train,418240,418240,Blautia wexlerae,current,Contig,SAMN14067681,PRJNA596270,University of Chicago,GCF_013301985.1,GCA_013301985.1,OK,species_match
+GCF_013302035.1,train,418240,418240,Blautia wexlerae,current,Contig,SAMN14067678,PRJNA596270,University of Chicago,GCF_013302035.1,GCA_013302035.1,OK,species_match
+GCF_013302305.1,test,1737424,1737424,Blautia massiliensis (ex Durand et al. 2017),current,Contig,SAMN14067664,PRJNA596270,University of Chicago,GCF_013302305.1,GCA_013302305.1,OK,species_match
+GCF_013302645.1,validation,649756,649756,Anaerostipes hadrus,current,Contig,SAMN14067645,PRJNA596270,University of Chicago,GCF_013302645.1,GCA_013302645.1,OK,species_match
+GCF_013302745.1,validation,649756,649756,Anaerostipes hadrus,current,Contig,SAMN14067640,PRJNA596270,University of Chicago,GCF_013302745.1,GCA_013302745.1,OK,species_match
+GCF_013304505.1,validation,649756,649756,Anaerostipes hadrus,current,Contig,SAMN14067567,PRJNA596270,University of Chicago,GCF_013304505.1,GCA_013304505.1,OK,species_match
+GCF_013315735.1,test,562,562,Escherichia coli,current,Complete Genome,SAMN14943543,PRJNA624897,Santa Clara University,GCF_013315735.1,GCA_013315735.1,OK,species_match
+GCF_013358955.1,test,562,562,Escherichia coli,current,Contig,SAMN13263251,PRJNA588567,CINVESTAV-IPN,GCF_013358955.1,GCA_013358955.1,OK,species_match
+GCF_013394405.1,train,727,727,Haemophilus influenzae,current,Complete Genome,SAMD00210359,PRJDB9463,Tokyo University of Pharmacy and Life Sciences,GCF_013394405.1,GCA_013394405.1,OK,species_match
+GCF_013394715.1,train,712116,712116,Actinomyces sp. oral taxon 169,current,Complete Genome,SAMN15358582,PRJNA282954,The Forsyth Institute,GCF_013394715.1,GCA_013394715.1,OK,genus_match
+GCF_013404345.1,test,562,562,Escherichia coli,current,Contig,SAMN15089839,PRJNA311519,University of Tartu,GCF_013404345.1,GCA_013404345.1,OK,species_match
+GCF_013421245.1,train,287,287,Pseudomonas aeruginosa,current,Contig,SAMN15489100,PRJNA645026,National Medicines Institute,GCF_013421245.1,GCA_013421245.1,OK,species_match
+GCF_013426155.1,train,615,615,Serratia marcescens,current,Complete Genome,SAMN14998449,PRJNA634532,University of Manitoba,GCF_013426155.1,GCA_013426155.1,OK,species_match
+GCF_013457875.1,validation,54291,54291,Klebsiella ornithinolytica,current,Complete Genome,SAMN13520757,PRJNA594541,Beijing Institute of Microbiology and Epidemiology,GCF_013457875.1,GCA_013457875.1,OK,species_match
+GCF_013464485.1,validation,40324,40324,Stenotrophomonas maltophilia,current,Contig,SAMN10131030,PRJNA295129,Universitat Autonoma de Barcelona,GCF_013464485.1,GCA_013464485.1,Inconclusive,below_threshold_mismatch
+GCF_013488065.1,train,1891914,1891914,Streptococcus oralis subsp. oralis,current,Chromosome,SAMN15049614,PRJNA635656,Abigail Wexner Research Institute at NCH,GCF_013488065.1,GCA_013488065.1,OK,species_match
+GCF_013606435.1,test,562,562,Escherichia coli,current,Contig,SAMN14262028,PRJNA609897,Hospital Universitario Ramon y Cajal (IRYCIS),GCF_013606435.1,GCA_013606435.1,OK,species_match
+GCF_013624065.1,validation,210,210,Helicobacter pylori,current,Contig,SAMN14930140,PRJNA632997,Oxford University Clinical Research Unit,GCF_013624065.1,GCA_013624065.1,OK,species_match
+GCF_014062275.1,train,2666183,2666183,Pseudomonas juntendi,current,Contig,SAMN15663394,PRJNA649295,Universidade Federal de Sao Paulo,GCF_014062275.1,GCA_014062275.1,OK,species_match
+GCF_014189265.1,train,1463165,1463165,Klebsiella quasipneumoniae,current,Complete Genome,SAMN11506065,PRJNA534306,Public Health Agency of Canada,GCF_014189265.1,GCA_014189265.1,OK,derived_species_match
+GCF_014217355.1,train,1583098,1583098,Fusobacterium hwasookii,current,Complete Genome,SAMN15742258,PRJNA655549,Korean Collection for Oral Microbiology,GCF_014217355.1,GCA_014217355.1,OK,species_match
+GCF_014218795.1,validation,546,546,Citrobacter freundii,current,Scaffold,SAMN15746328,PRJNA595705,The Hong Kong Polytechnic University,GCF_014218795.1,GCA_014218795.1,OK,species_match
+GCF_014253025.1,train,1841863,1841863,Gordonibacter massiliensis (ex Traore et al. 2017),current,Contig,SAMN15805345,PRJNA656402,WFCC-MRCEN World Data Centre for Microoganisms(WDCM),GCF_014253025.1,GCA_014253025.1,OK,genus_match
+GCF_014287405.1,train,2763020,2763020,Bacteroides sp. NSJ-48,current,Contig,SAMN15805882,PRJNA656402,WFCC-MRCEN World Data Centre for Microoganisms(WDCM),GCF_014287405.1,GCA_014287405.1,OK,genus_match
+GCF_014287735.1,train,2763039,2981785,Coprococcus ammoniilyticus,current,Contig,SAMN15808036,PRJNA656402,WFCC-MRCEN World Data Centre for Microoganisms(WDCM),GCF_014287735.1,GCA_014287735.1,OK,species_match
+GCF_014385065.1,test,2763645,2763645,Lentihominibacter hominis,current,Contig,SAMN15805283,PRJNA656402,WFCC-MRCEN World Data Centre for Microoganisms(WDCM),GCF_014385065.1,GCA_014385065.1,OK,low_coverage
+GCF_014385325.1,train,1217282,1217282,Parabacteroides faecis,current,Contig,SAMN15862229,PRJNA656402,WFCC-MRCEN World Data Centre for Microoganisms(WDCM),GCF_014385325.1,GCA_014385325.1,OK,species_match
+GCF_014496005.1,validation,210,210,Helicobacter pylori,current,Scaffold,SAMN15791818,PRJNA601302,University of Gothenburg,GCF_014496005.1,GCA_014496005.1,OK,species_match
+GCF_014497265.1,validation,210,210,Helicobacter pylori,current,Scaffold,SAMN15791774,PRJNA601302,University of Gothenburg,GCF_014497265.1,GCA_014497265.1,OK,species_match
+GCF_014497405.1,validation,210,210,Helicobacter pylori,current,Scaffold,SAMN15791739,PRJNA601302,University of Gothenburg,GCF_014497405.1,GCA_014497405.1,OK,species_match
+GCF_014497525.1,validation,210,210,Helicobacter pylori,current,Contig,SAMN15791766,PRJNA601302,University of Gothenburg,GCF_014497525.1,GCA_014497525.1,OK,species_match
+GCF_014497745.1,validation,210,210,Helicobacter pylori,current,Scaffold,SAMN15791753,PRJNA601302,University of Gothenburg,GCF_014497745.1,GCA_014497745.1,OK,species_match
+GCF_014498385.1,validation,210,210,Helicobacter pylori,current,Scaffold,SAMN15791731,PRJNA601302,University of Gothenburg,GCF_014498385.1,GCA_014498385.1,OK,species_match
+GCF_014498475.1,validation,210,210,Helicobacter pylori,current,Scaffold,SAMN15791715,PRJNA601302,University of Gothenburg,GCF_014498475.1,GCA_014498475.1,OK,species_match
+GCF_014672735.1,train,470,470,Acinetobacter baumannii,current,Complete Genome,SAMN15507634,PRJNA645521,EPFL,GCF_014672735.1,GCA_014672735.1,OK,species_match
+GCF_014779565.1,train,2098,2098,Metamycoplasma hominis,current,Contig,SAMN16205933,PRJNA664323,"Cardiff University, School of Medicine",GCF_014779565.1,GCA_014779565.1,OK,species_match
+GCF_014854945.1,train,1351,1351,Enterococcus faecalis,current,Contig,SAMN15957565,PRJNA630475,None,GCF_014854945.1,GCA_014854945.1,OK,species_match
+GCF_014856245.1,train,573,573,Klebsiella pneumoniae,current,Contig,SAMN12220026,PRJNA552260,Justus-Liebig-University Giessen,GCF_014856245.1,GCA_014856245.1,OK,derived_species_match
+GCF_014893755.1,train,817,817,Bacteroides fragilis,current,Contig,SAMN14845370,PRJNA630785,Quadram Institute Bioscience,GCF_014893755.1,GCA_014893755.1,OK,species_match
+GCF_014897215.1,train,71237,71237,Mammaliicoccus vitulinus,current,Contig,SAMN15150953,PRJNA501839,INRA,GCF_014897215.1,GCA_014897215.1,OK,species_match
+GCF_014897675.1,train,2742604,2742604,Advenella sp. FME57,current,Contig,SAMN15150930,PRJNA501839,INRA,GCF_014897675.1,GCA_014897675.1,OK,genus_match
+GCF_014897945.1,train,1255591,2742612,Halomonas citrativorans,current,Scaffold,SAMN15150965,PRJNA501839,INRA,GCF_014897945.1,GCA_014897945.1,OK,species_match
+GCF_014901655.1,test,562,562,Escherichia coli,current,Scaffold,SAMN08148212,PRJNA271899,Broad Institute,GCF_014901655.1,GCA_014901655.1,OK,species_match
+GCF_014905015.1,validation,1597,1597,Lacticaseibacillus paracasei,current,Chromosome,SAMN14142699,PRJNA607656,Nakdonggang National Institute of Biological Resources,GCF_014905015.1,GCA_014905015.1,OK,derived_species_match
+GCF_014905135.1,test,317658,317658,Sulfurimonas paralvinellae,current,Complete Genome,SAMN12229591,PRJNA553136,"Third institute of oceanography, State Oceanic Administration",GCF_014905135.1,GCA_014905135.1,OK,below_threshold_mismatch
+GCF_014926275.1,validation,546,546,Citrobacter freundii,current,Scaffold,SAMN13908065,PRJNA602680,Instituto Aggeu Magalhaes - FIOCRUZ - Brazil,GCF_014926275.1,GCA_014926275.1,OK,species_match
+GCF_014931395.1,train,729,729,Parahaemophilus parainfluenzae,current,Complete Genome,SAMN16409249,PRJNA668428,Monash University,GCF_014931395.1,GCA_014931395.1,Inconclusive,below_threshold_match
+GCF_014982545.1,test,562,562,Escherichia coli,current,Contig,SAMN16427138,PRJNA668898,IPLA - CSIC,GCF_014982545.1,GCA_014982545.1,OK,species_match
+GCF_014982635.1,train,1352,1352,Enterococcus faecium,current,Contig,SAMN16427131,PRJNA668898,IPLA - CSIC,GCF_014982635.1,GCA_014982635.1,OK,species_match
+GCF_015070665.1,test,1283,1283,Staphylococcus haemolyticus,current,Contig,SAMN16402346,PRJNA668279,University of Luebeck,GCF_015070665.1,GCA_015070665.1,OK,species_match
+GCF_015160755.1,train,1613,1613,Limosilactobacillus fermentum,current,Contig,SAMN15930389,PRJNA493554,Unique Biotech Limited,GCF_015160755.1,GCA_015160755.1,OK,species_match
+GCF_015274385.1,train,1282,1282,Staphylococcus epidermidis,current,Contig,SAMN15665244,PRJNA649052,University of Queensland,GCF_015274385.1,GCA_015274385.1,OK,species_match
+GCF_015274795.1,train,1282,1282,Staphylococcus epidermidis,current,Contig,SAMN15665227,PRJNA649052,University of Queensland,GCF_015274795.1,GCA_015274795.1,OK,species_match
+GCF_015477685.1,train,37329,37329,Nocardia farcinica,current,Contig,SAMN16551428,PRJNA671788,Chinese PLA Center for Disease Control and Prevention,GCF_015477685.1,GCA_015477685.1,OK,species_match
+GCF_015478205.1,train,1823,1823,Nocardia otitidiscaviarum,current,Contig,SAMN16551403,PRJNA671788,Chinese PLA Center for Disease Control and Prevention,GCF_015478205.1,GCA_015478205.1,OK,species_match
+GCF_015509005.1,test,562,562,Escherichia coli,current,Complete Genome,SAMD00197820,PRJDB7390,"Department of Bacteriology, National Institute of Infectious Diseases",GCF_015509005.1,GCA_015509005.1,OK,species_match
+GCF_015546945.1,train,329854,329854,Bacteroides intestinalis,current,Scaffold,SAMN15532980,PRJNA637878,Icahn School of Medicine at Mount Sinai,GCF_015546945.1,GCA_015546945.1,OK,species_match
+GCF_015547765.1,train,818,818,Bacteroides thetaiotaomicron,current,Scaffold,SAMN15532570,PRJNA637878,Icahn School of Medicine at Mount Sinai,GCF_015547765.1,GCA_015547765.1,OK,species_match
+GCF_015550565.1,train,2058152,2058152,Klebsiella grimontii,current,Scaffold,SAMN15533246,PRJNA637878,Icahn School of Medicine at Mount Sinai,GCF_015550565.1,GCA_015550565.1,OK,species_match
+GCF_015551185.1,train,29363,29363,Clostridium paraputrificum,current,Scaffold,SAMN15533269,PRJNA637878,Icahn School of Medicine at Mount Sinai,GCF_015551185.1,GCA_015551185.1,OK,species_match
+GCF_015551365.1,train,817,817,Bacteroides fragilis,current,Scaffold,SAMN15532424,PRJNA637878,Icahn School of Medicine at Mount Sinai,GCF_015551365.1,GCA_015551365.1,OK,species_match
+GCF_015551485.1,train,28111,28111,Bacteroides eggerthii,current,Contig,SAMN15532429,PRJNA637878,Icahn School of Medicine at Mount Sinai,GCF_015551485.1,GCA_015551485.1,OK,species_match
+GCF_015552185.1,validation,28116,28116,Bacteroides ovatus,current,Scaffold,SAMN15533080,PRJNA637878,Icahn School of Medicine at Mount Sinai,GCF_015552185.1,GCA_015552185.1,OK,species_match
+GCF_015553625.1,train,113107,113107,Streptococcus australis,current,Scaffold,SAMN15533130,PRJNA637878,Icahn School of Medicine at Mount Sinai,GCF_015553625.1,GCA_015553625.1,Inconclusive,below_threshold_mismatch
+GCF_015555765.1,train,338188,338188,Bacteroides finegoldii,current,Scaffold,SAMN15532908,PRJNA637878,Icahn School of Medicine at Mount Sinai,GCF_015555765.1,GCA_015555765.1,OK,species_match
+GCF_015555905.1,test,2787140,2787140,Clostridium sp. D43t1_170807_H7,current,Scaffold,SAMN15532495,PRJNA637878,Icahn School of Medicine at Mount Sinai,GCF_015555905.1,GCA_015555905.1,OK,genus_match
+GCF_015559845.1,validation,820,820,Bacteroides uniformis,current,Scaffold,SAMN15532771,PRJNA637878,Icahn School of Medicine at Mount Sinai,GCF_015559845.1,GCA_015559845.1,OK,species_match
+GCF_015560345.1,train,46506,46506,Bacteroides stercoris,current,Scaffold,SAMN15532604,PRJNA637878,Icahn School of Medicine at Mount Sinai,GCF_015560345.1,GCA_015560345.1,OK,species_match
+GCF_015560685.1,test,584,584,Proteus mirabilis,current,Scaffold,SAMN15532486,PRJNA637878,Icahn School of Medicine at Mount Sinai,GCF_015560685.1,GCA_015560685.1,OK,species_match
+GCF_015680025.1,train,199,199,Campylobacter concisus,current,Complete Genome,SAMN05908146,PRJNA348396,University of New South Wales,GCF_015680025.1,GCA_015680025.1,Inconclusive,below_threshold_match
+GCF_015698535.1,train,1282,1282,Staphylococcus epidermidis,current,Contig,SAMN16376649,PRJNA667485,University of KwaZulu Natal,GCF_015698535.1,GCA_015698535.1,OK,species_match
+GCF_015704475.1,train,158836,158836,Enterobacter hormaechei,current,Contig,SAMN16911597,PRJNA680681,Nagoya University,GCF_015704475.1,GCA_015704475.1,OK,derived_species_match
+GCF_015712265.1,train,2751183,2751183,Burkholderia sp. 9777_1386,current,Contig,SAMN15486096,PRJNA644941,Kuwait University,GCF_015712265.1,GCA_015712265.1,OK,genus_match
+GCF_015712505.1,test,562,562,Escherichia coli,current,Scaffold,SAMN12495028,PRJNA558538,The Hong Kong Polytechnic University,GCF_015712505.1,GCA_015712505.1,OK,species_match
+GCF_015739905.1,train,585,585,Proteus vulgaris,current,Contig,SAMN13622131,PRJNA475751,University of Pittsburgh,GCF_015739905.1,GCA_015739905.1,OK,species_match
+GCF_015740105.1,train,183417,183417,Proteus hauseri,suppressed,Contig,SAMN13622122,PRJNA475751,University of Pittsburgh,GCF_015740105.1,GCA_015740105.1,Failed,mismatch
+GCF_015830535.1,train,2014537,2014537,Corynebacterium belfantii,current,Contig,SAMN14209791,PRJNA608828,AGES,GCF_015830535.1,GCA_015830535.1,OK,species_match
+GCF_015905165.1,validation,210,210,Helicobacter pylori,current,Contig,SAMN16970064,PRJNA681870,INSTITUTO MEXICANO DEL SEGURO SOCIAL,GCF_015905165.1,GCA_015905165.1,OK,species_match
+GCF_016006395.1,train,300181,300181,Serratia ureilytica,current,Scaffold,SAMN10437185,PRJNA475751,University of Pittsburgh,GCF_016006395.1,GCA_016006395.1,OK,species_match
+GCF_016007445.1,train,300181,300181,Serratia ureilytica,current,Contig,SAMN10437131,PRJNA475751,University of Pittsburgh,GCF_016007445.1,GCA_016007445.1,OK,species_match
+GCF_016008795.1,train,300181,300181,Serratia ureilytica,current,Contig,SAMN10437092,PRJNA475751,University of Pittsburgh,GCF_016008795.1,GCA_016008795.1,OK,species_match
+GCF_016009125.1,train,294,294,Pseudomonas fluorescens,suppressed,Scaffold,SAMN10436434,PRJNA475751,University of Pittsburgh,GCF_016009125.1,GCA_016009125.1,Inconclusive,mismatch
+GCF_016055305.1,train,573,573,Klebsiella pneumoniae,current,Contig,SAMN16776113,PRJNA677881,Instituto Oswaldo Cruz,GCF_016055305.1,GCA_016055305.1,OK,derived_species_match
+GCF_016092255.1,train,87883,87883,Burkholderia multivorans,current,Scaffold,SAMN17035682,PRJNA683711,Instituto Politecnico Nacional,GCF_016092255.1,GCA_016092255.1,OK,species_match
+GCF_016106645.1,validation,2792607,2792607,Acinetobacter sp. ACIN00229,current,Contig,SAMN12220282,PRJNA475751,University of Pittsburgh,GCF_016106645.1,GCA_016106645.1,OK,genus_match
+GCF_016107525.1,train,292733,292733,Psychrobacter aquimaris,current,Contig,SAMN14601840,PRJNA625506,INRAE,GCF_016107525.1,GCA_016107525.1,OK,species_match
+GCF_016133805.1,validation,1639133,1639133,Citrobacter portucalensis,current,Contig,SAMN10600579,PRJNA510171,Nanjing Drum Tower Hospital,GCF_016133805.1,GCA_016133805.1,OK,species_match
+GCF_016337225.1,train,303,303,Pseudomonas putida,current,Contig,SAMN16982856,PRJNA475751,University of Pittsburgh,GCF_016337225.1,GCA_016337225.1,Inconclusive,below_threshold_match
+GCF_016401265.1,train,1351,1351,Enterococcus faecalis,current,Contig,SAMN11285799,PRJNA475751,University of Pittsburgh,GCF_016401265.1,GCA_016401265.1,OK,species_match
+GCF_016404565.1,train,618,618,Serratia odorifera,current,Contig,SAMN16982873,PRJNA475751,University of Pittsburgh,GCF_016404565.1,GCA_016404565.1,OK,species_match
+GCF_016411885.1,train,61645,61645,Enterobacter asburiae,current,Scaffold,SAMN17132204,PRJNA687051,Shenzhen People's Hospital,GCF_016411885.1,GCA_016411885.1,OK,species_match
+GCF_016427615.1,train,158836,158836,Enterobacter hormaechei,current,Scaffold,SAMN17141543,PRJNA687224,"Faculte de Medecine, Universite Paris-Sud",GCF_016427615.1,GCA_016427615.1,OK,derived_species_match
+GCF_016428425.1,train,158836,158836,Enterobacter hormaechei,current,Scaffold,SAMN17141564,PRJNA687224,"Faculte de Medecine, Universite Paris-Sud",GCF_016428425.1,GCA_016428425.1,OK,derived_species_match
+GCF_016503115.1,train,57706,57706,Citrobacter braakii,current,Contig,SAMN13621914,PRJNA475751,University of Pittsburgh,GCF_016503115.1,GCA_016503115.1,OK,species_match
+GCF_016505395.1,train,57706,57706,Citrobacter braakii,current,Contig,SAMN10435566,PRJNA475751,University of Pittsburgh,GCF_016505395.1,GCA_016505395.1,OK,species_match
+GCF_016508065.1,train,87883,87883,Burkholderia multivorans,current,Contig,SAMN12220708,PRJNA475751,University of Pittsburgh,GCF_016508065.1,GCA_016508065.1,OK,species_match
+GCF_016508345.1,train,48296,48296,Acinetobacter pittii,current,Contig,SAMN16339962,PRJNA475751,University of Pittsburgh,GCF_016508345.1,GCA_016508345.1,OK,species_match
+GCF_016508605.1,validation,280147,280147,Acinetobacter courvalinii,current,Contig,SAMN10435497,PRJNA475751,University of Pittsburgh,GCF_016508605.1,GCA_016508605.1,OK,species_match
+GCF_016624705.1,train,2767434,2767434,Acinetobacter sp. S40,current,Contig,SAMN15894689,PRJNA659418,USDA-ARS-Beltsville Sustainable Perennial Crops Laboratory,GCF_016624705.1,GCA_016624705.1,OK,genus_match
+GCF_016643945.1,validation,571,571,Klebsiella oxytoca,current,Contig,SAMN13915668,PRJNA602991,Hospital Universitario Ramon y Cajal (IRYCIS),GCF_016643945.1,GCA_016643945.1,OK,species_match
+GCF_016651735.1,train,1463165,1463165,Klebsiella quasipneumoniae,current,Contig,SAMN17207964,PRJNA689413,bioMerieux,GCF_016651735.1,GCA_016651735.1,OK,derived_species_match
+GCF_016755615.1,validation,210,210,Helicobacter pylori,current,Complete Genome,SAMN14593085,PRJNA625094,National Cancer Institue,GCF_016755615.1,GCA_016755615.1,OK,species_match
+GCF_016762015.1,train,1463165,1463165,Klebsiella quasipneumoniae,current,Scaffold,SAMN15898423,PRJNA659108,"International Centre for Diarrhoeal Disease Research, Bangladesh",GCF_016762015.1,GCA_016762015.1,OK,derived_species_match
+GCF_016806225.1,validation,210,210,Helicobacter pylori,current,Contig,SAMN17730156,PRJNA656306,Pontificia Universidad Javeriana,GCF_016806225.1,GCA_016806225.1,OK,species_match
+GCF_016806285.1,validation,210,210,Helicobacter pylori,current,Contig,SAMN17730136,PRJNA656306,Pontificia Universidad Javeriana,GCF_016806285.1,GCA_016806285.1,OK,species_match
+GCF_016806445.1,validation,210,210,Helicobacter pylori,current,Contig,SAMN17730151,PRJNA656306,Pontificia Universidad Javeriana,GCF_016806445.1,GCA_016806445.1,OK,species_match
+GCF_016861525.1,train,2486011,2486011,Lacticaseibacillus suibinensis,current,Contig,SAMD00263605,PRJDB7793,Northeast Agricultural University,GCF_016861525.1,GCA_016861525.1,OK,species_match
+GCF_016861895.1,validation,2799579,2799579,Apilactobacillus nanyangensis,current,Contig,SAMD00270480,PRJDB7793,Northeast Agricultural University,GCF_016861895.1,GCA_016861895.1,OK,species_match
+GCF_016889845.1,test,562,562,Escherichia coli,current,Complete Genome,SAMN16357390,PRJNA231221,US Food and Drug Administration,GCF_016889845.1,GCA_016889845.1,OK,species_match
+GCF_016890125.1,train,1254,1254,Pediococcus acidilactici,current,Scaffold,SAMN17825113,PRJNA700124,Jashore University of Science and Technology,GCF_016890125.1,GCA_016890125.1,OK,species_match
+GCF_016990415.1,train,1491,1491,Clostridium botulinum,current,Contig,SAMN07485768,PRJNA391949,Northern Arizona University,GCF_016990415.1,GCA_016990415.1,OK,species_match
+GCF_017142405.1,train,615,615,Serratia marcescens,suppressed,Chromosome,SAMN17317342,PRJNA692233,Walter Reed Army Institute of Research,GCF_017142405.1,GCA_017142405.1,OK,species_match
+GCF_017163795.1,test,29385,29385,Staphylococcus saprophyticus,current,Contig,SAMN17832980,PRJNA700496,Max Rubner-Institut,GCF_017163795.1,GCA_017163795.1,OK,species_match
+GCF_017168875.1,train,287,287,Pseudomonas aeruginosa,current,Contig,SAMN15083417,PRJNA636771,USAMRD-A,GCF_017168875.1,GCA_017168875.1,OK,species_match
+GCF_017175815.1,train,1185650,1185650,Mycobacteroides abscessus subsp. abscessus,current,Contig,SAMN16839174,PRJNA669041,Pittsburgh Bacteriophage Institute,GCF_017175815.1,GCA_017175815.1,OK,species_match
+GCF_017176025.1,train,1185650,1185650,Mycobacteroides abscessus subsp. abscessus,suppressed,Contig,SAMN16839164,PRJNA669041,Pittsburgh Bacteriophage Institute,GCF_017176025.1,GCA_017176025.1,OK,species_match
+GCF_017309645.1,test,2816912,2816912,Lactococcus sp. LG606,current,Complete Genome,SAMN18086909,PRJNA705383,The Second Affiliated Hospital of Zhejiang University,GCF_017309645.1,GCA_017309645.1,OK,genus_match
+GCF_017378195.1,train,28450,28450,Burkholderia pseudomallei,current,Complete Genome,SAMN18236418,PRJNA711825,Christian Medical College,GCF_017378195.1,GCA_017378195.1,OK,species_match
+GCF_017566055.1,test,2731209,2731209,Extibacter sp. GGCC_0201,current,Contig,SAMN14738191,PRJNA628670,Gusto Global LLC,GCF_017566055.1,GCA_017566055.1,OK,genus_match
+GCF_017566075.1,validation,820,820,Bacteroides uniformis,current,Contig,SAMN14738608,PRJNA628676,Gusto Global LLC,GCF_017566075.1,GCA_017566075.1,OK,species_match
+GCF_017580685.1,train,38313,38313,Shewanella algae,current,Contig,SAMN16670455,PRJNA526057,Karolinska Institutet,GCF_017580685.1,GCA_017580685.1,OK,species_match
+GCF_017639585.1,train,1351,1351,Enterococcus faecalis,suppressed,Complete Genome,SAMN15871855,PRJNA658454,Teikyo University Institute of Medical Mycology,GCF_017639585.1,GCA_017639585.1,OK,species_match
+GCF_017742685.2,test,1290,1290,Staphylococcus hominis,current,Scaffold,SAMN18523078,PRJNA717998,University Sultan Zainal Abidin,GCF_017742685.2,GCA_017742685.2,OK,derived_species_match
+GCF_017798005.1,train,2820817,2820817,Aggregatibacter sp. 2125159857,current,Complete Genome,SAMN18435607,PRJNA716419,Queensland Health Forensic and Scientific Services,GCF_017798005.1,GCA_017798005.1,OK,genus_match
+GCF_017903455.1,test,562,562,Escherichia coli,current,Complete Genome,SAMN18615003,PRJNA719724,Yangzhou University,GCF_017903455.1,GCA_017903455.1,OK,species_match
+GCF_018068305.1,train,158836,158836,Enterobacter hormaechei,current,Contig,SAMN18511042,PRJNA288601,Centers for Disease Control and Prevention. Division of Healthcare Quality Promotion,GCF_018068305.1,GCA_018068305.1,OK,derived_species_match
+GCF_018146065.1,train,95486,95486,Burkholderia cenocepacia,current,Contig,SAMN18681474,PRJNA720893,University of Michigan,GCF_018146065.1,GCA_018146065.1,OK,species_match
+GCF_018156065.1,train,470,470,Acinetobacter baumannii,current,Contig,SAMN18813502,PRJNA723341,Universidad de Concepcion,GCF_018156065.1,GCA_018156065.1,OK,species_match
+GCF_018219325.1,train,1352,1352,Enterococcus faecium,current,Complete Genome,SAMN16327730,PRJNA673360,University of Michigan,GCF_018219325.1,GCA_018219325.1,OK,species_match
+GCF_018274465.1,train,573,573,Klebsiella pneumoniae,current,Contig,SAMN18878038,PRJNA269675,SRCAMB,GCF_018274465.1,GCA_018274465.1,OK,derived_species_match
+GCF_018274845.1,train,573,573,Klebsiella pneumoniae,current,Contig,SAMN18877803,PRJNA725121,"The First Affiliated Hospital, School of Medicine, Zhejiang University",GCF_018274845.1,GCA_018274845.1,OK,derived_species_match
+GCF_018289295.1,train,28111,28111,Bacteroides eggerthii,current,Complete Genome,SAMN16451194,PRJNA669351,Brigham & Women's Hospital,GCF_018289295.1,GCA_018289295.1,OK,species_match
+GCF_018308945.1,test,2810513,2810513,Agrococcus sp. Marseille-Q4369,current,Complete Genome,SAMN17833046,PRJNA700510,IHU - Mediterannee Infection,GCF_018308945.1,GCA_018308945.1,OK,genus_match
+GCF_018310295.1,train,1463165,1463165,Klebsiella quasipneumoniae,current,Contig,SAMN18877790,PRJNA725121,"The First Affiliated Hospital, School of Medicine, Zhejiang University",GCF_018310295.1,GCA_018310295.1,OK,derived_species_match
+GCF_018310315.1,train,1463165,1463165,Klebsiella quasipneumoniae,current,Contig,SAMN18877793,PRJNA725121,"The First Affiliated Hospital, School of Medicine, Zhejiang University",GCF_018310315.1,GCA_018310315.1,OK,derived_species_match
+GCF_018328385.1,validation,210,210,Helicobacter pylori,current,Scaffold,SAMD00255579,PRJDB10720,Oita University,GCF_018328385.1,GCA_018328385.1,OK,species_match
+GCF_018328785.1,validation,210,210,Helicobacter pylori,current,Scaffold,SAMD00255599,PRJDB10720,Oita University,GCF_018328785.1,GCA_018328785.1,OK,species_match
+GCF_018332515.1,train,2817478,2817478,Bacillus hominis,current,Contig,SAMD00286807,PRJDB11373,"Department of Microbiology, Juntendo University School of Medicine",GCF_018332515.1,GCA_018332515.1,OK,below_threshold_mismatch
+GCF_018406465.1,train,1796635,1796635,Longicatena caecimuris,current,Complete Genome,SAMD00283801,PRJDB11313,"Laboratory for Microbiome Sciences, Center for Integrative Medical Sciences, RIKEN",GCF_018406465.1,GCA_018406465.1,OK,species_match
+GCF_018420955.1,train,548,548,Klebsiella aerogenes,current,Scaffold,SAMN17373105,PRJNA692829,SurvCARE,GCF_018420955.1,GCA_018420955.1,OK,species_match
+GCF_018423075.1,validation,546,546,Citrobacter freundii,current,Scaffold,SAMN17372996,PRJNA692829,SurvCARE,GCF_018423075.1,GCA_018423075.1,OK,species_match
+GCF_018437525.1,test,214326,214326,Latilactobacillus sakei subsp. sakei,current,Complete Genome,SAMN19131981,PRJNA729578,Yonsei University College of Medine,GCF_018437525.1,GCA_018437525.1,OK,subspecies_match
+GCF_018439855.1,train,244366,244366,Klebsiella variicola,previous,Scaffold,SAMN17371799,PRJNA692829,SurvCARE,GCF_018439855.2,GCA_018439855.1,NOT_REPORTED,NOT_REPORTED
+GCF_018443145.1,validation,575,575,Klebsiella planticola,previous,Scaffold,SAMN17372008,PRJNA692829,SurvCARE,GCF_018443145.2,GCA_018443145.1,NOT_REPORTED,NOT_REPORTED
+GCF_018448725.1,train,1303,1303,Streptococcus oralis,previous,Contig,SAMN19116393,PRJNA729452,University of Mississippi Medical Center,GCF_018448725.2,GCA_018448725.1,NOT_REPORTED,NOT_REPORTED
+GCF_018476445.1,train,573,573,Klebsiella pneumoniae,current,Contig,SAMN19136516,PRJNA729628,I.N.Blokhina Research Institute of Epidemiology and Microbiology,GCF_018476445.1,GCA_018476445.1,OK,derived_species_match
+GCF_018476545.1,train,1463165,1463165,Klebsiella quasipneumoniae,current,Scaffold,SAMN19185752,PRJNA729898,City University of Hong Kong,GCF_018476545.1,GCA_018476545.1,OK,derived_species_match
+GCF_018499205.1,train,150054,150054,Streptococcus infantarius subsp. infantarius,current,Scaffold,SAMN19268651,PRJNA731113,Univ. of Maryland,GCF_018499205.1,GCA_018499205.1,OK,subspecies_match
+GCF_018499565.1,train,150055,150055,Streptococcus lutetiensis,current,Contig,SAMN19268624,PRJNA731113,Univ. of Maryland,GCF_018499565.1,GCA_018499565.1,OK,species_match
+GCF_018597705.1,test,208224,208224,Enterobacter kobei,current,Contig,SAMN19316182,PRJNA415108,"West China Hospital, Sichuan University",GCF_018597705.1,GCA_018597705.1,OK,species_match
+GCF_018784765.1,train,39490,39490,Eubacterium ramulus,current,Scaffold,SAMN12147401,PRJNA548918,University College Cork,GCF_018784765.1,GCA_018784765.1,OK,species_match
+GCF_018785475.1,train,1561,1561,Clostridium baratii,current,Scaffold,SAMN12147371,PRJNA548918,University College Cork,GCF_018785475.1,GCA_018785475.1,OK,species_match
+GCF_018785775.1,test,371601,371601,Bacteroides xylanisolvens,current,Scaffold,SAMN12147355,PRJNA548918,University College Cork,GCF_018785775.1,GCA_018785775.1,OK,species_match
+GCF_018847055.1,train,239935,239935,Akkermansia muciniphila,current,Complete Genome,SAMN18350266,PRJNA715455,Duke University,GCF_018847055.1,GCA_018847055.1,OK,species_match
+GCF_018866265.1,train,1613,1613,Limosilactobacillus fermentum,current,Complete Genome,SAMN19589998,PRJNA735609,Yunnan Agricultural University,GCF_018866265.1,GCA_018866265.1,OK,species_match
+GCF_019040135.1,train,87883,87883,Burkholderia multivorans,current,Contig,SAMN19773053,PRJNA720893,University of Michigan,GCF_019040135.1,GCA_019040135.1,OK,species_match
+GCF_019040405.1,train,87883,87883,Burkholderia multivorans,current,Contig,SAMN19773036,PRJNA720893,University of Michigan,GCF_019040405.1,GCA_019040405.1,OK,species_match
+GCF_019041425.1,test,853,853,Faecalibacterium prausnitzii,current,Contig,SAMN19732229,PRJNA737800,University of Chicago,GCF_019041425.1,GCA_019041425.1,Inconclusive,below_threshold_match
+GCF_019041775.1,train,817,817,Bacteroides fragilis,current,Contig,SAMN19732211,PRJNA737800,University of Chicago,GCF_019041775.1,GCA_019041775.1,OK,species_match
+GCF_019050515.1,test,562,562,Escherichia coli,current,Contig,SAMN19797164,PRJNA739673,The Institute for Disease Prevention and Control of PLA,GCF_019050515.1,GCA_019050515.1,OK,species_match
+GCF_019052595.1,train,1547,1547,Thomasclavelia ramosa,current,Contig,SAMN19731878,PRJNA737800,University of Chicago,GCF_019052595.1,GCA_019052595.1,OK,species_match
+GCF_019104135.1,train,244366,244366,Klebsiella variicola,current,Scaffold,SAMN19911500,PRJNA741869,Southwest Medical University,GCF_019104135.1,GCA_019104135.1,OK,species_match
+GCF_019127715.1,train,216816,216816,Bifidobacterium longum,current,Contig,SAMN19732061,PRJNA737800,University of Chicago,GCF_019127715.1,GCA_019127715.1,OK,derived_species_match
+GCF_019128075.1,train,821,821,Phocaeicola vulgatus,current,Contig,SAMN19732042,PRJNA737800,University of Chicago,GCF_019128075.1,GCA_019128075.1,OK,species_match
+GCF_019129035.1,validation,47678,47678,Bacteroides caccae,current,Contig,SAMN19731984,PRJNA737800,University of Chicago,GCF_019129035.1,GCA_019129035.1,OK,species_match
+GCF_019132025.1,test,28117,28117,Alistipes putredinis,current,Contig,SAMN19731841,PRJNA737800,University of Chicago,GCF_019132025.1,GCA_019132025.1,OK,species_match
+GCF_019134755.1,train,263,263,Francisella tularensis,current,Complete Genome,SAMN18737168,PRJNA721727,USAMRIID,GCF_019134755.1,GCA_019134755.1,OK,derived_species_match
+GCF_019218635.1,train,1303817,1303817,Enterococcus alishanensis,current,Contig,SAMN19878291,PRJNA741548,Ming Chuan University,GCF_019218635.1,GCA_019218635.1,OK,low_coverage
+GCF_019281555.1,train,35703,35703,Citrobacter amalonaticus,current,Scaffold,SAMN19607876,PRJNA732585,University of Maine at Presque Isle,GCF_019281555.1,GCA_019281555.1,OK,species_match
+GCF_019281775.1,train,287,287,Pseudomonas aeruginosa,current,Scaffold,SAMN19607866,PRJNA732585,University of Maine at Presque Isle,GCF_019281775.1,GCA_019281775.1,OK,species_match
+GCF_019399855.1,train,1313,1313,Streptococcus pneumoniae,current,Contig,SAMN15773114,PRJNA656156,"West China Second University Hospital, Sichuan University",GCF_019399855.1,GCA_019399855.1,OK,species_match
+GCF_019401115.1,train,573,573,Klebsiella pneumoniae,current,Contig,SAMN13563926,PRJNA595653,Chinese PLA General Hospital,GCF_019401115.1,GCA_019401115.1,OK,derived_species_match
+GCF_019656255.1,train,2841032,2841032,Apilactobacillus xinyiensis,current,Contig,SAMD00326016,PRJDB7793,Northeast Agricultural University,GCF_019656255.1,GCA_019656255.1,OK,species_match
+GCF_019704015.1,train,43767,43767,Rhodococcus (subgen. Prescottella) equi,current,Complete Genome,SAMD00258752,PRJDB10801,"Animal Hygiene, Kitasato University School of Veterinary Medicine",GCF_019704015.1,GCA_019704015.1,OK,species_match
+GCF_019704055.1,train,43767,43767,Rhodococcus (subgen. Prescottella) equi,current,Complete Genome,SAMD00258759,PRJDB10801,"Animal Hygiene, Kitasato University School of Veterinary Medicine",GCF_019704055.1,GCA_019704055.1,OK,species_match
+GCF_019730595.1,train,244366,244366,Klebsiella variicola,current,Scaffold,SAMN14389609,PRJNA612981,Heilongjiang bayi agricultural university,GCF_019730595.1,GCA_019730595.1,OK,species_match
+GCF_019731835.1,train,299767,299767,Enterobacter ludwigii,current,Scaffold,SAMN14389555,PRJNA612981,Heilongjiang bayi agricultural university,GCF_019731835.1,GCA_019731835.1,OK,species_match
+GCF_019733755.1,train,548,548,Klebsiella aerogenes,current,Scaffold,SAMN14389552,PRJNA612981,Heilongjiang bayi agricultural university,GCF_019733755.1,GCA_019733755.1,OK,species_match
+GCF_019780445.1,train,666,666,Vibrio cholerae,current,Contig,SAMN14752702,PRJNA449860,Instituto Adolfo Lutz,GCF_019780445.1,GCA_019780445.1,OK,species_match
+GCF_019780465.1,train,1352,1352,Enterococcus faecium,current,Contig,SAMN14693734,PRJNA628015,China Agriculture University,GCF_019780465.1,GCA_019780465.1,OK,species_match
+GCF_019857425.1,train,287,287,Pseudomonas aeruginosa,current,Complete Genome,SAMN19950574,PRJNA672835,"Sir Run Run Shaw Hospital, Zhejiang University",GCF_019857425.1,GCA_019857425.1,OK,species_match
+GCF_019929185.1,train,1318,1318,Streptococcus parasanguinis,current,Contig,SAMN20399945,PRJNA749742,"Institute for Genome Sciences, University of Maryland, Baltimore",GCF_019929185.1,GCA_019929185.1,Inconclusive,below_threshold_mismatch
+GCF_019929745.1,train,1302,1302,Streptococcus gordonii,current,Contig,SAMN20399920,PRJNA749742,"Institute for Genome Sciences, University of Maryland, Baltimore",GCF_019929745.1,GCA_019929745.1,OK,species_match
+GCF_020042685.1,validation,753,753,Pasteurella canis,current,Complete Genome,SAMN21032959,PRJNA758715,Hallym University,GCF_020042685.1,GCA_020042685.1,OK,species_match
+GCF_020089765.1,validation,137591,137591,Weissella cibaria,current,Scaffold,SAMN21246344,PRJNA761236,Chung-Ang university,GCF_020089765.1,GCA_020089765.1,OK,species_match
+GCF_020116885.1,validation,571,571,Klebsiella oxytoca,current,Contig,SAMN12212278,PRJNA543274,University of Basel,GCF_020116885.1,GCA_020116885.1,OK,species_match
+GCF_020117255.1,train,244366,244366,Klebsiella variicola,current,Contig,SAMN12212257,PRJNA543274,University of Basel,GCF_020117255.1,GCA_020117255.1,OK,species_match
+GCF_020118535.1,train,2058152,2058152,Klebsiella grimontii,current,Contig,SAMN12212216,PRJNA543274,University of Basel,GCF_020118535.1,GCA_020118535.1,OK,species_match
+GCF_020139275.1,test,1502,1502,Clostridium perfringens,current,Complete Genome,SAMN18175742,PRJNA707150,University of Helsinki,GCF_020139275.1,GCA_020139275.1,OK,species_match
+GCF_020166065.1,train,1282,1282,Staphylococcus epidermidis,current,Contig,SAMN21509076,PRJNA764568,Kazan Research Institute of Epidemiology and Microbiology,GCF_020166065.1,GCA_020166065.1,OK,species_match
+GCF_020180335.1,train,287,287,Pseudomonas aeruginosa,current,Contig,SAMN21354796,PRJNA761552,Makerere University,GCF_020180335.1,GCA_020180335.1,OK,species_match
+GCF_020217685.1,train,1767,1767,Mycobacterium intracellulare,current,Contig,SAMN16988991,PRJNA682417,Washington University School of Medicine,GCF_020217685.1,GCA_020217685.1,OK,species_match
+GCF_020313255.1,train,818,818,Bacteroides thetaiotaomicron,current,Scaffold,SAMN18914331,PRJNA725886,Institut Pasteur,GCF_020313255.1,GCA_020313255.1,OK,species_match
+GCF_020419745.1,train,488731,488731,Burkholderia seminalis,current,Contig,SAMN21855383,PRJNA720893,University of Michigan,GCF_020419745.1,GCA_020419745.1,OK,species_match
+GCF_020532005.1,train,1589,1589,Lactiplantibacillus pentosus,current,Contig,SAMN22237326,PRJNA770818,Chandrakasem Rajabhat University,GCF_020532005.1,GCA_020532005.1,OK,species_match
+GCF_020538135.1,validation,33038,33038,Mediterraneibacter gnavus,suppressed,Contig,SAMN22165287,PRJNA737800,University of Chicago,GCF_020538135.1,GCA_020538135.1,Failed,mismatch
+GCF_020539635.1,validation,261299,261299,Intestinibacter bartlettii,current,Contig,SAMN22165200,PRJNA737800,University of Chicago,GCF_020539635.1,GCA_020539635.1,OK,species_match
+GCF_020541005.1,test,562,562,Escherichia coli,current,Complete Genome,SAMN22251400,PRJNA770738,United Kingdom Health Security Agency,GCF_020541005.1,GCA_020541005.1,OK,species_match
+GCF_020554465.1,validation,2883209,2883209,Enterocloster sp. 210928-DFI.2.20,current,Contig,SAMN22167629,PRJNA737800,University of Chicago,GCF_020554465.1,GCA_020554465.1,OK,genus_match
+GCF_020554745.1,train,1303,1303,Streptococcus oralis,current,Contig,SAMN22167611,PRJNA737800,University of Chicago,GCF_020554745.1,GCA_020554745.1,OK,species_match
+GCF_020557975.1,validation,820,820,Bacteroides uniformis,current,Contig,SAMN22167545,PRJNA737800,University of Chicago,GCF_020557975.1,GCA_020557975.1,OK,species_match
+GCF_020558405.1,validation,2585118,2585118,Alistipes communis,current,Contig,SAMN22167534,PRJNA737800,University of Chicago,GCF_020558405.1,GCA_020558405.1,OK,species_match
+GCF_020559925.1,train,2883262,2883262,Blautia sp. 210702-DFI.1.159,current,Contig,SAMN22167474,PRJNA737800,University of Chicago,GCF_020559925.1,GCA_020559925.1,OK,genus_match
+GCF_020563945.1,train,418240,418240,Blautia wexlerae,current,Contig,SAMN22167301,PRJNA737800,University of Chicago,GCF_020563945.1,GCA_020563945.1,OK,species_match
+GCF_020590275.1,test,39486,39486,Dorea formicigenerans,current,Contig,SAMN22167577,PRJNA737800,University of Chicago,GCF_020590275.1,GCA_020590275.1,OK,species_match
+GCF_020593225.1,train,357441,357441,Enterococcus lactis,current,Contig,SAMN22167494,PRJNA737800,University of Chicago,GCF_020593225.1,GCA_020593225.1,OK,species_match
+GCF_020639395.1,test,644,644,Aeromonas hydrophila,current,Contig,SAMN21168047,PRJNA759416,Ningbo First Hospital,GCF_020639395.1,GCA_020639395.1,OK,species_match
+GCF_020686905.1,test,2881278,2881265,Faecalibacterium hominis (ex Afrizal et al. 2022),current,Contig,SAMN22081907,PRJNA767532,RWTH Aachen University Hospital,GCF_020686905.1,GCA_020686905.1,OK,species_match
+GCF_021044725.1,train,2897777,2897777,Clostridium sp. NSJ-145,current,Contig,SAMN23394672,PRJNA782767,Institute Of Microbiology,GCF_021044725.1,GCA_021044725.1,OK,genus_match
+GCF_021062245.1,validation,210,210,Helicobacter pylori,current,Contig,SAMN20180557,PRJNA745492,"Tongji Hospital, School of Medicine, Tongji University",GCF_021062245.1,GCA_021062245.1,OK,species_match
+GCF_021063045.1,validation,210,210,Helicobacter pylori,current,Contig,SAMN20180526,PRJNA745492,"Tongji Hospital, School of Medicine, Tongji University",GCF_021063045.1,GCA_021063045.1,OK,species_match
+GCF_021139765.1,validation,40324,40324,Stenotrophomonas maltophilia,current,Scaffold,SAMN21353060,PRJNA761510,National Yang Ming Chiao Tung University,GCF_021139765.1,GCA_021139765.1,OK,species_match
+GCF_021167575.1,test,562,562,Escherichia coli,current,Contig,SAMN23492934,PRJNA784589,"Servicio Antimicrobianos, INEI-ANLIS ""Dr. Carlos G. Malbran""",GCF_021167575.1,GCA_021167575.1,OK,species_match
+GCF_021228835.1,train,2590157,2590157,Klebsiella variicola subsp. variicola,current,Complete Genome,SAMN23286210,PRJNA674961,Monash University,GCF_021228835.1,GCA_021228835.1,OK,species_match
+GCF_021295135.1,train,1351,1351,Enterococcus faecalis,current,Contig,SAMN19292107,PRJNA731638,National Medicines Institute,GCF_021295135.1,GCA_021295135.1,OK,species_match
+GCF_021342235.1,test,562,562,Escherichia coli,current,Scaffold,SAMN24373034,PRJNA792053,The Second Affiliated Hospital of Zhejiang University School of Medicine,GCF_021342235.1,GCA_021342235.1,OK,species_match
+GCF_021342955.1,test,562,562,Escherichia coli,current,Contig,SAMN24372990,PRJNA792053,The Second Affiliated Hospital of Zhejiang University School of Medicine,GCF_021342955.1,GCA_021342955.1,OK,species_match
+GCF_021391215.1,train,727,727,Haemophilus influenzae,current,Contig,SAMN15327300,PRJNA640662,State University of Campinas,GCF_021391215.1,GCA_021391215.1,OK,species_match
+GCF_021411375.1,train,818,818,Bacteroides thetaiotaomicron,current,Contig,SAMN20148024,PRJNA745162,Washington University School of Medicine in St. Louis,GCF_021411375.1,GCA_021411375.1,OK,species_match
+GCF_021416085.1,train,573,573,Klebsiella pneumoniae,current,Scaffold,SAMN21237559,PRJNA760898,Guangzhou Medical University,GCF_021416085.1,GCA_021416085.1,OK,derived_species_match
+GCF_021461165.1,train,95486,95486,Burkholderia cenocepacia,current,Contig,SAMN22108520,PRJNA769286,Cardiff University,GCF_021461165.1,GCA_021461165.1,Failed,mismatch
+GCF_021497325.1,train,287,287,Pseudomonas aeruginosa,current,Complete Genome,SAMN15195942,PRJNA638484,Beijing Institute of Microbiology and Epidemiology,GCF_021497325.1,GCA_021497325.1,OK,species_match
+GCF_021497945.1,train,1303,1303,Streptococcus oralis,current,Complete Genome,SAMN13440952,PRJNA592835,Shandong University,GCF_021497945.1,GCA_021497945.1,Inconclusive,below_threshold_match
+GCF_021602665.1,train,78327,78327,Pseudomonas mosselii,current,Contig,SAMD00422645,PRJDB10089,"Department of Microbiology, Juntendo University School of Medicine",GCF_021602665.1,GCA_021602665.1,OK,species_match
+GCF_021608465.1,test,654,654,Aeromonas veronii,current,Contig,SAMN20667240,PRJNA749892,University of New South Wales,GCF_021608465.1,GCA_021608465.1,OK,species_match
+GCF_021608505.1,test,654,654,Aeromonas veronii,current,Contig,SAMN20667238,PRJNA749892,University of New South Wales,GCF_021608505.1,GCA_021608505.1,OK,species_match
+GCF_021650105.1,validation,881260,881260,Enterobacter bugandensis,current,Contig,SAMN22215352,PRJNA770343,"UMR9198, Universite Paris Saclay",GCF_021650105.1,GCA_021650105.1,OK,species_match
+GCF_021868675.1,train,587,587,Providencia rettgeri,current,Contig,SAMN25558838,PRJNA288601,Centers for Disease Control and Prevention. Division of Healthcare Quality Promotion,GCF_021868675.1,GCA_021868675.2,OK,species_match
+GCF_022029475.1,train,573,573,Klebsiella pneumoniae,suppressed,Chromosome,SAMN24975504,PRJNA790696,JSS Academy of Higher Education & Research,GCF_022029475.1,GCA_022029475.1,OK,derived_species_match
+GCF_022112935.1,train,28197,28197,Aliarcobacter butzleri,current,Contig,SAMN25131732,PRJNA798874,CHU de Bordeaux,GCF_022112935.1,GCA_022112935.1,OK,species_match
+GCF_022128405.1,train,197,197,Campylobacter jejuni,current,Contig,SAMN18698648,PRJNA721074,Instituto Nacional de Salud,GCF_022128405.1,GCA_022128405.1,OK,derived_species_match
+GCF_022134125.1,train,197,197,Campylobacter jejuni,current,Contig,SAMN18698594,PRJNA721074,Instituto Nacional de Salud,GCF_022134125.1,GCA_022134125.1,OK,derived_species_match
+GCF_022136765.1,train,1302,1302,Streptococcus gordonii,current,Contig,SAMN24726001,PRJNA792599,University of Chicago,GCF_022136765.1,GCA_022136765.1,OK,species_match
+GCF_022240605.1,train,2916965,2916965,Streptococcus sp. DFI.7.26,current,Contig,SAMN24726055,PRJNA792599,University of Chicago,GCF_022240605.1,GCA_022240605.1,OK,genus_match
+GCF_022325035.1,train,573,573,Klebsiella pneumoniae,current,Contig,SAMN24979422,PRJNA787440,Karolinska Insitutet,GCF_022325035.1,GCA_022325035.1,OK,derived_species_match
+GCF_022404695.1,validation,1280,1280,Staphylococcus aureus,current,Complete Genome,SAMN15567966,PRJNA626345,University of central Florida,GCF_022404695.1,GCA_022404695.1,OK,species_match
+GCF_022524575.1,test,85698,85698,Achromobacter xylosoxidans,current,Scaffold,SAMN23379567,PRJNA782431,University Hospital Muenster,GCF_022524575.1,GCA_022524575.1,OK,species_match
+GCF_022524965.1,test,85698,85698,Achromobacter xylosoxidans,current,Scaffold,SAMN23379553,PRJNA782431,University Hospital Muenster,GCF_022524965.1,GCA_022524965.1,OK,species_match
+GCF_022525195.1,test,85698,85698,Achromobacter xylosoxidans,current,Scaffold,SAMN23379543,PRJNA782431,University Hospital Muenster,GCF_022525195.1,GCA_022525195.1,Inconclusive,below_threshold_match
+GCF_022525425.1,test,85698,85698,Achromobacter xylosoxidans,current,Contig,SAMN23379529,PRJNA782431,University Hospital Muenster,GCF_022525425.1,GCA_022525425.1,OK,species_match
+GCF_022546555.1,test,562,562,Escherichia coli,current,Contig,SAMN05437824,PRJNA331013,China Agriculture University,GCF_022546555.1,GCA_022546555.1,OK,species_match
+GCF_022551775.1,train,287,287,Pseudomonas aeruginosa,current,Scaffold,SAMN23763340,PRJNA786945,Pirogov Russian National Research Medical University,GCF_022551775.1,GCA_022551775.1,OK,species_match
+GCF_022552355.1,train,287,287,Pseudomonas aeruginosa,current,Scaffold,SAMN23763314,PRJNA786945,Pirogov Russian National Research Medical University,GCF_022552355.1,GCA_022552355.1,OK,species_match
+GCF_022592735.1,train,573,573,Klebsiella pneumoniae,current,Complete Genome,SAMN24907213,PRJNA796694,the Affiliated Hospital of Southwest Medical University,GCF_022592735.1,GCA_022592735.1,OK,derived_species_match
+GCF_022628055.1,test,208224,208224,Enterobacter kobei,current,Contig,SAMN25978204,PRJNA288601,Centers for Disease Control and Prevention. Division of Healthcare Quality Promotion,GCF_022628055.1,GCA_022628055.1,OK,species_match
+GCF_022694085.1,test,562,562,Escherichia coli,current,Scaffold,SAMN21383387,PRJNA701970,Universidade Federal de Sao Paulo,GCF_022694085.1,GCA_022694085.1,OK,species_match
+GCF_022759425.1,train,244366,244366,Klebsiella variicola,current,Contig,SAMN13684361,PRJNA597680,Chinese PLA General Hospital,GCF_022759425.1,GCA_022759425.1,OK,species_match
+GCF_022856945.1,train,1463165,1463165,Klebsiella quasipneumoniae,current,Scaffold,SAMN22998488,PRJNA778807,Shenzhen People's Hospital,GCF_022856945.1,GCA_022856945.1,OK,species_match
+GCF_022857045.1,train,244366,244366,Klebsiella variicola,current,Scaffold,SAMN22998483,PRJNA778807,Shenzhen People's Hospital,GCF_022857045.1,GCA_022857045.1,OK,species_match
+GCF_022921835.1,validation,210,210,Helicobacter pylori,current,Complete Genome,SAMN26675592,PRJNA816422,"The Second Affiliated Hospital, University of South China",GCF_022921835.1,GCA_022921835.1,OK,species_match
+GCF_022921895.1,validation,210,210,Helicobacter pylori,current,Complete Genome,SAMN26675589,PRJNA816422,"The Second Affiliated Hospital, University of South China",GCF_022921895.1,GCA_022921895.1,OK,species_match
+GCF_022968555.1,test,562,562,Escherichia coli,current,Contig,SAMN27356677,PRJNA823741,University of KwaZulu Natal,GCF_022968555.1,GCA_022968555.1,OK,species_match
+GCF_023023085.1,test,336306,336306,Enterobacter cloacae subsp. cloacae,current,Complete Genome,SAMN21379556,PRJNA762162,Sir Run Run Shaw Hospital,GCF_023023085.1,GCA_023023085.1,OK,species_match
+GCF_023060975.1,train,299766,299766,Enterobacter hormaechei subsp. steigerwaltii,current,Contig,SAMN27549461,PRJNA677881,Instituto Oswaldo Cruz,GCF_023060975.1,GCA_023060975.1,OK,subspecies_match
+GCF_023109095.1,train,1328,1328,Streptococcus anginosus,current,Scaffold,SAMN26876604,PRJNA817585,The University of Texas at Dallas,GCF_023109095.1,GCA_023109095.1,OK,derived_species_match
+GCF_023109515.1,test,28037,28037,Streptococcus mitis,current,Scaffold,SAMN26876583,PRJNA817585,The University of Texas at Dallas,GCF_023109515.1,GCA_023109515.1,OK,species_match
+GCF_023109935.1,train,1302,1302,Streptococcus gordonii,current,Scaffold,SAMN26876562,PRJNA817585,The University of Texas at Dallas,GCF_023109935.1,GCA_023109935.1,OK,species_match
+GCF_023147185.1,train,34062,34062,Faucicola osloensis,suppressed,Scaffold,SAMN19899841,PRJNA741708,China CDC,GCF_023147185.1,GCA_023147185.1,OK,species_match
+GCF_023151665.1,validation,881260,881260,Enterobacter bugandensis,current,Contig,SAMN25419576,PRJNA801924,Sir Run Run Shaw Hospital,GCF_023151665.1,GCA_023151665.1,OK,species_match
+GCF_023152315.1,train,61645,61645,Enterobacter asburiae,current,Contig,SAMN25419545,PRJNA801924,Sir Run Run Shaw Hospital,GCF_023152315.1,GCA_023152315.1,OK,species_match
+GCF_023153355.1,test,208224,208224,Enterobacter kobei,current,Contig,SAMN25419494,PRJNA801924,Sir Run Run Shaw Hospital,GCF_023153355.1,GCA_023153355.1,OK,species_match
+GCF_023153455.1,validation,881260,881260,Enterobacter bugandensis,current,Contig,SAMN25419488,PRJNA801924,Sir Run Run Shaw Hospital,GCF_023153455.1,GCA_023153455.1,OK,species_match
+GCF_023153935.1,test,550,550,Enterobacter cloacae,current,Contig,SAMN25419464,PRJNA801924,Sir Run Run Shaw Hospital,GCF_023153935.1,GCA_023153935.1,OK,derived_species_match
+GCF_023154735.1,validation,881260,881260,Enterobacter bugandensis,current,Contig,SAMN25419424,PRJNA801924,Sir Run Run Shaw Hospital,GCF_023154735.1,GCA_023154735.1,OK,species_match
+GCF_023161995.1,train,67826,67826,Citrobacter sedlakii,current,Contig,SAMN27615750,PRJNA827638,"Faculty of Medical Technology, Mahidol University",GCF_023161995.1,GCA_023161995.1,OK,species_match
+GCF_023277665.1,validation,2702,2702,Gardnerella vaginalis,current,Complete Genome,SAMN21246403,PRJNA761238,Shandong University,GCF_023277665.1,GCA_023277665.1,OK,species_match
+GCF_023291745.1,test,562,562,Escherichia coli,current,Contig,SAMN27863102,PRJNA832055,South China Agricultural University,GCF_023291745.1,GCA_023291745.1,OK,species_match
+GCF_023516475.1,train,470,470,Acinetobacter baumannii,current,Scaffold,SAMN28230217,PRJNA744062,IBCH RAN,GCF_023516475.1,GCA_023516475.1,OK,species_match
+GCF_023526925.1,test,562,562,Escherichia coli,current,Scaffold,SAMN25146039,PRJNA799133,beijing,GCF_023526925.1,GCA_023526925.1,OK,species_match
+GCF_023559045.1,train,158836,158836,Enterobacter hormaechei,current,Contig,SAMN28416095,PRJNA838260,The Second Affiliated Hospital Zhejiang University School of Medicine,GCF_023559045.1,GCA_023559045.1,OK,derived_species_match
+GCF_023572505.1,test,336306,336306,Enterobacter cloacae subsp. cloacae,current,Contig,SAMN27549427,PRJNA677881,Instituto Oswaldo Cruz,GCF_023572505.1,GCA_023572505.1,OK,subspecies_match
+GCF_023573705.1,train,573,573,Klebsiella pneumoniae,current,Complete Genome,SAMN28095488,PRJNA835045,General Hospital,GCF_023573705.1,GCA_023573705.1,OK,derived_species_match
+GCF_023653235.1,train,2026186,2026186,Bacillus paranthracis,current,Contig,SAMN28771613,PRJNA843858,Ningxia University,GCF_023653235.1,GCA_023653235.1,OK,species_match
+GCF_023654385.1,train,817,817,Bacteroides fragilis,suppressed,Contig,SAMN18586003,PRJNA719087,The University of Hong Kong,GCF_023654385.1,GCA_023654385.1,Failed,mismatch
+GCF_023654395.1,train,817,817,Bacteroides fragilis,suppressed,Contig,SAMN18585999,PRJNA719087,The University of Hong Kong,GCF_023654395.1,GCA_023654395.1,Failed,mismatch
+GCF_023668805.1,train,674529,674529,Bacteroides faecis,current,Contig,SAMN28703687,PRJNA843113,"National laboratory for health, environment and food",GCF_023668805.1,GCA_023668805.1,OK,species_match
+GCF_023701585.1,train,573,573,Klebsiella pneumoniae,previous,Contig,SAMN28579378,PRJNA841267,"Universidad de Buenos Aires, CONICET",GCF_023701585.2,GCA_023701585.1,NOT_REPORTED,NOT_REPORTED
+GCF_023757615.1,train,1390,1390,Bacillus amyloliquefaciens,current,Scaffold,SAMN23460429,PRJNA784002,shanghai ocean university,GCF_023757615.1,GCA_023757615.1,OK,synonym_match
+GCF_023809725.1,test,1245,1245,Leuconostoc mesenteroides,current,Complete Genome,SAMN27689319,PRJNA830336,world institute of kimchi,GCF_023809725.1,GCA_023809725.1,OK,derived_species_match
+GCF_024104995.1,validation,33010,33010,Cutibacterium avidum,current,Contig,SAMN19186356,PRJNA729908,Aarhus University,GCF_024104995.1,GCA_024104995.1,OK,species_match
+GCF_900008865.1,train,1307,1307,Streptococcus suis,current,Scaffold,SAMEA3595192,PRJEB11219,ACADEMIC MEDICAL CENTER,GCF_900008865.1,GCA_900008865.1,OK,species_match
+GCF_900017395.1,train,1313,1313,Streptococcus pneumoniae,current,Scaffold,SAMEA2238549,PRJEB4909,SC,GCF_900017395.1,GCA_900017395.1,OK,species_match
+GCF_900026855.1,train,487,487,Neisseria meningitidis,current,Scaffold,SAMEA2674302,PRJEB4909,SC,GCF_900026855.1,GCA_900026855.1,OK,species_match
+GCF_900035355.1,train,1313,1313,Streptococcus pneumoniae,current,Scaffold,SAMEA2238833,PRJEB4909,SC,GCF_900035355.1,GCA_900035355.1,OK,species_match
+GCF_900049225.1,train,1313,1313,Streptococcus pneumoniae,current,Scaffold,SAMEA1033990,PRJEB2656,SC,GCF_900049225.1,GCA_900049225.1,OK,species_match
+GCF_900053285.1,train,1313,1313,Streptococcus pneumoniae,current,Scaffold,SAMEA867878,PRJEB2131,SC,GCF_900053285.1,GCA_900053285.1,OK,species_match
+GCF_900075125.1,train,158836,158836,Enterobacter hormaechei,current,Scaffold,SAMEA2273295,PRJEB5065,SC,GCF_900075125.1,GCA_900075125.1,OK,derived_species_match
+GCF_900075135.1,train,158836,158836,Enterobacter hormaechei,current,Scaffold,SAMEA2273308,PRJEB5065,SC,GCF_900075135.1,GCA_900075135.1,OK,derived_species_match
+GCF_900075245.1,train,158836,158836,Enterobacter hormaechei,current,Scaffold,SAMEA2273282,PRJEB5065,SC,GCF_900075245.1,GCA_900075245.1,OK,derived_species_match
+GCF_900083825.1,train,1134687,1134687,Klebsiella michiganensis,current,Scaffold,SAMEA2273647,PRJEB5065,SC,GCF_900083825.1,GCA_900083825.1,OK,species_match
+GCF_900085085.1,train,573,573,Klebsiella pneumoniae,current,Scaffold,SAMEA2273612,PRJEB5065,SC,GCF_900085085.1,GCA_900085085.1,OK,derived_species_match
+GCF_900093045.1,train,1463165,1463165,Klebsiella quasipneumoniae,current,Scaffold,SAMEA3531864,PRJEB11403,SC,GCF_900093045.1,GCA_900093045.1,OK,derived_species_match
+GCF_900127835.1,validation,1280,1280,Staphylococcus aureus,current,Scaffold,SAMEA3448851,PRJEB9575,SC,GCF_900127835.1,GCA_900127835.1,OK,species_match
+GCF_900163825.1,train,1273,1273,Micrococcus lylae,current,Contig,SAMEA81153418,PRJEB19177,MICALIS,GCF_900163825.1,GCA_900163825.1,OK,species_match
+GCF_900169375.1,train,1255669,1255669,Brevibacterium sp. Mu109,current,Contig,SAMEA103900429,PRJEB19840,INRA GRIGNON,GCF_900169375.1,GCA_900169375.1,OK,genus_match
+GCF_900201565.1,train,487,487,Neisseria meningitidis,suppressed,Contig,SAMEA104189028,PRJEB22021,UNIVERSITY OF LEICESTER,GCF_900201565.1,GCA_900201565.1,OK,species_match
+GCF_900205925.1,train,100174,100174,Clostridium peptidivorans,current,Contig,SAMEA104228767,PRJEB16770,TEAGASC,GCF_900205925.1,GCA_900205925.1,Inconclusive,below_threshold_mismatch
+GCF_900231835.1,test,1690039,1690039,Pontivivens marinum,current,Contig,SAMN06273572,PRJEB22805,DOE - JOINT GENOME INSTITUTE,GCF_900231835.1,GCA_900231835.1,OK,below_threshold_mismatch
+GCF_900240245.1,test,1926283,1926283,Lachnoclostridium edouardi,current,Contig,SAMEA104414345,PRJEB23758,URMITE,GCF_900240245.1,GCA_900240245.1,OK,low_coverage
+GCF_900407375.1,train,727,727,Haemophilus influenzae,current,Contig,SAMEA4643469,PRJEB26586,NATIONAL INSTITUTE OF HEALTH DR. RICARDO JORGE,GCF_900407375.1,GCA_900407375.1,OK,species_match
+GCF_900407825.1,train,727,727,Haemophilus influenzae,current,Contig,SAMEA4643510,PRJEB26586,NATIONAL INSTITUTE OF HEALTH DR. RICARDO JORGE,GCF_900407825.1,GCA_900407825.1,OK,species_match
+GCF_900459095.1,validation,1334,1334,Streptococcus dysgalactiae,current,Contig,SAMEA3879491,PRJEB6403,SC,GCF_900459095.1,GCA_900459095.1,OK,derived_species_match
+GCF_900461385.1,train,43765,43765,Corynebacterium amycolatum,current,Contig,SAMEA26384668,PRJEB6403,SC,GCF_900461385.1,GCA_900461385.1,OK,species_match
+GCF_900476825.2,train,470,470,Acinetobacter baumannii,current,Scaffold,SAMEA1709768,PRJEB2801,SC,GCF_900476825.2,GCA_900476825.2,OK,species_match
+GCF_900494265.1,train,244366,244366,Klebsiella variicola,current,Scaffold,SAMEA4364664,PRJEB19226,SC,GCF_900494265.1,GCA_900494265.1,OK,species_match
+GCF_900494305.1,train,573,573,Klebsiella pneumoniae,current,Scaffold,SAMEA4364665,PRJEB19226,SC,GCF_900494305.1,GCA_900494305.1,OK,derived_species_match
+GCF_900496685.1,train,106654,106654,Acinetobacter nosocomialis,current,Scaffold,SAMEA104305365,PRJEB19226,SC,GCF_900496685.1,GCA_900496685.1,OK,species_match
+GCF_900499005.1,train,1926276,1926276,Actinomyces culturomici,current,Scaffold,SAMEA4808094,PRJEB27979,URMITE,GCF_900499005.1,GCA_900499005.1,Inconclusive,below_threshold_mismatch
+GCF_900501055.1,train,573,573,Klebsiella pneumoniae,current,Contig,SAMEA3649451,PRJEB10018,SC,GCF_900501055.1,GCA_900501055.1,OK,derived_species_match
+GCF_900507335.1,train,573,573,Klebsiella pneumoniae,current,Contig,SAMEA3729833,PRJEB10018,SC,GCF_900507335.1,GCA_900507335.1,OK,derived_species_match
+GCF_900508035.1,train,573,573,Klebsiella pneumoniae,current,Contig,SAMEA3729766,PRJEB10018,SC,GCF_900508035.1,GCA_900508035.1,OK,derived_species_match
+GCF_900509215.2,train,1463165,1463165,Klebsiella quasipneumoniae,current,Contig,SAMEA3538472,PRJEB10018,SC,GCF_900509215.2,GCA_900509215.2,OK,species_match
+GCF_900509395.1,train,244366,244366,Klebsiella variicola,current,Contig,SAMEA3499974,PRJEB10018,SC,GCF_900509395.1,GCA_900509395.1,OK,species_match
+GCF_900509835.1,train,244366,244366,Klebsiella variicola,current,Contig,SAMEA3729809,PRJEB10018,SC,GCF_900509835.1,GCA_900509835.1,OK,species_match
+GCF_900559805.1,train,1463165,1463165,Klebsiella quasipneumoniae,current,Scaffold,SAMEA1712935,PRJEB28457,WTSI,GCF_900559805.1,GCA_900559805.1,OK,derived_species_match
+GCF_900573975.1,test,204,204,Campylobacter showae,current,Scaffold,SAMEA4535852,PRJEB17707,Univeristy of Aberdeen,GCF_900573975.1,GCA_900573975.1,OK,species_match
+GCF_900638565.1,train,54005,54005,Peptoniphilus harei,current,Complete Genome,SAMEA104224812,PRJEB6403,SC,GCF_900638565.1,GCA_900638565.1,OK,species_match
+GCF_900707165.1,train,287,287,Pseudomonas aeruginosa,suppressed,Contig,SAMEA5312717,PRJEB31047,Institut d'Investigacio Sanitaria de Palma,GCF_900707165.1,GCA_900707165.1,OK,species_match
+GCF_900774895.1,train,573,573,Klebsiella pneumoniae,current,Scaffold,SAMEA104567808,PRJEB31361,WTSI,GCF_900774895.1,GCA_900774895.1,OK,derived_species_match
+GCF_900775435.1,train,1463165,1463165,Klebsiella quasipneumoniae,current,Scaffold,SAMEA104567857,PRJEB31361,WTSI,GCF_900775435.1,GCA_900775435.1,OK,species_match
+GCF_900982915.1,train,1314,1314,Streptococcus pyogenes,current,Contig,SAMEA2238173,PRJEB3313,SC,GCF_900982915.1,GCA_900982915.1,OK,species_match
+GCF_900982935.1,train,1314,1314,Streptococcus pyogenes,current,Scaffold,SAMEA2238158,PRJEB3313,SC,GCF_900982935.1,GCA_900982935.1,OK,species_match
+GCF_900983765.1,train,1314,1314,Streptococcus pyogenes,current,Contig,SAMEA3919105,PRJEB13003,SC,GCF_900983765.1,GCA_900983765.1,OK,species_match
+GCF_900984225.1,train,1314,1314,Streptococcus pyogenes,current,Scaffold,SAMEA3919085,PRJEB13003,SC,GCF_900984225.1,GCA_900984225.1,OK,species_match
+GCF_900986135.1,train,1314,1314,Streptococcus pyogenes,current,Contig,SAMEA1711793,PRJEB3313,SC,GCF_900986135.1,GCA_900986135.1,OK,species_match
+GCF_900987335.1,train,1314,1314,Streptococcus pyogenes,current,Contig,SAMEA1876540,PRJEB2839,SC,GCF_900987335.1,GCA_900987335.1,OK,species_match
+GCF_900987425.1,train,1314,1314,Streptococcus pyogenes,current,Contig,SAMEA1876673,PRJEB2839,SC,GCF_900987425.1,GCA_900987425.1,OK,species_match
+GCF_900989625.1,train,1314,1314,Streptococcus pyogenes,current,Contig,SAMEA1711592,PRJEB3313,SC,GCF_900989625.1,GCA_900989625.1,OK,species_match
+GCF_900990375.1,train,1314,1314,Streptococcus pyogenes,current,Contig,SAMEA1711830,PRJEB3313,SC,GCF_900990375.1,GCA_900990375.1,OK,species_match
+GCF_900990685.1,train,1314,1314,Streptococcus pyogenes,current,Contig,SAMEA1711659,PRJEB3313,SC,GCF_900990685.1,GCA_900990685.1,OK,species_match
+GCF_900991795.1,train,1314,1314,Streptococcus pyogenes,current,Contig,SAMEA1407084,PRJEB2232,SC,GCF_900991795.1,GCA_900991795.1,OK,species_match
+GCF_900991865.1,train,1314,1314,Streptococcus pyogenes,current,Contig,SAMEA1407023,PRJEB2232,SC,GCF_900991865.1,GCA_900991865.1,OK,species_match
+GCF_900992205.1,train,1314,1314,Streptococcus pyogenes,current,Contig,SAMEA1406964,PRJEB2232,SC,GCF_900992205.1,GCA_900992205.1,OK,species_match
+GCF_900995355.1,train,1314,1314,Streptococcus pyogenes,current,Scaffold,SAMEA3918874,PRJEB13003,SC,GCF_900995355.1,GCA_900995355.1,OK,species_match
+GCF_902159715.1,train,2058152,2058152,Klebsiella grimontii,current,Scaffold,SAMEA104567424,PRJEB22252,SC,GCF_902159715.1,GCA_902159715.1,OK,species_match
+GCF_902160495.1,train,1351,1351,Enterococcus faecalis,current,Scaffold,SAMEA104567539,PRJEB22252,SC,GCF_902160495.1,GCA_902160495.1,OK,species_match
+GCF_902166535.1,train,158836,158836,Enterobacter hormaechei,current,Chromosome,SAMEA104567262,PRJEB22252,SC,GCF_902166535.1,GCA_902166535.1,OK,derived_species_match
+GCF_902362325.1,validation,28038,28038,Latilactobacillus curvatus,suppressed,Scaffold,SAMEA5849521,PRJEB33885,EMG,GCF_902362325.2,GCA_902362325.1,NOT_REPORTED,NOT_REPORTED
+GCF_902362345.1,train,1423,1423,Bacillus subtilis,suppressed,Scaffold,SAMEA5849513,PRJEB33885,EMG,GCF_902362345.1,GCA_902362345.1,NOT_REPORTED,NOT_REPORTED
+GCF_902362525.1,train,88431,88431,Dorea longicatena,suppressed,Scaffold,SAMEA5849539,PRJEB33885,EMG,GCF_902362525.2,GCA_902362525.1,NOT_REPORTED,NOT_REPORTED
+GCF_902362575.1,test,100886,100886,Catenibacterium mitsuokai,suppressed,Scaffold,SAMEA5849527,PRJEB33885,EMG,GCF_902362575.2,GCA_902362575.1,NOT_REPORTED,NOT_REPORTED
+GCF_902363175.1,train,1605,1605,Ligilactobacillus animalis,suppressed,Contig,SAMEA5849598,PRJEB33885,EMG,GCF_902363175.2,GCA_902363175.1,NOT_REPORTED,NOT_REPORTED
+GCF_902363365.1,validation,571,571,Klebsiella oxytoca,suppressed,Scaffold,SAMEA5849608,PRJEB33885,EMG,GCF_902363365.2,GCA_902363365.1,NOT_REPORTED,NOT_REPORTED
+GCF_902364465.1,test,1936995,1936995,Parabacteroides bouchesdurhonensis,suppressed,Scaffold,SAMEA5849723,PRJEB33885,EMG,GCF_902364465.1,GCA_902364465.1,NOT_REPORTED,NOT_REPORTED
+GCF_902365065.1,train,1309,1309,Streptococcus mutans,suppressed,Scaffold,SAMEA5849779,PRJEB33885,EMG,GCF_902365065.1,GCA_902365065.1,NOT_REPORTED,NOT_REPORTED
+GCF_902374225.1,train,1335,1335,Streptococcus equinus,suppressed,Scaffold,SAMEA5850866,PRJEB33885,EMG,GCF_902374225.2,GCA_902374225.1,NOT_REPORTED,NOT_REPORTED
+GCF_902374825.1,train,1465811,1465811,Cellulomonas massiliensis,suppressed,Scaffold,SAMEA5850919,PRJEB33885,EMG,GCF_902374825.1,GCA_902374825.1,NOT_REPORTED,NOT_REPORTED
+GCF_902374975.1,train,1465757,755171,Peptoniphilus tyrrelliae,suppressed,Scaffold,SAMEA5850928,PRJEB33885,EMG,GCF_902374975.1,GCA_902374975.1,NOT_REPORTED,NOT_REPORTED
+GCF_902375225.1,train,1347393,1347393,Bacteroides neonati,suppressed,Scaffold,SAMEA5850964,PRJEB33885,EMG,GCF_902375225.2,GCA_902375225.1,NOT_REPORTED,NOT_REPORTED
+GCF_902375355.1,train,1462526,61016,Virgibacillus salexigens,suppressed,Contig,SAMEA5850973,PRJEB33885,EMG,GCF_902375355.1,GCA_902375355.1,NOT_REPORTED,NOT_REPORTED
+GCF_902375565.1,train,1640685,1640685,Enterococcus massiliensis,suppressed,Contig,SAMEA5850995,PRJEB33885,EMG,GCF_902375565.1,GCA_902375565.1,NOT_REPORTED,NOT_REPORTED
+GCF_902375605.1,test,1499685,1499685,Bacillus andreraoultii,suppressed,Scaffold,SAMEA5851004,PRJEB33885,EMG,GCF_902375605.1,GCA_902375605.1,NOT_REPORTED,NOT_REPORTED
+GCF_902376075.1,train,1816696,1816696,Gracilibacillus timonensis,suppressed,Contig,SAMEA5851052,PRJEB33885,EMG,GCF_902376075.1,GCA_902376075.1,NOT_REPORTED,NOT_REPORTED
+GCF_902376175.1,train,1852365,1852365,Fusobacterium massiliense,suppressed,Scaffold,SAMEA5851058,PRJEB33885,EMG,GCF_902376175.1,GCA_902376175.1,NOT_REPORTED,NOT_REPORTED
+GCF_902385995.1,test,195,195,Campylobacter coli,suppressed,Contig,SAMEA5851836,PRJEB33885,EMG,GCF_902385995.1,GCA_902385995.1,Failed,below_threshold_match
+GCF_902386225.1,train,1890302,1890302,Bacillus wiedmannii,current,Scaffold,SAMEA5851860,PRJEB33885,EMG,GCF_902386225.1,GCA_902386225.1,OK,species_match
+GCF_902386565.1,validation,1580,1580,Levilactobacillus brevis,current,Contig,SAMEA5851884,PRJEB33885,EMG,GCF_902386565.1,GCA_902386565.1,OK,species_match
+GCF_902386685.1,train,1601,1601,Ligilactobacillus agilis,current,Scaffold,SAMEA5851894,PRJEB33885,EMG,GCF_902386685.1,GCA_902386685.1,OK,species_match
+GCF_902386855.1,train,1805475,1805475,Bacillus massilinigeriensis,suppressed,Scaffold,SAMEA5851908,PRJEB33885,EMG,GCF_902386855.1,GCA_902386855.1,Failed,low_coverage
+GCF_902386985.1,validation,472695,472695,Pantoea septica,current,Contig,SAMEA5851928,PRJEB33885,EMG,GCF_902386985.1,GCA_902386985.1,OK,species_match
+GCF_902387675.1,train,53346,53346,Enterococcus mundtii,current,Scaffold,SAMEA5851998,PRJEB33885,EMG,GCF_902387675.1,GCA_902387675.1,OK,species_match
+GCF_902387925.1,test,584,584,Proteus mirabilis,current,Scaffold,SAMEA5852019,PRJEB33885,EMG,GCF_902387925.1,GCA_902387925.1,OK,species_match
+GCF_902387945.1,test,617123,617123,Lachnoanaerobaculum umeaense,current,Complete Genome,SAMEA5852027,PRJEB33885,EMG,GCF_902387945.1,GCA_902387945.1,OK,species_match
+GCF_902508645.1,train,573,573,Klebsiella pneumoniae,current,Scaffold,SAMEA6099490,PRJEB34922,ZHEJIANG UNIVERSITY,GCF_902508645.1,GCA_902508645.1,OK,derived_species_match
+GCF_902704435.1,train,573,573,Klebsiella pneumoniae,current,Scaffold,SAMEA104414828,PRJEB22890,SC,GCF_902704435.1,GCA_902704435.1,OK,derived_species_match
+GCF_902726655.1,train,2686091,2686091,Virgibacillus ihumii,current,Contig,SAMEA6432163,PRJEB35829,URMITE,GCF_902726655.1,GCA_902726655.1,OK,below_threshold_mismatch
+GCF_903936255.1,test,550,550,Enterobacter cloacae,current,Contig,SAMEA6990791,PRJEB38818,IMPERIAL COLLEGE LONDON,GCF_903936255.1,GCA_903936255.1,OK,species_match
+GCF_903991975.1,train,283734,283734,Staphylococcus pseudintermedius,current,Contig,SAMEA7087045,PRJEB39511,UTRECHT UNIVERSITY,GCF_903991975.1,GCA_903991975.1,OK,species_match
+GCF_903995695.1,test,623,623,Shigella flexneri,suppressed,Contig,SAMEA7160014,PRJEB39785,"Institute of Infection, Veterinary & Ecological Sciences",GCF_903995695.1,GCA_903995695.1,OK,species_match
+GCF_905134115.1,test,562,562,Escherichia coli,current,Contig,SAMEA7519500,PRJEB41147,INSERM UMR 1137,GCF_905134115.1,GCA_905134115.1,OK,species_match
+GCF_905331965.1,train,1238231,1238231,Vibrio parahaemolyticus 10290,current,Contig,SAMEA8103014,PRJEB39490,UTRECHT UNIVERSITY,GCF_905331965.1,GCA_905331965.1,OK,species_match
+GCF_907175595.1,test,562,562,Escherichia coli,current,Contig,SAMEA8718194,PRJEB44873,umr1137,GCF_907175595.1,GCA_907175595.1,OK,species_match
+GCF_910591385.1,train,1282,1282,Staphylococcus epidermidis,suppressed,Contig,SAMEA9068301,PRJEB45360,NATIONAL INSTITUTE OF HEALTH DR. RICARDO JORGE,GCF_910591385.1,GCA_910591385.1,OK,species_match
+GCF_916173005.1,train,244366,244366,Klebsiella variicola,current,Contig,SAMEA8552936,PRJEB44242,Erasmus University Medical Center,GCF_916173005.1,GCA_916173005.1,OK,species_match
+GCF_916400015.1,train,1499973,1499973,Escherichia marmotae,suppressed,Contig,SAMEA10159324,PRJEB47670,Haukeland University Hospital,GCF_916400015.1,GCA_916400015.1,OK,species_match
+GCF_922823825.1,train,573,573,Klebsiella pneumoniae,current,Contig,SAMEA11351111,PRJEB48990,Wellcome Sanger Institute,GCF_922823825.1,GCA_922823825.1,OK,derived_species_match
+GCF_925291875.1,test,1590,1590,Lactiplantibacillus plantarum,current,Contig,SAMEA11998751,PRJEB49530,"university of ljubljana, biotechnical faculty",GCF_925291875.1,GCA_925291875.1,OK,species_match

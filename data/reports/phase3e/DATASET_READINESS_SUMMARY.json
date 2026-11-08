@@ -1,0 +1,285 @@
+{
+  "biological_performance_metrics": null,
+  "biological_result_status": "BIOLOGICAL_RESULT_NO_RESULT",
+  "blocker_register": [
+    {
+      "blocker_id": "PT-ACQUISITION-001",
+      "category": "BLOCKED_BY_MISSING_DATA",
+      "issue": "980 proposed assemblies are NOT_ACQUIRED",
+      "next_action": "Acquire only under separate authorization; preserve exact accessions and splits.",
+      "required_evidence": "Versioned acquisition receipts and integrity evidence for the authorized cohort",
+      "responsible_role": "PROJECT_OWNER_AND_AUTHORIZED_DATA_ACQUISITION_OPERATOR"
+    },
+    {
+      "blocker_id": "PT-PROVENANCE-001",
+      "category": "IMPLEMENTED_REVIEW_REQUIRED",
+      "issue": "1000 provenance decisions remain pending; the eligibility ledger has no VERIFIED provenance",
+      "next_action": "Complete the 1,000-row provenance workflow without treating checksum/QC as phenotype proof.",
+      "required_evidence": "Independent source identity and source-label provenance review with accountable decisions",
+      "responsible_role": "DATA_PROVENANCE_REVIEWER"
+    },
+    {
+      "blocker_id": "PT-TERMS-001",
+      "category": "AWAITING_OWNER",
+      "issue": "1000 source-terms decisions remain pending",
+      "next_action": "Review the implemented source-terms register; do not infer blanket clearance.",
+      "required_evidence": "Documented intended-use and redistribution decision; submitter/third-party considerations",
+      "responsible_role": "INSTITUTIONAL_OR_OWNER_SOURCE_TERMS_REVIEWER"
+    },
+    {
+      "blocker_id": "PT-METADATA-001",
+      "category": "AWAITING_SPECIALIST",
+      "issue": "148 of 148 metadata cases remain pending or require reassessment",
+      "next_action": "Review the actionable queue; do not change source labels automatically.",
+      "required_evidence": "Recorded dispositions for non-current, taxonomy/ANI and version-difference flags",
+      "responsible_role": "QUALIFIED_BIOINFORMATICS_AND_DATA_PROVENANCE_REVIEWERS"
+    },
+    {
+      "blocker_id": "PT-BIOPROJECT-001",
+      "category": "AWAITING_SPECIALIST",
+      "issue": "32 of 32 cross-split BioProject groups remain pending or require reassessment",
+      "next_action": "Determine whether each grouping creates a leakage risk beyond identical BioSample reuse.",
+      "required_evidence": "Group-by-group decision using the BioProject dossier",
+      "responsible_role": "QUALIFIED_BIOINFORMATICS_OR_DATA_GOVERNANCE_REVIEWER"
+    },
+    {
+      "blocker_id": "PT-HOMOLOGY-001",
+      "category": "BLOCKED_BY_MISSING_DATA",
+      "issue": "Sequence-homology independence is NOT_ASSESSED",
+      "next_action": "Do not claim sequence/species/strain independence from metadata alone.",
+      "required_evidence": "Separately authorized sequence-homology evidence and reviewed decision",
+      "responsible_role": "QUALIFIED_BIOINFORMATICS_REVIEWER"
+    },
+    {
+      "blocker_id": "PT-FEATURE-001",
+      "category": "AWAITING_SPECIALIST",
+      "issue": "Feature Contract decisions remain open: 6 specialist and 6 owner decisions pending",
+      "next_action": "Use the six-item expert packet in its recorded dependency order.",
+      "required_evidence": "Specialist decisions, exact specifications, synthetic checks and owner approvals",
+      "responsible_role": "QUALIFIED_BIOINFORMATICS_AND_ML_REVIEWERS_THEN_PROJECT_OWNER"
+    },
+    {
+      "blocker_id": "PT-CUSTODY-001",
+      "category": "AWAITING_OWNER",
+      "issue": "No Evaluation Custodian or custody authorization exists",
+      "next_action": "Complete the appointment and authorization records before sealed-test access.",
+      "required_evidence": "Named appointment, accepted role and owner authorization bound to frozen identities",
+      "responsible_role": "PROJECT_OWNER_AND_NAMED_EVALUATION_CUSTODIAN"
+    },
+    {
+      "blocker_id": "PT-EVALUATION-001",
+      "category": "AWAITING_OWNER",
+      "issue": "8 evaluation/protocol requirements remain incomplete",
+      "next_action": "Populate and approve the experiment/protocol records before fitting.",
+      "required_evidence": "Approved predeclared training/validation, metric, CI, baseline and threshold protocol",
+      "responsible_role": "PROJECT_OWNER_AND_QUALIFIED_ML_REVIEWER"
+    },
+    {
+      "blocker_id": "PT-ELIGIBILITY-001",
+      "category": "BLOCKED_BY_MISSING_DATA",
+      "issue": "Zero records are established as ELIGIBLE",
+      "next_action": "Do not fit a classifier until an adequate train/validation population is admitted.",
+      "required_evidence": "Terminal governance decisions recorded in the versioned eligibility ledger",
+      "responsible_role": "ACCOUNTABLE_DATASET_REVIEWERS_AND_PROJECT_OWNER"
+    }
+  ],
+  "blockers": [
+    "980 proposed records are not acquired",
+    "20 acquired records lack VERIFIED provenance",
+    "no proposed record is established as ELIGIBLE",
+    "Feature Contract closure remains open: FC-01, FC-04, FC-05, FC-06, FC-07, FC-09",
+    "BioSample, assembly-group or homology evidence remains incomplete",
+    "sealed-test custody is not verified"
+  ],
+  "classifier_status": "CLASSIFIER_NOT_TRAINED",
+  "counts": {
+    "acquired": 20,
+    "eligible": 0,
+    "ineligible": 0,
+    "not_assessed": 980,
+    "outstanding": 980,
+    "pending": 19,
+    "proposed": 1000,
+    "provenance_not_verified": 999,
+    "provenance_rejected": 0,
+    "provenance_review_required": 1,
+    "provenance_verified": 0,
+    "quarantined": 1
+  },
+  "counts_by_partition": {
+    "test": {
+      "acquired": 0,
+      "eligible": 0,
+      "not_assessed": 200,
+      "pending": 0,
+      "proposed": 200,
+      "provenance_verified": 0,
+      "quarantined": 0
+    },
+    "train": {
+      "acquired": 20,
+      "eligible": 0,
+      "not_assessed": 580,
+      "pending": 19,
+      "proposed": 600,
+      "provenance_verified": 0,
+      "quarantined": 1
+    },
+    "validation": {
+      "acquired": 0,
+      "eligible": 0,
+      "not_assessed": 200,
+      "pending": 0,
+      "proposed": 200,
+      "provenance_verified": 0,
+      "quarantined": 0
+    }
+  },
+  "evaluation_protocol": {
+    "incomplete": 8,
+    "kmer_baseline_retained": true,
+    "requirements": 8,
+    "sealed_test_outcomes_accessed": false
+  },
+  "feature_contract": {
+    "required_closure_items": [
+      "FC-01",
+      "FC-04",
+      "FC-05",
+      "FC-06",
+      "FC-07",
+      "FC-09"
+    ],
+    "specialist_review_recorded": false,
+    "unresolved_count": 6,
+    "unresolved_items": [
+      "FC-01",
+      "FC-04",
+      "FC-05",
+      "FC-06",
+      "FC-07",
+      "FC-09"
+    ]
+  },
+  "generated_at_utc": "2026-11-07T22:33:54.924992+00:00",
+  "input_evidence": {
+    "feature_register_version": "helixguard-feature-contract-closure-v1-open",
+    "ledger_version": "helixguard-eligibility-ledger-v1",
+    "manifest_path": "data/manifests/bacterial_cohort_proposed.csv",
+    "manifest_sha256": "192dab046d3a609e4bf68361af015392a55fa7d459f7e1f94f6e233109edbb8a"
+  },
+  "leakage": {
+    "homology_independence_established": false,
+    "independence_claim_permitted": false,
+    "known_taxonomy_intersections": [
+      "195",
+      "550",
+      "33038",
+      "40324",
+      "61645"
+    ],
+    "known_taxonomy_risk_count": 5,
+    "relationship_checks_open": 12
+  },
+  "metadata_reconciliation": {
+    "ani_categorical_status": {
+      "NOT_REPORTED": 23,
+      "below_threshold_match": 19,
+      "below_threshold_mismatch": 39,
+      "derived_species_match": 97,
+      "genus_match": 82,
+      "low_coverage": 14,
+      "mismatch": 34,
+      "species_match": 670,
+      "subspecies_match": 18,
+      "synonym_match": 4
+    },
+    "assembly_status": {
+      "current": 928,
+      "previous": 5,
+      "suppressed": 67
+    },
+    "cross_split_bioproject_groups": 32,
+    "cross_split_biosample_groups": 0,
+    "cross_split_ncbi_taxonomy_groups": 5,
+    "current_accession_version_differences": 12,
+    "duplicate_or_nonunit": 0,
+    "known_taxonomy_intersections": [
+      "195",
+      "550",
+      "33038",
+      "40324",
+      "61645"
+    ],
+    "matched_exact_accession_version": 1000,
+    "metadata_component_cross_split_groups": 0,
+    "requested": 1000,
+    "returned": 1000,
+    "review_flag_category_counts": {
+      "ANI_STATUS": 4,
+      "ASSEMBLY_STATUS": 2,
+      "CURRENT_ACCESSION_DIFFERS": 12,
+      "TAXONOMY_CHECK": 3
+    },
+    "review_queue": 148,
+    "taxonomy_check_status": {
+      "Failed": 29,
+      "Inconclusive": 46,
+      "NOT_REPORTED": 23,
+      "OK": 902
+    },
+    "unmatched": 0
+  },
+  "outcome_class": "A_GOVERNANCE_INFRASTRUCTURE_IMPLEMENTED_GATES_OUTSTANDING",
+  "overall_readiness": "PRETRAINING_READINESS_BLOCKED",
+  "pretraining_outcome": "PRETRAINING_READINESS_BLOCKED",
+  "privacy": {
+    "biological_classifier_integration": "BIOLOGICAL_CLASSIFIER_INTEGRATION_NOT_IMPLEMENTED",
+    "synthetic_ckks_status": "SYNTHETIC_CKKS_DEMONSTRATION_PASSED"
+  },
+  "review_workflows": {
+    "bioproject_decisions_completed": 0,
+    "bioproject_decisions_pending": 32,
+    "bioproject_groups": 32,
+    "decisions_requiring_reassessment": 0,
+    "feature_owner_decisions_completed": 0,
+    "feature_owner_decisions_pending": 6,
+    "feature_specialist_decisions_completed": 0,
+    "feature_specialist_decisions_pending": 6,
+    "metadata_cases": 148,
+    "metadata_decisions_completed": 0,
+    "metadata_decisions_pending": 148,
+    "provenance_decisions_completed": 0,
+    "provenance_decisions_pending": 1000,
+    "provenance_review_states": {
+      "NOT_REVIEWED": 999,
+      "REVIEW_REQUIRED": 1
+    },
+    "provenance_rows": 1000,
+    "relationship_decisions_completed": 0,
+    "source_terms_decisions_completed": 0,
+    "source_terms_decisions_pending": 1000,
+    "source_terms_rows": 1000,
+    "unresolved_relationship_entries": 38
+  },
+  "schema_version": "helixguard-pretraining-readiness-closure-v1",
+  "sealed_test": {
+    "acquired_records": 0,
+    "custody_status": "PROPOSED / NOT YET CUSTODY-VERIFIED",
+    "outcomes_accessed": false,
+    "proposed_records": 200
+  },
+  "sealed_test_custody": {
+    "access_events": 0,
+    "blocking_reason": "No actual custodian appointment or owner custody authorization exists.",
+    "custody_status": "PROPOSED_NOT_CUSTODY_VERIFIED",
+    "eligibility_ledger_sha256": "61e74519e0080a2cc847354c2c9ab4cc4040ddb8b881f6ffb1ad7030dc20c725",
+    "eligibility_ledger_version": "helixguard-eligibility-ledger-v1",
+    "evaluation_custodian": "NOT_APPOINTED",
+    "owner_authorization": "NOT_AVAILABLE",
+    "schema_version": "helixguard-sealed-test-custody-status-v1",
+    "sealed_test_manifest_sha256": "bbfbe175aaef9f88b977ccdace4f8b1323703ddadd3262e85faddf6ce2c2a2c0",
+    "sealed_test_record_count": 200,
+    "test_outcomes_accessed": false
+  }
+}

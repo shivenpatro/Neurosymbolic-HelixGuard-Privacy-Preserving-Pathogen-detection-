@@ -1,0 +1,13 @@
+left_accession,left_split,right_accession,right_split,estimated_ani,max_containment,related_ge_0_95,high_risk_near_identity,same_biosample,same_strain_text
+GCF_008580945.1,train,GCF_016106645.1,validation,0.96379069,0.31876051,True,False,False,False
+GCF_000218365.1,validation,GCF_001185845.1,test,0.97648546,0.47823262,True,False,False,False
+GCF_000218365.1,validation,GCF_003464445.1,test,0.97886673,0.51573968,True,False,False,False
+GCF_000218365.1,validation,GCF_018785775.1,test,0.97926595,0.52230028,True,False,False,False
+GCF_003435205.1,validation,GCF_003464445.1,test,0.95280956,0.22345458,True,False,False,False
+GCF_003435205.1,validation,GCF_018785775.1,test,0.95454199,0.23639928,True,False,False,False
+GCF_007341395.1,validation,GCF_001185845.1,test,0.95261712,0.22205978,True,False,False,False
+GCF_007341395.1,validation,GCF_003464445.1,test,0.95739784,0.25933779,True,False,False,False
+GCF_007341395.1,validation,GCF_018785775.1,test,0.95428560,0.23443882,True,False,False,False
+GCF_015552185.1,validation,GCF_001185845.1,test,0.95813438,0.26559454,True,False,False,False
+GCF_015552185.1,validation,GCF_003464445.1,test,0.96020390,0.28396673,True,False,False,False
+GCF_015552185.1,validation,GCF_018785775.1,test,0.96235471,0.30436203,True,False,False,False

@@ -1,0 +1,6 @@
+# HelixGuard Phase 3I CKKS environment lock
+# Python 3.11.x, Windows x64; install with --require-hashes and binary wheels only.
+numpy==2.4.6 \
+    --hash=sha256:1e254a00cdf42b1e4d5b3d68d33af63268d41340d8885df2ab6470f2e1500147
+tenseal==0.3.18 \
+    --hash=sha256:5d04d777f030f6d0c02efac1bae548e04f60e1b5b2a83b60a8b257f12bc9c6a8

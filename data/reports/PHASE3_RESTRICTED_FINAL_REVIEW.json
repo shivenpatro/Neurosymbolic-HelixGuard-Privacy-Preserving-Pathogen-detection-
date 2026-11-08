@@ -1,0 +1,93 @@
+{
+  "status": "COMPLETE_RESTRICTED_SOFTWARE_AUDIT_WITH_DOCUMENTED_PARSER_LIMITATION",
+  "created_at_utc": "2026-11-06T08:00:03.472980+00:00",
+  "commands": [
+    {
+      "command": [
+        "python",
+        "-B",
+        "-c",
+        "import ast,pathlib; paths=['docs/data/phase3_restricted_audit.py','docs/data/phase3a_fasta_qc.py','docs/data/test_phase3a_fasta_qc.py','docs/data/phase3a_pilot.py']; [ast.parse(pathlib.Path(p).read_text(encoding='utf-8')) for p in paths]; print('FOUR_REVIEWED_FILES_AST_PARSE_PASS')"
+      ],
+      "display_command": "python -B -c \"import ast,pathlib; paths=['docs/data/phase3_restricted_audit.py','docs/data/phase3a_fasta_qc.py','docs/data/test_phase3a_fasta_qc.py','docs/data/phase3a_pilot.py']; [ast.parse(pathlib.Path(p).read_text(encoding='utf-8')) for p in paths]; print('FOUR_REVIEWED_FILES_AST_PARSE_PASS')\"",
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "python",
+        "-B",
+        "docs/data/phase3_restricted_audit.py"
+      ],
+      "exit_code": 1,
+      "checks_passed": 43,
+      "checks_total": 45,
+      "errors": "Two test-harness KeyError(longest_N_run), per-contig vs top-level lookup"
+    },
+    {
+      "command": [
+        "python",
+        "-B",
+        "docs/data/phase3_restricted_audit_v2.py"
+      ],
+      "exit_code": 0,
+      "checks_passed": 45,
+      "checks_total": 45,
+      "parser_code_changed": false
+    }
+  ],
+  "orchestration_note": "One preparatory JavaScript expression failed to parse before any shell call or file mutation; corrected expression then executed successfully.",
+  "base_report_append_only_correction_pointers": [
+    {
+      "path": "D:\\complete CSE\\projects\\capstone-final\\data\\reports\\PHASE3A_METADATA_AND_CODE_AUDIT.md",
+      "original_bytes": 8045,
+      "original_sha256": "da44271f525dfddb7e1df7919ed7034560aaf8977fc5996e088a6a838ffb2f7f",
+      "original_prefix_preserved": true,
+      "after_sha256": "18df2a55a325e6024340b24e03420d89e1cef8063729f314bd795212855ac28d"
+    },
+    {
+      "path": "D:\\complete CSE\\projects\\capstone-final\\data\\reports\\PHASE3B_SYNTHETIC_FASTA_QC_REPORT.md",
+      "original_bytes": 7168,
+      "original_sha256": "88f30ae01d61ab6d240cf7e6de8606015434aeb5634c75d3249a231d5a4c1c84",
+      "original_prefix_preserved": true,
+      "after_sha256": "8fbcd6210006348d4d2c30ff4b21036877d8ef36961e3c3fc80e53f3133839cf"
+    }
+  ],
+  "initial_failed_results_sha256": "67796d00c5e56240d2ee9cfc2d893b5e73b44447f2aad3ad59cee22215f713fc",
+  "corrected_results_sha256": "5b21e47c1faf2893bb03725cf98a876188e3c17c4970708fbac32033faa6f6d8",
+  "original_pilot_manifest_sha256": "83ad69dffa7c64d7eeaba777e124d569281b8fb60c596fe866969ee7e536913f",
+  "original_proposed_manifest_sha256": "192dab046d3a609e4bf68361af015392a55fa7d459f7e1f94f6e233109edbb8a",
+  "original_code_hashes": {
+    "docs/data/phase3a_pilot.py": "5c5325ecc580a8d27b4be898eac09b7223b2d94421cf57716347779ceb2b612b",
+    "docs/data/phase3a_fasta_qc.py": "8c59451b787d2e2a061aef5907ebc7c206cbbdbf45f422bf5894b8123c9a109c",
+    "docs/data/test_phase3a_fasta_qc.py": "8bc99d7949179c44bcfeb607884b82dee20cb944e5d5dd138dacc7e1877b7452"
+  },
+  "prior_files_preserved": "Byte-identical except authorized state appends and append-only Markdown correction pointers; all old prefixes verified",
+  "state_previous_prefix_preserved": true,
+  "no_external_requests_or_sequence_file_access": true,
+  "biological_validation_performed": false,
+  "synthetic_substitution_for_biological_training_or_evaluation": false,
+  "real_acquisition_status": "PENDING_APPROPRIATE_RESEARCH_ACCESS_AUTHORIZATION_AND_APPLICABLE_RESTRICTIONS",
+  "objective_or_architecture_changed": false,
+  "new_files": [
+    "docs/data/phase3_restricted_audit.py",
+    "docs/data/phase3_restricted_audit_v2.py",
+    "data/reports/PHASE3A_METADATA_AND_CODE_AUDIT.md",
+    "data/reports/PHASE3B_SYNTHETIC_FASTA_QC_REPORT.md",
+    "data/reports/PHASE3_SYNTHETIC_TEST_RESULTS.json",
+    "data/reports/PHASE3A_METADATA_AND_CODE_AUDIT_v2.md",
+    "data/reports/PHASE3B_SYNTHETIC_FASTA_QC_REPORT_v2.md",
+    "data/reports/PHASE3_SYNTHETIC_TEST_RESULTS_v2.json",
+    "data/reports/PHASE3_RESTRICTED_FINAL_REVIEW.json"
+  ],
+  "updated_existing_files": [
+    "PROJECT_STATE.md"
+  ],
+  "generated_test_only_directories": [
+    "D:\\complete CSE\\projects\\capstone-final\\.cache\\SYNTHETIC_TEST_DATA\\phase3_47a473d4f801419f98578fee00f3de55",
+    "D:\\complete CSE\\projects\\capstone-final\\.cache\\SYNTHETIC_TEST_DATA\\phase3_88957ff656474b82a9770e50fa7424f0"
+  ],
+  "synthetic_fixtures_per_run": {
+    "new_explicit_cases": 24,
+    "retained_files_from_original_six_unittests": 10
+  }
+}

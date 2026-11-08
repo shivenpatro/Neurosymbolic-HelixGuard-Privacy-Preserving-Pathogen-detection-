@@ -1,0 +1,16 @@
+{
+  "bootstrap_samples": null,
+  "class_weight": "",
+  "confidence_level": null,
+  "device": "cuda",
+  "experiment_id": "",
+  "l2_candidates": [],
+  "learning_rate": null,
+  "max_iterations": null,
+  "optimizer": "ADAM",
+  "schema_version": "helixguard-linear-training-config-v1",
+  "seed": null,
+  "selection_metric": "",
+  "standardize": null,
+  "threshold_candidates": []
+}
