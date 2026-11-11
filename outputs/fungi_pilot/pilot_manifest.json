@@ -1,0 +1,12 @@
+{
+  "status": "EXPLORATORY_NOT_FOR_APP",
+  "domain": "fungi",
+  "encoder": "frozen DNABERT-S (no LoRA adapter)",
+  "encoder_revision": "00e47f96cdea35e4b6f5df89e5419cbe47d490c6",
+  "head": "class-balanced ridge linear classifier, lambda=1.0, scores >= 0 are positive",
+  "head_sha256": "8d94dd1aad0316a3217e1063bdd254104dc2c4719610922e5c97e0557fb4d7db",
+  "genomes": 52,
+  "seed": 20261112,
+  "created_utc": "2026-11-11T20:10:04Z",
+  "note": "Not integrated in the application, router or any release. Metrics are cross-validated estimates on a small weak-label set."
+}

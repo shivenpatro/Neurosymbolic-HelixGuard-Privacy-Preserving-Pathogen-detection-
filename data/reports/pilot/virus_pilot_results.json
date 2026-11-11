@@ -1,0 +1,296 @@
+{
+  "domain": "virus",
+  "status": "EXPLORATORY_NOT_FOR_APP",
+  "min_clean_bases": 2000,
+  "run_kind": "primary (threshold fixed in advance)",
+  "genomes": 384,
+  "positives": 155,
+  "negatives": 229,
+  "groups": 79,
+  "requested": 400,
+  "label_manifest": "data\\manifests\\pilot\\virus_pilot_manifest.csv",
+  "label_manifest_sha256": "0b5c898d1961a664edafe9f50c6a218a95c2beb0da1bfed3e86e446af8734e52",
+  "evaluations": {
+    "dnabert_s": {
+      "all": {
+        "unseen_group": {
+          "n": 384,
+          "positives": 155,
+          "auroc": 0.5901958022256656,
+          "auprc": 0.47277868730437933,
+          "sensitivity": 0.535483870967742,
+          "specificity": 0.5545851528384279,
+          "macro_f1": 0.5408466190214405,
+          "mcc": 0.08843957433174995,
+          "auroc_ci95_group_bootstrap": [
+            0.5162892306410402,
+            0.6608925312635378
+          ]
+        },
+        "random_folds": {
+          "n": 384,
+          "positives": 155,
+          "auroc": 0.7013663896323425,
+          "auprc": 0.579587401163073,
+          "sensitivity": 0.7225806451612903,
+          "specificity": 0.5545851528384279,
+          "macro_f1": 0.6218187745787231,
+          "mcc": 0.27377379783000333,
+          "auroc_ci95_group_bootstrap": [
+            0.623883997573787,
+            0.7652502609329409
+          ]
+        }
+      },
+      "human_vs_hard_negatives(vertebrate hosts)": {
+        "unseen_group": {
+          "n": 307,
+          "positives": 155,
+          "auroc": 0.546943972835314,
+          "auprc": 0.5368573406135542,
+          "sensitivity": 0.535483870967742,
+          "specificity": 0.4934210526315789,
+          "macro_f1": 0.5143281838934013,
+          "mcc": 0.028929492174601626,
+          "auroc_ci95_group_bootstrap": [
+            0.471642391428116,
+            0.6061848074134325
+          ]
+        },
+        "random_folds": {
+          "n": 307,
+          "positives": 155,
+          "auroc": 0.6345076400679117,
+          "auprc": 0.615365890840132,
+          "sensitivity": 0.7225806451612903,
+          "specificity": 0.4407894736842105,
+          "macro_f1": 0.5739070090215128,
+          "mcc": 0.170345557672488,
+          "auroc_ci95_group_bootstrap": [
+            0.5385677626137304,
+            0.7087130450280987
+          ]
+        }
+      },
+      "human_vs_easy_negatives(non-vertebrate hosts)": {
+        "unseen_group": {
+          "n": 232,
+          "positives": 155,
+          "auroc": 0.6755760368663595,
+          "auprc": 0.8022695836720553,
+          "sensitivity": 0.535483870967742,
+          "specificity": 0.6753246753246753,
+          "macro_f1": 0.5742958212738589,
+          "mcc": 0.19901082715357973,
+          "auroc_ci95_group_bootstrap": [
+            0.5667516219988482,
+            0.7670254893022959
+          ]
+        },
+        "random_folds": {
+          "n": 232,
+          "positives": 155,
+          "auroc": 0.8333472978634269,
+          "auprc": 0.9011499445863489,
+          "sensitivity": 0.7225806451612903,
+          "specificity": 0.7792207792207793,
+          "macro_f1": 0.727699530516432,
+          "mcc": 0.475586626671704,
+          "auroc_ci95_group_bootstrap": [
+            0.7460530215220884,
+            0.8952163667965886
+          ]
+        }
+      }
+    },
+    "kmer4_baseline": {
+      "all": {
+        "unseen_group": {
+          "n": 384,
+          "positives": 155,
+          "auroc": 0.6491618537822228,
+          "auprc": 0.5182549172115072,
+          "sensitivity": 0.5225806451612903,
+          "specificity": 0.6331877729257642,
+          "macro_f1": 0.5767857142857142,
+          "mcc": 0.15438282019376037,
+          "auroc_ci95_group_bootstrap": [
+            0.5881870008306704,
+            0.7085559150957084
+          ]
+        },
+        "random_folds": {
+          "n": 384,
+          "positives": 155,
+          "auroc": 0.7377095365544443,
+          "auprc": 0.6046874784212791,
+          "sensitivity": 0.7225806451612903,
+          "specificity": 0.6419213973799127,
+          "macro_f1": 0.6717522276398302,
+          "mcc": 0.3576892525185568,
+          "auroc_ci95_group_bootstrap": [
+            0.6682406775032645,
+            0.7951518918039521
+          ]
+        }
+      },
+      "human_vs_hard_negatives(vertebrate hosts)": {
+        "unseen_group": {
+          "n": 307,
+          "positives": 155,
+          "auroc": 0.5741086587436333,
+          "auprc": 0.5645350194292036,
+          "sensitivity": 0.5225806451612903,
+          "specificity": 0.5526315789473685,
+          "macro_f1": 0.5374151103565366,
+          "mcc": 0.07524097190734204,
+          "auroc_ci95_group_bootstrap": [
+            0.49998878038617545,
+            0.6415047164798688
+          ]
+        },
+        "random_folds": {
+          "n": 307,
+          "positives": 155,
+          "auroc": 0.6674448217317487,
+          "auprc": 0.6392502690522476,
+          "sensitivity": 0.7225806451612903,
+          "specificity": 0.5263157894736842,
+          "macro_f1": 0.6212925717350495,
+          "mcc": 0.25394803187681864,
+          "auroc_ci95_group_bootstrap": [
+            0.5940774626584907,
+            0.737166682035739
+          ]
+        }
+      },
+      "human_vs_easy_negatives(non-vertebrate hosts)": {
+        "unseen_group": {
+          "n": 232,
+          "positives": 155,
+          "auroc": 0.797318810222036,
+          "auprc": 0.8588112930689432,
+          "sensitivity": 0.5225806451612903,
+          "specificity": 0.7922077922077922,
+          "macro_f1": 0.6091644204851752,
+          "mcc": 0.30052266538313516,
+          "auroc_ci95_group_bootstrap": [
+            0.714461745617143,
+            0.8707030087637614
+          ]
+        },
+        "random_folds": {
+          "n": 232,
+          "positives": 155,
+          "auroc": 0.8764139086719732,
+          "auprc": 0.9129767280132668,
+          "sensitivity": 0.7225806451612903,
+          "specificity": 0.8701298701298701,
+          "macro_f1": 0.7626209000173749,
+          "mcc": 0.558955953062679,
+          "auroc_ci95_group_bootstrap": [
+            0.7959092027291921,
+            0.9321747328675116
+          ]
+        }
+      }
+    },
+    "gc_only_baseline": {
+      "all": {
+        "unseen_group": {
+          "n": 384,
+          "positives": 155,
+          "auroc": 0.5299901394562615,
+          "auprc": 0.4336204067196404,
+          "sensitivity": 0.5548387096774193,
+          "specificity": 0.4847161572052402,
+          "macro_f1": 0.5109479605805314,
+          "mcc": 0.03888948404187004,
+          "auroc_ci95_group_bootstrap": [
+            0.4397000712528113,
+            0.6187098241070971
+          ]
+        },
+        "random_folds": {
+          "n": 384,
+          "positives": 155,
+          "auroc": 0.5455416255810678,
+          "auprc": 0.4551802649882797,
+          "sensitivity": 0.5548387096774193,
+          "specificity": 0.48034934497816595,
+          "macro_f1": 0.5084967320261438,
+          "mcc": 0.03460791234395415,
+          "auroc_ci95_group_bootstrap": [
+            0.45537977161817966,
+            0.6306868018624364
+          ]
+        }
+      },
+      "human_vs_hard_negatives(vertebrate hosts)": {
+        "unseen_group": {
+          "n": 307,
+          "positives": 155,
+          "auroc": 0.5616298811544992,
+          "auprc": 0.5500266411970992,
+          "sensitivity": 0.5548387096774193,
+          "specificity": 0.5526315789473685,
+          "macro_f1": 0.5537269881691337,
+          "mcc": 0.10746572735794682,
+          "auroc_ci95_group_bootstrap": [
+            0.4787426200989229,
+            0.6381350760795947
+          ]
+        },
+        "random_folds": {
+          "n": 307,
+          "positives": 155,
+          "auroc": 0.5756366723259763,
+          "auprc": 0.5656705262964111,
+          "sensitivity": 0.5548387096774193,
+          "specificity": 0.5460526315789473,
+          "macro_f1": 0.5504456706281833,
+          "mcc": 0.10089134125636673,
+          "auroc_ci95_group_bootstrap": [
+            0.48990345673718316,
+            0.6484734030605767
+          ]
+        }
+      },
+      "human_vs_easy_negatives(non-vertebrate hosts)": {
+        "unseen_group": {
+          "n": 232,
+          "positives": 155,
+          "auroc": 0.4675324675324675,
+          "auprc": 0.6702596790593609,
+          "sensitivity": 0.5548387096774193,
+          "specificity": 0.35064935064935066,
+          "macro_f1": 0.4516020102099597,
+          "mcc": -0.09036345285276519,
+          "auroc_ci95_group_bootstrap": [
+            0.3411875929855369,
+            0.6039382825419325
+          ]
+        },
+        "random_folds": {
+          "n": 232,
+          "positives": 155,
+          "auroc": 0.4861332216170926,
+          "auprc": 0.6984892688278473,
+          "sensitivity": 0.5548387096774193,
+          "specificity": 0.35064935064935066,
+          "macro_f1": 0.4516020102099597,
+          "mcc": -0.09036345285276519,
+          "auroc_ci95_group_bootstrap": [
+            0.3563123681685982,
+            0.6236334714479838
+          ]
+        }
+      }
+    }
+  },
+  "permutation_null_unseen_group_auroc": {
+    "mean": 0.49332483019024986,
+    "p95": 0.6102594764186974,
+    "runs": 20
+  }
+}

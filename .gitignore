@@ -112,3 +112,11 @@ paper/build*.log
 # local; track only the typed events, mappings and hashes derived from it.
 data/evidence/source_packages/GCF_002242285.1_annotation/
 data/evidence/source_packages/GCF_002242285.1_annotation.zip
+
+# Exploratory virus/fungi pilot: keep small manifests and reports; genomes and caches stay local
+!outputs/virus_pilot/
+!outputs/fungi_pilot/
+outputs/virus_pilot/*
+outputs/fungi_pilot/*
+!outputs/virus_pilot/pilot_manifest.json
+!outputs/fungi_pilot/pilot_manifest.json

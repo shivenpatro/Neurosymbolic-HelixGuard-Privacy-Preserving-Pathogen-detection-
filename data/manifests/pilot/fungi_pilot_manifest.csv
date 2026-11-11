@@ -1,0 +1,54 @@
+species,genus,label,label_basis,accession
+Cryptococcus neoformans,Cryptococcus,1,WHO critical,GCF_000149245.1
+Candidozyma auris,Candidozyma,1,WHO critical,GCF_003013715.1
+Aspergillus fumigatus,Aspergillus,1,WHO critical,GCF_000002655.1
+Candida albicans,Candida,1,WHO critical,GCF_000182965.3
+Nakaseomyces glabratus,Nakaseomyces,1,WHO high,GCF_010111755.1
+Histoplasma capsulatum,Histoplasma,1,WHO high,GCF_000150115.1
+Rhizopus delemar,Rhizopus,1,WHO high (Mucorales),GCF_000149305.1
+Fusarium solani,Fusarium,1,WHO high (Fusarium),GCF_023522795.1
+Candida tropicalis,Candida,1,WHO high,GCF_000006335.3
+Candida parapsilosis,Candida,1,WHO high,GCF_000182765.1
+Cryptococcus gattii,Cryptococcus,1,WHO medium,GCF_000185945.1
+Coccidioides immitis,Coccidioides,1,WHO medium,GCF_000149335.2
+Pichia kudriavzeveii,Pichia,1,WHO medium,
+Talaromyces marneffei,Talaromyces,1,WHO medium,GCF_009556855.1
+Pneumocystis jirovecii,Pneumocystis,1,WHO medium,GCF_001477535.1
+Paracoccidioides brasiliensis,Paracoccidioides,1,WHO medium,GCF_000150735.1
+Scedosporium apiospermum,Scedosporium,1,WHO medium,GCF_000732125.1
+Aspergillus flavus,Aspergillus,1,established,GCF_009017415.1
+Aspergillus terreus,Aspergillus,1,established,GCF_000149615.1
+Blastomyces dermatitidis,Blastomyces,1,established,GCF_000003525.1
+Trichophyton rubrum,Trichophyton,1,established dermatophyte,GCF_000151425.1
+Microsporum canis,Microsporum,1,established dermatophyte,GCF_000151145.1
+Sporothrix schenckii,Sporothrix,1,established,GCF_000961545.1
+Candida dubliniensis,Candida,1,established,GCF_000026945.1
+Candida orthopsilosis,Candida,1,established,GCF_000315875.1
+Saccharomyces cerevisiae,Saccharomyces,0,not an established human pathogen,GCF_000146045.2
+Schizosaccharomyces pombe,Schizosaccharomyces,0,not an established human pathogen,GCF_000002945.2
+Neurospora crassa,Neurospora,0,not an established human pathogen,GCF_000182925.2
+Kluyveromyces lactis,Kluyveromyces,0,not an established human pathogen,GCF_000002515.2
+Yarrowia lipolytica,Yarrowia,0,not an established human pathogen,GCF_001761485.1
+Komagataella phaffii,Komagataella,0,not an established human pathogen,GCF_000027005.1
+Eremothecium gossypii,Eremothecium,0,not an established human pathogen,GCF_000091025.4
+Trichoderma reesei,Trichoderma,0,not an established human pathogen,GCF_000167675.1
+Aspergillus niger,Aspergillus,0,not an established human pathogen,GCF_000002855.4
+Aspergillus oryzae,Aspergillus,0,not an established human pathogen,GCF_000184455.2
+Penicillium chrysogenum,Penicillium,0,not an established human pathogen,GCF_028827035.1
+Podospora anserina,Podospora,0,not an established human pathogen,GCF_000226545.1
+Chaetomium globosum,Chaetomium,0,not an established human pathogen,GCF_000143365.1
+Pyricularia oryzae,Pyricularia,0,not an established human pathogen,GCF_000002495.2
+Ustilago maydis,Ustilago,0,not an established human pathogen,GCF_000328475.2
+Zymoseptoria tritici,Zymoseptoria,0,not an established human pathogen,GCF_000219625.1
+Botrytis cinerea,Botrytis,0,not an established human pathogen,GCF_000143535.2
+Sclerotinia sclerotiorum,Sclerotinia,0,not an established human pathogen,GCF_000146945.2
+Agaricus bisporus,Agaricus,0,not an established human pathogen,GCF_000300575.1
+Coprinopsis cinerea,Coprinopsis,0,not an established human pathogen,GCF_000182895.1
+Laccaria bicolor,Laccaria,0,not an established human pathogen,GCF_000143565.1
+Phanerochaete chrysosporium,Phanerochaete,0,not an established human pathogen,GCA_001910725.1
+Scheffersomyces stipitis,Scheffersomyces,0,not an established human pathogen,GCF_000209165.1
+Debaryomyces hansenii,Debaryomyces,0,not an established human pathogen,GCF_000006445.2
+Rhizophagus irregularis,Rhizophagus,0,not an established human pathogen,GCF_026210795.1
+Fusarium graminearum,Fusarium,0,not an established human pathogen,GCF_000240135.3
+Verticillium dahliae,Verticillium,0,not an established human pathogen,GCF_000150675.1
+Tuber melanosporum,Tuber,0,not an established human pathogen,GCF_000151645.1
