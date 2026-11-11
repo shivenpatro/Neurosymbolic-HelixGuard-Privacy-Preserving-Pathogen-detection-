@@ -126,7 +126,7 @@
         "trace": {"type": "array", "items": {"type": "object"}}, "comparators": {"type": "object"}
       }
     },
-    "disposition": {"enum": ["EVIDENCE_ALIGNED_RESEARCH_SCREEN_REVIEW", "CONFLICT_REVIEW", "INCOMPLETE_EVIDENCE_REVIEW", "PRIVACY_FAILURE_NO_RESULT", "DISABLED_ROUTE_NO_RESULT", "UNSUPPORTED_ROUTE_NO_RESULT", "INPUT_NOT_SUPPORTED_NO_RESULT"]},
+    "disposition": {"enum": ["EVIDENCE_ALIGNED_RESEARCH_SCREEN_REVIEW", "CONFLICT_REVIEW", "INCOMPLETE_EVIDENCE_REVIEW", "PRIVACY_FAILURE_NO_RESULT", "DISABLED_ROUTE_NO_RESULT", "UNSUPPORTED_ROUTE_NO_RESULT", "INPUT_NOT_SUPPORTED_NO_RESULT", "NEURAL_UNCERTAIN_EVIDENCE_COMPLETE_REVIEW"]},
     "requires_review": {"const": true},
     "limitations": {"type": "array", "minItems": 5, "items": {"type": "string", "minLength": 1}},
     "artifact_hashes": {"type": "object", "minProperties": 1, "additionalProperties": {"$ref": "#/$defs/sha256"}}

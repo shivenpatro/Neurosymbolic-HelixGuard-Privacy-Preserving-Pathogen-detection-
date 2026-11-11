@@ -92,3 +92,41 @@ def assess(probability: float, head_disagreement: float, nearest_containment: fl
         "familiarity": {"band": band, "nearest_training_containment": nearest_containment},
         "confidence": confidence_tier(probability, head_disagreement, policy, band), "requires_review": True,
     }
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Neuro-symbolic reconciliation.  Two independent channels meet here:
+#   neural channel   -> the three-way screening lean from the calibrated probability (never modified below)
+#   symbolic channel -> the hierarchical verifier status for the supplied gene-annotation evidence
+# The result is a REVIEW DISPOSITION.  By design neither channel overrides the other: the verdict string and the
+# probability pass through unchanged, and the evidence is never used as a label.
+# ---------------------------------------------------------------------------------------------------------------
+PDA_COMPLETE = "FORMALLY_COMPLETE"
+PDA_INVALID = frozenset({"VIOLATION", "CONFLICT"})
+
+D_ALIGNED = "EVIDENCE_ALIGNED_RESEARCH_SCREEN_REVIEW"
+D_CONFLICT = "CONFLICT_REVIEW"
+D_INCOMPLETE = "INCOMPLETE_EVIDENCE_REVIEW"
+D_UNCERTAIN_COMPLETE = "NEURAL_UNCERTAIN_EVIDENCE_COMPLETE_REVIEW"
+
+DISPOSITION_MEANING = {
+    D_ALIGNED: "Neural lean is positive and the supplied gene evidence forms a complete, valid mechanism hierarchy. "
+               "The two channels agree; expert review is still required.",
+    D_CONFLICT: "The channels disagree or the evidence is unusable: either the neural lean is negative while the "
+                "mechanism hierarchy is complete, or the verifier found a violation or contradiction in the evidence.",
+    D_INCOMPLETE: "No complete, valid evidence hierarchy was supplied, so only the neural lean is available.",
+    D_UNCERTAIN_COMPLETE: "The neural lean is uncertain while the supplied evidence forms a complete, valid mechanism "
+                          "hierarchy. The evidence is reported but does not resolve the uncertainty.",
+}
+
+
+def reconcile_disposition(verdict_label: str, pda_status: str) -> str:
+    """Map (neural lean, verifier status) to a review disposition.  Pure and total over the known inputs."""
+    if verdict_label not in {VERDICT_LIKELY, VERDICT_UNLIKELY, VERDICT_UNCERTAIN}:
+        raise ValueError(f"unsupported verdict for reconciliation: {verdict_label}")
+    if pda_status in PDA_INVALID:
+        return D_CONFLICT
+    if pda_status == PDA_COMPLETE:
+        return {VERDICT_LIKELY: D_ALIGNED, VERDICT_UNLIKELY: D_CONFLICT,
+                VERDICT_UNCERTAIN: D_UNCERTAIN_COMPLETE}[verdict_label]
+    return D_INCOMPLETE
