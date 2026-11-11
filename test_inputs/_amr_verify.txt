@@ -1,0 +1,8 @@
+{
+  "status": 200,
+  "verdict": "PATHOGEN_CAPACITY_UNCERTAIN",
+  "disposition": "INCOMPLETE_EVIDENCE_REVIEW",
+  "evidence_status": "SOURCE_BOUND_COMPLETE",
+  "events": 10,
+  "pda_status": "FORMALLY_COMPLETE"
+}

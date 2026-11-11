@@ -1,0 +1,737 @@
+{
+  "base": "http://127.0.0.1:4173",
+  "passed": 36,
+  "failed": 0,
+  "results": [
+    {
+      "test": "static /",
+      "pass": true,
+      "status": 200,
+      "bytes": 34572
+    },
+    {
+      "test": "static /app.js",
+      "pass": true,
+      "status": 200,
+      "bytes": 37167
+    },
+    {
+      "test": "static /styles.css",
+      "pass": true,
+      "status": 200,
+      "bytes": 37407
+    },
+    {
+      "test": "api health",
+      "pass": true,
+      "status": 200,
+      "body": {
+        "bind_scope": "LOOPBACK_ONLY",
+        "external_network_required": false,
+        "read_only": true,
+        "schema_version": "helixguard-local-health-v1",
+        "status": "OK"
+      }
+    },
+    {
+      "test": "security headers present",
+      "pass": true,
+      "headers": {
+        "Content-Security-Policy": "default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' data:; font-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+        "Referrer-Policy": "no-referrer",
+        "Cache-Control": "no-store"
+      }
+    },
+    {
+      "test": "api /api/project-status",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "test": "api /api/capstone-results",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "test": "api /api/privacy-status",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "test": "api /api/project-limitations",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "test": "v2 genome GCF_001319605.1 (Yersinia, label=Pathogenic, role=calibration_seen)",
+      "pass": true,
+      "status": 200,
+      "seconds": 35.4,
+      "summary": {
+        "verdict": "PATHOGEN_CAPACITY_LIKELY",
+        "disposition": "INCOMPLETE_EVIDENCE_REVIEW",
+        "requires_review": true,
+        "confidence": {
+          "familiarity_band": "FAMILIAR",
+          "policy_is_exploratory": true,
+          "policy_note": "tier cut-offs use an error cap of 15%, chosen after the 10% rule found no valid setting; development data only",
+          "policy_status": "POLICY_FROZEN",
+          "reason": "probability is decisive, the 20 uncertainty heads agree, and the genome is familiar",
+          "tier": "HIGH"
+        },
+        "familiarity": {
+          "band": "FAMILIAR",
+          "nearest_training_accession": "GCF_001047675.1",
+          "nearest_training_containment": 0.06797090544268874,
+          "nearest_training_genus": "Yersinia"
+        },
+        "model": {
+          "bundle_sha256": "c4518a0502d8a475d5ca00608f5fb724dabc54aa2c9bed653be7945f8993d307",
+          "bundle_version": "helixguard-v2-head-bundle-1",
+          "calibrated_probability": 0.6260135672056784,
+          "calibrator_method": "TEMPERATURE_SCALING",
+          "head_count": 21,
+          "operating_decision": "ABOVE_OPERATING_THRESHOLD",
+          "operating_threshold": 0.35,
+          "raw_logit": 0.9359819870157833,
+          "raw_probability": 0.7182873234755779,
+          "release_id": "helixguard-v2-release-v1",
+          "status": "AVAILABLE"
+        },
+        "input_guard": {
+          "clean_bases": 4681390,
+          "reason": "within the trained size range",
+          "status": "OK",
+          "total_bases": 4682140,
+          "usable": true,
+          "windows_available": 2393
+        },
+        "uncertainty": {
+          "heads_used": 20,
+          "interval_5_95": [
+            0.5057616862622452,
+            0.6378821824877025
+          ],
+          "semantics": "HEAD_BOOTSTRAP_DISAGREEMENT",
+          "status": "AVAILABLE",
+          "std": 0.04429862450769724,
+          "vote_agreement": 1.0
+        },
+        "ckks": {
+          "bundle_sha256": "c4518a0502d8a475d5ca00608f5fb724dabc54aa2c9bed653be7945f8993d307",
+          "bundle_version": "helixguard-v2-head-bundle-1",
+          "decision_agreement": true,
+          "fidelity_receipt_label": "BENCHMARK_ONLY_PLAINTEXT_COMPARISON",
+          "head_count": 21,
+          "max_abs_logit_error": 5.855215058581109e-06,
+          "mean_abs_logit_error": 5.568105763623826e-06,
+          "parameter_id": "ckks-p8192-b60-40-40-60-scale2p40-v1",
+          "plaintext_score_used_for_result": false,
+          "server_decryption_attempt": "REJECTED_NO_SECRET_KEY",
+          "server_secret_key_present": false,
+          "status": "SUCCESS",
+          "within_tolerance": true
+        },
+        "pda_status": "INCOMPLETE",
+        "evidence_status": "INCOMPLETE"
+      }
+    },
+    {
+      "test": "v2 genome GCF_018784695.1 (Eubacterium, label=Pathogenic, role=calibration_seen)",
+      "pass": true,
+      "status": 200,
+      "seconds": 4.6,
+      "summary": {
+        "verdict": "PATHOGEN_CAPACITY_UNLIKELY",
+        "disposition": "INCOMPLETE_EVIDENCE_REVIEW",
+        "requires_review": true,
+        "confidence": {
+          "familiarity_band": "DISTANT",
+          "policy_is_exploratory": true,
+          "policy_note": "tier cut-offs use an error cap of 15%, chosen after the 10% rule found no valid setting; development data only",
+          "policy_status": "POLICY_FROZEN",
+          "reason": "probability is decisive and the heads agree, but the genome is only distantly related to the training genomes",
+          "tier": "MEDIUM"
+        },
+        "familiarity": {
+          "band": "DISTANT",
+          "nearest_training_accession": "GCF_003479405.1",
+          "nearest_training_containment": 0.012749827705031013,
+          "nearest_training_genus": "Eubacterium"
+        },
+        "model": {
+          "bundle_sha256": "c4518a0502d8a475d5ca00608f5fb724dabc54aa2c9bed653be7945f8993d307",
+          "bundle_version": "helixguard-v2-head-bundle-1",
+          "calibrated_probability": 0.14877465227045036,
+          "calibrator_method": "TEMPERATURE_SCALING",
+          "head_count": 21,
+          "operating_decision": "BELOW_OPERATING_THRESHOLD",
+          "operating_threshold": 0.35,
+          "raw_logit": -3.169121804348252,
+          "raw_probability": 0.04034440256648897,
+          "release_id": "helixguard-v2-release-v1",
+          "status": "AVAILABLE"
+        },
+        "input_guard": {
+          "clean_bases": 2860410,
+          "reason": "within the trained size range",
+          "status": "OK",
+          "total_bases": 2863669,
+          "usable": true,
+          "windows_available": 1471
+        },
+        "uncertainty": {
+          "heads_used": 20,
+          "interval_5_95": [
+            0.18767113559519755,
+            0.2977371406890806
+          ],
+          "semantics": "HEAD_BOOTSTRAP_DISAGREEMENT",
+          "status": "AVAILABLE",
+          "std": 0.036889411129885454,
+          "vote_agreement": 1.0
+        },
+        "ckks": {
+          "bundle_sha256": "c4518a0502d8a475d5ca00608f5fb724dabc54aa2c9bed653be7945f8993d307",
+          "bundle_version": "helixguard-v2-head-bundle-1",
+          "decision_agreement": true,
+          "fidelity_receipt_label": "BENCHMARK_ONLY_PLAINTEXT_COMPARISON",
+          "head_count": 21,
+          "max_abs_logit_error": 2.081123302577481e-06,
+          "mean_abs_logit_error": 1.9140572034532997e-06,
+          "parameter_id": "ckks-p8192-b60-40-40-60-scale2p40-v1",
+          "plaintext_score_used_for_result": false,
+          "server_decryption_attempt": "REJECTED_NO_SECRET_KEY",
+          "server_secret_key_present": false,
+          "status": "SUCCESS",
+          "within_tolerance": true
+        },
+        "pda_status": "INCOMPLETE",
+        "evidence_status": "INCOMPLETE"
+      }
+    },
+    {
+      "test": "v2 genome GCF_003475605.1 (Collinsella, label=No Pathogenic, role=calibration_seen)",
+      "pass": true,
+      "status": 200,
+      "seconds": 4.4,
+      "summary": {
+        "verdict": "PATHOGEN_CAPACITY_UNCERTAIN",
+        "disposition": "INCOMPLETE_EVIDENCE_REVIEW",
+        "requires_review": true,
+        "confidence": {
+          "familiarity_band": "FAMILIAR",
+          "policy_is_exploratory": true,
+          "policy_note": "tier cut-offs use an error cap of 15%, chosen after the 10% rule found no valid setting; development data only",
+          "policy_status": "POLICY_FROZEN",
+          "reason": "borderline probability, head disagreement, or no accepting policy",
+          "tier": "LOW"
+        },
+        "familiarity": {
+          "band": "FAMILIAR",
+          "nearest_training_accession": "GCF_003436455.1",
+          "nearest_training_containment": 0.23284100781928757,
+          "nearest_training_genus": "Collinsella"
+        },
+        "model": {
+          "bundle_sha256": "c4518a0502d8a475d5ca00608f5fb724dabc54aa2c9bed653be7945f8993d307",
+          "bundle_version": "helixguard-v2-head-bundle-1",
+          "calibrated_probability": 0.20986919583116673,
+          "calibrator_method": "TEMPERATURE_SCALING",
+          "head_count": 21,
+          "operating_decision": "BELOW_OPERATING_THRESHOLD",
+          "operating_threshold": 0.35,
+          "raw_logit": -2.4086933728073663,
+          "raw_probability": 0.08251218098580032,
+          "release_id": "helixguard-v2-release-v1",
+          "status": "AVAILABLE"
+        },
+        "input_guard": {
+          "clean_bases": 2264656,
+          "reason": "within the trained size range",
+          "status": "OK",
+          "total_bases": 2266079,
+          "usable": true,
+          "windows_available": 1171
+        },
+        "uncertainty": {
+          "heads_used": 20,
+          "interval_5_95": [
+            0.10247866540136089,
+            0.17457550599744856
+          ],
+          "semantics": "HEAD_BOOTSTRAP_DISAGREEMENT",
+          "status": "AVAILABLE",
+          "std": 0.026775837642550124,
+          "vote_agreement": 1.0
+        },
+        "ckks": {
+          "bundle_sha256": "c4518a0502d8a475d5ca00608f5fb724dabc54aa2c9bed653be7945f8993d307",
+          "bundle_version": "helixguard-v2-head-bundle-1",
+          "decision_agreement": true,
+          "fidelity_receipt_label": "BENCHMARK_ONLY_PLAINTEXT_COMPARISON",
+          "head_count": 21,
+          "max_abs_logit_error": 4.696111105317868e-06,
+          "mean_abs_logit_error": 4.34421757119655e-06,
+          "parameter_id": "ckks-p8192-b60-40-40-60-scale2p40-v1",
+          "plaintext_score_used_for_result": false,
+          "server_decryption_attempt": "REJECTED_NO_SECRET_KEY",
+          "server_secret_key_present": false,
+          "status": "SUCCESS",
+          "within_tolerance": true
+        },
+        "pda_status": "INCOMPLETE",
+        "evidence_status": "INCOMPLETE"
+      }
+    },
+    {
+      "test": "v2 genome GCF_024172365.1 (Staphylococcus, label=No Pathogenic, role=calibration_seen)",
+      "pass": true,
+      "status": 200,
+      "seconds": 4.3,
+      "summary": {
+        "verdict": "PATHOGEN_CAPACITY_LIKELY",
+        "disposition": "INCOMPLETE_EVIDENCE_REVIEW",
+        "requires_review": true,
+        "confidence": {
+          "familiarity_band": "FAMILIAR",
+          "policy_is_exploratory": true,
+          "policy_note": "tier cut-offs use an error cap of 15%, chosen after the 10% rule found no valid setting; development data only",
+          "policy_status": "POLICY_FROZEN",
+          "reason": "probability is decisive, the 20 uncertainty heads agree, and the genome is familiar",
+          "tier": "HIGH"
+        },
+        "familiarity": {
+          "band": "FAMILIAR",
+          "nearest_training_accession": "GCF_001922405.1",
+          "nearest_training_containment": 0.15151515151515152,
+          "nearest_training_genus": "Staphylococcus"
+        },
+        "model": {
+          "bundle_sha256": "c4518a0502d8a475d5ca00608f5fb724dabc54aa2c9bed653be7945f8993d307",
+          "bundle_version": "helixguard-v2-head-bundle-1",
+          "calibrated_probability": 0.6844591817299679,
+          "calibrator_method": "TEMPERATURE_SCALING",
+          "head_count": 21,
+          "operating_decision": "ABOVE_OPERATING_THRESHOLD",
+          "operating_threshold": 0.35,
+          "raw_logit": 1.4069021478820138,
+          "raw_probability": 0.8032768711951987,
+          "release_id": "helixguard-v2-release-v1",
+          "status": "AVAILABLE"
+        },
+        "input_guard": {
+          "clean_bases": 2619298,
+          "reason": "within the trained size range",
+          "status": "OK",
+          "total_bases": 2619298,
+          "usable": true,
+          "windows_available": 1310
+        },
+        "uncertainty": {
+          "heads_used": 20,
+          "interval_5_95": [
+            0.43376293205700794,
+            0.4900320387273374
+          ],
+          "semantics": "HEAD_BOOTSTRAP_DISAGREEMENT",
+          "status": "AVAILABLE",
+          "std": 0.02095378745099404,
+          "vote_agreement": 1.0
+        },
+        "ckks": {
+          "bundle_sha256": "c4518a0502d8a475d5ca00608f5fb724dabc54aa2c9bed653be7945f8993d307",
+          "bundle_version": "helixguard-v2-head-bundle-1",
+          "decision_agreement": true,
+          "fidelity_receipt_label": "BENCHMARK_ONLY_PLAINTEXT_COMPARISON",
+          "head_count": 21,
+          "max_abs_logit_error": 1.7260067364383014e-06,
+          "mean_abs_logit_error": 1.4901535367294512e-06,
+          "parameter_id": "ckks-p8192-b60-40-40-60-scale2p40-v1",
+          "plaintext_score_used_for_result": false,
+          "server_decryption_attempt": "REJECTED_NO_SECRET_KEY",
+          "server_secret_key_present": false,
+          "status": "SUCCESS",
+          "within_tolerance": true
+        },
+        "pda_status": "INCOMPLETE",
+        "evidence_status": "INCOMPLETE"
+      }
+    },
+    {
+      "test": "v2 genome GCF_001073355.1 (Stenotrophomonas, label=Pathogenic, role=selection)",
+      "pass": true,
+      "status": 200,
+      "seconds": 4.9,
+      "summary": {
+        "verdict": "PATHOGEN_CAPACITY_LIKELY",
+        "disposition": "INCOMPLETE_EVIDENCE_REVIEW",
+        "requires_review": true,
+        "confidence": {
+          "familiarity_band": "DISTANT",
+          "policy_is_exploratory": true,
+          "policy_note": "tier cut-offs use an error cap of 15%, chosen after the 10% rule found no valid setting; development data only",
+          "policy_status": "POLICY_FROZEN",
+          "reason": "probability is decisive and the heads agree, but the genome is only distantly related to the training genomes",
+          "tier": "MEDIUM"
+        },
+        "familiarity": {
+          "band": "DISTANT",
+          "nearest_training_accession": "GCF_014982265.1",
+          "nearest_training_containment": 0.006191289496157131,
+          "nearest_training_genus": "Enterobacter"
+        },
+        "model": {
+          "bundle_sha256": "c4518a0502d8a475d5ca00608f5fb724dabc54aa2c9bed653be7945f8993d307",
+          "bundle_version": "helixguard-v2-head-bundle-1",
+          "calibrated_probability": 0.7027991590737027,
+          "calibrator_method": "TEMPERATURE_SCALING",
+          "head_count": 21,
+          "operating_decision": "ABOVE_OPERATING_THRESHOLD",
+          "operating_threshold": 0.35,
+          "raw_logit": 1.5637409221248952,
+          "raw_probability": 0.8268894957669017,
+          "release_id": "helixguard-v2-release-v1",
+          "status": "AVAILABLE"
+        },
+        "input_guard": {
+          "clean_bases": 4846031,
+          "reason": "within the trained size range",
+          "status": "OK",
+          "total_bases": 4851084,
+          "usable": true,
+          "windows_available": 2595
+        },
+        "uncertainty": {
+          "heads_used": 20,
+          "interval_5_95": [
+            0.18202049895334135,
+            0.38954692330764185
+          ],
+          "semantics": "HEAD_BOOTSTRAP_DISAGREEMENT",
+          "status": "AVAILABLE",
+          "std": 0.0756217814374202,
+          "vote_agreement": 0.2
+        },
+        "ckks": {
+          "bundle_sha256": "c4518a0502d8a475d5ca00608f5fb724dabc54aa2c9bed653be7945f8993d307",
+          "bundle_version": "helixguard-v2-head-bundle-1",
+          "decision_agreement": true,
+          "fidelity_receipt_label": "BENCHMARK_ONLY_PLAINTEXT_COMPARISON",
+          "head_count": 21,
+          "max_abs_logit_error": 1.5809936142474612e-06,
+          "mean_abs_logit_error": 1.274925202235774e-06,
+          "parameter_id": "ckks-p8192-b60-40-40-60-scale2p40-v1",
+          "plaintext_score_used_for_result": false,
+          "server_decryption_attempt": "REJECTED_NO_SECRET_KEY",
+          "server_secret_key_present": false,
+          "status": "SUCCESS",
+          "within_tolerance": true
+        },
+        "pda_status": "INCOMPLETE",
+        "evidence_status": "INCOMPLETE"
+      }
+    },
+    {
+      "test": "v2 genome GCF_000761925.1 (Oenococcus, label=No Pathogenic, role=selection)",
+      "pass": true,
+      "status": 200,
+      "seconds": 4.0,
+      "summary": {
+        "verdict": "PATHOGEN_CAPACITY_UNLIKELY",
+        "disposition": "INCOMPLETE_EVIDENCE_REVIEW",
+        "requires_review": true,
+        "confidence": {
+          "familiarity_band": "UNFAMILIAR",
+          "policy_is_exploratory": true,
+          "policy_note": "tier cut-offs use an error cap of 15%, chosen after the 10% rule found no valid setting; development data only",
+          "policy_status": "POLICY_FROZEN",
+          "reason": "the genome has almost no close relative in the training genomes; the model cannot separate pathogens from non-pathogens inside an unseen genus",
+          "tier": "LOW"
+        },
+        "familiarity": {
+          "band": "UNFAMILIAR",
+          "nearest_training_accession": "GCF_000008365.1",
+          "nearest_training_containment": 0.0012406947890818859,
+          "nearest_training_genus": "Mycoplasma"
+        },
+        "model": {
+          "bundle_sha256": "c4518a0502d8a475d5ca00608f5fb724dabc54aa2c9bed653be7945f8993d307",
+          "bundle_version": "helixguard-v2-head-bundle-1",
+          "calibrated_probability": 0.10401101778916355,
+          "calibrator_method": "TEMPERATURE_SCALING",
+          "head_count": 21,
+          "operating_decision": "BELOW_OPERATING_THRESHOLD",
+          "operating_threshold": 0.35,
+          "raw_logit": -3.912575016141501,
+          "raw_probability": 0.019597234441463683,
+          "release_id": "helixguard-v2-release-v1",
+          "status": "AVAILABLE"
+        },
+        "input_guard": {
+          "clean_bases": 1827247,
+          "reason": "within the trained size range",
+          "status": "OK",
+          "total_bases": 1837655,
+          "usable": true,
+          "windows_available": 959
+        },
+        "uncertainty": {
+          "heads_used": 20,
+          "interval_5_95": [
+            0.08791619417617577,
+            0.2139902319320972
+          ],
+          "semantics": "HEAD_BOOTSTRAP_DISAGREEMENT",
+          "status": "AVAILABLE",
+          "std": 0.041502917065148706,
+          "vote_agreement": 1.0
+        },
+        "ckks": {
+          "bundle_sha256": "c4518a0502d8a475d5ca00608f5fb724dabc54aa2c9bed653be7945f8993d307",
+          "bundle_version": "helixguard-v2-head-bundle-1",
+          "decision_agreement": true,
+          "fidelity_receipt_label": "BENCHMARK_ONLY_PLAINTEXT_COMPARISON",
+          "head_count": 21,
+          "max_abs_logit_error": 3.154638688940281e-06,
+          "mean_abs_logit_error": 2.9014859355770895e-06,
+          "parameter_id": "ckks-p8192-b60-40-40-60-scale2p40-v1",
+          "plaintext_score_used_for_result": false,
+          "server_decryption_attempt": "REJECTED_NO_SECRET_KEY",
+          "server_secret_key_present": false,
+          "status": "SUCCESS",
+          "within_tolerance": true
+        },
+        "pda_status": "INCOMPLETE",
+        "evidence_status": "INCOMPLETE"
+      }
+    },
+    {
+      "test": "download report.json",
+      "pass": true,
+      "status": 200,
+      "bytes": 5170
+    },
+    {
+      "test": "download report.md",
+      "pass": true,
+      "status": 200,
+      "bytes": 2370
+    },
+    {
+      "test": "too small (1 kb) -> no result",
+      "pass": true,
+      "status": 200,
+      "summary": {
+        "verdict": "NO_RESULT_INPUT_NOT_SUPPORTED",
+        "disposition": "INPUT_NOT_SUPPORTED_NO_RESULT",
+        "requires_review": true,
+        "confidence": null,
+        "familiarity": null,
+        "model": {
+          "bundle_sha256": null,
+          "bundle_version": null,
+          "calibrated_probability": null,
+          "calibrator_method": null,
+          "head_count": null,
+          "operating_decision": null,
+          "operating_threshold": null,
+          "raw_logit": null,
+          "raw_probability": null,
+          "release_id": null,
+          "status": "NOT_RUN"
+        },
+        "input_guard": {
+          "clean_bases": 1000,
+          "reason": "1,000 bases is below the 500,000-base minimum for a bacterial genome assembly",
+          "status": "INPUT_TOO_SMALL",
+          "total_bases": 1000,
+          "usable": false,
+          "windows_available": 1
+        },
+        "uncertainty": {
+          "heads_used": null,
+          "interval_5_95": null,
+          "semantics": "HEAD_BOOTSTRAP_DISAGREEMENT",
+          "status": "NOT_AVAILABLE",
+          "std": null,
+          "vote_agreement": null
+        },
+        "ckks": {
+          "bundle_sha256": null,
+          "bundle_version": null,
+          "decision_agreement": null,
+          "fidelity_receipt_label": null,
+          "head_count": null,
+          "max_abs_logit_error": null,
+          "mean_abs_logit_error": null,
+          "parameter_id": null,
+          "plaintext_score_used_for_result": null,
+          "server_decryption_attempt": null,
+          "server_secret_key_present": null,
+          "status": "NOT_RUN",
+          "timings_ms": null,
+          "within_tolerance": null
+        },
+        "pda_status": "UNSUPPORTED",
+        "evidence_status": "NOT_RUN"
+      }
+    },
+    {
+      "test": "too large (14 Mb) -> no result",
+      "pass": true,
+      "status": 200,
+      "seconds": 1.8,
+      "summary": {
+        "verdict": "NO_RESULT_INPUT_NOT_SUPPORTED",
+        "disposition": "INPUT_NOT_SUPPORTED_NO_RESULT",
+        "requires_review": true,
+        "confidence": null,
+        "familiarity": null,
+        "model": {
+          "bundle_sha256": null,
+          "bundle_version": null,
+          "calibrated_probability": null,
+          "calibrator_method": null,
+          "head_count": null,
+          "operating_decision": null,
+          "operating_threshold": null,
+          "raw_logit": null,
+          "raw_probability": null,
+          "release_id": null,
+          "status": "NOT_RUN"
+        },
+        "input_guard": {
+          "clean_bases": 14000000,
+          "reason": "14,000,000 bases is above the 13,000,000-base maximum seen in training; not a typical bacterial genome",
+          "status": "INPUT_TOO_LARGE",
+          "total_bases": 14000000,
+          "usable": false,
+          "windows_available": 7000
+        },
+        "uncertainty": {
+          "heads_used": null,
+          "interval_5_95": null,
+          "semantics": "HEAD_BOOTSTRAP_DISAGREEMENT",
+          "status": "NOT_AVAILABLE",
+          "std": null,
+          "vote_agreement": null
+        },
+        "ckks": {
+          "bundle_sha256": null,
+          "bundle_version": null,
+          "decision_agreement": null,
+          "fidelity_receipt_label": null,
+          "head_count": null,
+          "max_abs_logit_error": null,
+          "mean_abs_logit_error": null,
+          "parameter_id": null,
+          "plaintext_score_used_for_result": null,
+          "server_decryption_attempt": null,
+          "server_secret_key_present": null,
+          "status": "NOT_RUN",
+          "timings_ms": null,
+          "within_tolerance": null
+        },
+        "pda_status": "UNSUPPORTED",
+        "evidence_status": "NOT_RUN"
+      }
+    },
+    {
+      "test": "protein FASTA refused or no result",
+      "pass": true,
+      "status": 422,
+      "body": "FASTA record contains unsupported symbols: FIQ"
+    },
+    {
+      "test": "virus domain disabled by scope",
+      "pass": true,
+      "status": 200,
+      "disposition": "DISABLED_ROUTE_NO_RESULT",
+      "message": null
+    },
+    {
+      "test": "empty fasta -> 422",
+      "pass": true,
+      "status": 422,
+      "message": "fasta_text must be a non-empty string"
+    },
+    {
+      "test": "non-FASTA text refused",
+      "pass": true,
+      "status": 422,
+      "message": "sequence appears before the first FASTA header at line 1",
+      "disposition": null
+    },
+    {
+      "test": "missing fields -> 422",
+      "pass": true,
+      "status": 422
+    },
+    {
+      "test": "unknown field -> 422",
+      "pass": true,
+      "status": 422
+    },
+    {
+      "test": "malformed JSON -> 422",
+      "pass": true,
+      "status": 422
+    },
+    {
+      "test": "wrong content type -> 415",
+      "pass": true,
+      "status": 415
+    },
+    {
+      "test": "PUT rejected -> 405",
+      "pass": true,
+      "status": 405
+    },
+    {
+      "test": "unknown POST route -> 405",
+      "pass": true,
+      "status": 405
+    },
+    {
+      "test": "path probe /../../etc/passwd not served",
+      "pass": true,
+      "status": 400
+    },
+    {
+      "test": "path probe /%2e%2e/%2e%2e/configs/capstone_training_v2.json not served",
+      "pass": true,
+      "status": 400
+    },
+    {
+      "test": "path probe /api/v2/analyses/..%2f..%2fx/report.json not served",
+      "pass": true,
+      "status": 400
+    },
+    {
+      "test": "path probe /nope not served",
+      "pass": true,
+      "status": 404
+    },
+    {
+      "test": "second simultaneous request -> 429 busy",
+      "pass": true,
+      "status": 429,
+      "message": "Another v2 analysis is running; the service handles one at a time"
+    },
+    {
+      "test": "first request still completes",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "test": "v1 endpoint on same genome",
+      "pass": true,
+      "status": 200,
+      "seconds": 4.8,
+      "disposition": "INCOMPLETE_EVIDENCE_REVIEW",
+      "probability": 0.49521647949378006
+    }
+  ],
+  "finished_utc": "2026-11-11T16:56:48Z"
+}
