@@ -1,0 +1,7 @@
+{
+  "maximum_accepted_error_per_class": 0.1,
+  "minimum_accepted_per_class": 50,
+  "reason": "NO_POLICY_SATISFIED_PREDECLARED_CONSTRAINTS",
+  "schema_version": "helixguard-selective-policy-v2",
+  "status": "ALL_ABSTAIN"
+}

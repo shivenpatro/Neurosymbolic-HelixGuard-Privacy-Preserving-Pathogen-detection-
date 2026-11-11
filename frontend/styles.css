@@ -451,3 +451,22 @@ dialog > p { font-size: 0.72rem; line-height: 1.65; }
   .integrated-stage { grid-template-columns: 32px minmax(0, 1fr); }
   .integrated-stage .chip { grid-column: 2; }
 }
+
+/* Release v2 analysis view. */
+.v2-block { margin-top: 34px; padding-top: 26px; border-top: 1px solid var(--line); }
+.v2-heading { margin-bottom: 18px; }
+.v2-result { padding: 23px; }
+.v2-ribbon { margin: 0 0 18px; padding: 7px 12px; border: 1px solid #604925; border-radius: 8px; background: var(--amber-soft); color: var(--amber); font-size: 0.62rem; font-weight: 700; letter-spacing: 0.03em; }
+.v2-headline { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+.v2-verdict { display: block; margin: 8px 0 4px; font-size: clamp(1.6rem, 3.2vw, 2.5rem); line-height: 1.15; letter-spacing: -0.01em; }
+.v2-verdict[data-verdict="PATHOGEN_CAPACITY_LIKELY"] { color: var(--amber); }
+.v2-verdict[data-verdict="PATHOGEN_CAPACITY_UNLIKELY"] { color: var(--teal); }
+.v2-verdict[data-verdict="PATHOGEN_CAPACITY_UNCERTAIN"], .v2-verdict[data-verdict="NO_RESULT_INPUT_NOT_SUPPORTED"] { color: var(--ink-soft); }
+.v2-tier-block p, #v2-probability, #v2-familiarity-detail { margin: 8px 0 0; color: var(--muted); font-size: 0.7rem; }
+.v2-familiarity { margin-top: 18px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 12px; background: #121d1c; }
+.v2-familiarity strong { display: block; margin-top: 6px; font-size: 1rem; }
+.v2-warning { margin: 12px 0 0; padding: 10px 12px; border: 1px solid #604925; border-radius: 8px; background: #211c15; color: #e0c58d; font-size: 0.68rem; line-height: 1.5; }
+.v2-warning[hidden] { display: none; }
+.v2-panels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 18px; }
+.v2-panel { padding: 16px; border: 1px solid var(--line); border-radius: 12px; background: #121d1c; }
+@media (max-width: 800px) { .v2-headline, .v2-panels { grid-template-columns: 1fr; } }

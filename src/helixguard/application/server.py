@@ -7,6 +7,7 @@ import json
 import mimetypes
 import re
 import sys
+import threading
 from http import HTTPStatus
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -75,18 +76,40 @@ SECURITY_HEADERS = {
 
 
 ANALYSIS_ID = re.compile(r"^[0-9a-f-]{36}$")
-REVIEW3_DEMO_CASES = frozenset({"supported", "conflict", "incomplete", "ckks"})
+REVIEW3_DEMO_CASES = frozenset({"supported", "conflict", "incomplete", "ckks", "ab5"})
+
+
+LOOPBACK_ADDRESSES = frozenset({"127.0.0.1", "::1", "::ffff:127.0.0.1"})
+
+
+class LazyV2Pipeline:
+    """Builds the v2 pipeline on first use so the service starts without loading the encoder."""
+
+    def __init__(self) -> None:
+        self._pipeline = None
+        self._lock = threading.Lock()
+
+    def analyze(self, request: dict) -> dict:
+        with self._lock:
+            if self._pipeline is None:
+                from helixguard.analysis.pipeline_v2 import V2AnalysisPipeline
+                self._pipeline = V2AnalysisPipeline()
+        return self._pipeline.analyze(request)
 
 
 class ReadOnlyServer(ThreadingHTTPServer):
     allow_reuse_address = False
 
     def __init__(self, address: tuple[str, int], service: ProjectDataService,
-                 analysis_pipeline: BacterialAnalysisPipeline | None = None):
+                 analysis_pipeline: BacterialAnalysisPipeline | None = None,
+                 analysis_pipeline_v2: object | None = None):
         super().__init__(address, ReadOnlyHandler)
         self.service = service
         self.analysis_pipeline = analysis_pipeline
+        self.analysis_pipeline_v2 = analysis_pipeline_v2
         self.analysis_root = service.root / "outputs" / "user_analyses"
+        self.analysis_root_v2 = service.root / "outputs" / "user_analyses_v2"
+        self.v2_busy = threading.Lock()  # the v2 encoder and CKKS scorer run one analysis at a time
 
 
 class ReadOnlyHandler(BaseHTTPRequestHandler):
@@ -155,6 +178,22 @@ class ReadOnlyHandler(BaseHTTPRequestHandler):
                 media = "application/json; charset=utf-8" if name.endswith(".json") else "text/markdown; charset=utf-8"
                 self._bytes(HTTPStatus.OK, payload, media)
                 return
+            if decoded.startswith("/api/v2/analyses/"):
+                parts = decoded.strip("/").split("/")
+                if len(parts) not in {4, 5} or parts[:3] != ["api", "v2", "analyses"]:
+                    raise KeyError(decoded)
+                analysis_id = parts[3]
+                if ANALYSIS_ID.fullmatch(analysis_id) is None:
+                    raise KeyError(analysis_id)
+                name = "report.json" if len(parts) == 4 else parts[4]
+                if name not in {"report.json", "report.md"}:
+                    raise KeyError(name)
+                path = self.server.analysis_root_v2 / analysis_id / name
+                if not path.is_file():
+                    raise KeyError(name)
+                media = "application/json; charset=utf-8" if name.endswith(".json") else "text/markdown; charset=utf-8"
+                self._bytes(HTTPStatus.OK, path.read_bytes(), media)
+                return
             if decoded.startswith("/api/v1/demos/"):
                 parts = decoded.strip("/").split("/")
                 if len(parts) != 5 or parts[:3] != ["api", "v1", "demos"]:
@@ -193,12 +232,17 @@ class ReadOnlyHandler(BaseHTTPRequestHandler):
 
     def do_POST(self) -> None:  # noqa: N802
         parsed = urlsplit(self.path)
-        if parsed.path != "/api/v1/analyses" or parsed.query or parsed.fragment:
+        if parsed.path not in {"/api/v1/analyses", "/api/v2/analyses"} or parsed.query or parsed.fragment:
             self._error(HTTPStatus.METHOD_NOT_ALLOWED, "WRITE_ROUTE_NOT_ALLOWED",
-                        "POST is permitted only for /api/v1/analyses")
+                        "POST is permitted only for /api/v1/analyses and /api/v2/analyses")
             return
-        if self.server.analysis_pipeline is None:
+        is_v2 = parsed.path == "/api/v2/analyses"
+        pipeline = self.server.analysis_pipeline_v2 if is_v2 else self.server.analysis_pipeline
+        if pipeline is None:
             self._error(HTTPStatus.SERVICE_UNAVAILABLE, "ANALYSIS_UNAVAILABLE", "Analysis pipeline is unavailable")
+            return
+        if is_v2 and self.client_address[0] not in LOOPBACK_ADDRESSES:
+            self._error(HTTPStatus.FORBIDDEN, "LOOPBACK_ONLY", "v2 analysis is accepted from the loopback interface only")
             return
         try:
             content_type = self.headers.get("Content-Type", "").split(";", 1)[0].strip().lower()
@@ -217,7 +261,20 @@ class ReadOnlyHandler(BaseHTTPRequestHandler):
                 return
             payload = self.rfile.read(length)
             request = json.loads(payload.decode("utf-8"))
-            report = self.server.analysis_pipeline.analyze(request)
+            if is_v2:
+                from helixguard.analysis.reporting_v2 import persist_report_v2
+                if not self.server.v2_busy.acquire(blocking=False):
+                    self._error(HTTPStatus.TOO_MANY_REQUESTS, "ANALYSIS_BUSY",
+                                "Another v2 analysis is running; the service handles one at a time")
+                    return
+                try:
+                    report = pipeline.analyze(request)
+                    persist_report_v2(report, self.server.analysis_root_v2 / report["analysis_id"])
+                finally:
+                    self.server.v2_busy.release()
+                self._json(HTTPStatus.OK, report)
+                return
+            report = pipeline.analyze(request)
             directory = self.server.analysis_root / report["analysis_id"]
             persist_report(report, directory)
             self._json(HTTPStatus.OK, report)
@@ -249,7 +306,7 @@ def create_server(root: Path, port: int,
     service = ProjectDataService(root)
     service.validate_sources()
     pipeline = analysis_pipeline or BacterialAnalysisPipeline(FrozenDNABERTEncoder(), FittedCKKSScorer())
-    return ReadOnlyServer(("127.0.0.1", port), service, pipeline)
+    return ReadOnlyServer(("127.0.0.1", port), service, pipeline, LazyV2Pipeline())
 
 
 def parser() -> argparse.ArgumentParser:
@@ -266,7 +323,7 @@ def main() -> int:
         print(f"HelixGuard local service failed to start: {exc}", file=sys.stderr)
         return 1
     print(f"HelixGuard localhost research prototype: http://127.0.0.1:{args.port}/")
-    print("Historical pages are read-only; bacterial analysis is available at POST /api/v1/analyses.")
+    print("Historical pages are read-only; bacterial analysis is available at POST /api/v1/analyses and POST /api/v2/analyses.")
     try:
         server.serve_forever()
     except KeyboardInterrupt:

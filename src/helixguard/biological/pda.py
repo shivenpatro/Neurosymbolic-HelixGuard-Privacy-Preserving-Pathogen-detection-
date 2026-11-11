@@ -50,12 +50,89 @@ class BiologicalPDA:
             )
         self.rule_pack = rule_pack
 
+    def _location_failure(
+        self, location: dict[str, Any], role: Any, stack: list[dict[str, Any]], record_accession: str | None
+    ) -> tuple[str, str] | None:
+        """Return (code, message) when a gene location violates the rule's containment contract."""
+        rule = self.rule_pack
+        if rule.same_accession and location["accession"] != record_accession:
+            return "BIO-PDA-023", "gene accession differs from the active record accession"
+        if rule.same_contig:
+            outer = next((frame for frame in stack if frame["kind"] == "region"), None)
+            if outer is None or location["contig_id"] != outer["location"]["contig_id"]:
+                return "BIO-PDA-024", "gene contig differs from the active contig"
+        if len(stack) < 2 or stack[-2]["kind"] != "cluster":
+            return "BIO-PDA-014", "gene coordinates are outside the active cluster"
+        container = stack[-2]
+        if isinstance(role, str) and rule.scope_for(role) == "region":
+            container = stack[-3] if len(stack) >= 3 and stack[-3]["kind"] == "region" else None
+        if container is None or not _within(location, container["location"]):
+            if rule.same_locus or (isinstance(role, str) and rule.scope_for(role) == "region"):
+                return "BIO-PDA-025", "gene coordinates are outside the permitted locus or region"
+            return "BIO-PDA-014", "gene coordinates are outside the active cluster"
+        return None
+
+    def _relationship_findings(
+        self,
+        findings: list[dict[str, str]],
+        role_events: dict[str, list[str]],
+        bound_genes: list[tuple[str, str, dict[str, Any]]],
+    ) -> None:
+        """End-of-stream cardinality and role-order checks over already-bound genes."""
+        rule = self.rule_pack
+        for entry in rule.role_cardinality:
+            observed = role_events.get(entry.role, [])
+            count = len(observed)
+            if count == 0:
+                continue  # an absent required role is reported as BIO-PDA-022 (INCOMPLETE)
+            if entry.maximum is not None and count > entry.maximum:
+                findings.append({
+                    "event_id": observed[entry.maximum], "code": "BIO-PDA-026",
+                    "message": f"role {entry.role} bound {count} times; permitted maximum is {entry.maximum}",
+                })
+            elif count < entry.minimum:
+                findings.append({
+                    "event_id": "END_OF_STREAM", "code": "BIO-PDA-026",
+                    "message": f"role {entry.role} bound {count} times; required minimum is {entry.minimum}",
+                })
+        if len(rule.role_order) >= 2:
+            first: dict[str, tuple[str, dict[str, Any]]] = {}
+            for role, event_id, location in bound_genes:
+                if role in rule.role_order and role not in first:
+                    first[role] = (event_id, location)
+            if all(role in first for role in rule.role_order):
+                strands = {first[role][1].get("strand") for role in rule.role_order}
+                if len(strands) != 1 or not strands <= {"+", "-"}:
+                    findings.append({
+                        "event_id": first[rule.role_order[-1]][0], "code": "BIO-PDA-027",
+                        "message": "ordered roles must share one defined strand",
+                    })
+                else:
+                    sign = 1 if strands == {"+"} else -1
+                    # 5' coordinate in transcription direction: start on +, end on -.
+                    positions = [
+                        first[role][1]["start"] if sign == 1 else -first[role][1]["end"]
+                        for role in rule.role_order
+                    ]
+                    for index in range(1, len(positions)):
+                        if positions[index] <= positions[index - 1]:
+                            findings.append({
+                                "event_id": first[rule.role_order[index]][0], "code": "BIO-PDA-028",
+                                "message": (
+                                    f"role {rule.role_order[index]} does not follow "
+                                    f"{rule.role_order[index - 1]} in transcription order"
+                                ),
+                            })
+                            break
+
     def verify(self, values: Iterable[BiologicalEvent | dict[str, Any]]) -> VerificationResult:
         events = _events(values)
         stack: list[dict[str, Any]] = []
         trace: list[dict[str, Any]] = []
         findings: list[dict[str, str]] = []
         roles: set[str] = set()
+        role_events: dict[str, list[str]] = {}
+        bound_genes: list[tuple[str, str, dict[str, Any]]] = []
         seen_event_ids: set[str] = set()
         record_id: str | None = None
         record_accession: str | None = None
@@ -93,7 +170,21 @@ class BiologicalPDA:
                         operation = "PUSH_RECORD"
             elif event.event_type == "REGION_BEGIN":
                 location = payload.get("genomic_location")
-                if top("record") is None or not isinstance(location, dict):
+                region_depth = sum(1 for frame in stack if frame["kind"] == "region")
+                if (
+                    isinstance(location, dict) and top("region") is not None
+                    and region_depth < self.rule_pack.max_region_depth
+                ):
+                    # Additive: a rule may allow one source-bounded sub-region inside a contig region.
+                    parent = stack[-1]["location"]
+                    if location["accession"] != record_accession:
+                        finding("BIO-PDA-006", "region accession does not match the active record", event)
+                    elif not _within(location, parent):
+                        finding("BIO-PDA-029", "nested region coordinates are outside the enclosing region", event)
+                    else:
+                        stack.append({"kind": "region", "id": payload.get("region_id"), "location": location})
+                        operation = "PUSH_REGION"
+                elif top("record") is None or not isinstance(location, dict):
                     finding("BIO-PDA-005", "region must open directly inside a record with coordinates", event)
                 elif location["accession"] != record_accession:
                     finding("BIO-PDA-006", "region accession does not match the active record", event)
@@ -130,12 +221,14 @@ class BiologicalPDA:
                     finding("BIO-PDA-012", "gene annotation must occur inside an active mechanism", event)
                 elif database not in self.rule_pack.allowed_databases:
                     finding("BIO-PDA-013", "gene evidence source is not allowed by the rule pack", event)
-                elif len(stack) < 2 or stack[-2]["kind"] != "cluster" or not _within(location, stack[-2]["location"]):
-                    finding("BIO-PDA-014", "gene coordinates are outside the active cluster", event)
+                elif (location_failure := self._location_failure(location, role, stack, record_accession)) is not None:
+                    finding(location_failure[0], location_failure[1], event)
                 elif role not in self.rule_pack.required_roles | self.rule_pack.supportive_roles:
                     finding("BIO-PDA-015", "gene mechanism role is not defined by the rule pack", event)
                 else:
                     roles.add(role)
+                    role_events.setdefault(role, []).append(event.event_id)
+                    bound_genes.append((role, event.event_id, location))
                     operation = "BIND_GENE_ROLE"
             elif event.event_type == "SOURCE_ASSERTION":
                 if top("mechanism") is None:
@@ -184,6 +277,7 @@ class BiologicalPDA:
             findings.append({"event_id": "END_OF_STREAM", "code": "BIO-PDA-021", "message": "event stream ended with unclosed biological scopes"})
         if missing:
             findings.append({"event_id": "END_OF_STREAM", "code": "BIO-PDA-022", "message": f"missing required roles: {', '.join(missing)}"})
+        self._relationship_findings(findings, role_events, bound_genes)
         if conflict:
             status = "CONFLICT"
         elif findings:

@@ -1,0 +1,23 @@
+{
+  "config_sha256": "c29f964a8f62948882d7cf176969934bd8bc6f49a5a69800d36f0fe9beb715e1",
+  "created_at_utc": "2026-11-09T21:32:21.772979+00:00",
+  "gated_decision_allowed": true,
+  "genera": 84,
+  "groups_sha256": "e2186d5fa299333fd5c34030ae5d00b75f7914b7fd4202247df52f2397f62ce5",
+  "labels": {
+    "No Pathogenic": 56,
+    "Pathogenic": 144
+  },
+  "manifest_sha256": "a9f8e512bc9d22eaabd55c004d933fc6e0d5575a8e9886605d2c6875359ed90f",
+  "minimum_negatives_for_gated_decision": 35,
+  "model_scores_consulted": false,
+  "nearest_dev_ani_bins": {
+    "0.95-0.98": 0,
+    "<0.95": 78,
+    ">=0.98": 122
+  },
+  "records": 200,
+  "schema_version": "helixguard-v2-promotion-seal-v1",
+  "status": "SEALED_BEFORE_ANY_V2_INFERENCE_ON_THESE_RECORDS",
+  "v2_inference_on_these_records_started": false
+}

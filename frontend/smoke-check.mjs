@@ -71,6 +71,22 @@ assert.match(script, /biological\.privacy_channel/, "Real biological CKKS result
 assert.match(html, /held-out test/i, "Held-out test boundary is missing");
 assert.match(html, /RESEARCH USE ONLY · NOT CALIBRATED/, "Uncalibrated research-use label is missing");
 
+// Release v2 view: additive, same page, same-origin POST, verdict-first, never a score for unsupported input.
+assert.match(script, /fetch\("\/api\/v2\/analyses"/, "Bounded v2 analysis endpoint is missing");
+for (const v2Id of ["v2-form", "v2-fasta", "v2-record-id", "v2-host-context", "v2-result", "v2-verdict", "v2-probability",
+  "v2-tier", "v2-tier-reason", "v2-familiarity-band", "v2-familiarity-detail", "v2-familiarity-warning", "v2-guard-message",
+  "v2-model-facts", "v2-privacy-facts", "v2-evidence-facts", "v2-limitations", "v2-ribbon"]) {
+  assert.ok(ids.includes(v2Id), `v2 element #${v2Id} is missing from index.html`);
+}
+assert.match(html, /Research screening, not a diagnosis; expert review advised\./, "v2 disclaimer ribbon is missing");
+assert.ok(html.indexOf('id="v2-verdict"') < html.indexOf('id="v2-model-facts"'), "v2 headline must precede the detail panels");
+assert.match(script, /NO_RESULT_INPUT_NOT_SUPPORTED/, "v2 unsupported-input handling is missing");
+assert.match(script, /familiarity\.band === "UNFAMILIAR"/, "v2 unfamiliar-genome warning is missing");
+assert.match(script, /familiarity\.band === "DISTANT"/, "v2 distant-genome warning is missing");
+assert.match(script, /confidence\.policy_is_exploratory|EXPLORATORY/, "v2 exploratory tier label is missing");
+assert.doesNotMatch(`${html}\n${script}`, /\bdiagnos(?:is|e|tic) (?:positive|confirmed)|confirmed pathogen/i, "Diagnostic claims are not permitted");
+assert.match(script, /v1\/analyses/, "The v1 analysis view must remain");
+
 console.log(`Unique HTML IDs: ${ids.length}`);
 console.log(`Navigation targets: ${[...navRoutes].join(", ")}`);
 console.log(`JavaScript DOM targets: ${jsTargetIds.size}`);

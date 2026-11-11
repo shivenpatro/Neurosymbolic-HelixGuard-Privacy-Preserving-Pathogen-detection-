@@ -16,6 +16,23 @@ def render_markdown(report: dict[str, Any]) -> str:
     model = report["model"]
     ckks = report["ckks"]
     pda = report["pda"]
+    if model["status"] == "NOT_RUN":
+        scoring_lines = [
+            "- Model channel: `NO_RESULT` (not run; this is never a negative result)",
+            f"- Calibration: `{model['calibration_status']}`",
+            f"- Uncertainty: `{model['uncertainty_status']}`",
+            f"- CKKS status: `{ckks['status']}`",
+        ]
+    else:
+        scoring_lines = [
+            f"- Model release: `{model['release_id']}`",
+            f"- Raw probability: `{model['raw_probability']}`",
+            f"- Threshold decision: `{model['threshold_decision']}`",
+            f"- Calibration: `{model['calibration_status']}`",
+            f"- Uncertainty: `{model['uncertainty_status']}`",
+            f"- CKKS status: `{ckks['status']}`",
+            f"- CKKS prediction agreement: `{ckks['prediction_agreement']}`",
+        ]
     lines = [
         "# HelixGuard bacterial research analysis",
         "",
@@ -27,13 +44,7 @@ def render_markdown(report: dict[str, Any]) -> str:
         "",
         "## Neural and encrypted scoring",
         "",
-        f"- Model release: `{model['release_id']}`",
-        f"- Raw probability: `{model['raw_probability']}`",
-        f"- Threshold decision: `{model['threshold_decision']}`",
-        f"- Calibration: `{model['calibration_status']}`",
-        f"- Uncertainty: `{model['uncertainty_status']}`",
-        f"- CKKS status: `{ckks['status']}`",
-        f"- CKKS prediction agreement: `{ckks['prediction_agreement']}`",
+        *scoring_lines,
         "",
         "## Biological evidence and formal verification",
         "",

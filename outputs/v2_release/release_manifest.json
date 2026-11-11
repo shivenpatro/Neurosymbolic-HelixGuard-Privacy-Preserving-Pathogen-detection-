@@ -1,0 +1,70 @@
+{
+  "adapter_epoch": 2,
+  "adapter_parameters": 1327104,
+  "adapter_variant": "A",
+  "artifact_sha256": {
+    "adapter.pt": "98427cfb09f9d045fc7842889df4bcecc0256fdf278619b6d3f97477408e1df6",
+    "bootstrap_heads.npz": "9a4457c2da2b979eb28b0442ec90e9ee2977eca610c201b0c4342df7e4c1c8a7",
+    "calibrator.json": "f45002492bf0fcac0f512ba8a7ef73ff73c3746ccdb32fe22ce37ea1ebef3bf0",
+    "familiarity_index.npz": "56a69713611d0527f47ef8540c37f059eec1327a60a6b7299c2dc956bd77efc7",
+    "primary_head.npz": "0e0a4b1e59c1f6ff8743c2e04c72451fdf0c8642c678e7be2a2287eee182f7b1",
+    "selective_policy.json": "8f1f6ca43074cb4e0646182107c3f1578e42f5d0880512c2ff1558319b78bd60",
+    "selective_policy_exploratory15.json": "d6f6b4aeacc7167acd0b4c99e2f929c11c229fc68b414f847f5d7260a600895a"
+  },
+  "bootstrap_receipts": [
+    {
+      "head_index": 1,
+      "negative_records": 2295,
+      "positive_records": 5994,
+      "sampled_group_draws": 2057,
+      "sampled_records_with_multiplicity": 8289,
+      "unique_sampled_groups": 1227
+    },
+    {
+      "head_index": 2,
+      "negative_records": 2294,
+      "positive_records": 6373,
+      "sampled_group_draws": 2057,
+      "sampled_records_with_multiplicity": 8667,
+      "unique_sampled_groups": 1229
+    },
+    {
+      "head_index": 3,
+      "negative_records": 2196,
+      "positive_records": 6062,
+      "sampled_group_draws": 2057,
+      "sampled_records_with_multiplicity": 8258,
+      "unique_sampled_groups": 1225
+    }
+  ],
+  "bundle_version": "helixguard-v2-head-bundle-1",
+  "calibrator": "TEMPERATURE_SCALING",
+  "deviation": "primary head is the jointly trained LoRA head (protocol said refit); chosen on selection and unseen-genus calibration data only",
+  "embedding_dimension": 768,
+  "encoder_revision": "00e47f96cdea35e4b6f5df89e5419cbe47d490c6",
+  "exploratory_policy_15": "POLICY_FROZEN",
+  "familiarity": {
+    "bands": {
+      "DISTANT": "0.005-0.05",
+      "FAMILIAR": "0.05-0.30",
+      "UNFAMILIAR": "<0.005",
+      "VERY_FAMILIAR": ">=0.30"
+    },
+    "development_auroc_by_band": {
+      "DISTANT": 0.758,
+      "FAMILIAR": 0.907,
+      "UNFAMILIAR": 0.691,
+      "VERY_FAMILIAR": 0.964
+    },
+    "index": "familiarity_index.npz",
+    "method": "FracMinHash k=31 scaled=1000 max-containment to 5,600 training genomes"
+  },
+  "head_count": 21,
+  "holdout_used": false,
+  "operating_threshold": 0.35,
+  "pooling": "mean",
+  "schema_version": "helixguard-v2-release-v1",
+  "selective_policy_status": "ALL_ABSTAIN",
+  "uncertainty_semantics": "HEAD_BOOTSTRAP_DISAGREEMENT",
+  "windows": 64
+}

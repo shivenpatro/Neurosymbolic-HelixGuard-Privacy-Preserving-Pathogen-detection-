@@ -1,0 +1,44 @@
+{
+  "records": 2352,
+  "quantiles_of_nearest_containment": {
+    "0.1": 0.0006988645968886496,
+    "0.25": 0.0015517911033050844,
+    "0.5": 0.005400151084251689,
+    "0.75": 0.029681195722278054,
+    "0.9": 0.19395604395604396
+  },
+  "bands": [
+    {
+      "band": "very familiar (containment >= 0.30)",
+      "n": 103,
+      "pos": 65,
+      "neg": 38,
+      "auroc": 0.964,
+      "share_of_known_genus_set": 0.951
+    },
+    {
+      "band": "familiar (0.05 - 0.30)",
+      "n": 387,
+      "pos": 328,
+      "neg": 59,
+      "auroc": 0.907,
+      "share_of_known_genus_set": 0.979
+    },
+    {
+      "band": "distant (0.005 - 0.05)",
+      "n": 718,
+      "pos": 373,
+      "neg": 345,
+      "auroc": 0.758,
+      "share_of_known_genus_set": 0.136
+    },
+    {
+      "band": "unfamiliar (< 0.005)",
+      "n": 1144,
+      "pos": 604,
+      "neg": 540,
+      "auroc": 0.691,
+      "share_of_known_genus_set": 0.022
+    }
+  ]
+}

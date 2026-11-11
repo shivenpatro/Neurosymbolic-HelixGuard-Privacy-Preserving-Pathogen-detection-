@@ -1,0 +1,38 @@
+{
+  "adapters_changed_embedding_vs_base_max_abs_diff": 0.30425411462783813,
+  "backward_ok_all_adapters_have_grad": true,
+  "base_parameters_frozen": true,
+  "bf16_vs_fp32_embedding": {
+    "max_abs_diff": 0.02873516082763672,
+    "mean_cosine": 0.9998396635055542
+  },
+  "expected_trainable_lora_parameters": 1327104,
+  "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+  "identity_at_init_max_abs_diff": 0.0,
+  "inference_ms_per_window": {
+    "bf16_batch32": 6.136035546660423,
+    "fp32_batch32": 16.03984273970127
+  },
+  "linear_modules_restored_after_merge": true,
+  "lora_B_with_nonzero_grad": 24,
+  "merged_vs_wrapped_max_abs_diff": 4.5299530029296875e-06,
+  "merged_vs_wrapped_mean_cosine": 1.0,
+  "synthetic_only": true,
+  "tokens_per_window_max": 437,
+  "torch": "2.14.1+cu132",
+  "trainable_lora_parameters": 1327104,
+  "training": {
+    "bf16_batch16": {
+      "ms_per_window": 17.17699070771535,
+      "peak_memory_gb": 7.929786368
+    },
+    "bf16_batch32": {
+      "ms_per_window": 17.063185572624207,
+      "peak_memory_gb": 14.576251392
+    },
+    "bf16_batch8": {
+      "ms_per_window": 16.988595326741535,
+      "peak_memory_gb": 4.616585216
+    }
+  }
+}

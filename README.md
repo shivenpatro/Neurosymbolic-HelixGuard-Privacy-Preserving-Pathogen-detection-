@@ -7,7 +7,7 @@
 
 - **Capstone biological experiment:** 933 exact PathogenFinder2 assemblies were retained after availability checks; the original train/validation/test roles were preserved as 554/191/188. Frozen DNABERT-S embeddings and canonical 6-mer frequencies feed deterministic logistic heads. The one-time held-out test evaluation is complete.
 - **Reproducible fitting workflow:** the active capstone runner freezes its configuration, rejects test rows during model selection and writes hash-bound training and evaluation receipts.
-- **Reusable bacterial inference:** arbitrary bacterial FASTA can pass through the frozen 16-window DNABERT-S feature protocol, the unchanged 768-weight logistic head and a strict report contract. Every score remains `NOT_CALIBRATED`, has no uncertainty estimate and requires review.
+- **Reusable bacterial inference:** arbitrary bacterial FASTA can pass through the frozen 16-window DNABERT-S feature protocol, the unchanged 768-weight logistic head and a strict report contract. On the default v1 path every score remains `NOT_CALIBRATED`, has no uncertainty estimate and requires review (the optional v2 path adds calibration and head-bootstrap disagreement; see the v2 section below).
 - **Privacy boundary:** TenSEAL CKKS client/server implementation. The trusted client owns the secret key; a separate loopback process evaluates the actual fitted linear head over an encrypted vector and returns an encrypted scalar. A 30-record benchmark and five fresh-key repeats measure fidelity and latency.
 - **Evidence layer:** versioned bacterial evidence events plus a full record → region → cluster → mechanism PDA. A pinned NCBI PGAP Salmonella SPI-1 bundle binds 11 exact annotated features to T3SS roles, and the ablation suite distinguishes structural coordinate errors that flat rules miss.
 - **Neuro-symbolic reconciliation:** real fitted-model, NCBI evidence, biological PDA and CKKS channels are retained separately. Conflicts and incomplete traces lead to review; missing model output remains `NO_RESULT`; mechanism evidence is never converted into the target label.
@@ -143,5 +143,58 @@ hierarchical PDA verification and channel-preserving reconciliation. The PDA
 utility claim is narrow: it detects relationship/coordinate errors in the pinned
 T3SS case that flat role rules miss. The project does not establish
 homology-independent generalization, independent prospective validity,
-production security or clinical utility. Calibration, model strengthening,
-virus/fungus routes and AB5 remain intentionally outside this release.
+production security or clinical utility. Virus/fungus routes remain
+intentionally outside this release. (Calibration, model strengthening and the
+AB5 evidence pack were originally listed here as out of scope; they were
+completed afterwards and are described in the v2 section below.)
+
+## v2 release (7,952 development genomes plus a 200-genome sealed holdout)
+
+> Note on the title: the number 8,552 was supplied with the section name and could not be reproduced from the frozen manifests. The role-assigned
+> development genomes total 7,952 (5,600 train, 1,200 selection, 552 + 600 calibration), plus a sealed holdout of 200. See
+> `docs/V2_DELIVERABLES_INDEX.md` for the open question.
+
+v2 keeps the v1 label (PathogenFinder2 operational pathogenic capacity, human context) and changes the model: 64 windows per genome instead of 16,
+DNABERT-S lightly adapted with LoRA (variant A, seed 1, epoch 2; 1,327,104 adapter parameters on the frozen 117,068,544-parameter encoder), a jointly
+trained linear head, temperature calibration, 20 bootstrap heads for head-disagreement, a familiarity band and a confidence tier. All 21 heads are scored
+under CKKS.
+
+**Outcome: not promoted.** v2 tuned was evaluated once on a sealed 200-genome holdout (144 pathogenic, 56 non-pathogenic). It improved AUROC, macro-F1 and MCC,
+but failed the pre-declared specificity gate (0.518 against v1's 0.661; minimum 0.60). The other nine gates passed.
+Decision recorded in `outputs/v2_holdout_RESULT.json`: `NOT_PROMOTED_V1_REMAINS_ACTIVE`. v1 stays the default model; v2 is a research option.
+
+| Sealed holdout (n=200) | AUROC | Macro-F1 | MCC | Sensitivity | Specificity | Brier | ECE |
+|---|---|---|---|---|---|---|---|
+| v1 (default, uncalibrated) | 0.713 | 0.668 | 0.353 | 0.72 | 0.66 | 0.220 | 0.203 |
+| v2 frozen (ablation) | 0.792 | 0.723 | 0.475 | 0.94 | 0.46 | 0.158 | 0.082 |
+| v2 tuned (LoRA A) | 0.814 | 0.750 | 0.521 | 0.94 | 0.52 | 0.156 | 0.110 |
+
+The 95% group-bootstrap AUROC intervals overlap (v1 0.615-0.805, v2 tuned 0.740-0.883). The negative class has only 56 genomes.
+
+Read these limits with the table:
+
+- On genera absent from training, performance is near chance in the cleanest subsets: within-cluster AUROC is 0.495 on the unseen-genus calibration set and 0.503 on the selection set. Genus predicts the label (a genus-only prior reaches 0.877 AUROC on known genera).
+- On development data v2 tuned is not better than v1 on never-seen genera (AUROC 0.656 vs 0.749 on calibration-unseen) and is better on known genera (0.912 vs 0.792).
+- The confidence tier uses an exploratory 15% error cap that was chosen after the pre-declared 10% cap found no valid policy.
+- Head-bootstrap disagreement does not cover encoder or label uncertainty. CKKS covers the linear heads only.
+- This is not a clinical or diagnostic tool; every report requires review.
+
+Run v2 on a bacterial FASTA (same metadata file as v1):
+
+```powershell
+$env:PYTHONPATH = "$PWD\src"
+& .\.venv\Scripts\python.exe -m helixguard.cli analyze --release v2 --fasta record.fna --metadata metadata.json --out output
+& .\.venv\Scripts\python.exe -m helixguard.cli verify-report output\report.json
+# after "pip install -e . --no-build-isolation" the same commands are: helixguard analyze --release v2 ...
+```
+
+Documents and figures:
+
+- Model card: `docs/training/CAPSTONE_MODEL_CARD_V2.md`
+- Data sheet: `docs/data/V2_DATA_SHEET.md`
+- Protocol and deviation log: `configs/CAPSTONE_EXPERIMENT_PROTOCOL_V2.md`
+- Results: `MODEL_COMPARISON_HOLDOUT_V2.md`, `MODEL_COMPARISON_V2_DEV.md`, `MODEL_COMPARISON_V1_VS_V2_DEV.md`
+- Figures and captions: `figures/README.md`
+- Citation audit: `docs/references/V2_CITATION_AUDIT.csv`
+- Evidence manifest (SHA-256 of key artifacts): `data/reports/capstone_v2_evidence_pack_manifest.json`
+- Index of everything: `docs/V2_DELIVERABLES_INDEX.md`

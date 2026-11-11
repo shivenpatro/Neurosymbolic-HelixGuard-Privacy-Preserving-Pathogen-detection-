@@ -1,0 +1,77 @@
+{
+  "mapping_version": "helixguard-pgap-role-mapping-v1",
+  "assembly_accession": "GCF_000006745.1",
+  "annotation_release": "GCF_000006745.1-RS_2024_08_23",
+  "contig_id": "NC_002505.1",
+  "source_package_sha256": "35291bccc336fbe790020cd8d79062c3ca1f3635d0fefdc4aa01c56d1bc29c36",
+  "mechanism_profile": {
+    "record_suffix": "CTXAB-AB5",
+    "cluster_id_suffix": "ctxAB",
+    "cluster_label": "ctxAB locus (cholera toxin A and B subunit genes)",
+    "locus_roles": [
+      "catalytic_a_subunit",
+      "receptor_binding_b_subunit"
+    ],
+    "enclosing_regions": [
+      {
+        "region_id_suffix": "CTXphi-bounded",
+        "region_kind": "source_bounded_interval",
+        "derivation_note": "Interval derived by HelixGuard as the union of the mapped ctxA, ctxB, zot and ace PGAP CDS coordinates. It is a source-bounded annotation interval, not an independently curated CTXphi prophage boundary.",
+        "derived_from_roles": [
+          "catalytic_a_subunit",
+          "receptor_binding_b_subunit",
+          "ctx_phage_context"
+        ]
+      }
+    ],
+    "source_assertion": "Exact NCBI PGAP CDS annotations satisfy the pinned cholera-toxin role mapping",
+    "context_assertion": "pinned reference-genome annotation research screening; no host, clinical or outbreak claim",
+    "evidence_basis": "ncbi_refseq_pgap_annotation",
+    "extended_receipt": true,
+    "receipt_claim_boundary": "This receipt validates a source-supported cholera-toxin annotation hierarchy for one pinned assembly. It is not a pathogen label, clinical diagnosis, or an assertion about any other organism or toxin."
+  },
+  "selectors": [
+    {
+      "mechanism_role": "catalytic_a_subunit",
+      "gene": "ctxA",
+      "product": "cholera enterotoxin catalytic subunit CtxA",
+      "locus_tag": "VC_RS07055",
+      "protein_id": "WP_001881225.1",
+      "start": 1567338,
+      "end": 1568114,
+      "strand": "-"
+    },
+    {
+      "mechanism_role": "receptor_binding_b_subunit",
+      "gene": "ctxB",
+      "product": "cholera enterotoxin binding subunit CtxB",
+      "locus_tag": "VC_RS07050",
+      "protein_id": "WP_000593522.1",
+      "start": 1566967,
+      "end": 1567341,
+      "strand": "-"
+    },
+    {
+      "mechanism_role": "ctx_phage_context",
+      "gene": "zot",
+      "product": "zonula occludens toxin ZOT",
+      "locus_tag": "VC_RS07060",
+      "protein_id": "WP_000021616.1",
+      "start": 1568213,
+      "end": 1569412,
+      "strand": "-"
+    },
+    {
+      "mechanism_role": "ctx_phage_context",
+      "gene": "ace",
+      "product": "accessory cholera enterotoxin",
+      "locus_tag": "VC_RS07065",
+      "protein_id": "WP_000979342.1",
+      "start": 1569409,
+      "end": 1569702,
+      "strand": "-"
+    }
+  ],
+  "stoichiometry_note": "AB5 = one A subunit plus a B-subunit homopentamer assembled from the single ctxB protein product. The pentamer is NOT encoded as five ctxB gene annotations; the rule requires exactly one ctxA and one ctxB gene annotation.",
+  "claim_boundary": "Exact gene symbol, product, locus tag and protein identifiers bind annotation features to cholera-toxin mechanism roles; this mapping does not generate a pathogen label."
+}

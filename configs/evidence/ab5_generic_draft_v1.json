@@ -1,0 +1,61 @@
+{
+  "schema_version": "helixguard-biological-rule-pack-v1",
+  "rule_id": "bacteria.ab5.generic-draft.v1",
+  "rule_version": "0.1.0",
+  "domain": "bacteria",
+  "mechanism_type": "ab5_toxin",
+  "organism_scope": [
+    "Bacterium with explicitly sourced AB5-toxin A-subunit and B-subunit gene annotations (draft; not reviewed for any specific toxin family)"
+  ],
+  "required_roles": [
+    "catalytic_a_subunit",
+    "receptor_binding_b_subunit"
+  ],
+  "supportive_roles": [
+    "toxin_chaperone_or_secretion_context",
+    "ctx_phage_context",
+    "regulator"
+  ],
+  "role_cardinality": {
+    "catalytic_a_subunit": {"exact": 1},
+    "receptor_binding_b_subunit": {"min": 1, "max": 1}
+  },
+  "constraints": {
+    "same_accession": true,
+    "same_contig": true,
+    "same_locus": true
+  },
+  "source_policy": {
+    "allowed_databases": [
+      "NCBI_PGAP",
+      "VFDB",
+      "CURATED_PRIMARY_LITERATURE"
+    ]
+  },
+  "status": "DRAFT_REQUIRES_REVIEW",
+  "notes": [
+    "Draft only: it has not been reviewed against every AB5 family (cholera, Shiga, pertussis, subtilase, typhoid toxin families differ in gene organisation, e.g. some use several A or B genes).",
+    "It cannot be executed without an explicit allow_draft opt-in and is never SUPPORTED until a human biological review and a real pinned annotation are added.",
+    "The role order constraint is deliberately absent: gene order varies between AB5 families."
+  ],
+  "citations": [
+    {
+      "citation_id": "PMC11610972",
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11610972/",
+      "supports": "AB5 toxin review: shared A subunit plus pentameric B subunit architecture and diversity between toxin families",
+      "doi": null
+    },
+    {
+      "citation_id": "PMC3089046",
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3089046/",
+      "supports": "Cholera toxin review (the one family for which a pinned, supported rule exists)",
+      "doi": null
+    },
+    {
+      "citation_id": "NCBI-ASSEMBLY-GCF_000006745.1",
+      "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000006745.1/",
+      "supports": "Pinned assembly used only for the cholera-toxin research pack",
+      "doi": null
+    }
+  ]
+}

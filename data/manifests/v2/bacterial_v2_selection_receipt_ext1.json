@@ -1,0 +1,10 @@
+{
+  "extension_records": 228,
+  "labels": {
+    "Pathogenic": 220,
+    "No Pathogenic": 8
+  },
+  "sha256": "1ca76bccdbd0b42821d18ba7b78a4c4f4debbb8d5b9b2d88c0ede5bcb67f7a06",
+  "model_scores_consulted": false,
+  "created_at_utc": "2026-11-09T16:33:55.692049+00:00"
+}

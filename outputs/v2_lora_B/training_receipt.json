@@ -1,0 +1,108 @@
+{
+  "best": {
+    "epoch": 1,
+    "selection": {
+      "accuracy": 0.6375,
+      "auprc": 0.7406113041963339,
+      "auroc": 0.6880001905487805,
+      "brier_score": 0.2650036865777879,
+      "confusion_matrix": {
+        "fn": 324,
+        "fp": 111,
+        "tn": 433,
+        "tp": 332
+      },
+      "ece_10_bin": 0.18205484270089076,
+      "macro_f1": 0.6349137186415712,
+      "mcc": 0.31159132472328804,
+      "precision": 0.7494356659142212,
+      "recall": 0.5060975609756098,
+      "specificity": 0.7959558823529411,
+      "threshold": 0.5
+    }
+  },
+  "best_adapter_sha256": "7f5901ee6208be39985e9643b0cc9de6d0937d572a27a538db413edd0c625349",
+  "calibration_promotion_partition5_records_used": false,
+  "config_sha256": "406a4b4223e5f542f3a56dd1ba8ed1721815a8160d1aca8b2192936f19d17800",
+  "epochs_run": 2,
+  "history": [
+    {
+      "epoch": 1,
+      "genomes_this_epoch": 4089,
+      "minutes": 22.283438726266226,
+      "selection": {
+        "accuracy": 0.6375,
+        "auprc": 0.7406113041963339,
+        "auroc": 0.6880001905487805,
+        "brier_score": 0.2650036865777879,
+        "confusion_matrix": {
+          "fn": 324,
+          "fp": 111,
+          "tn": 433,
+          "tp": 332
+        },
+        "ece_10_bin": 0.18205484270089076,
+        "macro_f1": 0.6349137186415712,
+        "mcc": 0.31159132472328804,
+        "precision": 0.7494356659142212,
+        "recall": 0.5060975609756098,
+        "specificity": 0.7959558823529411,
+        "threshold": 0.5
+      },
+      "train_loss": 0.5660181373077493,
+      "variant": "B"
+    },
+    {
+      "epoch": 2,
+      "genomes_this_epoch": 4089,
+      "minutes": 44.45347691377004,
+      "selection": {
+        "accuracy": 0.5241666666666667,
+        "auprc": 0.6489781856116166,
+        "auroc": 0.6039737827295553,
+        "brier_score": 0.37947499769289916,
+        "confusion_matrix": {
+          "fn": 503,
+          "fp": 68,
+          "tn": 476,
+          "tp": 153
+        },
+        "ece_10_bin": 0.35011631375280566,
+        "macro_f1": 0.4869994182699182,
+        "mcc": 0.1390011509003779,
+        "precision": 0.6923076923076923,
+        "recall": 0.23323170731707318,
+        "specificity": 0.875,
+        "threshold": 0.5
+      },
+      "train_loss": 0.5052125364051413,
+      "variant": "B"
+    }
+  ],
+  "minutes": 44.45438579320908,
+  "roles_sha256": "b38989161fbdb20cc81727e54d33606870b7246601365919bab1ba963e5e5c18",
+  "schema_version": "helixguard-v2-lora-training-receipt-v1",
+  "seed": 20261111,
+  "selection_genomes": 1200,
+  "train_genomes": 5600,
+  "train_label_counts": {
+    "negative": 1680,
+    "positive": 3920
+  },
+  "trainable_lora_parameters": 1327104,
+  "variant": "B",
+  "variant_spec": {
+    "alpha": 32,
+    "cluster_cap": 100,
+    "description": "A plus diversity-balanced sampling (at most 100 genomes per taxon cluster per epoch, rotating)",
+    "expected_trainable_adapter_parameters": 1327104,
+    "lora_learning_rate": 0.0002,
+    "rank": 16,
+    "sampling": "cluster_capped",
+    "targets": [
+      "Wqkv",
+      "wo"
+    ]
+  },
+  "windows_per_genome_per_epoch": 16
+}

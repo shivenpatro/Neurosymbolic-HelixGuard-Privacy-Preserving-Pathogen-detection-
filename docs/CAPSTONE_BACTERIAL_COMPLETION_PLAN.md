@@ -169,3 +169,30 @@ classifier experiment plus a progressively integrated research prototype. The
 project must not claim clinical diagnosis, universal pathogen detection,
 homology-independent generalization, a biologically validated PDA, production
 security or validated viral/fungal support without the corresponding evidence.
+
+---
+
+## Status addendum, 11 November 2026
+
+The text above is the plan as written on 8 November 2026 and is left unchanged. This addendum records what happened to workstreams E, F and G and
+to the AB5 route after the v2 study. Source: `configs/CAPSTONE_EXPERIMENT_PROTOCOL_V2.md`, `outputs/v2_holdout_RESULT.json`, `docs/training/CAPSTONE_MODEL_CARD_V2.md`.
+
+| Workstream | Status | Evidence and caveats |
+|---|---|---|
+| E. Calibration and selective prediction | **DONE, with an exploratory confidence tier** | Temperature calibrator and 0.35 operating threshold fitted on calibration data only. Twenty head-bootstrap heads give `HEAD_BOOTSTRAP_DISAGREEMENT` (head-only). The pre-declared selective policy (accepted error <= 10% per class) found no valid setting and is `ALL_ABSTAIN`. A 15% error-cap policy was then chosen on development calibration data and frozen as exploratory (coverage 0.634). Familiarity bands and an input size guard were added. On the sealed holdout calibrated Brier 0.156 vs raw 0.169 and ECE 0.110 vs raw 0.152. The tier is a heuristic and must not be presented as a validated risk-coverage guarantee. |
+| F. External and robustness evaluation | **PARTIALLY DONE** | Done: FracMinHash homology grouping (ANI >= 0.98 groups, 0.90 containment exclusions), genus-disjoint selection and calibration sets, a sealed 200-genome temporal-style cohort from the later PathogenFinder2 metadata file, window-count and pooling ablations on the selection set, a taxonomy diagnostic and a learning curve. **Not done: the external BacSPaD cohort.** It is future work and needs a label-contract and overlap review first. The sealed cohort is not independent of the PathogenFinder2 labelling process, and 122 of its 200 genomes have a development neighbour at ANI >= 0.98. |
+| G. Model strengthening | **DONE; result is mixed** | 64-window features, regularized heads, canonical 6-mer baseline and three pre-declared LoRA variants (A, B, C) plus a second seed of A. Variant A (seed 1, epoch 2, 1,327,104 adapter parameters) won on selection AUROC and was released. Sealed holdout decision: **NOT_PROMOTED_V1_REMAINS_ACTIVE**. The specificity gate failed (v2 0.518 vs v1 0.661; minimum 0.60); nine other gates passed. Performance on genera absent from training stays near chance in the cleanest subsets. |
+| AB5 evidence route | **DONE** | Pinned cholera-toxin (ctxAB) NCBI PGAP bundle for `GCF_000006745.1`, 16 events, formally complete under the full PDA; the full PDA rejects synthetic hierarchy errors that role-presence comparators accept (`data/reports/AB5_PDA_ABLATION_REPORT.md`). It is annotation evidence, not a pathogen label, and covers one assembly. |
+
+Changes to the claim boundary: calibrated probabilities, head-disagreement uncertainty and a familiarity band now exist for the optional v2 path
+(`helixguard analyze --release v2`). v1 remains the promoted model. The claim that generalization to new genera is established is still not supported.
+
+### Open items
+
+1. External cohort (BacSPaD or another independent source) after label-contract and overlap checks.
+2. Report v2 on the already-inspected report-only cohorts (PathogenFinder2 partition 5 and the v1 temporal cohort), if wanted, with the caveat that v1 saw them.
+3. A holdout analysis restricted to the 49 sealed genomes whose genus is absent from training (none was run).
+4. A larger non-pathogenic class; the sealed cohort has 56.
+5. Reconcile minor record-keeping differences listed in `docs/V2_DELIVERABLES_INDEX.md` (config hash in receipts, planned vs actual calibration size, class shares vs the deviation log).
+6. Human verification of the full text behind each entry in `docs/references/V2_CITATION_AUDIT.csv` (only metadata was checked).
+7. Any future change to the model or the policy needs a new untouched cohort; the current sealed cohort was used once and must not be reused for tuning.

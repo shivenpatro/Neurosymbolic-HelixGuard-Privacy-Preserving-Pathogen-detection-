@@ -1,0 +1,54 @@
+{
+  "created_at_utc": "2026-11-09T20:35:25.462318+00:00",
+  "edge_ani_threshold": 0.98,
+  "edge_containment_threshold": 0.5345746329947881,
+  "exclusions": {
+    "dev_near_identical_to_promotion_cohort": 39,
+    "promotion_group_duplicate": 307,
+    "promotion_near_identical_to_v1_assembly": 3
+  },
+  "genera": 729,
+  "groups": 3149,
+  "labels_after_exclusion": {
+    "dev": {
+      "No Pathogenic": 2793,
+      "Pathogenic": 6368
+    },
+    "promo": {
+      "No Pathogenic": 56,
+      "Pathogenic": 159
+    }
+  },
+  "largest_groups": [
+    [
+      "GCF_000271365.1",
+      245
+    ],
+    [
+      "GCF_000146655.1",
+      169
+    ],
+    [
+      "GCF_000316265.2",
+      158
+    ],
+    [
+      "GCF_000189075.1",
+      156
+    ],
+    [
+      "GCF_000012185.1",
+      136
+    ]
+  ],
+  "model_scores_consulted": false,
+  "records": 9725,
+  "schema_version": "helixguard-v2-grouping-v1",
+  "sets": {
+    "dev": 9200,
+    "promo": 525
+  },
+  "taxon_clusters": 709,
+  "v2_v1_edges": 3801,
+  "v2_v2_edges": 179548
+}

@@ -1,0 +1,4633 @@
+{
+  "report_version": "helixguard-biological-pda-ablation-v1",
+  "scope": "bacterial AB5 cholera-toxin (ctxAB) evidence hierarchy research demonstration",
+  "receipt": {
+    "receipt_version": "helixguard-pgap-evidence-receipt-v1",
+    "record_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5",
+    "assembly_accession": "GCF_000006745.1",
+    "biosample": "SAMN02603969",
+    "organism": "Vibrio cholerae O1 biovar El Tor str. N16961",
+    "tax_id": 243277,
+    "annotation_release": "GCF_000006745.1-RS_2024_08_23",
+    "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+    "annotation_software_version": "6.8",
+    "annotation_release_date": "2024-08-23",
+    "source_package": "data/evidence/source_packages/GCF_000006745.1_annotation.zip",
+    "source_package_sha256": "35291bccc336fbe790020cd8d79062c3ca1f3635d0fefdc4aa01c56d1bc29c36",
+    "gff_path": "data/evidence/source_packages/GCF_000006745.1_annotation/ncbi_dataset/data/GCF_000006745.1/genomic.gff",
+    "gff_sha256": "a3252c0a42340352dd20e9d834746a14d8f75279b95150af014ebb5a3d3edbfd",
+    "mapping_path": "configs/evidence/ab5_ctxab_GCF_000006745.1_mapping_v1.json",
+    "mapping_sha256": "970f1acdb11f186821d680cdb32578ea755495efababe582102e774613b07270",
+    "rule_pack_path": "configs/evidence/ab5_ctxab_vibrio_cholerae_N16961_research_v1.json",
+    "rule_pack_sha256": "bf280ababf2901fc8247276399b129dc71f3ba575a4a8070c57bd0f1148294f7",
+    "retrieved_at": "2026-11-09T22:33:33+05:30",
+    "contig_id": "NC_002505.1",
+    "cluster_interval": {
+      "coordinate_system": "1-based-inclusive",
+      "start": 1566967,
+      "end": 1568114
+    },
+    "event_count": 16,
+    "selected_features": [
+      {
+        "role": "receptor_binding_b_subunit",
+        "gene": "ctxB",
+        "protein_id": "WP_000593522.1",
+        "product": "cholera enterotoxin binding subunit CtxB",
+        "start": 1566967,
+        "end": 1567341,
+        "strand": "-",
+        "locus_tag": "VC_RS07050",
+        "gene_id": "cds-WP_000593522.1"
+      },
+      {
+        "role": "catalytic_a_subunit",
+        "gene": "ctxA",
+        "protein_id": "WP_001881225.1",
+        "product": "cholera enterotoxin catalytic subunit CtxA",
+        "start": 1567338,
+        "end": 1568114,
+        "strand": "-",
+        "locus_tag": "VC_RS07055",
+        "gene_id": "cds-WP_001881225.1"
+      },
+      {
+        "role": "ctx_phage_context",
+        "gene": "zot",
+        "protein_id": "WP_000021616.1",
+        "product": "zonula occludens toxin ZOT",
+        "start": 1568213,
+        "end": 1569412,
+        "strand": "-",
+        "locus_tag": "VC_RS07060",
+        "gene_id": "cds-WP_000021616.1"
+      },
+      {
+        "role": "ctx_phage_context",
+        "gene": "ace",
+        "protein_id": "WP_000979342.1",
+        "product": "accessory cholera enterotoxin",
+        "start": 1569409,
+        "end": 1569702,
+        "strand": "-",
+        "locus_tag": "VC_RS07065",
+        "gene_id": "cds-WP_000979342.1"
+      }
+    ],
+    "claim_boundary": "This receipt validates a source-supported cholera-toxin annotation hierarchy for one pinned assembly. It is not a pathogen label, clinical diagnosis, or an assertion about any other organism or toxin.",
+    "mechanism_type": "ab5_cholera_toxin",
+    "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+    "rule_status": "SUPPORTED_FOR_PINNED_RESEARCH_DEMO",
+    "locus_interval": {
+      "coordinate_system": "1-based-inclusive",
+      "start": 1566967,
+      "end": 1568114
+    },
+    "enclosing_regions": [
+      {
+        "region_id": "NC_002505.1:CTXphi-bounded",
+        "region_kind": "source_bounded_interval",
+        "start": 1566967,
+        "end": 1569702,
+        "derivation_note": "Interval derived by HelixGuard as the union of the mapped ctxA, ctxB, zot and ace PGAP CDS coordinates. It is a source-bounded annotation interval, not an independently curated CTXphi prophage boundary.",
+        "coordinate_system": "1-based-inclusive"
+      }
+    ],
+    "assembly_report_path": "data/evidence/source_packages/GCF_000006745.1_annotation/ncbi_dataset/data/assembly_data_report.jsonl",
+    "assembly_report_sha256": "b0fca9aabf5d9f8e53653a09758a3d6e780d68d8f5f365321ccb44c4ccf11fef",
+    "generic_draft_rule_path": "configs/evidence/ab5_generic_draft_v1.json",
+    "generic_draft_rule_sha256": "9a1e1fee381e03b823899d2a85c6e0257dc66b19308339c143847d41bd0f5fc2",
+    "retrieval_provenance": {
+      "retrieved_at": "2026-11-09T22:33:33+05:30",
+      "retrieved_at_basis": "last-write time of the pinned zip in the workspace. The package pre-existed this build, so the original download time cannot be independently re-established; it is verified by re-download below.",
+      "tool": "NCBI Datasets CLI v18.41: datasets download genome accession GCF_000006745.1 --include gff3,genome",
+      "pinned_zip_member_sha256": {
+        "README.md": "4b40504b9d718336b19ce451ff7e117494105e58e2351fee9563af7886320eec",
+        "ncbi_dataset/data/assembly_data_report.jsonl": "b0fca9aabf5d9f8e53653a09758a3d6e780d68d8f5f365321ccb44c4ccf11fef",
+        "ncbi_dataset/data/GCF_000006745.1/GCF_000006745.1_ASM674v1_genomic.fna": "1f25bd2c7f70b3967018300a9c6b66138ba9e8e885327525b801752827eef24a",
+        "ncbi_dataset/data/GCF_000006745.1/genomic.gff": "a3252c0a42340352dd20e9d834746a14d8f75279b95150af014ebb5a3d3edbfd",
+        "ncbi_dataset/data/dataset_catalog.json": "fe60672fb5db64820def5276d6879741e0ac64b4d3f54387a7a3b19d3fbab844",
+        "md5sum.txt": "c4ec00da97f932269ce3eb4193e31b794b341fd27ff9db3e7233f3788c43f905"
+      },
+      "verification_download": {
+        "started_at": "2026-11-09T22:55:58+05:30",
+        "completed_at": "2026-11-09T22:56:13+05:30",
+        "fresh_zip_sha256": "a441c0676436b3739614a5b306b911a33f97da92fcc1d731c0b9923a79136799",
+        "note": "zip container bytes differ (archive timestamps); member contents compared below",
+        "all_members_identical_to_pinned_zip": true,
+        "member_count": 6
+      }
+    },
+    "genome_wide_symbol_scan": {
+      "scope": "all CDS features on all contigs of the pinned GFF3",
+      "cds_per_symbol": {
+        "ctxA": 1,
+        "ctxB": 1,
+        "zot": 1,
+        "ace": 1
+      },
+      "cds_per_symbol_detail": {
+        "ctxA": [
+          {
+            "contig": "NC_002505.1",
+            "start": 1567338,
+            "end": 1568114,
+            "locus_tag": "VC_RS07055"
+          }
+        ],
+        "ctxB": [
+          {
+            "contig": "NC_002505.1",
+            "start": 1566967,
+            "end": 1567341,
+            "locus_tag": "VC_RS07050"
+          }
+        ],
+        "zot": [
+          {
+            "contig": "NC_002505.1",
+            "start": 1568213,
+            "end": 1569412,
+            "locus_tag": "VC_RS07060"
+          }
+        ],
+        "ace": [
+          {
+            "contig": "NC_002505.1",
+            "start": 1569409,
+            "end": 1569702,
+            "locus_tag": "VC_RS07065"
+          }
+        ]
+      },
+      "cds_with_enterotoxin_ctx_or_zonula_in_product": [
+        {
+          "contig": "NC_002505.1",
+          "gene": "ctxB",
+          "product": "cholera enterotoxin binding subunit CtxB",
+          "locus_tag": "VC_RS07050"
+        },
+        {
+          "contig": "NC_002505.1",
+          "gene": "ctxA",
+          "product": "cholera enterotoxin catalytic subunit CtxA",
+          "locus_tag": "VC_RS07055"
+        },
+        {
+          "contig": "NC_002505.1",
+          "gene": "zot",
+          "product": "zonula occludens toxin ZOT",
+          "locus_tag": "VC_RS07060"
+        },
+        {
+          "contig": "NC_002505.1",
+          "gene": "ace",
+          "product": "accessory cholera enterotoxin",
+          "locus_tag": "VC_RS07065"
+        }
+      ]
+    },
+    "pathogenfinder2_training_overlap_check": {
+      "file": "data/source_metadata/METADATA_PF2DB.tsv",
+      "lines_scanned": 21180,
+      "case_insensitive_substring_hits": {
+        "N16961": 0,
+        "GCF_000006745": 0,
+        "GCA_000006745": 0
+      },
+      "exact_tab_field_taxid_243277_hits": 0,
+      "interpretation": "zero hits for strain name and both assembly accessions means N16961 is not a listed PathogenFinder2 database record; this is an accession/name search, not a similarity audit"
+    },
+    "cds_per_symbol_expectation": "exactly one CDS each for ctxA, ctxB, zot and ace",
+    "events_file": "GCF_000006745.1_ab5_ctxab_events_v1.json",
+    "events_file_sha256": "417398aec5228cd14371c425b97035713f0f5dc702fc74aa5df5c12284d1d471"
+  },
+  "events_file": "GCF_000006745.1_ab5_ctxab_events_v1.json",
+  "cases": {
+    "real_complete_bundle": {
+      "label": "Real complete bundle (ctxA, ctxB, zot, ace)",
+      "kind": "real",
+      "event_count": 16,
+      "results": {
+        "FLAT_RULES": {
+          "variant": "FLAT_RULES",
+          "status": "FORMALLY_COMPLETE",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 16,
+          "required_roles_found": [
+            "catalytic_a_subunit",
+            "receptor_binding_b_subunit"
+          ],
+          "required_roles_missing": [],
+          "maximum_stack_depth": 0,
+          "trace": [],
+          "findings": []
+        },
+        "FSM": {
+          "variant": "FSM",
+          "status": "FORMALLY_COMPLETE",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 16,
+          "required_roles_found": [
+            "catalytic_a_subunit",
+            "receptor_binding_b_subunit"
+          ],
+          "required_roles_missing": [],
+          "maximum_stack_depth": 0,
+          "trace": [],
+          "findings": []
+        },
+        "FULL_PDA": {
+          "variant": "FULL_PDA",
+          "status": "FORMALLY_COMPLETE",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 16,
+          "required_roles_found": [
+            "catalytic_a_subunit",
+            "receptor_binding_b_subunit"
+          ],
+          "required_roles_missing": [],
+          "maximum_stack_depth": 5,
+          "trace": [
+            {
+              "event_index": 0,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E001",
+              "event_type": "RECORD_BEGIN",
+              "stack_before": [],
+              "operation": "PUSH_RECORD",
+              "stack_after": [
+                "record"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 1,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E002",
+              "event_type": "REGION_BEGIN",
+              "stack_before": [
+                "record"
+              ],
+              "operation": "PUSH_REGION",
+              "stack_after": [
+                "record",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 2,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E003",
+              "event_type": "REGION_BEGIN",
+              "stack_before": [
+                "record",
+                "region"
+              ],
+              "operation": "PUSH_REGION",
+              "stack_after": [
+                "record",
+                "region",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 3,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E004",
+              "event_type": "CLUSTER_BEGIN",
+              "stack_before": [
+                "record",
+                "region",
+                "region"
+              ],
+              "operation": "PUSH_CLUSTER",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 4,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E005",
+              "event_type": "MECHANISM_BEGIN",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "operation": "PUSH_MECHANISM",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 5,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E006",
+              "event_type": "SOURCE_ASSERTION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_SOURCE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 6,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E007",
+              "event_type": "CONTEXT_ASSERTION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_CONTEXT",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 7,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E008",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_GENE_ROLE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 8,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E009",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_GENE_ROLE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 9,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E010",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_GENE_ROLE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 10,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E011",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_GENE_ROLE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 11,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E012",
+              "event_type": "MECHANISM_END",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "POP_MECHANISM",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 12,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E013",
+              "event_type": "CLUSTER_END",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "operation": "POP_CLUSTER",
+              "stack_after": [
+                "record",
+                "region",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 13,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E014",
+              "event_type": "REGION_END",
+              "stack_before": [
+                "record",
+                "region",
+                "region"
+              ],
+              "operation": "POP_REGION",
+              "stack_after": [
+                "record",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 14,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E015",
+              "event_type": "REGION_END",
+              "stack_before": [
+                "record",
+                "region"
+              ],
+              "operation": "POP_REGION",
+              "stack_after": [
+                "record"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 15,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E016",
+              "event_type": "RECORD_END",
+              "stack_before": [
+                "record"
+              ],
+              "operation": "POP_RECORD",
+              "stack_after": [],
+              "outcome": "PASS"
+            }
+          ],
+          "findings": []
+        },
+        "STACK_DISABLED": {
+          "variant": "STACK_DISABLED",
+          "status": "FORMALLY_COMPLETE",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 16,
+          "required_roles_found": [
+            "catalytic_a_subunit",
+            "receptor_binding_b_subunit"
+          ],
+          "required_roles_missing": [],
+          "maximum_stack_depth": 0,
+          "trace": [],
+          "findings": []
+        }
+      }
+    },
+    "synthetic_without_supportive_zot_ace": {
+      "label": "Synthetic: supportive zot/ace removed (real A+B only)",
+      "kind": "synthetic",
+      "event_count": 14,
+      "results": {
+        "FLAT_RULES": {
+          "variant": "FLAT_RULES",
+          "status": "FORMALLY_COMPLETE",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 14,
+          "required_roles_found": [
+            "catalytic_a_subunit",
+            "receptor_binding_b_subunit"
+          ],
+          "required_roles_missing": [],
+          "maximum_stack_depth": 0,
+          "trace": [],
+          "findings": []
+        },
+        "FSM": {
+          "variant": "FSM",
+          "status": "FORMALLY_COMPLETE",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 14,
+          "required_roles_found": [
+            "catalytic_a_subunit",
+            "receptor_binding_b_subunit"
+          ],
+          "required_roles_missing": [],
+          "maximum_stack_depth": 0,
+          "trace": [],
+          "findings": []
+        },
+        "FULL_PDA": {
+          "variant": "FULL_PDA",
+          "status": "FORMALLY_COMPLETE",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 14,
+          "required_roles_found": [
+            "catalytic_a_subunit",
+            "receptor_binding_b_subunit"
+          ],
+          "required_roles_missing": [],
+          "maximum_stack_depth": 5,
+          "trace": [
+            {
+              "event_index": 0,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E001",
+              "event_type": "RECORD_BEGIN",
+              "stack_before": [],
+              "operation": "PUSH_RECORD",
+              "stack_after": [
+                "record"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 1,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E002",
+              "event_type": "REGION_BEGIN",
+              "stack_before": [
+                "record"
+              ],
+              "operation": "PUSH_REGION",
+              "stack_after": [
+                "record",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 2,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E003",
+              "event_type": "REGION_BEGIN",
+              "stack_before": [
+                "record",
+                "region"
+              ],
+              "operation": "PUSH_REGION",
+              "stack_after": [
+                "record",
+                "region",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 3,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E004",
+              "event_type": "CLUSTER_BEGIN",
+              "stack_before": [
+                "record",
+                "region",
+                "region"
+              ],
+              "operation": "PUSH_CLUSTER",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 4,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E005",
+              "event_type": "MECHANISM_BEGIN",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "operation": "PUSH_MECHANISM",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 5,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E006",
+              "event_type": "SOURCE_ASSERTION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_SOURCE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 6,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E007",
+              "event_type": "CONTEXT_ASSERTION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_CONTEXT",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 7,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E008",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_GENE_ROLE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 8,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E009",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_GENE_ROLE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 9,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E012",
+              "event_type": "MECHANISM_END",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "POP_MECHANISM",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 10,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E013",
+              "event_type": "CLUSTER_END",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "operation": "POP_CLUSTER",
+              "stack_after": [
+                "record",
+                "region",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 11,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E014",
+              "event_type": "REGION_END",
+              "stack_before": [
+                "record",
+                "region",
+                "region"
+              ],
+              "operation": "POP_REGION",
+              "stack_after": [
+                "record",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 12,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E015",
+              "event_type": "REGION_END",
+              "stack_before": [
+                "record",
+                "region"
+              ],
+              "operation": "POP_REGION",
+              "stack_after": [
+                "record"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 13,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E016",
+              "event_type": "RECORD_END",
+              "stack_before": [
+                "record"
+              ],
+              "operation": "POP_RECORD",
+              "stack_after": [],
+              "outcome": "PASS"
+            }
+          ],
+          "findings": []
+        },
+        "STACK_DISABLED": {
+          "variant": "STACK_DISABLED",
+          "status": "FORMALLY_COMPLETE",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 14,
+          "required_roles_found": [
+            "catalytic_a_subunit",
+            "receptor_binding_b_subunit"
+          ],
+          "required_roles_missing": [],
+          "maximum_stack_depth": 0,
+          "trace": [],
+          "findings": []
+        }
+      }
+    },
+    "synthetic_missing_ctxA": {
+      "label": "Synthetic: missing ctxA",
+      "kind": "synthetic",
+      "event_count": 15,
+      "results": {
+        "FLAT_RULES": {
+          "variant": "FLAT_RULES",
+          "status": "INCOMPLETE",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 15,
+          "required_roles_found": [
+            "receptor_binding_b_subunit"
+          ],
+          "required_roles_missing": [
+            "catalytic_a_subunit"
+          ],
+          "maximum_stack_depth": 0,
+          "trace": [],
+          "findings": [
+            {
+              "event_id": "END_OF_STREAM",
+              "code": "BIO-ABLATION-002",
+              "message": "missing required roles: catalytic_a_subunit"
+            }
+          ]
+        },
+        "FSM": {
+          "variant": "FSM",
+          "status": "INCOMPLETE",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 15,
+          "required_roles_found": [
+            "receptor_binding_b_subunit"
+          ],
+          "required_roles_missing": [
+            "catalytic_a_subunit"
+          ],
+          "maximum_stack_depth": 0,
+          "trace": [],
+          "findings": [
+            {
+              "event_id": "END_OF_STREAM",
+              "code": "BIO-ABLATION-002",
+              "message": "missing required roles: catalytic_a_subunit"
+            }
+          ]
+        },
+        "FULL_PDA": {
+          "variant": "FULL_PDA",
+          "status": "INCOMPLETE",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 15,
+          "required_roles_found": [
+            "receptor_binding_b_subunit"
+          ],
+          "required_roles_missing": [
+            "catalytic_a_subunit"
+          ],
+          "maximum_stack_depth": 5,
+          "trace": [
+            {
+              "event_index": 0,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E001",
+              "event_type": "RECORD_BEGIN",
+              "stack_before": [],
+              "operation": "PUSH_RECORD",
+              "stack_after": [
+                "record"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 1,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E002",
+              "event_type": "REGION_BEGIN",
+              "stack_before": [
+                "record"
+              ],
+              "operation": "PUSH_REGION",
+              "stack_after": [
+                "record",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 2,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E003",
+              "event_type": "REGION_BEGIN",
+              "stack_before": [
+                "record",
+                "region"
+              ],
+              "operation": "PUSH_REGION",
+              "stack_after": [
+                "record",
+                "region",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 3,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E004",
+              "event_type": "CLUSTER_BEGIN",
+              "stack_before": [
+                "record",
+                "region",
+                "region"
+              ],
+              "operation": "PUSH_CLUSTER",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 4,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E005",
+              "event_type": "MECHANISM_BEGIN",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "operation": "PUSH_MECHANISM",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 5,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E006",
+              "event_type": "SOURCE_ASSERTION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_SOURCE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 6,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E007",
+              "event_type": "CONTEXT_ASSERTION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_CONTEXT",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 7,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E008",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_GENE_ROLE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 8,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E010",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_GENE_ROLE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 9,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E011",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_GENE_ROLE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 10,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E012",
+              "event_type": "MECHANISM_END",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "POP_MECHANISM",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 11,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E013",
+              "event_type": "CLUSTER_END",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "operation": "POP_CLUSTER",
+              "stack_after": [
+                "record",
+                "region",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 12,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E014",
+              "event_type": "REGION_END",
+              "stack_before": [
+                "record",
+                "region",
+                "region"
+              ],
+              "operation": "POP_REGION",
+              "stack_after": [
+                "record",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 13,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E015",
+              "event_type": "REGION_END",
+              "stack_before": [
+                "record",
+                "region"
+              ],
+              "operation": "POP_REGION",
+              "stack_after": [
+                "record"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 14,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E016",
+              "event_type": "RECORD_END",
+              "stack_before": [
+                "record"
+              ],
+              "operation": "POP_RECORD",
+              "stack_after": [],
+              "outcome": "PASS"
+            }
+          ],
+          "findings": [
+            {
+              "event_id": "END_OF_STREAM",
+              "code": "BIO-PDA-022",
+              "message": "missing required roles: catalytic_a_subunit"
+            }
+          ]
+        },
+        "STACK_DISABLED": {
+          "variant": "STACK_DISABLED",
+          "status": "INCOMPLETE",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 15,
+          "required_roles_found": [
+            "receptor_binding_b_subunit"
+          ],
+          "required_roles_missing": [
+            "catalytic_a_subunit"
+          ],
+          "maximum_stack_depth": 0,
+          "trace": [],
+          "findings": [
+            {
+              "event_id": "END_OF_STREAM",
+              "code": "BIO-ABLATION-002",
+              "message": "missing required roles: catalytic_a_subunit"
+            }
+          ]
+        }
+      }
+    },
+    "synthetic_missing_ctxB": {
+      "label": "Synthetic: missing ctxB",
+      "kind": "synthetic",
+      "event_count": 15,
+      "results": {
+        "FLAT_RULES": {
+          "variant": "FLAT_RULES",
+          "status": "INCOMPLETE",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 15,
+          "required_roles_found": [
+            "catalytic_a_subunit"
+          ],
+          "required_roles_missing": [
+            "receptor_binding_b_subunit"
+          ],
+          "maximum_stack_depth": 0,
+          "trace": [],
+          "findings": [
+            {
+              "event_id": "END_OF_STREAM",
+              "code": "BIO-ABLATION-002",
+              "message": "missing required roles: receptor_binding_b_subunit"
+            }
+          ]
+        },
+        "FSM": {
+          "variant": "FSM",
+          "status": "INCOMPLETE",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 15,
+          "required_roles_found": [
+            "catalytic_a_subunit"
+          ],
+          "required_roles_missing": [
+            "receptor_binding_b_subunit"
+          ],
+          "maximum_stack_depth": 0,
+          "trace": [],
+          "findings": [
+            {
+              "event_id": "END_OF_STREAM",
+              "code": "BIO-ABLATION-002",
+              "message": "missing required roles: receptor_binding_b_subunit"
+            }
+          ]
+        },
+        "FULL_PDA": {
+          "variant": "FULL_PDA",
+          "status": "INCOMPLETE",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 15,
+          "required_roles_found": [
+            "catalytic_a_subunit"
+          ],
+          "required_roles_missing": [
+            "receptor_binding_b_subunit"
+          ],
+          "maximum_stack_depth": 5,
+          "trace": [
+            {
+              "event_index": 0,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E001",
+              "event_type": "RECORD_BEGIN",
+              "stack_before": [],
+              "operation": "PUSH_RECORD",
+              "stack_after": [
+                "record"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 1,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E002",
+              "event_type": "REGION_BEGIN",
+              "stack_before": [
+                "record"
+              ],
+              "operation": "PUSH_REGION",
+              "stack_after": [
+                "record",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 2,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E003",
+              "event_type": "REGION_BEGIN",
+              "stack_before": [
+                "record",
+                "region"
+              ],
+              "operation": "PUSH_REGION",
+              "stack_after": [
+                "record",
+                "region",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 3,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E004",
+              "event_type": "CLUSTER_BEGIN",
+              "stack_before": [
+                "record",
+                "region",
+                "region"
+              ],
+              "operation": "PUSH_CLUSTER",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 4,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E005",
+              "event_type": "MECHANISM_BEGIN",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "operation": "PUSH_MECHANISM",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 5,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E006",
+              "event_type": "SOURCE_ASSERTION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_SOURCE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 6,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E007",
+              "event_type": "CONTEXT_ASSERTION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_CONTEXT",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 7,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E009",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_GENE_ROLE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 8,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E010",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_GENE_ROLE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 9,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E011",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_GENE_ROLE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 10,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E012",
+              "event_type": "MECHANISM_END",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "POP_MECHANISM",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 11,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E013",
+              "event_type": "CLUSTER_END",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "operation": "POP_CLUSTER",
+              "stack_after": [
+                "record",
+                "region",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 12,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E014",
+              "event_type": "REGION_END",
+              "stack_before": [
+                "record",
+                "region",
+                "region"
+              ],
+              "operation": "POP_REGION",
+              "stack_after": [
+                "record",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 13,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E015",
+              "event_type": "REGION_END",
+              "stack_before": [
+                "record",
+                "region"
+              ],
+              "operation": "POP_REGION",
+              "stack_after": [
+                "record"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 14,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E016",
+              "event_type": "RECORD_END",
+              "stack_before": [
+                "record"
+              ],
+              "operation": "POP_RECORD",
+              "stack_after": [],
+              "outcome": "PASS"
+            }
+          ],
+          "findings": [
+            {
+              "event_id": "END_OF_STREAM",
+              "code": "BIO-PDA-022",
+              "message": "missing required roles: receptor_binding_b_subunit"
+            }
+          ]
+        },
+        "STACK_DISABLED": {
+          "variant": "STACK_DISABLED",
+          "status": "INCOMPLETE",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 15,
+          "required_roles_found": [
+            "catalytic_a_subunit"
+          ],
+          "required_roles_missing": [
+            "receptor_binding_b_subunit"
+          ],
+          "maximum_stack_depth": 0,
+          "trace": [],
+          "findings": [
+            {
+              "event_id": "END_OF_STREAM",
+              "code": "BIO-ABLATION-002",
+              "message": "missing required roles: receptor_binding_b_subunit"
+            }
+          ]
+        }
+      }
+    },
+    "synthetic_mixed_accession": {
+      "label": "Synthetic: ctxB event carries a different accession",
+      "kind": "synthetic",
+      "event_count": 16,
+      "results": {
+        "FLAT_RULES": {
+          "variant": "FLAT_RULES",
+          "status": "FORMALLY_COMPLETE",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 16,
+          "required_roles_found": [
+            "catalytic_a_subunit",
+            "receptor_binding_b_subunit"
+          ],
+          "required_roles_missing": [],
+          "maximum_stack_depth": 0,
+          "trace": [],
+          "findings": []
+        },
+        "FSM": {
+          "variant": "FSM",
+          "status": "FORMALLY_COMPLETE",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 16,
+          "required_roles_found": [
+            "catalytic_a_subunit",
+            "receptor_binding_b_subunit"
+          ],
+          "required_roles_missing": [],
+          "maximum_stack_depth": 0,
+          "trace": [],
+          "findings": []
+        },
+        "FULL_PDA": {
+          "variant": "FULL_PDA",
+          "status": "VIOLATION",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 16,
+          "required_roles_found": [
+            "catalytic_a_subunit"
+          ],
+          "required_roles_missing": [
+            "receptor_binding_b_subunit"
+          ],
+          "maximum_stack_depth": 5,
+          "trace": [
+            {
+              "event_index": 0,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E001",
+              "event_type": "RECORD_BEGIN",
+              "stack_before": [],
+              "operation": "PUSH_RECORD",
+              "stack_after": [
+                "record"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 1,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E002",
+              "event_type": "REGION_BEGIN",
+              "stack_before": [
+                "record"
+              ],
+              "operation": "PUSH_REGION",
+              "stack_after": [
+                "record",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 2,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E003",
+              "event_type": "REGION_BEGIN",
+              "stack_before": [
+                "record",
+                "region"
+              ],
+              "operation": "PUSH_REGION",
+              "stack_after": [
+                "record",
+                "region",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 3,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E004",
+              "event_type": "CLUSTER_BEGIN",
+              "stack_before": [
+                "record",
+                "region",
+                "region"
+              ],
+              "operation": "PUSH_CLUSTER",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 4,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E005",
+              "event_type": "MECHANISM_BEGIN",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "operation": "PUSH_MECHANISM",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 5,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E006",
+              "event_type": "SOURCE_ASSERTION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_SOURCE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 6,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E007",
+              "event_type": "CONTEXT_ASSERTION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_CONTEXT",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 7,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E008",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "NONE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "FAIL"
+            },
+            {
+              "event_index": 8,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E009",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_GENE_ROLE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 9,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E010",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_GENE_ROLE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 10,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E011",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_GENE_ROLE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 11,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E012",
+              "event_type": "MECHANISM_END",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "POP_MECHANISM",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 12,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E013",
+              "event_type": "CLUSTER_END",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "operation": "POP_CLUSTER",
+              "stack_after": [
+                "record",
+                "region",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 13,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E014",
+              "event_type": "REGION_END",
+              "stack_before": [
+                "record",
+                "region",
+                "region"
+              ],
+              "operation": "POP_REGION",
+              "stack_after": [
+                "record",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 14,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E015",
+              "event_type": "REGION_END",
+              "stack_before": [
+                "record",
+                "region"
+              ],
+              "operation": "POP_REGION",
+              "stack_after": [
+                "record"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 15,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E016",
+              "event_type": "RECORD_END",
+              "stack_before": [
+                "record"
+              ],
+              "operation": "POP_RECORD",
+              "stack_after": [],
+              "outcome": "PASS"
+            }
+          ],
+          "findings": [
+            {
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E008",
+              "code": "BIO-PDA-023",
+              "message": "gene accession differs from the active record accession"
+            },
+            {
+              "event_id": "END_OF_STREAM",
+              "code": "BIO-PDA-022",
+              "message": "missing required roles: receptor_binding_b_subunit"
+            }
+          ]
+        },
+        "STACK_DISABLED": {
+          "variant": "STACK_DISABLED",
+          "status": "FORMALLY_COMPLETE",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 16,
+          "required_roles_found": [
+            "catalytic_a_subunit",
+            "receptor_binding_b_subunit"
+          ],
+          "required_roles_missing": [],
+          "maximum_stack_depth": 0,
+          "trace": [],
+          "findings": []
+        }
+      }
+    },
+    "synthetic_cross_contig_gene": {
+      "label": "Synthetic: ctxB event on another contig",
+      "kind": "synthetic",
+      "event_count": 16,
+      "results": {
+        "FLAT_RULES": {
+          "variant": "FLAT_RULES",
+          "status": "FORMALLY_COMPLETE",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 16,
+          "required_roles_found": [
+            "catalytic_a_subunit",
+            "receptor_binding_b_subunit"
+          ],
+          "required_roles_missing": [],
+          "maximum_stack_depth": 0,
+          "trace": [],
+          "findings": []
+        },
+        "FSM": {
+          "variant": "FSM",
+          "status": "FORMALLY_COMPLETE",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 16,
+          "required_roles_found": [
+            "catalytic_a_subunit",
+            "receptor_binding_b_subunit"
+          ],
+          "required_roles_missing": [],
+          "maximum_stack_depth": 0,
+          "trace": [],
+          "findings": []
+        },
+        "FULL_PDA": {
+          "variant": "FULL_PDA",
+          "status": "VIOLATION",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 16,
+          "required_roles_found": [
+            "catalytic_a_subunit"
+          ],
+          "required_roles_missing": [
+            "receptor_binding_b_subunit"
+          ],
+          "maximum_stack_depth": 5,
+          "trace": [
+            {
+              "event_index": 0,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E001",
+              "event_type": "RECORD_BEGIN",
+              "stack_before": [],
+              "operation": "PUSH_RECORD",
+              "stack_after": [
+                "record"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 1,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E002",
+              "event_type": "REGION_BEGIN",
+              "stack_before": [
+                "record"
+              ],
+              "operation": "PUSH_REGION",
+              "stack_after": [
+                "record",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 2,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E003",
+              "event_type": "REGION_BEGIN",
+              "stack_before": [
+                "record",
+                "region"
+              ],
+              "operation": "PUSH_REGION",
+              "stack_after": [
+                "record",
+                "region",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 3,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E004",
+              "event_type": "CLUSTER_BEGIN",
+              "stack_before": [
+                "record",
+                "region",
+                "region"
+              ],
+              "operation": "PUSH_CLUSTER",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 4,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E005",
+              "event_type": "MECHANISM_BEGIN",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "operation": "PUSH_MECHANISM",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 5,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E006",
+              "event_type": "SOURCE_ASSERTION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_SOURCE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 6,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E007",
+              "event_type": "CONTEXT_ASSERTION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_CONTEXT",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 7,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E008",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "NONE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "FAIL"
+            },
+            {
+              "event_index": 8,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E009",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_GENE_ROLE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 9,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E010",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_GENE_ROLE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 10,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E011",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_GENE_ROLE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 11,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E012",
+              "event_type": "MECHANISM_END",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "POP_MECHANISM",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 12,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E013",
+              "event_type": "CLUSTER_END",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "operation": "POP_CLUSTER",
+              "stack_after": [
+                "record",
+                "region",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 13,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E014",
+              "event_type": "REGION_END",
+              "stack_before": [
+                "record",
+                "region",
+                "region"
+              ],
+              "operation": "POP_REGION",
+              "stack_after": [
+                "record",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 14,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E015",
+              "event_type": "REGION_END",
+              "stack_before": [
+                "record",
+                "region"
+              ],
+              "operation": "POP_REGION",
+              "stack_after": [
+                "record"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 15,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E016",
+              "event_type": "RECORD_END",
+              "stack_before": [
+                "record"
+              ],
+              "operation": "POP_RECORD",
+              "stack_after": [],
+              "outcome": "PASS"
+            }
+          ],
+          "findings": [
+            {
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E008",
+              "code": "BIO-PDA-024",
+              "message": "gene contig differs from the active contig"
+            },
+            {
+              "event_id": "END_OF_STREAM",
+              "code": "BIO-PDA-022",
+              "message": "missing required roles: receptor_binding_b_subunit"
+            }
+          ]
+        },
+        "STACK_DISABLED": {
+          "variant": "STACK_DISABLED",
+          "status": "FORMALLY_COMPLETE",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 16,
+          "required_roles_found": [
+            "catalytic_a_subunit",
+            "receptor_binding_b_subunit"
+          ],
+          "required_roles_missing": [],
+          "maximum_stack_depth": 0,
+          "trace": [],
+          "findings": []
+        }
+      }
+    },
+    "synthetic_cross_locus_gene": {
+      "label": "Synthetic: ctxA moved outside the ctxAB locus (inside CTXphi region)",
+      "kind": "synthetic",
+      "event_count": 16,
+      "results": {
+        "FLAT_RULES": {
+          "variant": "FLAT_RULES",
+          "status": "FORMALLY_COMPLETE",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 16,
+          "required_roles_found": [
+            "catalytic_a_subunit",
+            "receptor_binding_b_subunit"
+          ],
+          "required_roles_missing": [],
+          "maximum_stack_depth": 0,
+          "trace": [],
+          "findings": []
+        },
+        "FSM": {
+          "variant": "FSM",
+          "status": "FORMALLY_COMPLETE",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 16,
+          "required_roles_found": [
+            "catalytic_a_subunit",
+            "receptor_binding_b_subunit"
+          ],
+          "required_roles_missing": [],
+          "maximum_stack_depth": 0,
+          "trace": [],
+          "findings": []
+        },
+        "FULL_PDA": {
+          "variant": "FULL_PDA",
+          "status": "VIOLATION",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 16,
+          "required_roles_found": [
+            "receptor_binding_b_subunit"
+          ],
+          "required_roles_missing": [
+            "catalytic_a_subunit"
+          ],
+          "maximum_stack_depth": 5,
+          "trace": [
+            {
+              "event_index": 0,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E001",
+              "event_type": "RECORD_BEGIN",
+              "stack_before": [],
+              "operation": "PUSH_RECORD",
+              "stack_after": [
+                "record"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 1,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E002",
+              "event_type": "REGION_BEGIN",
+              "stack_before": [
+                "record"
+              ],
+              "operation": "PUSH_REGION",
+              "stack_after": [
+                "record",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 2,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E003",
+              "event_type": "REGION_BEGIN",
+              "stack_before": [
+                "record",
+                "region"
+              ],
+              "operation": "PUSH_REGION",
+              "stack_after": [
+                "record",
+                "region",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 3,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E004",
+              "event_type": "CLUSTER_BEGIN",
+              "stack_before": [
+                "record",
+                "region",
+                "region"
+              ],
+              "operation": "PUSH_CLUSTER",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 4,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E005",
+              "event_type": "MECHANISM_BEGIN",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "operation": "PUSH_MECHANISM",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 5,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E006",
+              "event_type": "SOURCE_ASSERTION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_SOURCE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 6,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E007",
+              "event_type": "CONTEXT_ASSERTION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_CONTEXT",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 7,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E008",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_GENE_ROLE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 8,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E009",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "NONE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "FAIL"
+            },
+            {
+              "event_index": 9,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E010",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_GENE_ROLE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 10,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E011",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_GENE_ROLE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 11,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E012",
+              "event_type": "MECHANISM_END",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "POP_MECHANISM",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 12,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E013",
+              "event_type": "CLUSTER_END",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "operation": "POP_CLUSTER",
+              "stack_after": [
+                "record",
+                "region",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 13,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E014",
+              "event_type": "REGION_END",
+              "stack_before": [
+                "record",
+                "region",
+                "region"
+              ],
+              "operation": "POP_REGION",
+              "stack_after": [
+                "record",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 14,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E015",
+              "event_type": "REGION_END",
+              "stack_before": [
+                "record",
+                "region"
+              ],
+              "operation": "POP_REGION",
+              "stack_after": [
+                "record"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 15,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E016",
+              "event_type": "RECORD_END",
+              "stack_before": [
+                "record"
+              ],
+              "operation": "POP_RECORD",
+              "stack_after": [],
+              "outcome": "PASS"
+            }
+          ],
+          "findings": [
+            {
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E009",
+              "code": "BIO-PDA-025",
+              "message": "gene coordinates are outside the permitted locus or region"
+            },
+            {
+              "event_id": "END_OF_STREAM",
+              "code": "BIO-PDA-022",
+              "message": "missing required roles: catalytic_a_subunit"
+            }
+          ]
+        },
+        "STACK_DISABLED": {
+          "variant": "STACK_DISABLED",
+          "status": "FORMALLY_COMPLETE",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 16,
+          "required_roles_found": [
+            "catalytic_a_subunit",
+            "receptor_binding_b_subunit"
+          ],
+          "required_roles_missing": [],
+          "maximum_stack_depth": 0,
+          "trace": [],
+          "findings": []
+        }
+      }
+    },
+    "synthetic_duplicate_ctxA": {
+      "label": "Synthetic: second ctxA annotation",
+      "kind": "synthetic",
+      "event_count": 17,
+      "results": {
+        "FLAT_RULES": {
+          "variant": "FLAT_RULES",
+          "status": "FORMALLY_COMPLETE",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 17,
+          "required_roles_found": [
+            "catalytic_a_subunit",
+            "receptor_binding_b_subunit"
+          ],
+          "required_roles_missing": [],
+          "maximum_stack_depth": 0,
+          "trace": [],
+          "findings": []
+        },
+        "FSM": {
+          "variant": "FSM",
+          "status": "FORMALLY_COMPLETE",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 17,
+          "required_roles_found": [
+            "catalytic_a_subunit",
+            "receptor_binding_b_subunit"
+          ],
+          "required_roles_missing": [],
+          "maximum_stack_depth": 0,
+          "trace": [],
+          "findings": []
+        },
+        "FULL_PDA": {
+          "variant": "FULL_PDA",
+          "status": "VIOLATION",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 17,
+          "required_roles_found": [
+            "catalytic_a_subunit",
+            "receptor_binding_b_subunit"
+          ],
+          "required_roles_missing": [],
+          "maximum_stack_depth": 5,
+          "trace": [
+            {
+              "event_index": 0,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E001",
+              "event_type": "RECORD_BEGIN",
+              "stack_before": [],
+              "operation": "PUSH_RECORD",
+              "stack_after": [
+                "record"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 1,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E002",
+              "event_type": "REGION_BEGIN",
+              "stack_before": [
+                "record"
+              ],
+              "operation": "PUSH_REGION",
+              "stack_after": [
+                "record",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 2,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E003",
+              "event_type": "REGION_BEGIN",
+              "stack_before": [
+                "record",
+                "region"
+              ],
+              "operation": "PUSH_REGION",
+              "stack_after": [
+                "record",
+                "region",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 3,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E004",
+              "event_type": "CLUSTER_BEGIN",
+              "stack_before": [
+                "record",
+                "region",
+                "region"
+              ],
+              "operation": "PUSH_CLUSTER",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 4,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E005",
+              "event_type": "MECHANISM_BEGIN",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "operation": "PUSH_MECHANISM",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 5,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E006",
+              "event_type": "SOURCE_ASSERTION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_SOURCE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 6,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E007",
+              "event_type": "CONTEXT_ASSERTION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_CONTEXT",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 7,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E008",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_GENE_ROLE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 8,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E009",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_GENE_ROLE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 9,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E009-SYNTHETIC-DUPLICATE",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_GENE_ROLE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 10,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E010",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_GENE_ROLE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 11,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E011",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_GENE_ROLE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 12,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E012",
+              "event_type": "MECHANISM_END",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "POP_MECHANISM",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 13,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E013",
+              "event_type": "CLUSTER_END",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "operation": "POP_CLUSTER",
+              "stack_after": [
+                "record",
+                "region",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 14,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E014",
+              "event_type": "REGION_END",
+              "stack_before": [
+                "record",
+                "region",
+                "region"
+              ],
+              "operation": "POP_REGION",
+              "stack_after": [
+                "record",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 15,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E015",
+              "event_type": "REGION_END",
+              "stack_before": [
+                "record",
+                "region"
+              ],
+              "operation": "POP_REGION",
+              "stack_after": [
+                "record"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 16,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E016",
+              "event_type": "RECORD_END",
+              "stack_before": [
+                "record"
+              ],
+              "operation": "POP_RECORD",
+              "stack_after": [],
+              "outcome": "PASS"
+            }
+          ],
+          "findings": [
+            {
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E009-SYNTHETIC-DUPLICATE",
+              "code": "BIO-PDA-026",
+              "message": "role catalytic_a_subunit bound 2 times; permitted maximum is 1"
+            }
+          ]
+        },
+        "STACK_DISABLED": {
+          "variant": "STACK_DISABLED",
+          "status": "FORMALLY_COMPLETE",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 17,
+          "required_roles_found": [
+            "catalytic_a_subunit",
+            "receptor_binding_b_subunit"
+          ],
+          "required_roles_missing": [],
+          "maximum_stack_depth": 0,
+          "trace": [],
+          "findings": []
+        }
+      }
+    },
+    "synthetic_five_ctxB_gene_copies": {
+      "label": "Synthetic: five ctxB gene annotations (wrong AB5 encoding)",
+      "kind": "synthetic",
+      "event_count": 20,
+      "results": {
+        "FLAT_RULES": {
+          "variant": "FLAT_RULES",
+          "status": "FORMALLY_COMPLETE",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 20,
+          "required_roles_found": [
+            "catalytic_a_subunit",
+            "receptor_binding_b_subunit"
+          ],
+          "required_roles_missing": [],
+          "maximum_stack_depth": 0,
+          "trace": [],
+          "findings": []
+        },
+        "FSM": {
+          "variant": "FSM",
+          "status": "FORMALLY_COMPLETE",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 20,
+          "required_roles_found": [
+            "catalytic_a_subunit",
+            "receptor_binding_b_subunit"
+          ],
+          "required_roles_missing": [],
+          "maximum_stack_depth": 0,
+          "trace": [],
+          "findings": []
+        },
+        "FULL_PDA": {
+          "variant": "FULL_PDA",
+          "status": "VIOLATION",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 20,
+          "required_roles_found": [
+            "catalytic_a_subunit",
+            "receptor_binding_b_subunit"
+          ],
+          "required_roles_missing": [],
+          "maximum_stack_depth": 5,
+          "trace": [
+            {
+              "event_index": 0,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E001",
+              "event_type": "RECORD_BEGIN",
+              "stack_before": [],
+              "operation": "PUSH_RECORD",
+              "stack_after": [
+                "record"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 1,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E002",
+              "event_type": "REGION_BEGIN",
+              "stack_before": [
+                "record"
+              ],
+              "operation": "PUSH_REGION",
+              "stack_after": [
+                "record",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 2,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E003",
+              "event_type": "REGION_BEGIN",
+              "stack_before": [
+                "record",
+                "region"
+              ],
+              "operation": "PUSH_REGION",
+              "stack_after": [
+                "record",
+                "region",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 3,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E004",
+              "event_type": "CLUSTER_BEGIN",
+              "stack_before": [
+                "record",
+                "region",
+                "region"
+              ],
+              "operation": "PUSH_CLUSTER",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 4,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E005",
+              "event_type": "MECHANISM_BEGIN",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "operation": "PUSH_MECHANISM",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 5,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E006",
+              "event_type": "SOURCE_ASSERTION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_SOURCE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 6,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E007",
+              "event_type": "CONTEXT_ASSERTION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_CONTEXT",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 7,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E008",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_GENE_ROLE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 8,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E008-SYNTHETIC-PENTAMER-COPY-1",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_GENE_ROLE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 9,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E008-SYNTHETIC-PENTAMER-COPY-2",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_GENE_ROLE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 10,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E008-SYNTHETIC-PENTAMER-COPY-3",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_GENE_ROLE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 11,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E008-SYNTHETIC-PENTAMER-COPY-4",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_GENE_ROLE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 12,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E009",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_GENE_ROLE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 13,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E010",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_GENE_ROLE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 14,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E011",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_GENE_ROLE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 15,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E012",
+              "event_type": "MECHANISM_END",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "POP_MECHANISM",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 16,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E013",
+              "event_type": "CLUSTER_END",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "operation": "POP_CLUSTER",
+              "stack_after": [
+                "record",
+                "region",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 17,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E014",
+              "event_type": "REGION_END",
+              "stack_before": [
+                "record",
+                "region",
+                "region"
+              ],
+              "operation": "POP_REGION",
+              "stack_after": [
+                "record",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 18,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E015",
+              "event_type": "REGION_END",
+              "stack_before": [
+                "record",
+                "region"
+              ],
+              "operation": "POP_REGION",
+              "stack_after": [
+                "record"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 19,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E016",
+              "event_type": "RECORD_END",
+              "stack_before": [
+                "record"
+              ],
+              "operation": "POP_RECORD",
+              "stack_after": [],
+              "outcome": "PASS"
+            }
+          ],
+          "findings": [
+            {
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E008-SYNTHETIC-PENTAMER-COPY-1",
+              "code": "BIO-PDA-026",
+              "message": "role receptor_binding_b_subunit bound 5 times; permitted maximum is 1"
+            }
+          ]
+        },
+        "STACK_DISABLED": {
+          "variant": "STACK_DISABLED",
+          "status": "FORMALLY_COMPLETE",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 20,
+          "required_roles_found": [
+            "catalytic_a_subunit",
+            "receptor_binding_b_subunit"
+          ],
+          "required_roles_missing": [],
+          "maximum_stack_depth": 0,
+          "trace": [],
+          "findings": []
+        }
+      }
+    },
+    "synthetic_unsupported_source": {
+      "label": "Synthetic: ctxA from a database the rule does not allow",
+      "kind": "synthetic",
+      "event_count": 16,
+      "results": {
+        "FLAT_RULES": {
+          "variant": "FLAT_RULES",
+          "status": "INCOMPLETE",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 16,
+          "required_roles_found": [
+            "receptor_binding_b_subunit"
+          ],
+          "required_roles_missing": [
+            "catalytic_a_subunit"
+          ],
+          "maximum_stack_depth": 0,
+          "trace": [],
+          "findings": [
+            {
+              "event_id": "END_OF_STREAM",
+              "code": "BIO-ABLATION-002",
+              "message": "missing required roles: catalytic_a_subunit"
+            }
+          ]
+        },
+        "FSM": {
+          "variant": "FSM",
+          "status": "INCOMPLETE",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 16,
+          "required_roles_found": [
+            "receptor_binding_b_subunit"
+          ],
+          "required_roles_missing": [
+            "catalytic_a_subunit"
+          ],
+          "maximum_stack_depth": 0,
+          "trace": [],
+          "findings": [
+            {
+              "event_id": "END_OF_STREAM",
+              "code": "BIO-ABLATION-002",
+              "message": "missing required roles: catalytic_a_subunit"
+            }
+          ]
+        },
+        "FULL_PDA": {
+          "variant": "FULL_PDA",
+          "status": "VIOLATION",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 16,
+          "required_roles_found": [
+            "receptor_binding_b_subunit"
+          ],
+          "required_roles_missing": [
+            "catalytic_a_subunit"
+          ],
+          "maximum_stack_depth": 5,
+          "trace": [
+            {
+              "event_index": 0,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E001",
+              "event_type": "RECORD_BEGIN",
+              "stack_before": [],
+              "operation": "PUSH_RECORD",
+              "stack_after": [
+                "record"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 1,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E002",
+              "event_type": "REGION_BEGIN",
+              "stack_before": [
+                "record"
+              ],
+              "operation": "PUSH_REGION",
+              "stack_after": [
+                "record",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 2,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E003",
+              "event_type": "REGION_BEGIN",
+              "stack_before": [
+                "record",
+                "region"
+              ],
+              "operation": "PUSH_REGION",
+              "stack_after": [
+                "record",
+                "region",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 3,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E004",
+              "event_type": "CLUSTER_BEGIN",
+              "stack_before": [
+                "record",
+                "region",
+                "region"
+              ],
+              "operation": "PUSH_CLUSTER",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 4,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E005",
+              "event_type": "MECHANISM_BEGIN",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "operation": "PUSH_MECHANISM",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 5,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E006",
+              "event_type": "SOURCE_ASSERTION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_SOURCE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 6,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E007",
+              "event_type": "CONTEXT_ASSERTION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_CONTEXT",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 7,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E008",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_GENE_ROLE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 8,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E009",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "NONE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "FAIL"
+            },
+            {
+              "event_index": 9,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E010",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_GENE_ROLE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 10,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E011",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_GENE_ROLE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 11,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E012",
+              "event_type": "MECHANISM_END",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "POP_MECHANISM",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 12,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E013",
+              "event_type": "CLUSTER_END",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "operation": "POP_CLUSTER",
+              "stack_after": [
+                "record",
+                "region",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 13,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E014",
+              "event_type": "REGION_END",
+              "stack_before": [
+                "record",
+                "region",
+                "region"
+              ],
+              "operation": "POP_REGION",
+              "stack_after": [
+                "record",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 14,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E015",
+              "event_type": "REGION_END",
+              "stack_before": [
+                "record",
+                "region"
+              ],
+              "operation": "POP_REGION",
+              "stack_after": [
+                "record"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 15,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E016",
+              "event_type": "RECORD_END",
+              "stack_before": [
+                "record"
+              ],
+              "operation": "POP_RECORD",
+              "stack_after": [],
+              "outcome": "PASS"
+            }
+          ],
+          "findings": [
+            {
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E009",
+              "code": "BIO-PDA-013",
+              "message": "gene evidence source is not allowed by the rule pack"
+            },
+            {
+              "event_id": "END_OF_STREAM",
+              "code": "BIO-PDA-022",
+              "message": "missing required roles: catalytic_a_subunit"
+            }
+          ]
+        },
+        "STACK_DISABLED": {
+          "variant": "STACK_DISABLED",
+          "status": "INCOMPLETE",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 16,
+          "required_roles_found": [
+            "receptor_binding_b_subunit"
+          ],
+          "required_roles_missing": [
+            "catalytic_a_subunit"
+          ],
+          "maximum_stack_depth": 0,
+          "trace": [],
+          "findings": [
+            {
+              "event_id": "END_OF_STREAM",
+              "code": "BIO-ABLATION-002",
+              "message": "missing required roles: catalytic_a_subunit"
+            }
+          ]
+        }
+      }
+    },
+    "synthetic_incomplete_closure": {
+      "label": "Synthetic: MECHANISM_END and CLUSTER_END missing",
+      "kind": "synthetic",
+      "event_count": 14,
+      "results": {
+        "FLAT_RULES": {
+          "variant": "FLAT_RULES",
+          "status": "FORMALLY_COMPLETE",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 14,
+          "required_roles_found": [
+            "catalytic_a_subunit",
+            "receptor_binding_b_subunit"
+          ],
+          "required_roles_missing": [],
+          "maximum_stack_depth": 0,
+          "trace": [],
+          "findings": []
+        },
+        "FSM": {
+          "variant": "FSM",
+          "status": "FORMALLY_COMPLETE",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 14,
+          "required_roles_found": [
+            "catalytic_a_subunit",
+            "receptor_binding_b_subunit"
+          ],
+          "required_roles_missing": [],
+          "maximum_stack_depth": 0,
+          "trace": [],
+          "findings": []
+        },
+        "FULL_PDA": {
+          "variant": "FULL_PDA",
+          "status": "VIOLATION",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 14,
+          "required_roles_found": [
+            "catalytic_a_subunit",
+            "receptor_binding_b_subunit"
+          ],
+          "required_roles_missing": [],
+          "maximum_stack_depth": 5,
+          "trace": [
+            {
+              "event_index": 0,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E001",
+              "event_type": "RECORD_BEGIN",
+              "stack_before": [],
+              "operation": "PUSH_RECORD",
+              "stack_after": [
+                "record"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 1,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E002",
+              "event_type": "REGION_BEGIN",
+              "stack_before": [
+                "record"
+              ],
+              "operation": "PUSH_REGION",
+              "stack_after": [
+                "record",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 2,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E003",
+              "event_type": "REGION_BEGIN",
+              "stack_before": [
+                "record",
+                "region"
+              ],
+              "operation": "PUSH_REGION",
+              "stack_after": [
+                "record",
+                "region",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 3,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E004",
+              "event_type": "CLUSTER_BEGIN",
+              "stack_before": [
+                "record",
+                "region",
+                "region"
+              ],
+              "operation": "PUSH_CLUSTER",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 4,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E005",
+              "event_type": "MECHANISM_BEGIN",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "operation": "PUSH_MECHANISM",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 5,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E006",
+              "event_type": "SOURCE_ASSERTION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_SOURCE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 6,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E007",
+              "event_type": "CONTEXT_ASSERTION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_CONTEXT",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 7,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E008",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_GENE_ROLE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 8,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E009",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_GENE_ROLE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 9,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E010",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_GENE_ROLE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 10,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E011",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_GENE_ROLE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 11,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E014",
+              "event_type": "REGION_END",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "NONE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "FAIL"
+            },
+            {
+              "event_index": 12,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E015",
+              "event_type": "REGION_END",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "NONE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "FAIL"
+            },
+            {
+              "event_index": 13,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E016",
+              "event_type": "RECORD_END",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "NONE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "FAIL"
+            }
+          ],
+          "findings": [
+            {
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E014",
+              "code": "BIO-PDA-019",
+              "message": "region close does not match the stack top"
+            },
+            {
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E015",
+              "code": "BIO-PDA-019",
+              "message": "region close does not match the stack top"
+            },
+            {
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E016",
+              "code": "BIO-PDA-019",
+              "message": "record close does not match the stack top"
+            },
+            {
+              "event_id": "END_OF_STREAM",
+              "code": "BIO-PDA-021",
+              "message": "event stream ended with unclosed biological scopes"
+            }
+          ]
+        },
+        "STACK_DISABLED": {
+          "variant": "STACK_DISABLED",
+          "status": "VIOLATION",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 14,
+          "required_roles_found": [
+            "catalytic_a_subunit",
+            "receptor_binding_b_subunit"
+          ],
+          "required_roles_missing": [],
+          "maximum_stack_depth": 0,
+          "trace": [],
+          "findings": [
+            {
+              "event_id": "EVENT_STREAM",
+              "code": "BIO-STACKLESS-001",
+              "message": "unbalanced CLUSTER_BEGIN/CLUSTER_END events"
+            },
+            {
+              "event_id": "EVENT_STREAM",
+              "code": "BIO-STACKLESS-001",
+              "message": "unbalanced MECHANISM_BEGIN/MECHANISM_END events"
+            }
+          ]
+        }
+      }
+    },
+    "synthetic_role_order_swap": {
+      "label": "Synthetic: ctxA/ctxB coordinates swapped (order violated)",
+      "kind": "synthetic",
+      "event_count": 16,
+      "results": {
+        "FLAT_RULES": {
+          "variant": "FLAT_RULES",
+          "status": "FORMALLY_COMPLETE",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 16,
+          "required_roles_found": [
+            "catalytic_a_subunit",
+            "receptor_binding_b_subunit"
+          ],
+          "required_roles_missing": [],
+          "maximum_stack_depth": 0,
+          "trace": [],
+          "findings": []
+        },
+        "FSM": {
+          "variant": "FSM",
+          "status": "FORMALLY_COMPLETE",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 16,
+          "required_roles_found": [
+            "catalytic_a_subunit",
+            "receptor_binding_b_subunit"
+          ],
+          "required_roles_missing": [],
+          "maximum_stack_depth": 0,
+          "trace": [],
+          "findings": []
+        },
+        "FULL_PDA": {
+          "variant": "FULL_PDA",
+          "status": "VIOLATION",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 16,
+          "required_roles_found": [
+            "catalytic_a_subunit",
+            "receptor_binding_b_subunit"
+          ],
+          "required_roles_missing": [],
+          "maximum_stack_depth": 5,
+          "trace": [
+            {
+              "event_index": 0,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E001",
+              "event_type": "RECORD_BEGIN",
+              "stack_before": [],
+              "operation": "PUSH_RECORD",
+              "stack_after": [
+                "record"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 1,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E002",
+              "event_type": "REGION_BEGIN",
+              "stack_before": [
+                "record"
+              ],
+              "operation": "PUSH_REGION",
+              "stack_after": [
+                "record",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 2,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E003",
+              "event_type": "REGION_BEGIN",
+              "stack_before": [
+                "record",
+                "region"
+              ],
+              "operation": "PUSH_REGION",
+              "stack_after": [
+                "record",
+                "region",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 3,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E004",
+              "event_type": "CLUSTER_BEGIN",
+              "stack_before": [
+                "record",
+                "region",
+                "region"
+              ],
+              "operation": "PUSH_CLUSTER",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 4,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E005",
+              "event_type": "MECHANISM_BEGIN",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "operation": "PUSH_MECHANISM",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 5,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E006",
+              "event_type": "SOURCE_ASSERTION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_SOURCE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 6,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E007",
+              "event_type": "CONTEXT_ASSERTION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_CONTEXT",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 7,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E008",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_GENE_ROLE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 8,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E009",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_GENE_ROLE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 9,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E010",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_GENE_ROLE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 10,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E011",
+              "event_type": "GENE_ANNOTATION",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "BIND_GENE_ROLE",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 11,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E012",
+              "event_type": "MECHANISM_END",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster",
+                "mechanism"
+              ],
+              "operation": "POP_MECHANISM",
+              "stack_after": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 12,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E013",
+              "event_type": "CLUSTER_END",
+              "stack_before": [
+                "record",
+                "region",
+                "region",
+                "cluster"
+              ],
+              "operation": "POP_CLUSTER",
+              "stack_after": [
+                "record",
+                "region",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 13,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E014",
+              "event_type": "REGION_END",
+              "stack_before": [
+                "record",
+                "region",
+                "region"
+              ],
+              "operation": "POP_REGION",
+              "stack_after": [
+                "record",
+                "region"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 14,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E015",
+              "event_type": "REGION_END",
+              "stack_before": [
+                "record",
+                "region"
+              ],
+              "operation": "POP_REGION",
+              "stack_after": [
+                "record"
+              ],
+              "outcome": "PASS"
+            },
+            {
+              "event_index": 15,
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E016",
+              "event_type": "RECORD_END",
+              "stack_before": [
+                "record"
+              ],
+              "operation": "POP_RECORD",
+              "stack_after": [],
+              "outcome": "PASS"
+            }
+          ],
+          "findings": [
+            {
+              "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E008",
+              "code": "BIO-PDA-028",
+              "message": "role receptor_binding_b_subunit does not follow catalytic_a_subunit in transcription order"
+            }
+          ]
+        },
+        "STACK_DISABLED": {
+          "variant": "STACK_DISABLED",
+          "status": "FORMALLY_COMPLETE",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+          "rule_version": "1.0.0",
+          "events_processed": 16,
+          "required_roles_found": [
+            "catalytic_a_subunit",
+            "receptor_binding_b_subunit"
+          ],
+          "required_roles_missing": [],
+          "maximum_stack_depth": 0,
+          "trace": [],
+          "findings": []
+        }
+      }
+    }
+  },
+  "pda_superiority_assessment": {
+    "flat_accepts_full_pda_rejects": [
+      "synthetic_mixed_accession",
+      "synthetic_cross_contig_gene",
+      "synthetic_cross_locus_gene",
+      "synthetic_duplicate_ctxA",
+      "synthetic_five_ctxB_gene_copies",
+      "synthetic_incomplete_closure",
+      "synthetic_role_order_swap"
+    ],
+    "only_full_pda_rejects": [
+      "synthetic_mixed_accession",
+      "synthetic_cross_contig_gene",
+      "synthetic_cross_locus_gene",
+      "synthetic_duplicate_ctxA",
+      "synthetic_five_ctxB_gene_copies",
+      "synthetic_role_order_swap"
+    ],
+    "statement": "Yes, within this repository's comparator definitions. 6 synthetic hierarchy/relationship errors are accepted by the flat role-presence comparator, the FSM and the stack-disabled comparator but rejected by the full PDA. This supports the narrower claim that the full verifier enforces accession, contig, locus, cardinality and order relationships that the role-presence comparators do not check.",
+    "caveat": "Caveat: the flat comparator is deliberately a role-name presence check (identical to the T3SS ablation). The hierarchy has fixed depth, so an equivalent hand-written checker with the same accession/contig/coordinate/cardinality/order tests would reject the same cases; this report does not prove that an unbounded stack is necessary. It also does not establish that the perturbations occur in real annotation data."
+  }
+}

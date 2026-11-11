@@ -1,0 +1,70 @@
+{
+  "schema_version": "helixguard-biological-rule-pack-v1",
+  "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+  "rule_version": "1.0.0",
+  "domain": "bacteria",
+  "mechanism_type": "ab5_cholera_toxin",
+  "organism_scope": [
+    "Vibrio cholerae O1 biovar El Tor str. N16961 (assembly GCF_000006745.1) with exact, pinned NCBI PGAP ctxA/ctxB annotations"
+  ],
+  "required_roles": [
+    "catalytic_a_subunit",
+    "receptor_binding_b_subunit"
+  ],
+  "supportive_roles": [
+    "ctx_phage_context"
+  ],
+  "role_cardinality": {
+    "catalytic_a_subunit": {"exact": 1},
+    "receptor_binding_b_subunit": {"exact": 1},
+    "ctx_phage_context": {"min": 0, "max": 2}
+  },
+  "constraints": {
+    "same_accession": true,
+    "same_contig": true,
+    "same_locus": true,
+    "role_scope": {
+      "ctx_phage_context": "region"
+    },
+    "role_order": {
+      "basis": "strand_aware_five_prime_coordinate",
+      "roles": [
+        "catalytic_a_subunit",
+        "receptor_binding_b_subunit"
+      ]
+    },
+    "max_region_depth": 2
+  },
+  "source_policy": {
+    "allowed_databases": [
+      "NCBI_PGAP"
+    ]
+  },
+  "status": "SUPPORTED_FOR_PINNED_RESEARCH_DEMO",
+  "notes": [
+    "AB5 = one A subunit plus a B-subunit homopentamer assembled from the ctxB protein. The rule therefore requires exactly one ctxA and exactly one ctxB gene annotation and never five ctxB copies.",
+    "Required roles must lie in the ctxAB locus (cluster). The supportive ctx_phage_context role (zot, ace) is scoped to the enclosing source-bounded region, not the locus.",
+    "Role order uses the 5' coordinate in transcription direction (start on + strand, end on - strand) because ctxA and ctxB can overlap by a few bases; ctxA must precede ctxB (operon order ctxAB).",
+    "Annotation evidence is not a pathogen label or clinical diagnosis. Presence or absence of cholera toxin genes says nothing about organism pathogenicity in general."
+  ],
+  "citations": [
+    {
+      "citation_id": "PMC3089046",
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3089046/",
+      "supports": "Cholera toxin review: A and B subunit organisation, B-subunit homopentamer, and CT-encoding operon carried by a bacteriophage",
+      "doi": null
+    },
+    {
+      "citation_id": "PMC11610972",
+      "reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11610972/",
+      "supports": "AB5 toxin review: one active A subunit carried on a pentameric B subunit platform, shared by the AB5 toxin families including cholera toxin",
+      "doi": null
+    },
+    {
+      "citation_id": "NCBI-ASSEMBLY-GCF_000006745.1",
+      "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000006745.1/",
+      "supports": "Pinned assembly and NCBI PGAP annotation record used by the evidence adapter",
+      "doi": null
+    }
+  ]
+}
