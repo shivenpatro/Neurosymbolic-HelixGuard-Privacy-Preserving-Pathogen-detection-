@@ -92,6 +92,21 @@ outputs/*
 !outputs/temporal_evaluation_v1/
 !outputs/temporal_evaluation_v1/*
 
+# v2 study: small result and receipt files only (no model weights, no embeddings)
+!outputs/v2_*.json
+!outputs/v2_release/
+outputs/v2_release/*
+!outputs/v2_release/*.json
+!outputs/v2_lora_*/
+outputs/v2_lora_*/*
+!outputs/v2_lora_*/training_log.jsonl
+!outputs/v2_lora_*/*receipt*.json
+
+# LaTeX build products
+paper/*.aux
+paper/*.out
+paper/build*.log
+
 # The pinned T3SS annotation package is reproducibly identified by receipts
 # and a public NCBI source. Keep bulky downloaded/extracted source material
 # local; track only the typed events, mappings and hashes derived from it.

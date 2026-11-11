@@ -1,0 +1,110 @@
+{
+  "created_at_utc": "2026-11-09T15:13:47.216630+00:00",
+  "dev_candidate_targets": {
+    "No Pathogenic": 2800,
+    "Pathogenic": 6400
+  },
+  "dev_candidates": {
+    "genera": 719,
+    "genera_with_both_labels": 153,
+    "labels": {
+      "No Pathogenic": 2800,
+      "Pathogenic": 6400
+    },
+    "records": 9200,
+    "top_genera": {
+      "Acinetobacter": 276,
+      "Bacteroides": 271,
+      "Campylobacter": 277,
+      "Corynebacterium": 301,
+      "Enterococcus": 303,
+      "Helicobacter": 270,
+      "Klebsiella": 280,
+      "Pseudomonas": 286,
+      "Streptococcus": 303,
+      "Vibrio": 273
+    },
+    "v1_files_reusable": 429
+  },
+  "dev_effective_per_genus_label_cap": {
+    "No Pathogenic": 43,
+    "Pathogenic": 261
+  },
+  "dev_eligible_counts_before_ranking": {
+    "No Pathogenic": 3504,
+    "Pathogenic": 12176
+  },
+  "dev_exclusions": {
+    "assembly_not_current": 1088,
+    "species_strain_overlap_with_holdout": 22,
+    "taxonomy_check_failed": 154
+  },
+  "dev_seed": "20261109",
+  "inference_started": false,
+  "inputs_sha256": {
+    "METADATA_2024strain.tsv": "7b5364022c5325ea0e466cc41a6b3bfc8fae63b49a2b29c45892a4e7052c19bc",
+    "METADATA_PF2DB.tsv": "a82e392804f706b21196115c0c6c7134b60ebb0ff387ab0210dac4a36be8b645",
+    "bacterial_capstone_acquisition_receipt.csv": "1bb75ab8741a68d6777a09432e49aecd7f54fba7710434a73f1b7493927a15e9",
+    "bacterial_temporal_candidate_v1.csv": "b63a276e26efc29bf73c4f7a295f083af15d8eadf41b5daa916c2b4a43f38b2c",
+    "ncbi_dev.csv": "0e8e475dc3d5bdae35dc5f450b1b23f242aea84c7b871e404e5dadf7b143b5ed",
+    "ncbi_later.csv": "b394c59f3b492367157c1cd97faafc45cf090485ef729361d1d9e6a51c2d1ac2"
+  },
+  "model_scores_consulted": false,
+  "outputs_sha256": {
+    "bacterial_v2_dev_candidates.csv": "729a655d63e26a7abc0b385aac0074b9cfd24572c78f25cbcadb6bd645c286d3",
+    "bacterial_v2_promotion_pool.csv": "2c44a3abeb572e0ce65b2ef78049bba24c3d2ef267b3059bcf4f2ffc45d8fbbc"
+  },
+  "promotion_eligible_counts_before_ranking": {
+    "No Pathogenic": 105,
+    "Pathogenic": 3407
+  },
+  "promotion_exclusions": {
+    "assembly_not_current": 49,
+    "no_ncbi_metadata": 1,
+    "overlaps_pathogenfinder2_main_accession": 14,
+    "species_strain_overlaps_v1_cohort": 1,
+    "taxonomy_check_failed": 7,
+    "used_in_v1": 293
+  },
+  "promotion_genus_cap_rounds_used": {
+    "No Pathogenic": 12,
+    "Pathogenic": 5
+  },
+  "promotion_pool": {
+    "genera": 85,
+    "genera_with_both_labels": 9,
+    "labels": {
+      "No Pathogenic": 97,
+      "Pathogenic": 200
+    },
+    "records": 297,
+    "top_genera": {
+      "Bacillus": 12,
+      "Citrobacter": 8,
+      "Cutibacterium": 11,
+      "Enterobacter": 6,
+      "Enterococcus": 11,
+      "Fusobacterium": 13,
+      "Klebsiella": 6,
+      "Limosilactobacillus": 11,
+      "Pseudomonas": 6,
+      "Streptococcus": 8
+    },
+    "v1_files_reusable": 0
+  },
+  "promotion_seed": "20261110",
+  "quality_filter": {
+    "assembly_status": "current",
+    "max_bases": 13000000,
+    "max_contigs": 2000,
+    "min_bases": 500000,
+    "taxonomy_check_status_not": "Failed"
+  },
+  "schema_version": "helixguard-v2-selection-receipt-v1",
+  "sequences_opened": false,
+  "v1_exclusions": {
+    "v1_accessions": 1000,
+    "v1_temporal_candidates": 300,
+    "v1_test_records": 188
+  }
+}

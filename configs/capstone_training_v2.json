@@ -1,0 +1,82 @@
+{
+  "schema_version": "helixguard-capstone-config-v2",
+  "experiment_id": "helixguard-capstone-v2-multiwindow-lora",
+  "seeds": {"development": 20261109, "promotion": 20261110, "training": 20261111},
+  "cohort": {
+    "target_training": 5600,
+    "target_selection": 1200,
+    "target_calibration": 1200,
+    "target_negative_fraction": 0.30,
+    "negative_fraction_tolerance": 0.05,
+    "minimum_total_eligible": 6000,
+    "genus_large_threshold_records": 120,
+    "selection_roles": "GENUS_DISJOINT_FROM_TRAINING",
+    "calibration_roles": {"unseen_genus_records": 600, "seen_genus_group_disjoint_records": 600},
+    "novel_set_negative_fraction": {"selection": 0.42, "calibration_unseen": 0.45},
+    "grouping": {"keys": ["biosample", "species_strain_text", "exact_sequence_sha256", "fracminhash_near_homology"],
+                 "near_homology": {"tool": "sourmash", "ksize": 31, "scaled": 1000,
+                                   "minimum_estimated_ani": 0.98, "ani_estimator": "max_containment_pow_1_over_31"}}
+  },
+  "windows": {"bank_size": 64, "target_bases": 2000, "minimum_bases": 256, "maximum_tokens": 512,
+              "selection": "evenly_spaced_over_nonoverlapping_ACGT_runs", "strand": "reference_only_in_bank"},
+  "lora": {
+    "rank": 16, "alpha": 32, "dropout": 0.10, "bias": "none",
+    "target_modules": ["Wqkv", "wo"], "layers": 12,
+    "expected_trainable_adapter_parameters": 1327104,
+    "implementation": "local_lora_wrapper_in_existing_inference_environment"
+  },
+  "variants": {
+    "A": {"description": "planned run: random genome order", "targets": ["Wqkv", "wo"], "rank": 16, "alpha": 32,
+          "lora_learning_rate": 0.0002, "sampling": "random", "cluster_cap": 0, "expected_trainable_adapter_parameters": 1327104},
+    "B": {"description": "A plus diversity-balanced sampling (at most 100 genomes per taxon cluster per epoch, rotating)",
+          "targets": ["Wqkv", "wo"], "rank": 16, "alpha": 32, "lora_learning_rate": 0.0002,
+          "sampling": "cluster_capped", "cluster_cap": 100, "expected_trainable_adapter_parameters": 1327104},
+    "C": {"description": "B plus adapters on attention output (dense) and FFN input (gated_layers), lower learning rate",
+          "targets": ["Wqkv", "wo", "dense", "gated_layers"], "rank": 16, "alpha": 32, "lora_learning_rate": 0.0001,
+          "sampling": "cluster_capped", "cluster_cap": 100, "expected_trainable_adapter_parameters": 2949120}
+  },
+  "variant_selection": {"order": ["auroc", "macro_f1", "mcc"], "scope": "selection_set_only",
+                        "note": "epoch and variant chosen by selection-set AUROC first; holdout never used"},
+  "training": {
+    "precision": "bf16_autocast", "loss": "inverse_class_frequency_weighted_bce_on_pooled_record_logit",
+    "optimizer": "AdamW", "lora_learning_rate": 0.0002, "head_learning_rate": 0.001, "weight_decay": 0.01,
+    "warmup_fraction": 0.10, "schedule": "cosine", "effective_batch_genomes": 8,
+    "windows_per_genome_per_epoch": 16, "maximum_epochs": 6, "minimum_epochs": 2, "early_stopping_patience": 1,
+    "reverse_complement_fraction": 0.5, "epoch_selection": ["macro_f1", "mcc", "auroc"],
+    "retrain_on_combined": false, "gpu_budget_hours": 24,
+    "fallback_if_projected_over_budget": {"windows_per_genome_per_epoch": 8},
+    "embedding_precision": "fp32_no_tf32_deterministic", "training_autocast": "bf16",
+    "measured_ms_per_training_window_bf16": 17.0, "measured_ms_per_inference_window_fp32": 16.0
+  },
+  "heads": {
+    "primary": {"type": "regularized_logistic", "standardize": true, "l2_candidates": [0.0, 0.00001, 0.0001, 0.001, 0.01]},
+    "bootstrap_heads": 20, "bootstrap_unit": "biological_group", "bootstrap_stratified_by_class": true
+  },
+  "calibration": {
+    "candidates": ["TEMPERATURE_SCALING", "PLATT_SCALING"], "folds": 5, "fold_unit": "biological_group",
+    "primary_metric": "brier", "tie_break": "adaptive_ece_10_bin", "temperature_preference_brier_delta": 0.002,
+    "operating_threshold_grid": [0.30, 0.35, 0.40, 0.45, 0.50, 0.55, 0.60, 0.65, 0.70],
+    "operating_threshold_metric": "macro_f1_on_calibration_set"
+  },
+  "selective_prediction": {"minimum_accepted_per_class": 50, "maximum_accepted_error_per_class": 0.10,
+                           "objective": "maximize_coverage_then_lower_error", "fallback": "ALL_ABSTAIN",
+                           "always_requires_review": true},
+  "promotion_cohort": {"final_records": 200, "maximum_negatives": 60, "minimum_negatives_for_gated_decision": 35,
+                       "evaluation": "ONE_TIME_OVERWRITE_PROTECTED"},
+  "promotion_gate": {
+    "must_pass": {
+      "paired_group_bootstrap_probability_macro_f1_improves_minimum": 0.90,
+      "macro_f1_gain_minimum": 0.03, "mcc_gain_minimum": 0.03,
+      "specificity_at_least_v1_and_minimum": 0.60,
+      "ckks_decision_agreement": 1.0, "ckks_max_abs_logit_error": 0.001
+    },
+    "guard_rails": {
+      "sensitivity_loss_maximum": 0.05, "auroc_loss_maximum": 0.02,
+      "calibrated_brier_not_worse_than_raw": true, "calibrated_ece_maximum": 0.12,
+      "calibrated_ece_not_worse_than_raw": true
+    },
+    "bootstrap_replicates": 5000
+  },
+  "report_only_cohorts": ["pathogenfinder2_partition5_v1_test_previously_inspected", "v1_temporal_200_previously_inspected"],
+  "candidate_choice_rule": "v2b_only_if_selection_macro_f1_exceeds_v2a_by_at_least_0.01_else_v2a"
+}

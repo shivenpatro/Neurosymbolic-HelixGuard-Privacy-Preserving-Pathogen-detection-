@@ -1,0 +1,44 @@
+{
+  "automatic_clinical_decision": false,
+  "biological_evidence_channel": {
+    "annotation_release": "GCF_000006745.1-RS_2024_08_23",
+    "assembly_accession": "GCF_000006745.1",
+    "claim": "source-supported cholera-toxin annotation evidence",
+    "not_a_label": true,
+    "selected_feature_count": 4,
+    "source_package_sha256": "35291bccc336fbe790020cd8d79062c3ca1f3635d0fefdc4aa01c56d1bc29c36",
+    "status": "SOURCE_BOUND_COMPLETE"
+  },
+  "claim_boundary": "Research demonstration of source-supported cholera-toxin annotation evidence. It is not a clinical diagnosis, not automatic pathogen proof, and annotation presence is not a pathogen label.",
+  "disposition": "INCOMPLETE_EVIDENCE_REVIEW",
+  "formal_verifier_channel": {
+    "comparator_statuses": {
+      "FLAT_RULES": "FORMALLY_COMPLETE",
+      "FSM": "FORMALLY_COMPLETE",
+      "FULL_PDA": "FORMALLY_COMPLETE",
+      "STACK_DISABLED": "FORMALLY_COMPLETE"
+    },
+    "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+    "rule_version": "1.0.0",
+    "status": "FORMALLY_COMPLETE",
+    "variant": "FULL_PDA"
+  },
+  "neural_channel": {
+    "reason": "no neural score is available for this assembly in this demonstration; NO_RESULT is never a negative result",
+    "score": null,
+    "status": "NO_RESULT"
+  },
+  "privacy_channel": {
+    "reason": "there is no model score to encrypt",
+    "status": "NOT_RUN"
+  },
+  "record": {
+    "accession": "GCF_000006745.1",
+    "strain": "N16961"
+  },
+  "report_hashes": {
+    "report.json": "56bca16b294307a4b184d653dbe2f931ca9eb5327d1cc11097e5f2718a828f85",
+    "report.md": "7fb1951fc53e6fb8e72c7720a27d198fe804966e8b4d92411abc1f4f084c9bed"
+  },
+  "schema_version": "helixguard-ab5-evidence-only-channels-v1"
+}

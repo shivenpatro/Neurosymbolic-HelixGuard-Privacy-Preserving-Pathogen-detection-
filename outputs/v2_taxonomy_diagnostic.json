@@ -1,0 +1,43 @@
+{
+  "training_clusters": 405,
+  "global_pathogenic_rate": 0.7,
+  "training_clusters_pure_pathogenic": 0,
+  "training_clusters_pure_nonpathogenic": 303,
+  "training_clusters_mixed": 102,
+  "calibration_seen": {
+    "n": 600,
+    "share_with_training_cluster": 1.0,
+    "auroc_model": 0.907,
+    "auroc_genus_prior_only": 0.877,
+    "within_cluster": {
+      "clusters": 15,
+      "genomes": 410,
+      "auroc_model_after_removing_cluster_mean": 0.652,
+      "auroc_genus_prior": 0.5
+    }
+  },
+  "calibration_unseen": {
+    "n": 552,
+    "share_with_training_cluster": 0.0,
+    "auroc_model": 0.662,
+    "auroc_genus_prior_only": 0.5,
+    "within_cluster": {
+      "clusters": 9,
+      "genomes": 336,
+      "auroc_model_after_removing_cluster_mean": 0.495,
+      "auroc_genus_prior": 0.5
+    }
+  },
+  "selection": {
+    "n": 1200,
+    "share_with_training_cluster": 0.0,
+    "auroc_model": 0.733,
+    "auroc_genus_prior_only": 0.5,
+    "within_cluster": {
+      "clusters": 16,
+      "genomes": 493,
+      "auroc_model_after_removing_cluster_mean": 0.503,
+      "auroc_genus_prior": 0.5
+    }
+  }
+}

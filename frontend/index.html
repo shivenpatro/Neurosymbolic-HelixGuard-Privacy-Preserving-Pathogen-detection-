@@ -57,6 +57,33 @@
           </form>
           <article class="panel" id="analysis-result" hidden><div class="panel-heading"><div><p class="eyebrow">ANALYSIS RESULT</p><h2 id="analysis-disposition">—</h2></div><span class="chip amber-chip">REVIEW REQUIRED</span></div><div class="stat-grid"><div class="stat-card"><div class="stat-top">Raw probability</div><strong class="stat-value" id="analysis-score">—</strong><p id="analysis-decision">—</p></div><div class="stat-card"><div class="stat-top">CKKS</div><strong class="stat-value small-value" id="analysis-ckks">—</strong><p id="analysis-ckks-detail">—</p></div><div class="stat-card"><div class="stat-top">Evidence</div><strong class="stat-value small-value" id="analysis-evidence">—</strong><p id="analysis-evidence-detail">—</p></div><div class="stat-card"><div class="stat-top">PDA</div><strong class="stat-value small-value" id="analysis-pda">—</strong><p id="analysis-pda-detail">—</p></div></div><div class="analysis-actions"><a class="button secondary" id="analysis-json" target="_blank" rel="noopener">Download JSON</a><a class="button secondary" id="analysis-markdown" target="_blank" rel="noopener">Download Markdown</a></div></article>
           <article class="panel"><div class="panel-heading"><div><p class="eyebrow">REVIEW 3 DEMONSTRATIONS</p><h2>Run the four frozen, reproducible cases</h2></div><span class="chip neutral">ONE CLICK</span></div><p class="panel-note">These load real generated reports through the same report viewer. Conflict and incomplete cases are explicitly constructed research demonstrations.</p><div class="review3-demo-grid"><button class="button secondary review3-demo" type="button" data-demo-case="supported">Supported screen</button><button class="button secondary review3-demo" type="button" data-demo-case="conflict">Constructed conflict</button><button class="button secondary review3-demo" type="button" data-demo-case="incomplete">Incomplete bundle</button><button class="button secondary review3-demo" type="button" data-demo-case="ckks">CKKS fidelity</button></div><span id="demo-progress" role="status" aria-live="polite"></span></article>
+          <div class="v2-block" aria-labelledby="v2-title">
+            <div class="page-heading v2-heading"><div><p class="eyebrow">BACTERIAL SCREENING <span class="eyebrow-divider">/</span> RELEASE V2</p><h2 id="v2-title">Screen an assembly with the v2 release.</h2><p class="page-description">A LoRA-adapted DNABERT-S encoder, 21 linear heads evaluated over CKKS ciphertext, a calibrated probability, a familiarity check against the training genomes, and an exploratory confidence tier. The result is a screening lean, never a diagnosis.</p></div><span class="chip amber-chip">EXPLORATORY CONFIDENCE TIER</span></div>
+            <form class="panel analysis-form" id="v2-form">
+              <div class="analysis-grid">
+                <label>Record ID<input id="v2-record-id" required value="local-sample-1" autocomplete="off"></label>
+                <label>Host context<input id="v2-host-context" required value="human" autocomplete="off"></label>
+                <label>Bacterial FASTA (assembly, 0.5 to 13 Mbases)<input id="v2-fasta" type="file" accept=".fa,.fasta,.fna,.txt" required></label>
+              </div>
+              <div class="analysis-actions"><button class="button primary" id="v2-submit" type="submit">Run v2 screening</button><span id="v2-progress" role="status" aria-live="polite">Ready · FASTA is not persisted by the service · one analysis at a time</span></div>
+            </form>
+            <article class="panel v2-result" id="v2-result" hidden>
+              <p class="v2-ribbon" id="v2-ribbon">Research screening, not a diagnosis; expert review advised.</p>
+              <div class="v2-headline">
+                <div><p class="eyebrow">PATHOGEN CAPACITY · SCREENING LEAN</p><strong class="v2-verdict" id="v2-verdict">—</strong><p id="v2-probability">—</p></div>
+                <div class="v2-tier-block"><span class="chip neutral" id="v2-tier">—</span><p id="v2-tier-reason">—</p></div>
+              </div>
+              <div class="v2-familiarity" id="v2-familiarity-card"><p class="eyebrow">FAMILIARITY WITH THE TRAINING GENOMES</p><strong id="v2-familiarity-band">—</strong><p id="v2-familiarity-detail">—</p><p class="v2-warning" id="v2-familiarity-warning" role="alert" hidden></p></div>
+              <p class="v2-warning" id="v2-guard-message" role="alert" hidden></p>
+              <div class="v2-panels">
+                <section class="v2-panel" aria-labelledby="v2-model-title"><p class="eyebrow" id="v2-model-title">MODEL</p><dl class="fact-list" id="v2-model-facts"></dl></section>
+                <section class="v2-panel" aria-labelledby="v2-privacy-title"><p class="eyebrow" id="v2-privacy-title">PRIVACY · 21-HEAD CKKS</p><dl class="fact-list" id="v2-privacy-facts"></dl></section>
+                <section class="v2-panel" aria-labelledby="v2-evidence-title"><p class="eyebrow" id="v2-evidence-title">EVIDENCE · VERIFIER</p><dl class="fact-list" id="v2-evidence-facts"></dl></section>
+                <section class="v2-panel" aria-labelledby="v2-limitations-title"><p class="eyebrow" id="v2-limitations-title">LIMITATIONS</p><ul class="data-list" id="v2-limitations"></ul></section>
+              </div>
+              <div class="analysis-actions"><a class="button secondary" id="v2-json" target="_blank" rel="noopener">Download JSON</a><a class="button secondary" id="v2-markdown" target="_blank" rel="noopener">Download Markdown</a></div>
+            </article>
+          </div>
         </section>
         <section id="overview" class="page" aria-labelledby="overview-title">
           <div class="page-heading"><div><p class="eyebrow">PROJECT OVERVIEW <span class="eyebrow-divider">/</span> LIVE LOCAL METADATA</p><h1 id="overview-title" tabindex="-1">Research, with accountability.</h1><p class="page-description">A read-only view of the cohort audit, trained-model results, privacy status and scientific limitations.</p></div><a class="button secondary" href="#documentation">Research documentation <span aria-hidden="true">↗</span></a></div>

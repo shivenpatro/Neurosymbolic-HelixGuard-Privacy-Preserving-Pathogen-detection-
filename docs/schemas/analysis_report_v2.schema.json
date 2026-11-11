@@ -1,0 +1,135 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://helixguard.local/schemas/analysis_report_v2.schema.json",
+  "title": "HelixGuard bacterial analysis report v2 (screening lean, not a diagnosis)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "analysis_id", "created_at_utc", "record", "route", "input_guard", "features", "model", "uncertainty", "familiarity", "verdict", "confidence", "ckks", "evidence", "pda", "disposition", "requires_review", "limitations", "artifact_hashes"],
+  "properties": {
+    "schema_version": {"const": "helixguard-analysis-report-v2"},
+    "analysis_id": {"type": "string", "minLength": 1},
+    "created_at_utc": {"type": "string", "format": "date-time"},
+    "record": {
+      "type": "object", "additionalProperties": false,
+      "required": ["record_id", "sha256", "total_bases", "contigs", "host_context"],
+      "properties": {
+        "record_id": {"type": "string", "minLength": 1}, "sha256": {"$ref": "#/$defs/sha256"},
+        "total_bases": {"type": "integer", "minimum": 1}, "contigs": {"type": "integer", "minimum": 1},
+        "host_context": {"type": "string", "minLength": 1},
+        "accession": {"type": "string", "pattern": "^(GCF|GCA)_[0-9]+\\.[0-9]+$"},
+        "taxon_id": {"type": "string"}, "taxon_name": {"type": "string"}, "isolate_or_strain": {"type": "string"}
+      }
+    },
+    "route": {
+      "type": "object", "additionalProperties": false,
+      "required": ["route", "status", "reason", "preprocessing_contract"],
+      "properties": {
+        "route": {"type": "string"}, "status": {"enum": ["VALIDATED_BACTERIAL_ROUTE", "DISABLED_BY_SCOPE", "UNSUPPORTED_ROUTE"]},
+        "reason": {"type": "string"}, "preprocessing_contract": {"type": ["string", "null"]}
+      }
+    },
+    "input_guard": {
+      "type": "object", "additionalProperties": false,
+      "required": ["status", "reason", "usable", "total_bases", "clean_bases", "windows_available"],
+      "properties": {
+        "status": {"enum": ["OK", "INPUT_TOO_SMALL", "INPUT_TOO_LARGE", "INSUFFICIENT_CLEAN_SEQUENCE", "NOT_EVALUATED"]},
+        "reason": {"type": "string", "minLength": 1}, "usable": {"type": "boolean"},
+        "total_bases": {"type": ["integer", "null"], "minimum": 0}, "clean_bases": {"type": ["integer", "null"], "minimum": 0},
+        "windows_available": {"type": ["integer", "null"], "minimum": 0}
+      }
+    },
+    "features": {
+      "type": "object", "additionalProperties": false,
+      "required": ["status", "encoder_revision", "adapter_sha256", "windows_used", "embedding_dimension", "pooling", "precision", "device", "vector_sha256"],
+      "properties": {
+        "status": {"enum": ["AVAILABLE", "NOT_RUN"]}, "encoder_revision": {"type": ["string", "null"]},
+        "adapter_sha256": {"type": ["string", "null"], "pattern": "^[0-9a-f]{64}$"},
+        "windows_used": {"type": ["integer", "null"], "minimum": 1, "maximum": 64},
+        "embedding_dimension": {"enum": [768, null]}, "pooling": {"enum": ["mean", null]},
+        "precision": {"type": ["string", "null"]}, "device": {"type": ["string", "null"]},
+        "vector_sha256": {"type": ["string", "null"], "pattern": "^[0-9a-f]{64}$"}
+      }
+    },
+    "model": {
+      "type": "object", "additionalProperties": false,
+      "required": ["status", "release_id", "bundle_version", "bundle_sha256", "head_count", "raw_logit", "raw_probability", "calibrated_probability", "calibrator_method", "operating_threshold", "operating_decision"],
+      "properties": {
+        "status": {"enum": ["AVAILABLE", "NOT_RUN"]}, "release_id": {"type": ["string", "null"]},
+        "bundle_version": {"type": ["string", "null"]}, "bundle_sha256": {"type": ["string", "null"], "pattern": "^[0-9a-f]{64}$"},
+        "head_count": {"enum": [21, null]}, "raw_logit": {"type": ["number", "null"]},
+        "raw_probability": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+        "calibrated_probability": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+        "calibrator_method": {"type": ["string", "null"]},
+        "operating_threshold": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+        "operating_decision": {"enum": ["ABOVE_OPERATING_THRESHOLD", "BELOW_OPERATING_THRESHOLD", null]}
+      }
+    },
+    "uncertainty": {
+      "type": "object", "additionalProperties": false,
+      "required": ["status", "semantics", "std", "interval_5_95", "vote_agreement", "heads_used"],
+      "properties": {
+        "status": {"enum": ["AVAILABLE", "NOT_AVAILABLE"]}, "semantics": {"const": "HEAD_BOOTSTRAP_DISAGREEMENT"},
+        "std": {"type": ["number", "null"], "minimum": 0},
+        "interval_5_95": {"type": ["array", "null"], "items": {"type": "number", "minimum": 0, "maximum": 1}, "minItems": 2, "maxItems": 2},
+        "vote_agreement": {"type": ["number", "null"], "minimum": 0, "maximum": 1}, "heads_used": {"enum": [20, null]}
+      }
+    },
+    "familiarity": {
+      "type": ["object", "null"], "additionalProperties": false,
+      "required": ["band", "nearest_training_containment", "nearest_training_genus", "nearest_training_accession"],
+      "properties": {
+        "band": {"enum": ["VERY_FAMILIAR", "FAMILIAR", "DISTANT", "UNFAMILIAR"]},
+        "nearest_training_containment": {"type": "number", "minimum": 0, "maximum": 1},
+        "nearest_training_genus": {"type": ["string", "null"]}, "nearest_training_accession": {"type": ["string", "null"]}
+      }
+    },
+    "verdict": {"enum": ["PATHOGEN_CAPACITY_LIKELY", "PATHOGEN_CAPACITY_UNLIKELY", "PATHOGEN_CAPACITY_UNCERTAIN", "NO_RESULT_INPUT_NOT_SUPPORTED"]},
+    "confidence": {
+      "type": ["object", "null"], "additionalProperties": false,
+      "required": ["tier", "reason", "policy_status", "policy_is_exploratory", "policy_note", "familiarity_band"],
+      "properties": {
+        "tier": {"enum": ["HIGH", "MEDIUM", "LOW"]}, "reason": {"type": "string", "minLength": 1},
+        "policy_status": {"type": "string"}, "policy_is_exploratory": {"const": true},
+        "policy_note": {"type": "string"}, "familiarity_band": {"enum": ["VERY_FAMILIAR", "FAMILIAR", "DISTANT", "UNFAMILIAR"]}
+      }
+    },
+    "ckks": {
+      "type": "object", "additionalProperties": false,
+      "required": ["status", "parameter_id", "bundle_version", "bundle_sha256", "head_count", "max_abs_logit_error", "mean_abs_logit_error", "decision_agreement", "fidelity_receipt_label", "within_tolerance", "timings_ms", "server_secret_key_present", "server_decryption_attempt", "plaintext_score_used_for_result"],
+      "properties": {
+        "status": {"enum": ["SUCCESS", "NOT_RUN"]}, "parameter_id": {"type": ["string", "null"]},
+        "bundle_version": {"type": ["string", "null"]}, "bundle_sha256": {"type": ["string", "null"], "pattern": "^[0-9a-f]{64}$"},
+        "head_count": {"enum": [21, null]},
+        "max_abs_logit_error": {"type": ["number", "null"], "minimum": 0, "exclusiveMaximum": 0.001},
+        "mean_abs_logit_error": {"type": ["number", "null"], "minimum": 0},
+        "decision_agreement": {"type": ["boolean", "null"]},
+        "fidelity_receipt_label": {"enum": ["BENCHMARK_ONLY_PLAINTEXT_COMPARISON", null]},
+        "within_tolerance": {"enum": [true, null]},
+        "timings_ms": {"type": ["object", "null"], "additionalProperties": {"type": "number", "minimum": 0}},
+        "server_secret_key_present": {"enum": [false, null]},
+        "server_decryption_attempt": {"enum": ["REJECTED_NO_SECRET_KEY", null]},
+        "plaintext_score_used_for_result": {"enum": [false, null]}
+      }
+    },
+    "evidence": {
+      "type": "object", "additionalProperties": false, "required": ["status", "events", "source_manifest_id"],
+      "properties": {
+        "status": {"enum": ["SOURCE_BOUND_COMPLETE", "SOURCE_BOUND_ACCESSION_MISMATCH", "NOT_COMPLETE", "INCOMPLETE", "NOT_RUN"]},
+        "events": {"type": "array", "items": {"type": "object"}}, "source_manifest_id": {"type": ["string", "null"]}
+      }
+    },
+    "pda": {
+      "type": "object", "additionalProperties": false, "required": ["status", "rule_id", "rule_pack_version", "trace", "comparators"],
+      "properties": {
+        "status": {"enum": ["FORMALLY_COMPLETE", "VIOLATION", "INCOMPLETE", "CONFLICT", "UNSUPPORTED"]},
+        "rule_id": {"type": ["string", "null"]}, "rule_pack_version": {"type": ["string", "null"]},
+        "trace": {"type": "array", "items": {"type": "object"}}, "comparators": {"type": "object"}
+      }
+    },
+    "disposition": {"enum": ["EVIDENCE_ALIGNED_RESEARCH_SCREEN_REVIEW", "CONFLICT_REVIEW", "INCOMPLETE_EVIDENCE_REVIEW", "PRIVACY_FAILURE_NO_RESULT", "DISABLED_ROUTE_NO_RESULT", "UNSUPPORTED_ROUTE_NO_RESULT", "INPUT_NOT_SUPPORTED_NO_RESULT"]},
+    "requires_review": {"const": true},
+    "limitations": {"type": "array", "minItems": 5, "items": {"type": "string", "minLength": 1}},
+    "artifact_hashes": {"type": "object", "minProperties": 1, "additionalProperties": {"$ref": "#/$defs/sha256"}}
+  },
+  "$defs": {"sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

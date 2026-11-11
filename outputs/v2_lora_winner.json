@@ -1,0 +1,44 @@
+{
+  "rule": "selection-set AUROC, then macro-F1, then MCC",
+  "winner": "A",
+  "variants": [
+    {
+      "variant": "A",
+      "best_epoch": 2,
+      "epochs_run": 3,
+      "trainable_parameters": 1327104,
+      "minutes": 103.0,
+      "selection_auroc": 0.7229490786406025,
+      "selection_macro_f1": 0.6641454132220944,
+      "selection_mcc": 0.38778441495582694,
+      "adapter": "outputs/v2_lora_A/best_adapter.pt",
+      "adapter_sha256": "98427cfb09f9d045fc7842889df4bcecc0256fdf278619b6d3f97477408e1df6"
+    },
+    {
+      "variant": "B",
+      "best_epoch": 1,
+      "epochs_run": 2,
+      "trainable_parameters": 1327104,
+      "minutes": 44.5,
+      "selection_auroc": 0.6880001905487805,
+      "selection_macro_f1": 0.6349137186415712,
+      "selection_mcc": 0.31159132472328804,
+      "adapter": "outputs/v2_lora_B/best_adapter.pt",
+      "adapter_sha256": "7f5901ee6208be39985e9643b0cc9de6d0937d572a27a538db413edd0c625349"
+    },
+    {
+      "variant": "C",
+      "best_epoch": 1,
+      "epochs_run": 2,
+      "trainable_parameters": 2949120,
+      "minutes": 53.1,
+      "selection_auroc": 0.6868625022417504,
+      "selection_macro_f1": 0.6573950772424055,
+      "selection_mcc": 0.33114956613900526,
+      "adapter": "outputs/v2_lora_C/best_adapter.pt",
+      "adapter_sha256": "dfc6bf4ebb8fd0bac47fa7dac6e945088cda8a6e9b95e2380a5292673198544e"
+    }
+  ],
+  "v2a_frozen_selection_auroc_64_windows": 0.6435406765602583,
+  "holdout_used": false
+}

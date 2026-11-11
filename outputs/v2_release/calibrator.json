@@ -1,0 +1,8 @@
+{
+  "method": "TEMPERATURE_SCALING",
+  "slope": 0.5503872190475692,
+  "intercept": 0.0,
+  "temperature": 1.8169026557892718,
+  "operating_threshold": 0.35,
+  "selection": "TEMPERATURE_PREFERRED_WITHIN_BRIER_DELTA"
+}

@@ -1,0 +1,201 @@
+{
+  "receipt_version": "helixguard-pgap-evidence-receipt-v1",
+  "record_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5",
+  "assembly_accession": "GCF_000006745.1",
+  "biosample": "SAMN02603969",
+  "organism": "Vibrio cholerae O1 biovar El Tor str. N16961",
+  "tax_id": 243277,
+  "annotation_release": "GCF_000006745.1-RS_2024_08_23",
+  "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+  "annotation_software_version": "6.8",
+  "annotation_release_date": "2024-08-23",
+  "source_package": "data/evidence/source_packages/GCF_000006745.1_annotation.zip",
+  "source_package_sha256": "35291bccc336fbe790020cd8d79062c3ca1f3635d0fefdc4aa01c56d1bc29c36",
+  "gff_path": "data/evidence/source_packages/GCF_000006745.1_annotation/ncbi_dataset/data/GCF_000006745.1/genomic.gff",
+  "gff_sha256": "a3252c0a42340352dd20e9d834746a14d8f75279b95150af014ebb5a3d3edbfd",
+  "mapping_path": "configs/evidence/ab5_ctxab_GCF_000006745.1_mapping_v1.json",
+  "mapping_sha256": "970f1acdb11f186821d680cdb32578ea755495efababe582102e774613b07270",
+  "rule_pack_path": "configs/evidence/ab5_ctxab_vibrio_cholerae_N16961_research_v1.json",
+  "rule_pack_sha256": "bf280ababf2901fc8247276399b129dc71f3ba575a4a8070c57bd0f1148294f7",
+  "retrieved_at": "2026-11-09T22:33:33+05:30",
+  "contig_id": "NC_002505.1",
+  "cluster_interval": {
+    "coordinate_system": "1-based-inclusive",
+    "start": 1566967,
+    "end": 1568114
+  },
+  "event_count": 16,
+  "selected_features": [
+    {
+      "role": "receptor_binding_b_subunit",
+      "gene": "ctxB",
+      "protein_id": "WP_000593522.1",
+      "product": "cholera enterotoxin binding subunit CtxB",
+      "start": 1566967,
+      "end": 1567341,
+      "strand": "-",
+      "locus_tag": "VC_RS07050",
+      "gene_id": "cds-WP_000593522.1"
+    },
+    {
+      "role": "catalytic_a_subunit",
+      "gene": "ctxA",
+      "protein_id": "WP_001881225.1",
+      "product": "cholera enterotoxin catalytic subunit CtxA",
+      "start": 1567338,
+      "end": 1568114,
+      "strand": "-",
+      "locus_tag": "VC_RS07055",
+      "gene_id": "cds-WP_001881225.1"
+    },
+    {
+      "role": "ctx_phage_context",
+      "gene": "zot",
+      "protein_id": "WP_000021616.1",
+      "product": "zonula occludens toxin ZOT",
+      "start": 1568213,
+      "end": 1569412,
+      "strand": "-",
+      "locus_tag": "VC_RS07060",
+      "gene_id": "cds-WP_000021616.1"
+    },
+    {
+      "role": "ctx_phage_context",
+      "gene": "ace",
+      "protein_id": "WP_000979342.1",
+      "product": "accessory cholera enterotoxin",
+      "start": 1569409,
+      "end": 1569702,
+      "strand": "-",
+      "locus_tag": "VC_RS07065",
+      "gene_id": "cds-WP_000979342.1"
+    }
+  ],
+  "claim_boundary": "This receipt validates a source-supported cholera-toxin annotation hierarchy for one pinned assembly. It is not a pathogen label, clinical diagnosis, or an assertion about any other organism or toxin.",
+  "mechanism_type": "ab5_cholera_toxin",
+  "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+  "rule_status": "SUPPORTED_FOR_PINNED_RESEARCH_DEMO",
+  "locus_interval": {
+    "coordinate_system": "1-based-inclusive",
+    "start": 1566967,
+    "end": 1568114
+  },
+  "enclosing_regions": [
+    {
+      "region_id": "NC_002505.1:CTXphi-bounded",
+      "region_kind": "source_bounded_interval",
+      "start": 1566967,
+      "end": 1569702,
+      "derivation_note": "Interval derived by HelixGuard as the union of the mapped ctxA, ctxB, zot and ace PGAP CDS coordinates. It is a source-bounded annotation interval, not an independently curated CTXphi prophage boundary.",
+      "coordinate_system": "1-based-inclusive"
+    }
+  ],
+  "assembly_report_path": "data/evidence/source_packages/GCF_000006745.1_annotation/ncbi_dataset/data/assembly_data_report.jsonl",
+  "assembly_report_sha256": "b0fca9aabf5d9f8e53653a09758a3d6e780d68d8f5f365321ccb44c4ccf11fef",
+  "generic_draft_rule_path": "configs/evidence/ab5_generic_draft_v1.json",
+  "generic_draft_rule_sha256": "9a1e1fee381e03b823899d2a85c6e0257dc66b19308339c143847d41bd0f5fc2",
+  "retrieval_provenance": {
+    "retrieved_at": "2026-11-09T22:33:33+05:30",
+    "retrieved_at_basis": "last-write time of the pinned zip in the workspace. The package pre-existed this build, so the original download time cannot be independently re-established; it is verified by re-download below.",
+    "tool": "NCBI Datasets CLI v18.41: datasets download genome accession GCF_000006745.1 --include gff3,genome",
+    "pinned_zip_member_sha256": {
+      "README.md": "4b40504b9d718336b19ce451ff7e117494105e58e2351fee9563af7886320eec",
+      "ncbi_dataset/data/assembly_data_report.jsonl": "b0fca9aabf5d9f8e53653a09758a3d6e780d68d8f5f365321ccb44c4ccf11fef",
+      "ncbi_dataset/data/GCF_000006745.1/GCF_000006745.1_ASM674v1_genomic.fna": "1f25bd2c7f70b3967018300a9c6b66138ba9e8e885327525b801752827eef24a",
+      "ncbi_dataset/data/GCF_000006745.1/genomic.gff": "a3252c0a42340352dd20e9d834746a14d8f75279b95150af014ebb5a3d3edbfd",
+      "ncbi_dataset/data/dataset_catalog.json": "fe60672fb5db64820def5276d6879741e0ac64b4d3f54387a7a3b19d3fbab844",
+      "md5sum.txt": "c4ec00da97f932269ce3eb4193e31b794b341fd27ff9db3e7233f3788c43f905"
+    },
+    "verification_download": {
+      "started_at": "2026-11-09T22:55:58+05:30",
+      "completed_at": "2026-11-09T22:56:13+05:30",
+      "fresh_zip_sha256": "a441c0676436b3739614a5b306b911a33f97da92fcc1d731c0b9923a79136799",
+      "note": "zip container bytes differ (archive timestamps); member contents compared below",
+      "all_members_identical_to_pinned_zip": true,
+      "member_count": 6
+    }
+  },
+  "genome_wide_symbol_scan": {
+    "scope": "all CDS features on all contigs of the pinned GFF3",
+    "cds_per_symbol": {
+      "ctxA": 1,
+      "ctxB": 1,
+      "zot": 1,
+      "ace": 1
+    },
+    "cds_per_symbol_detail": {
+      "ctxA": [
+        {
+          "contig": "NC_002505.1",
+          "start": 1567338,
+          "end": 1568114,
+          "locus_tag": "VC_RS07055"
+        }
+      ],
+      "ctxB": [
+        {
+          "contig": "NC_002505.1",
+          "start": 1566967,
+          "end": 1567341,
+          "locus_tag": "VC_RS07050"
+        }
+      ],
+      "zot": [
+        {
+          "contig": "NC_002505.1",
+          "start": 1568213,
+          "end": 1569412,
+          "locus_tag": "VC_RS07060"
+        }
+      ],
+      "ace": [
+        {
+          "contig": "NC_002505.1",
+          "start": 1569409,
+          "end": 1569702,
+          "locus_tag": "VC_RS07065"
+        }
+      ]
+    },
+    "cds_with_enterotoxin_ctx_or_zonula_in_product": [
+      {
+        "contig": "NC_002505.1",
+        "gene": "ctxB",
+        "product": "cholera enterotoxin binding subunit CtxB",
+        "locus_tag": "VC_RS07050"
+      },
+      {
+        "contig": "NC_002505.1",
+        "gene": "ctxA",
+        "product": "cholera enterotoxin catalytic subunit CtxA",
+        "locus_tag": "VC_RS07055"
+      },
+      {
+        "contig": "NC_002505.1",
+        "gene": "zot",
+        "product": "zonula occludens toxin ZOT",
+        "locus_tag": "VC_RS07060"
+      },
+      {
+        "contig": "NC_002505.1",
+        "gene": "ace",
+        "product": "accessory cholera enterotoxin",
+        "locus_tag": "VC_RS07065"
+      }
+    ]
+  },
+  "pathogenfinder2_training_overlap_check": {
+    "file": "data/source_metadata/METADATA_PF2DB.tsv",
+    "lines_scanned": 21180,
+    "case_insensitive_substring_hits": {
+      "N16961": 0,
+      "GCF_000006745": 0,
+      "GCA_000006745": 0
+    },
+    "exact_tab_field_taxid_243277_hits": 0,
+    "interpretation": "zero hits for strain name and both assembly accessions means N16961 is not a listed PathogenFinder2 database record; this is an accession/name search, not a similarity audit"
+  },
+  "cds_per_symbol_expectation": "exactly one CDS each for ctxA, ctxB, zot and ace",
+  "events_file": "GCF_000006745.1_ab5_ctxab_events_v1.json",
+  "events_file_sha256": "417398aec5228cd14371c425b97035713f0f5dc702fc74aa5df5c12284d1d471"
+}

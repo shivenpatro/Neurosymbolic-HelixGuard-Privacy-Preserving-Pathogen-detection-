@@ -534,6 +534,109 @@
         progress.textContent = `Demonstration stopped: ${error.message}`;
       }
     }));
+
+    const V2_VERDICT_LABEL = {
+      PATHOGEN_CAPACITY_LIKELY: "LIKELY", PATHOGEN_CAPACITY_UNLIKELY: "UNLIKELY",
+      PATHOGEN_CAPACITY_UNCERTAIN: "UNCERTAIN", NO_RESULT_INPUT_NOT_SUPPORTED: "NO RESULT"
+    };
+    const V2_TIER_CLASS = { HIGH: "teal-chip", MEDIUM: "neutral", LOW: "amber-chip" };
+    const fixed = (value, digits) => Number(value).toFixed(digits);
+    const renderV2Report = report => {
+      const noResult = report.verdict === "NO_RESULT_INPUT_NOT_SUPPORTED";
+      const verdictNode = byId("v2-verdict");
+      verdictNode.dataset.verdict = report.verdict;
+      setText("v2-verdict", `Pathogen capacity: ${V2_VERDICT_LABEL[report.verdict] || "NO RESULT"}`);
+      const guardNode = byId("v2-guard-message");
+      const familiarityCard = byId("v2-familiarity-card");
+      const warningNode = byId("v2-familiarity-warning");
+      guardNode.hidden = !noResult;
+      familiarityCard.hidden = noResult;
+      warningNode.hidden = true;
+      const tier = byId("v2-tier");
+      if (noResult) {
+        // Unsupported input: show the guard message and never a score.
+        setText("v2-probability", "No score was computed.");
+        tier.textContent = "NO RESULT";
+        tier.className = "chip amber-chip";
+        setText("v2-tier-reason", "NO_RESULT is never a negative result.");
+        guardNode.textContent = `Input not supported: ${report.input_guard.reason}.`;
+        factList("v2-model-facts", [["Model channel", "NO_RESULT (not run)"], ["Input guard", report.input_guard.status]]);
+        factList("v2-privacy-facts", [["CKKS", "NOT RUN"]]);
+      } else {
+        const model = report.model, uncertainty = report.uncertainty, familiarity = report.familiarity;
+        const ckks = report.ckks, confidence = report.confidence;
+        setText("v2-probability", `Calibrated probability ${fixed(model.calibrated_probability, 3)} · operating threshold ${fixed(model.operating_threshold, 2)}`);
+        tier.textContent = `CONFIDENCE ${confidence.tier} · EXPLORATORY`;
+        tier.className = `chip ${V2_TIER_CLASS[confidence.tier] || "neutral"}`;
+        setText("v2-tier-reason", confidence.reason);
+        setText("v2-familiarity-band", familiarity.band.replace("_", " "));
+        const genus = familiarity.nearest_training_genus ? ` · nearest genus ${familiarity.nearest_training_genus}` : "";
+        setText("v2-familiarity-detail", `Nearest training genome shares ${fixed(familiarity.nearest_training_containment * 100, 1)}% of its k-mer sketch${genus}`);
+        if (familiarity.band === "UNFAMILIAR") {
+          warningNode.textContent = "This genome has almost no close relative among the training genomes. For such genomes the model is close to chance; treat this verdict as unreliable.";
+          warningNode.hidden = false;
+        } else if (familiarity.band === "DISTANT") {
+          warningNode.textContent = "This genome is only distantly related to the training genomes. Accuracy is lower than for familiar genomes.";
+          warningNode.hidden = false;
+        }
+        factList("v2-model-facts", [
+          ["Raw logit / probability", `${fixed(model.raw_logit, 3)} / ${fixed(model.raw_probability, 3)}`],
+          ["Calibrated probability", `${fixed(model.calibrated_probability, 3)} (${model.calibrator_method})`],
+          ["Head disagreement (std, 20 heads)", fixed(uncertainty.std, 4)],
+          ["5-95% interval", `${fixed(uncertainty.interval_5_95[0], 3)} to ${fixed(uncertainty.interval_5_95[1], 3)}`],
+          ["Head vote agreement", fixed(uncertainty.vote_agreement, 2)],
+          ["Windows / precision", `${report.features.windows_used} · ${report.features.precision} · ${report.features.device}`]
+        ]);
+        factList("v2-privacy-facts", [
+          ["Heads evaluated over ciphertext", String(ckks.head_count)],
+          ["Max logit error vs benchmark plaintext", Number(ckks.max_abs_logit_error).toExponential(2)],
+          ["Decision agreement (all heads)", String(ckks.decision_agreement)],
+          ["Server secret key", ckks.server_secret_key_present ? "PRESENT — INVALID" : "NEVER PRESENT"],
+          ["Server evaluation", `${fixed(ckks.timings_ms.server_encrypted_evaluation, 0)} ms`],
+          ["Total scoring time", `${fixed(ckks.timings_ms.scoring_total, 0)} ms`]
+        ]);
+      }
+      factList("v2-evidence-facts", [
+        ["Evidence status", report.evidence.status],
+        ["Typed events", String(report.evidence.events.length)],
+        ["PDA status", report.pda.status],
+        ["Trace steps", String(report.pda.trace.length)],
+        ["Disposition", report.disposition]
+      ]);
+      listItems("v2-limitations", report.limitations);
+      byId("v2-json").href = `/api/v2/analyses/${report.analysis_id}/report.json`;
+      byId("v2-markdown").href = `/api/v2/analyses/${report.analysis_id}/report.md`;
+      byId("v2-result").hidden = false;
+    };
+    byId("v2-form").addEventListener("submit", async event => {
+      event.preventDefault();
+      const progress = byId("v2-progress");
+      const submit = byId("v2-submit");
+      submit.disabled = true;
+      progress.textContent = "Reading local FASTA…";
+      try {
+        const payload = {
+          schema_version: "helixguard-analysis-request-v1",
+          record_id: byId("v2-record-id").value.trim(),
+          domain: "bacteria", molecule_type: "DNA",
+          host_context: byId("v2-host-context").value.trim(),
+          fasta_text: await readText(byId("v2-fasta"))
+        };
+        progress.textContent = "Encoding locally → 21-head CKKS scoring → familiarity check (this can take a minute)…";
+        const response = await fetch("/api/v2/analyses", {
+          method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify(payload)
+        });
+        const report = await response.json();
+        if (!response.ok) throw new Error(report.message || "Analysis failed");
+        renderV2Report(report);
+        progress.textContent = "Complete · research screening, expert review advised";
+      } catch (error) {
+        progress.textContent = `Analysis stopped: ${error.message}`;
+      } finally {
+        submit.disabled = false;
+      }
+    });
   }
 
   async function initialize(dialogs) {

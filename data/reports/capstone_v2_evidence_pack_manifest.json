@@ -1,0 +1,467 @@
+{
+  "schema_version": "helixguard-v2-evidence-pack-manifest-v1",
+  "generated_at_utc": "2026-11-11T07:24:09.831037+00:00",
+  "generator": "docs/build_v2_manifest.py",
+  "release_decision": "NOT_PROMOTED_V1_REMAINS_ACTIVE",
+  "note": "Hashes were computed when this file was generated. The v1 evidence-pack manifest (data/reports/capstone_evidence_pack_manifest_v1.json) is separate and unchanged. This manifest does not list itself.",
+  "artifact_count": 76,
+  "missing": [],
+  "artifacts": [
+    {
+      "group": "configs_and_protocol",
+      "path": "configs/capstone_training_v2.json",
+      "bytes": 5361,
+      "sha256": "406a4b4223e5f542f3a56dd1ba8ed1721815a8160d1aca8b2192936f19d17800"
+    },
+    {
+      "group": "configs_and_protocol",
+      "path": "configs/CAPSTONE_EXPERIMENT_PROTOCOL_V2.md",
+      "bytes": 13069,
+      "sha256": "3bc8ed215c3cac737def83904ee84a49be0cc02a09cbd9c9d606f16fa190c86c"
+    },
+    {
+      "group": "manifests_and_receipts",
+      "path": "data/manifests/v2/bacterial_v2_grouping_summary.json",
+      "bytes": 1064,
+      "sha256": "6253f7f2aa6f2dc675279161c9f0d0134ab77fcc46104960d00aa90a12500024"
+    },
+    {
+      "group": "manifests_and_receipts",
+      "path": "data/manifests/v2/bacterial_v2_promotion_cohort_SEALED_receipt.json",
+      "bytes": 816,
+      "sha256": "7dfb3603e055c8a72305d6eb67c3fc8cf984f3172d78a2a8b21908f2dc2645f7"
+    },
+    {
+      "group": "manifests_and_receipts",
+      "path": "data/manifests/v2/bacterial_v2_roles_receipt.json",
+      "bytes": 2111,
+      "sha256": "ff8b2ca557dd90a0b37d7fa639cd66bb7c4d8c9bb3d5ee2639e5a4b1a99c27ee"
+    },
+    {
+      "group": "manifests_and_receipts",
+      "path": "data/manifests/v2/bacterial_v2_roles_rejected_draft1_receipt.json",
+      "bytes": 2048,
+      "sha256": "b7165537f4761548f81815e7e1bbee5e613132a14623f4d2579bc2a2f34c2493"
+    },
+    {
+      "group": "manifests_and_receipts",
+      "path": "data/manifests/v2/bacterial_v2_selection_receipt.json",
+      "bytes": 3371,
+      "sha256": "86397ec730b8d627ab58360393a21f934993914d45b4bcb77d933ab97415ef55"
+    },
+    {
+      "group": "manifests_and_receipts",
+      "path": "data/manifests/v2/bacterial_v2_selection_receipt_ext1.json",
+      "bytes": 277,
+      "sha256": "575eadb3241544d186364381102cb02ef62a8f7249fbdb71bc937cc01cf61542"
+    },
+    {
+      "group": "manifests_and_receipts",
+      "path": "data/manifests/v2/bacterial_v2_dev_acquisition_receipt.csv",
+      "bytes": 4158190,
+      "sha256": "66aa6e64ede895ba6e8b9535eb7bde588c393c24951fff863fa668c16f0746eb"
+    },
+    {
+      "group": "manifests_and_receipts",
+      "path": "data/manifests/v2/bacterial_v2_dev_candidates.csv",
+      "bytes": 3716352,
+      "sha256": "729a655d63e26a7abc0b385aac0074b9cfd24572c78f25cbcadb6bd645c286d3"
+    },
+    {
+      "group": "manifests_and_receipts",
+      "path": "data/manifests/v2/bacterial_v2_groups.csv",
+      "bytes": 2832781,
+      "sha256": "e2186d5fa299333fd5c34030ae5d00b75f7914b7fd4202247df52f2397f62ce5"
+    },
+    {
+      "group": "manifests_and_receipts",
+      "path": "data/manifests/v2/bacterial_v2_homology_edges.csv",
+      "bytes": 10450940,
+      "sha256": "da249eaa3e6ebdc2aedadcf2955201f32d2bfbcfb7173ccb95501dcfd6aeab95"
+    },
+    {
+      "group": "manifests_and_receipts",
+      "path": "data/manifests/v2/bacterial_v2_promotion_acquisition_receipt.csv",
+      "bytes": 136346,
+      "sha256": "3e1cbeace16d71124d367c08542b6fdacb52a99810d2309a3acc835a5884c98c"
+    },
+    {
+      "group": "manifests_and_receipts",
+      "path": "data/manifests/v2/bacterial_v2_promotion_cohort_SEALED.csv",
+      "bytes": 47424,
+      "sha256": "a9f8e512bc9d22eaabd55c004d933fc6e0d5575a8e9886605d2c6875359ed90f"
+    },
+    {
+      "group": "manifests_and_receipts",
+      "path": "data/manifests/v2/bacterial_v2_promotion_ext1_acquisition_receipt.csv",
+      "bytes": 104435,
+      "sha256": "a0d0b5c0f6951ffd2ed0a200c6d140327280a41b8414f116cc75752ed312cfdc"
+    },
+    {
+      "group": "manifests_and_receipts",
+      "path": "data/manifests/v2/bacterial_v2_promotion_pool.csv",
+      "bytes": 113326,
+      "sha256": "2c44a3abeb572e0ce65b2ef78049bba24c3d2ef267b3059bcf4f2ffc45d8fbbc"
+    },
+    {
+      "group": "manifests_and_receipts",
+      "path": "data/manifests/v2/bacterial_v2_promotion_pool_ext1.csv",
+      "bytes": 86702,
+      "sha256": "1ca76bccdbd0b42821d18ba7b78a4c4f4debbb8d5b9b2d88c0ede5bcb67f7a06"
+    },
+    {
+      "group": "manifests_and_receipts",
+      "path": "data/manifests/v2/bacterial_v2_roles.csv",
+      "bytes": 1465307,
+      "sha256": "b38989161fbdb20cc81727e54d33606870b7246601365919bab1ba963e5e5c18"
+    },
+    {
+      "group": "manifests_and_receipts",
+      "path": "data/manifests/v2/bacterial_v2_roles_rejected_draft1.csv",
+      "bytes": 1461899,
+      "sha256": "e29ec2364c5b866a4806a24086549bc4084761bdf420b517598db4002c2f59e5"
+    },
+    {
+      "group": "training_receipts_and_logs",
+      "path": "outputs/v2_lora_A/training_receipt.json",
+      "bytes": 3894,
+      "sha256": "cb6427fc6ad3b685fe068f8551cccdbb0d55fdf8f5853b06e302b87de320bad6"
+    },
+    {
+      "group": "training_receipts_and_logs",
+      "path": "outputs/v2_lora_A/training_log.jsonl",
+      "bytes": 1590,
+      "sha256": "c51850877191671586c4240b83651ea27ace2a20de0d895bb965a91a4af3f9e1"
+    },
+    {
+      "group": "training_receipts_and_logs",
+      "path": "outputs/v2_lora_B/training_receipt.json",
+      "bytes": 3193,
+      "sha256": "09c0a0261691f8f50ee9d3c1349f3630cfb4082dd05979a651f9696d33d26b30"
+    },
+    {
+      "group": "training_receipts_and_logs",
+      "path": "outputs/v2_lora_B/training_log.jsonl",
+      "bytes": 1054,
+      "sha256": "79af87e9e4a71533a79d78f28bf94ca7eb841a1585689e6a0e4916b8d09f1a04"
+    },
+    {
+      "group": "training_receipts_and_logs",
+      "path": "outputs/v2_lora_C/training_receipt.json",
+      "bytes": 3243,
+      "sha256": "6c09aaec4a1574af76b4ee7bc8033459b68e8903977bf63e825a02720c005bdf"
+    },
+    {
+      "group": "training_receipts_and_logs",
+      "path": "outputs/v2_lora_C/training_log.jsonl",
+      "bytes": 1066,
+      "sha256": "079127775cd01d0054e3488062963c019c44d80cc0befc836c56a592410613b1"
+    },
+    {
+      "group": "training_receipts_and_logs",
+      "path": "outputs/v2_lora_A_seed2/training_receipt.json",
+      "bytes": 4672,
+      "sha256": "33d63862fe897c2396d4eefbebb4ad88b8b50d17354e656181c847b0269b111c"
+    },
+    {
+      "group": "training_receipts_and_logs",
+      "path": "outputs/v2_lora_A_seed2/training_log.jsonl",
+      "bytes": 2141,
+      "sha256": "52820bfa159fc38a0f167048cbc48be538e56d071935ffe2770e9f9b0aa63f83"
+    },
+    {
+      "group": "training_receipts_and_logs",
+      "path": "outputs/v2_lora_winner.json",
+      "bytes": 1506,
+      "sha256": "6a3297b4bb3e4ffae4eb6d8fef2529dd222b60bbcb31a3fe864e8a0da93acc9a"
+    },
+    {
+      "group": "release_bundle",
+      "path": "outputs/v2_release/adapter.pt",
+      "bytes": 5324257,
+      "sha256": "98427cfb09f9d045fc7842889df4bcecc0256fdf278619b6d3f97477408e1df6"
+    },
+    {
+      "group": "release_bundle",
+      "path": "outputs/v2_release/bootstrap_heads.npz",
+      "bytes": 62032,
+      "sha256": "9a4457c2da2b979eb28b0442ec90e9ee2977eca610c201b0c4342df7e4c1c8a7"
+    },
+    {
+      "group": "release_bundle",
+      "path": "outputs/v2_release/calibrator.json",
+      "bytes": 224,
+      "sha256": "f45002492bf0fcac0f512ba8a7ef73ff73c3746ccdb32fe22ce37ea1ebef3bf0"
+    },
+    {
+      "group": "release_bundle",
+      "path": "outputs/v2_release/familiarity_index.npz",
+      "bytes": 252464494,
+      "sha256": "56a69713611d0527f47ef8540c37f059eec1327a60a6b7299c2dc956bd77efc7"
+    },
+    {
+      "group": "release_bundle",
+      "path": "outputs/v2_release/primary_head.npz",
+      "bytes": 10208,
+      "sha256": "0e0a4b1e59c1f6ff8743c2e04c72451fdf0c8642c678e7be2a2287eee182f7b1"
+    },
+    {
+      "group": "release_bundle",
+      "path": "outputs/v2_release/release_manifest.json",
+      "bytes": 2622,
+      "sha256": "13a73225540660fef698b534c37795e9df40d4899b2f5b06f5ee0170a6bfcff0"
+    },
+    {
+      "group": "release_bundle",
+      "path": "outputs/v2_release/selective_policy.json",
+      "bytes": 229,
+      "sha256": "8f1f6ca43074cb4e0646182107c3f1578e42f5d0880512c2ff1558319b78bd60"
+    },
+    {
+      "group": "release_bundle",
+      "path": "outputs/v2_release/selective_policy_exploratory15.json",
+      "bytes": 749,
+      "sha256": "d6f6b4aeacc7167acd0b4c99e2f929c11c229fc68b414f847f5d7260a600895a"
+    },
+    {
+      "group": "result_json",
+      "path": "outputs/v2_holdout_RESULT.json",
+      "bytes": 8095,
+      "sha256": "f0c9ca808be4d61abdfcd13e6dde2ac13f02f381faf8c408e0fd232bcaf5da87"
+    },
+    {
+      "group": "result_json",
+      "path": "outputs/v2_dev_comparison.json",
+      "bytes": 6881,
+      "sha256": "f84ae5218d045b6b76d39ddfa4d9326d811e7e97db8a0c4037fd54e7142fd18a"
+    },
+    {
+      "group": "result_json",
+      "path": "outputs/v2_v1_dev_head_to_head.json",
+      "bytes": 4550,
+      "sha256": "350074b489a31b295df85395e3c5ce6f434b59020615315b836689098b83e43d"
+    },
+    {
+      "group": "result_json",
+      "path": "outputs/v2_learning_curve.json",
+      "bytes": 697,
+      "sha256": "65295d4697674c80af284905206018f0f1f708f5603d66156ff5abc421910fa6"
+    },
+    {
+      "group": "result_json",
+      "path": "outputs/v2_familiarity_evidence.json",
+      "bytes": 970,
+      "sha256": "8c23eadb2669f164e0a2e4c08b42c5d7104b7d0b55c6b26061354303d0d2bc43"
+    },
+    {
+      "group": "result_json",
+      "path": "outputs/v2_taxonomy_diagnostic.json",
+      "bytes": 1140,
+      "sha256": "9149ff6dbcd1a0f82fe97088c294123c10955cbb0aa1add51b51351549485b7f"
+    },
+    {
+      "group": "comparison_reports",
+      "path": "MODEL_COMPARISON_HOLDOUT_V2.md",
+      "bytes": 2792,
+      "sha256": "5b3e7dacb883c8019f0c70a7c1c41623d2ef9515ad8b150659b7f62fb22d1480"
+    },
+    {
+      "group": "comparison_reports",
+      "path": "MODEL_COMPARISON_V2_DEV.md",
+      "bytes": 2617,
+      "sha256": "6f21c15e09570882366da97cf41401555611927cc77125f8e72d3cf8da249141"
+    },
+    {
+      "group": "comparison_reports",
+      "path": "MODEL_COMPARISON_V1_VS_V2_DEV.md",
+      "bytes": 1841,
+      "sha256": "dab6dce141b23b638f1a6ef42838f8987eab23223ccfdd70d15e84b84f7b9406"
+    },
+    {
+      "group": "comparison_reports",
+      "path": "MODEL_COMPARISON_V1_HISTORICAL.md",
+      "bytes": 1126,
+      "sha256": "522a9491fdebdccd22e550d01e80f0741a13080856c24f4d4821e74258e8e43a"
+    },
+    {
+      "group": "check_reports",
+      "path": "data/reports/v2/ckks_21_head_check.json",
+      "bytes": 4119,
+      "sha256": "53a18ba44e3bc13a93ef7bf0bce4630f69bf53fc7e2e9c72d951b1c352af7de1"
+    },
+    {
+      "group": "check_reports",
+      "path": "data/reports/v2/lora_selfcheck.json",
+      "bytes": 1207,
+      "sha256": "564404bd3c8f01f173b5271e807c20fb5736fc57530b09bd2e0621c58bb0eef6"
+    },
+    {
+      "group": "ab5_evidence",
+      "path": "data/reports/AB5_PDA_ABLATION_REPORT.md",
+      "bytes": 6386,
+      "sha256": "bb9f8c12a2e9e9aeb5ae645ef5f8542e578999eee55a1b8230d753e1e8d7909d"
+    },
+    {
+      "group": "ab5_evidence",
+      "path": "data/reports/AB5_PDA_ABLATION_REPORT.json",
+      "bytes": 149275,
+      "sha256": "43434d95b353d8482d417bff69d676f6ec7d93a9c0264a165037a8509ee0dd5e"
+    },
+    {
+      "group": "ab5_evidence",
+      "path": "configs/evidence/ab5_ctxab_GCF_000006745.1_mapping_v1.json",
+      "bytes": 3173,
+      "sha256": "970f1acdb11f186821d680cdb32578ea755495efababe582102e774613b07270"
+    },
+    {
+      "group": "ab5_evidence",
+      "path": "configs/evidence/ab5_ctxab_vibrio_cholerae_N16961_research_v1.json",
+      "bytes": 2819,
+      "sha256": "bf280ababf2901fc8247276399b129dc71f3ba575a4a8070c57bd0f1148294f7"
+    },
+    {
+      "group": "ab5_evidence",
+      "path": "configs/evidence/ab5_generic_draft_v1.json",
+      "bytes": 2209,
+      "sha256": "9a1e1fee381e03b823899d2a85c6e0257dc66b19308339c143847d41bd0f5fc2"
+    },
+    {
+      "group": "ab5_evidence",
+      "path": "data/evidence/bundles/GCF_000006745.1_ab5_ctxab_events_v1.json",
+      "bytes": 18459,
+      "sha256": "1d1582466b9af45ff76638a8ff57dcdde5ea0170e55a8615980f2e1c83520884"
+    },
+    {
+      "group": "ab5_evidence",
+      "path": "data/evidence/bundles/GCF_000006745.1_ab5_ctxab_receipt_v1.json",
+      "bytes": 8171,
+      "sha256": "d340f6e09422ba8bd21ced5be53b6d0622b6e13b794c4e8a713f35ae4019e8ac"
+    },
+    {
+      "group": "figures",
+      "path": "figures/fig_a_roc_sealed_holdout.png",
+      "bytes": 85720,
+      "sha256": "ea8975abeb0d26387077d190b6fbe81cf4fe253fff3ad8520b5c3dabd5b4f0ee"
+    },
+    {
+      "group": "figures",
+      "path": "figures/fig_b_reliability_sealed_holdout.png",
+      "bytes": 164367,
+      "sha256": "e9a60c0fc55b31080e4a0a6359034d0733c55f8b7baec7796edb8a43cd5b4945"
+    },
+    {
+      "group": "figures",
+      "path": "figures/fig_c_lora_selection_auroc_per_epoch.png",
+      "bytes": 136977,
+      "sha256": "7fcf1c2d59cf61053b4e2268f2e889258b3f60b1edbf4ea927686353747f18f2"
+    },
+    {
+      "group": "figures",
+      "path": "figures/fig_d_learning_curve.png",
+      "bytes": 96825,
+      "sha256": "b68cb24e7a9e14b3169831e776342b3c0eb47f796c5425705ed7352db1f170bd"
+    },
+    {
+      "group": "figures",
+      "path": "figures/fig_e_auroc_by_familiarity_band.png",
+      "bytes": 60011,
+      "sha256": "869f3a1025bc53c5a38704cd956c487f7711db5950c42e43476e3c4d01b1267a"
+    },
+    {
+      "group": "figures",
+      "path": "figures/fig_f_holdout_auroc_bars.png",
+      "bytes": 72440,
+      "sha256": "03aaf295fafd39636eacaf9221c87fccab23507833a4be6571a4f3c6eb18d709"
+    },
+    {
+      "group": "figures",
+      "path": "figures/fig_g_architecture_workflow.svg",
+      "bytes": 8158,
+      "sha256": "294b2e42aaa07cc2d658d7efa91d04081efc8b8bee9c017c1ba87d193775777d"
+    },
+    {
+      "group": "figures",
+      "path": "figures/README.md",
+      "bytes": 3941,
+      "sha256": "0e944aadfe86fb3434f4a1347be74859baebcefcf5a6a238a6111cf528a48a36"
+    },
+    {
+      "group": "documentation",
+      "path": "docs/training/CAPSTONE_MODEL_CARD_V2.md",
+      "bytes": 22816,
+      "sha256": "7205af04f9d45d6e21d802c140948acc117d135d465b94ee004a0b0792efb8ac"
+    },
+    {
+      "group": "documentation",
+      "path": "docs/data/V2_DATA_SHEET.md",
+      "bytes": 11028,
+      "sha256": "281f3e280728d8be55f700c20c40928d607c8eb16060e6a1e2f541bcebeedd26"
+    },
+    {
+      "group": "documentation",
+      "path": "docs/references/V2_CITATION_AUDIT.csv",
+      "bytes": 9962,
+      "sha256": "453ebdc3d29fe7f1995b4a1d662fe9df989c1abefdf829fba8e2adde27eb0768"
+    },
+    {
+      "group": "documentation",
+      "path": "docs/V2_DELIVERABLES_INDEX.md",
+      "bytes": 8643,
+      "sha256": "c390cd6132b6e40abb5f9a4ffcb54b5493fe80b53b375778916837afa97d4740"
+    },
+    {
+      "group": "documentation",
+      "path": "docs/CAPSTONE_BACTERIAL_COMPLETION_PLAN.md",
+      "bytes": 12077,
+      "sha256": "ce60b874fde0a7a8f9e4f72aec04fb8e9e11a07061f81171786d9a1d28c9c133"
+    },
+    {
+      "group": "documentation",
+      "path": "docs/make_v2_figures.py",
+      "bytes": 11316,
+      "sha256": "0e783ab852fb8fa8f43eb4c4109906cf88bd7143f14dd3ee217665e1151bf528"
+    },
+    {
+      "group": "documentation",
+      "path": "docs/make_v2_architecture_svg.py",
+      "bytes": 4535,
+      "sha256": "279998632b13945f18ffa7768d7be11d036a8f9193f87d9f35d0b0aee0c05b75"
+    },
+    {
+      "group": "documentation",
+      "path": "docs/build_v2_manifest.py",
+      "bytes": 4677,
+      "sha256": "4caf104b3aa675e415071a7b3595d1d39e07cad64ff3f0c05c05441e196c21c3"
+    },
+    {
+      "group": "code_entry_points",
+      "path": "tools/training/v2_sealed_holdout.py",
+      "bytes": 16797,
+      "sha256": "e97f02a334ccd6a73accebb7b6ec49693a716e9ac9abc047dfff7b3e4791301a"
+    },
+    {
+      "group": "code_entry_points",
+      "path": "tools/training/v2_train_lora.py",
+      "bytes": 14063,
+      "sha256": "93b53d2756326d25baee81489ac460360c4d441fea2e1969bcd69d44525995be"
+    },
+    {
+      "group": "code_entry_points",
+      "path": "tools/training/v2_build_release.py",
+      "bytes": 5607,
+      "sha256": "3aca3c0345aea7277dcf23bf0b3a4df14828bbf6645655f481f635c022455064"
+    },
+    {
+      "group": "code_entry_points",
+      "path": "src/helixguard/cli.py",
+      "bytes": 5226,
+      "sha256": "8021166cfacd3e0e93af69d8d7b7479dbdbf92b87a7a6a77357c4c61909384c1"
+    },
+    {
+      "group": "code_entry_points",
+      "path": "src/helixguard/analysis/assessment_v2.py",
+      "bytes": 5275,
+      "sha256": "87a8e3c72ddaff93b264414fddc01c0eaa11a47d4f78dca4a67d80e5ebbac891"
+    }
+  ]
+}

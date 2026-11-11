@@ -232,6 +232,23 @@ def _scope_location(accession: str, contig: str, start: int, end: int) -> dict[s
     }
 
 
+T3SS_PROFILE: dict[str, Any] = {
+    "record_suffix": "SPI-1-T3SS",
+    "cluster_id_suffix": "SPI-1",
+    "source_assertion": "Exact NCBI PGAP CDS annotations satisfy the pinned role mapping",
+    "context_assertion": "human-associated bacterial research screening",
+    "evidence_basis": "curated_annotation",
+    "receipt_claim_boundary": (
+        "This receipt validates a source-supported T3SS annotation hierarchy. "
+        "It is not by itself a pathogen label, clinical diagnosis, or universal virulence assertion."
+    ),
+}
+_REQUIRED_PROFILE_KEYS = {
+    "record_suffix", "cluster_id_suffix", "source_assertion", "context_assertion",
+    "evidence_basis", "receipt_claim_boundary",
+}
+
+
 def build_pgap_t3ss_bundle(
     *,
     gff_path: Path,
@@ -241,12 +258,40 @@ def build_pgap_t3ss_bundle(
     source_package_path: Path,
     retrieved_at: str,
 ) -> AnnotationBundle:
-    """Build a pinned real-annotation T3SS event bundle.
+    """Build a pinned real-annotation T3SS event bundle (thin wrapper, behaviour unchanged)."""
+    return build_pgap_mechanism_bundle(
+        gff_path=gff_path, assembly_report_path=assembly_report_path, mapping_path=mapping_path,
+        rule_pack_path=rule_pack_path, source_package_path=source_package_path,
+        retrieved_at=retrieved_at, default_profile=T3SS_PROFILE,
+    )
 
-    The mapping file must give exact expected gene symbols and product text.
-    This function will not infer a role from a partial or fuzzy match.
+
+def build_pgap_mechanism_bundle(
+    *,
+    gff_path: Path,
+    assembly_report_path: Path,
+    mapping_path: Path,
+    rule_pack_path: Path,
+    source_package_path: Path,
+    retrieved_at: str,
+    default_profile: dict[str, Any] | None = None,
+    receipt_extra: dict[str, Any] | None = None,
+) -> AnnotationBundle:
+    """Build a pinned real-annotation event bundle for any mechanism rule pack.
+
+    The mapping file must give exact expected gene symbols and product text (and
+    may add exact ``locus_tag``/``protein_id``).  This function will not infer a
+    role from a partial or fuzzy match.  Mechanism-specific wording, record/cluster
+    naming and optional source-bounded enclosing regions come from the mapping's
+    ``mechanism_profile`` (or ``default_profile``); nothing is hard-coded to T3SS.
     """
     mapping = _load_object(mapping_path)
+    profile = {**(default_profile or {}), **(mapping.get("mechanism_profile") or {})}
+    missing_profile = sorted(_REQUIRED_PROFILE_KEYS - set(profile))
+    if missing_profile:
+        raise ValueError(f"mechanism profile missing fields: {', '.join(missing_profile)}")
+    extended = bool(profile.get("extended_receipt", False))
+    enclosing_specs = profile.get("enclosing_regions") or []
     rule_raw = _load_object(rule_pack_path)
     rule = BiologicalRulePack.from_dict(rule_raw)
     if rule.status not in {"SUPPORTED_FOR_PINNED_RESEARCH_DEMO", "RESEARCH_VALIDATED"}:
@@ -296,6 +341,13 @@ def build_pgap_t3ss_bundle(
             raise ValueError(
                 f"expected exactly one pinned CDS for {gene!r}/{product!r}; found {len(candidates)}"
             )
+        for optional in ("locus_tag", "protein_id"):  # additive exact-identity pins
+            if optional in selector and candidates[0].attributes.get(optional) != str(selector[optional]):
+                raise ValueError(f"pinned {optional} for {gene!r} does not match the GFF3 feature")
+        for optional, actual in (("start", candidates[0].start), ("end", candidates[0].end),
+                                 ("strand", candidates[0].strand)):
+            if optional in selector and selector[optional] != actual:
+                raise ValueError(f"pinned {optional} for {gene!r} does not match the GFF3 feature")
         if role not in rule.required_roles | rule.supportive_roles:
             raise ValueError(f"mapping role {role!r} is absent from the rule pack")
         selected.append((role, candidates[0]))
@@ -305,21 +357,36 @@ def build_pgap_t3ss_bundle(
         raise ValueError(f"mapping omits required roles: {', '.join(missing)}")
 
     selected.sort(key=lambda item: (item[1].start, item[1].end, item[0]))
-    cluster_start = min(feature.start for _, feature in selected)
-    cluster_end = max(feature.end for _, feature in selected)
+
+    def interval(roles: Iterable[str] | None) -> tuple[int, int]:
+        chosen = [feature for role, feature in selected if roles is None or role in set(roles)]
+        if not chosen:
+            raise ValueError("an interval derivation selects no mapped features")
+        return min(feature.start for feature in chosen), max(feature.end for feature in chosen)
+
+    cluster_start, cluster_end = interval(profile.get("locus_roles"))
     region_start, region_end = sequence_regions[contig]
+    enclosing: list[dict[str, Any]] = []
+    for spec in enclosing_specs:
+        if not isinstance(spec, dict) or not {"region_id_suffix", "region_kind", "derivation_note"} <= set(spec):
+            raise ValueError("enclosing region specs require region_id_suffix, region_kind and derivation_note")
+        start, end = interval(spec.get("derived_from_roles"))
+        enclosing.append({
+            "region_id": f"{contig}:{spec['region_id_suffix']}", "region_kind": spec["region_kind"],
+            "derivation_note": spec["derivation_note"], "start": start, "end": end,
+        })
     source = {
         "database": "NCBI_PGAP",
         "release": expected_release,
         "reference": f"https://www.ncbi.nlm.nih.gov/datasets/genome/{accession}/",
         "retrieved_at": retrieved_at,
-        "evidence_basis": "curated_annotation",
+        "evidence_basis": profile["evidence_basis"],
         "annotation_pipeline": str(annotation_info.get("pipeline", "")),
         "annotation_software_version": str(annotation_info.get("softwareVersion", "")),
         "source_package_sha256": actual_package_hash,
         "gff_sha256": sha256_file(gff_path),
     }
-    record_id = f"{accession}:{contig}:SPI-1-T3SS"
+    record_id = f"{accession}:{contig}:{profile['record_suffix']}"
     counter = 0
 
     def event(event_type: str, payload: dict[str, Any] | None = None) -> dict[str, Any]:
@@ -334,6 +401,23 @@ def build_pgap_t3ss_bundle(
             "source": source,
         }
 
+    contig_payload: dict[str, Any] = {
+        "region_id": contig,
+        "genomic_location": _scope_location(accession, contig, region_start, region_end),
+    }
+    if enclosing:
+        contig_payload["region_kind"] = "contig"
+    cluster_payload: dict[str, Any] = {
+        "cluster_id": f"{contig}:{profile['cluster_id_suffix']}",
+        "genomic_location": _scope_location(accession, contig, cluster_start, cluster_end),
+    }
+    if profile.get("cluster_label"):
+        cluster_payload["cluster_label"] = profile["cluster_label"]
+    if profile.get("locus_roles"):
+        cluster_payload["interval_derivation"] = (
+            "union of the mapped annotations whose roles are: " + ", ".join(profile["locus_roles"])
+        )
+
     events = [
         event("RECORD_BEGIN", {
             "accession": accession,
@@ -342,27 +426,30 @@ def build_pgap_t3ss_bundle(
             "tax_id": assembly.get("organism", {}).get("taxId"),
             "biosample": assembly.get("assemblyInfo", {}).get("biosample", {}).get("accession"),
         }),
-        event("REGION_BEGIN", {
-            "region_id": contig,
-            "genomic_location": _scope_location(accession, contig, region_start, region_end),
-        }),
-        event("CLUSTER_BEGIN", {
-            "cluster_id": f"{contig}:SPI-1",
-            "genomic_location": _scope_location(accession, contig, cluster_start, cluster_end),
-        }),
+        event("REGION_BEGIN", contig_payload),
+    ]
+    for region in enclosing:
+        events.append(event("REGION_BEGIN", {
+            "region_id": region["region_id"],
+            "region_kind": region["region_kind"],
+            "interval_derivation": region["derivation_note"],
+            "genomic_location": _scope_location(accession, contig, region["start"], region["end"]),
+        }))
+    events.extend([
+        event("CLUSTER_BEGIN", cluster_payload),
         event("MECHANISM_BEGIN", {
             "rule_id": rule.rule_id,
             "mechanism_type": rule.mechanism_type,
         }),
         event("SOURCE_ASSERTION", {
-            "assertion": "Exact NCBI PGAP CDS annotations satisfy the pinned role mapping",
+            "assertion": profile["source_assertion"],
             "mapping_file": mapping_path.name,
         }),
         event("CONTEXT_ASSERTION", {
-            "context": "human-associated bacterial research screening",
+            "context": profile["context_assertion"],
             "host_metadata": assembly.get("assemblyInfo", {}).get("biosample", {}).get("attributes", []),
         }),
-    ]
+    ])
     for role, feature in selected:
         events.append(event("GENE_ANNOTATION", {
             "gene_id": feature.attributes.get("ID"),
@@ -374,12 +461,9 @@ def build_pgap_t3ss_bundle(
             "mechanism_role": role,
             "genomic_location": _location(accession, feature),
         }))
-    events.extend([
-        event("MECHANISM_END"),
-        event("CLUSTER_END"),
-        event("REGION_END"),
-        event("RECORD_END"),
-    ])
+    events.extend([event("MECHANISM_END"), event("CLUSTER_END")])
+    events.extend(event("REGION_END") for _ in enclosing)
+    events.extend([event("REGION_END"), event("RECORD_END")])
     validated = tuple(BiologicalEvent.from_dict(value) for value in events)
     receipt = {
         "receipt_version": "helixguard-pgap-evidence-receipt-v1",
@@ -420,11 +504,23 @@ def build_pgap_t3ss_bundle(
             }
             for role, feature in selected
         ],
-        "claim_boundary": (
-            "This receipt validates a source-supported T3SS annotation hierarchy. "
-            "It is not by itself a pathogen label, clinical diagnosis, or universal virulence assertion."
-        ),
+        "claim_boundary": profile["receipt_claim_boundary"],
     }
+    if extended:
+        receipt["mechanism_type"] = rule.mechanism_type
+        receipt["rule_id"] = rule.rule_id
+        receipt["rule_status"] = rule.status
+        receipt["locus_interval"] = receipt["cluster_interval"]
+        receipt["enclosing_regions"] = [
+            {key: region[key] for key in ("region_id", "region_kind", "start", "end", "derivation_note")}
+            | {"coordinate_system": "1-based-inclusive"}
+            for region in enclosing
+        ]
+        for item, (_, feature) in zip(receipt["selected_features"], selected, strict=True):
+            item["locus_tag"] = feature.attributes.get("locus_tag")
+            item["gene_id"] = feature.attributes.get("ID")
+    if receipt_extra:
+        receipt.update(receipt_extra)
     return AnnotationBundle(events=tuple(events), receipt=receipt)
 
 

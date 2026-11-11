@@ -1,0 +1,17 @@
+{
+  "accepted_negative_count": 195,
+  "accepted_positive_count": 535,
+  "coverage": 0.6336805555555556,
+  "exploratory": true,
+  "maximum_accepted_error_per_class": 0.15,
+  "maximum_disagreement_threshold": 0.07622304195048223,
+  "minimum_accepted_per_class": 50,
+  "negative_acceptance_threshold": 0.20578623652325675,
+  "negative_accepted_error": 0.14871794871794872,
+  "note": "error cap 0.15 chosen after the pre-declared 0.10 cap found no valid policy; development calibration data only",
+  "overall_accepted_error": 0.14794520547945206,
+  "positive_acceptance_threshold": 0.6248401869988297,
+  "positive_accepted_error": 0.14766355140186915,
+  "schema_version": "helixguard-selective-policy-v2",
+  "status": "POLICY_FROZEN"
+}

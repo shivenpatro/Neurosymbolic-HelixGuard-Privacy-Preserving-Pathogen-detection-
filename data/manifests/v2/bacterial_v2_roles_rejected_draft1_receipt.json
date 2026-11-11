@@ -1,0 +1,75 @@
+{
+  "config_sha256": "d34cd1b9133f5156106357f7ca11ac6911a9a4fb7101049cb84b82457288b79a",
+  "created_at_utc": "2026-11-09T21:24:14.688294+00:00",
+  "eligible_records": 9067,
+  "groups_sha256": "e2186d5fa299333fd5c34030ae5d00b75f7914b7fd4202247df52f2397f62ce5",
+  "integrity_checks": {
+    "calibration_seen_has_training_genera": false,
+    "calibration_unseen_genus_disjoint_from_train": true,
+    "no_group_crosses_roles": true,
+    "selection_and_cal_unseen_disjoint": true,
+    "selection_genus_disjoint_from_train": true
+  },
+  "large_training_only_clusters": 20,
+  "meets_minimum_total": true,
+  "model_scores_consulted": false,
+  "roles": {
+    "calibration_seen": {
+      "genera": 126,
+      "labels": {
+        "No Pathogenic": 194,
+        "Pathogenic": 406
+      },
+      "neg_fraction": 0.323,
+      "records": 600,
+      "taxon_clusters": 118
+    },
+    "calibration_unseen": {
+      "genera": 50,
+      "labels": {
+        "No Pathogenic": 194,
+        "Pathogenic": 130
+      },
+      "neg_fraction": 0.599,
+      "records": 324,
+      "taxon_clusters": 50
+    },
+    "selection": {
+      "genera": 180,
+      "labels": {
+        "No Pathogenic": 389,
+        "Pathogenic": 587
+      },
+      "neg_fraction": 0.399,
+      "records": 976,
+      "taxon_clusters": 179
+    },
+    "train": {
+      "genera": 449,
+      "labels": {
+        "No Pathogenic": 1680,
+        "Pathogenic": 3920
+      },
+      "neg_fraction": 0.3,
+      "records": 5600,
+      "taxon_clusters": 433
+    },
+    "unused": {
+      "genera": 32,
+      "labels": {
+        "No Pathogenic": 285,
+        "Pathogenic": 1282
+      },
+      "neg_fraction": 0.182,
+      "records": 1567,
+      "taxon_clusters": 31
+    }
+  },
+  "roles_sha256": "e29ec2364c5b866a4806a24086549bc4084761bdf420b517598db4002c2f59e5",
+  "schema_version": "helixguard-v2-roles-v1",
+  "seed": "20261109",
+  "stats": {
+    "excluded_ambiguity_fraction": 94,
+    "excluded_dev_near_identical_to_promotion_cohort": 39
+  }
+}

@@ -2,7 +2,7 @@
 
 from .annotations import (
     AnnotationBundle, GffFeature, build_explicit_t3ss_bundle,
-    build_pgap_t3ss_bundle, parse_gff3, parse_gff3_text,
+    build_pgap_mechanism_bundle, build_pgap_t3ss_bundle, parse_gff3, parse_gff3_text,
 )
 from .amr import AMRBundle, build_amr_control_bundle
 from .fasta import FastaRecord, Window, parse_fasta, select_windows
@@ -24,6 +24,7 @@ __all__ = [
     "Window",
     "compare_variants",
     "build_pgap_t3ss_bundle",
+    "build_pgap_mechanism_bundle",
     "build_explicit_t3ss_bundle",
     "build_amr_control_bundle",
     "parse_fasta",

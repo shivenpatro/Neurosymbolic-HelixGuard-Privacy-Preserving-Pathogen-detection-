@@ -1,0 +1,110 @@
+{
+  "best": {
+    "epoch": 1,
+    "selection": {
+      "accuracy": 0.6575,
+      "auprc": 0.7400429965984919,
+      "auroc": 0.6868625022417504,
+      "brier_score": 0.26004890365895617,
+      "confusion_matrix": {
+        "fn": 272,
+        "fp": 139,
+        "tn": 405,
+        "tp": 384
+      },
+      "ece_10_bin": 0.16295285948261154,
+      "macro_f1": 0.6573950772424055,
+      "mcc": 0.33114956613900526,
+      "precision": 0.734225621414914,
+      "recall": 0.5853658536585366,
+      "specificity": 0.7444852941176471,
+      "threshold": 0.5
+    }
+  },
+  "best_adapter_sha256": "dfc6bf4ebb8fd0bac47fa7dac6e945088cda8a6e9b95e2380a5292673198544e",
+  "calibration_promotion_partition5_records_used": false,
+  "config_sha256": "406a4b4223e5f542f3a56dd1ba8ed1721815a8160d1aca8b2192936f19d17800",
+  "epochs_run": 2,
+  "history": [
+    {
+      "epoch": 1,
+      "genomes_this_epoch": 4089,
+      "minutes": 26.696039736270905,
+      "selection": {
+        "accuracy": 0.6575,
+        "auprc": 0.7400429965984919,
+        "auroc": 0.6868625022417504,
+        "brier_score": 0.26004890365895617,
+        "confusion_matrix": {
+          "fn": 272,
+          "fp": 139,
+          "tn": 405,
+          "tp": 384
+        },
+        "ece_10_bin": 0.16295285948261154,
+        "macro_f1": 0.6573950772424055,
+        "mcc": 0.33114956613900526,
+        "precision": 0.734225621414914,
+        "recall": 0.5853658536585366,
+        "specificity": 0.7444852941176471,
+        "threshold": 0.5
+      },
+      "train_loss": 0.5597971155874235,
+      "variant": "C"
+    },
+    {
+      "epoch": 2,
+      "genomes_this_epoch": 4089,
+      "minutes": 53.050426010290785,
+      "selection": {
+        "accuracy": 0.5341666666666667,
+        "auprc": 0.6739358207870659,
+        "auroc": 0.6319956622130559,
+        "brier_score": 0.3571044314914498,
+        "confusion_matrix": {
+          "fn": 479,
+          "fp": 80,
+          "tn": 464,
+          "tp": 177
+        },
+        "ece_10_bin": 0.3184438196784564,
+        "macro_f1": 0.5059040343068183,
+        "mcc": 0.14896342490940026,
+        "precision": 0.688715953307393,
+        "recall": 0.2698170731707317,
+        "specificity": 0.8529411764705882,
+        "threshold": 0.5
+      },
+      "train_loss": 0.49204750573230704,
+      "variant": "C"
+    }
+  ],
+  "minutes": 53.05196608304978,
+  "roles_sha256": "b38989161fbdb20cc81727e54d33606870b7246601365919bab1ba963e5e5c18",
+  "schema_version": "helixguard-v2-lora-training-receipt-v1",
+  "seed": 20261111,
+  "selection_genomes": 1200,
+  "train_genomes": 5600,
+  "train_label_counts": {
+    "negative": 1680,
+    "positive": 3920
+  },
+  "trainable_lora_parameters": 2949120,
+  "variant": "C",
+  "variant_spec": {
+    "alpha": 32,
+    "cluster_cap": 100,
+    "description": "B plus adapters on attention output (dense) and FFN input (gated_layers), lower learning rate",
+    "expected_trainable_adapter_parameters": 2949120,
+    "lora_learning_rate": 0.0001,
+    "rank": 16,
+    "sampling": "cluster_capped",
+    "targets": [
+      "Wqkv",
+      "wo",
+      "dense",
+      "gated_layers"
+    ]
+  },
+  "windows_per_genome_per_epoch": 16
+}

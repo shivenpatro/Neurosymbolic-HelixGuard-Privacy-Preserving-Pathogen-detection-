@@ -1,0 +1,76 @@
+{
+  "config_sha256": "c29f964a8f62948882d7cf176969934bd8bc6f49a5a69800d36f0fe9beb715e1",
+  "created_at_utc": "2026-11-09T21:31:26.420862+00:00",
+  "eligible_records": 9067,
+  "groups_sha256": "e2186d5fa299333fd5c34030ae5d00b75f7914b7fd4202247df52f2397f62ce5",
+  "integrity_checks": {
+    "calibration_seen_has_training_genera": true,
+    "calibration_unseen_genus_disjoint_from_train": true,
+    "no_group_crosses_roles": true,
+    "selection_and_cal_unseen_disjoint": true,
+    "selection_genus_disjoint_from_train": true
+  },
+  "large_training_only_clusters": 20,
+  "meets_minimum_total": true,
+  "model_scores_consulted": false,
+  "roles": {
+    "calibration_seen": {
+      "genera": 44,
+      "labels": {
+        "No Pathogenic": 146,
+        "Pathogenic": 454
+      },
+      "neg_fraction": 0.243,
+      "records": 600,
+      "taxon_clusters": 34
+    },
+    "calibration_unseen": {
+      "genera": 100,
+      "labels": {
+        "No Pathogenic": 292,
+        "Pathogenic": 260
+      },
+      "neg_fraction": 0.529,
+      "records": 552,
+      "taxon_clusters": 100
+    },
+    "selection": {
+      "genera": 190,
+      "labels": {
+        "No Pathogenic": 544,
+        "Pathogenic": 656
+      },
+      "neg_fraction": 0.453,
+      "records": 1200,
+      "taxon_clusters": 189
+    },
+    "train": {
+      "genera": 421,
+      "labels": {
+        "No Pathogenic": 1680,
+        "Pathogenic": 3920
+      },
+      "neg_fraction": 0.3,
+      "records": 5600,
+      "taxon_clusters": 405
+    },
+    "unused": {
+      "genera": 27,
+      "labels": {
+        "No Pathogenic": 80,
+        "Pathogenic": 1035
+      },
+      "neg_fraction": 0.072,
+      "records": 1115,
+      "taxon_clusters": 26
+    }
+  },
+  "roles_sha256": "b38989161fbdb20cc81727e54d33606870b7246601365919bab1ba963e5e5c18",
+  "schema_version": "helixguard-v2-roles-v1",
+  "seed": "20261109",
+  "stats": {
+    "calibration_seen_moved_to_unused_no_training_cluster": 0,
+    "excluded_ambiguity_fraction": 94,
+    "excluded_dev_near_identical_to_promotion_cohort": 39
+  }
+}

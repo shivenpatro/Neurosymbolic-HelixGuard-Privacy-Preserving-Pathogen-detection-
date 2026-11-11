@@ -1,0 +1,160 @@
+{
+  "best": {
+    "epoch": 3,
+    "selection": {
+      "accuracy": 0.5983333333333334,
+      "auprc": 0.7526937891699396,
+      "auroc": 0.7265891207855093,
+      "brier_score": 0.3432347413711909,
+      "confusion_matrix": {
+        "fn": 432,
+        "fp": 50,
+        "tn": 494,
+        "tp": 224
+      },
+      "ece_10_bin": 0.32646607411153505,
+      "macro_f1": 0.5769146368224709,
+      "mcc": 0.2959586518559232,
+      "precision": 0.8175182481751825,
+      "recall": 0.34146341463414637,
+      "specificity": 0.9080882352941176,
+      "threshold": 0.5
+    }
+  },
+  "best_adapter_sha256": "b11c22c78afc8463628cc5cf86bfea019f4d36b53a4212fe5d23907b6bbe1ad1",
+  "calibration_promotion_partition5_records_used": false,
+  "config_sha256": "406a4b4223e5f542f3a56dd1ba8ed1721815a8160d1aca8b2192936f19d17800",
+  "epochs_run": 4,
+  "history": [
+    {
+      "epoch": 1,
+      "genomes_this_epoch": 5600,
+      "minutes": 29.80814637740453,
+      "selection": {
+        "accuracy": 0.5275,
+        "auprc": 0.6579624396222139,
+        "auroc": 0.6096986527080345,
+        "brier_score": 0.3459790294813754,
+        "confusion_matrix": {
+          "fn": 440,
+          "fp": 127,
+          "tn": 417,
+          "tp": 216
+        },
+        "ece_10_bin": 0.3057114158397841,
+        "macro_f1": 0.5138607558307773,
+        "mcc": 0.10556881928613114,
+        "precision": 0.6297376093294461,
+        "recall": 0.32926829268292684,
+        "specificity": 0.7665441176470589,
+        "threshold": 0.5
+      },
+      "train_loss": 0.54436487454578,
+      "variant": "A"
+    },
+    {
+      "epoch": 2,
+      "genomes_this_epoch": 5600,
+      "minutes": 59.7078383286794,
+      "selection": {
+        "accuracy": 0.5608333333333333,
+        "auprc": 0.7198453535713083,
+        "auroc": 0.7008005850968436,
+        "brier_score": 0.33234701326345556,
+        "confusion_matrix": {
+          "fn": 463,
+          "fp": 64,
+          "tn": 480,
+          "tp": 193
+        },
+        "ece_10_bin": 0.3112446951438445,
+        "macro_f1": 0.5341885976380917,
+        "mcc": 0.21425053589964144,
+        "precision": 0.7509727626459144,
+        "recall": 0.2942073170731707,
+        "specificity": 0.8823529411764706,
+        "threshold": 0.5
+      },
+      "train_loss": 0.4726529689108221,
+      "variant": "A"
+    },
+    {
+      "epoch": 3,
+      "genomes_this_epoch": 5600,
+      "minutes": 90.26926504770914,
+      "selection": {
+        "accuracy": 0.5983333333333334,
+        "auprc": 0.7526937891699396,
+        "auroc": 0.7265891207855093,
+        "brier_score": 0.3432347413711909,
+        "confusion_matrix": {
+          "fn": 432,
+          "fp": 50,
+          "tn": 494,
+          "tp": 224
+        },
+        "ece_10_bin": 0.32646607411153505,
+        "macro_f1": 0.5769146368224709,
+        "mcc": 0.2959586518559232,
+        "precision": 0.8175182481751825,
+        "recall": 0.34146341463414637,
+        "specificity": 0.9080882352941176,
+        "threshold": 0.5
+      },
+      "train_loss": 0.44793290528999413,
+      "variant": "A"
+    },
+    {
+      "epoch": 4,
+      "genomes_this_epoch": 5600,
+      "minutes": 134.3141184926033,
+      "selection": {
+        "accuracy": 0.5691666666666667,
+        "auprc": 0.7023618103124019,
+        "auroc": 0.6551725587338594,
+        "brier_score": 0.37277356872927236,
+        "confusion_matrix": {
+          "fn": 459,
+          "fp": 58,
+          "tn": 486,
+          "tp": 197
+        },
+        "ece_10_bin": 0.34752575025794025,
+        "macro_f1": 0.5426394363642931,
+        "mcc": 0.23570368126014557,
+        "precision": 0.7725490196078432,
+        "recall": 0.3003048780487805,
+        "specificity": 0.8933823529411765,
+        "threshold": 0.5
+      },
+      "train_loss": 0.41835440452867584,
+      "variant": "A"
+    }
+  ],
+  "minutes": 134.31505865653355,
+  "roles_sha256": "b38989161fbdb20cc81727e54d33606870b7246601365919bab1ba963e5e5c18",
+  "schema_version": "helixguard-v2-lora-training-receipt-v1",
+  "seed": 20261112,
+  "selection_genomes": 1200,
+  "train_genomes": 5600,
+  "train_label_counts": {
+    "negative": 1680,
+    "positive": 3920
+  },
+  "trainable_lora_parameters": 1327104,
+  "variant": "A",
+  "variant_spec": {
+    "alpha": 32,
+    "cluster_cap": 0,
+    "description": "planned run: random genome order",
+    "expected_trainable_adapter_parameters": 1327104,
+    "lora_learning_rate": 0.0002,
+    "rank": 16,
+    "sampling": "random",
+    "targets": [
+      "Wqkv",
+      "wo"
+    ]
+  },
+  "windows_per_genome_per_epoch": 16
+}

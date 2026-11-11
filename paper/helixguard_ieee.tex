@@ -1,0 +1,312 @@
+\documentclass[journal]{IEEEtran}
+\usepackage{cite}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,shapes.geometric,fit,backgrounds}
+\usepackage{textcomp}
+\usepackage[hidelinks]{hyperref}
+
+\newcommand{\hg}{HelixGuard}
+\graphicspath{{../figures/}}
+
+\begin{document}
+
+\title{Neuro-Symbolic HelixGuard: Privacy-Preserving Screening of Bacterial Pathogenic Capacity with a Pre-Declared, Leakage-Controlled Evaluation}
+
+\author{\IEEEauthorblockN{Author One, Author Two, Author Three}
+\IEEEauthorblockA{Department of Computer Science and Engineering\\
+Institution Name, City, Country\\
+\{email1, email2, email3\}@institution.edu}}
+
+\markboth{Capstone Project Report, November 2026}{HelixGuard}
+
+\maketitle
+
+\begin{abstract}
+Screening a bacterial genome for pathogenic capacity toward humans is useful, but reported accuracy often reflects taxonomy and near-duplicate genomes rather than learned biology, and submitting a raw sequence to a remote service raises a privacy problem. We present \hg{}, a screening system that combines a DNA language model (DNABERT-S with low-rank adapters), a calibrated classifier, a familiarity and confidence layer, rule-based biological evidence checks, and encrypted scoring with the CKKS homomorphic encryption scheme. We evaluate it with a protocol that was written before any model was trained: homology-aware grouping of 9{,}200 development genomes, genus-disjoint selection and calibration sets, a 200-genome holdout sealed by hash and opened once, and ten pass/fail promotion gates. On the sealed holdout the tuned model reaches AUROC $0.814$ against $0.713$ for the previous release (v1), and $0.892$ against $0.788$ on the 78 genomes least similar to development data. It nevertheless fails one gate (specificity $0.518$ versus $0.661$), so the pre-declared decision is \emph{not} to promote it. Diagnostics show why: on genera absent from training the model is near chance (within-cluster AUROC $\approx 0.50$), and a genus-prior baseline alone reaches AUROC $0.877$ on known genera. Encrypted scoring of 21 linear heads reproduces plaintext logits to within $1.1\times10^{-5}$ on all 200 genomes with no secret key on the server. The contribution is a reproducible, honest pipeline together with evidence on where such classifiers do and do not generalise. \hg{} is a research screening tool, not a diagnostic device.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Bacterial pathogenicity, DNA language model, LoRA, calibration, homomorphic encryption, CKKS, data leakage, sealed holdout, neuro-symbolic.
+\end{IEEEkeywords}
+
+\section{Introduction}
+\IEEEPARstart{G}{enome}-based prediction of whether a bacterium can cause disease in humans has been studied with protein families \cite{wspc2022} and, more recently, protein language models \cite{pf2}. Published scores are hard to compare for two reasons. First, bacterial genomes are densely and unevenly sampled: a few clonal species supply most pathogenic examples, so a model can score well by recognising the genus. Second, random splits place near-identical genomes on both sides of the train/test boundary. Homology-aware splitting has been argued for in other sequence-learning settings \cite{spanseq}, but the practical consequence for pathogen screening is rarely reported with a held-out cohort that cannot be reused.
+
+A deployed screening service has a third concern. A sequence submitted to a remote server may be sensitive, yet most services need plaintext access. CKKS \cite{ckks} supports approximate arithmetic on encrypted vectors, which is enough for scoring with linear heads.
+
+\hg{} addresses all three. It scores an encrypted genome embedding on a server that holds no secret key; it reports how familiar the query is to the training data; and it attaches rule-based gene-level evidence. Its second release (v2) was built under a written protocol with a sealed holdout. The contributions are:
+\begin{enumerate}
+\item \textbf{A pre-declared evaluation protocol} with homology grouping, genus-disjoint model selection, a hashed holdout opened once, ten gates, and a recorded deviation log. The outcome is reported as it fell, including a failed gate.
+\item \textbf{A taxonomy diagnostic} that separates genus memory from within-cluster signal, showing that gains concentrate on known genera and that unseen-genus performance is close to chance.
+\item \textbf{A familiarity index and confidence tier} based on sketch containment to the training set, giving the user a data-driven trust signal beside the score.
+\item \textbf{An encrypted 21-head ensemble} (one primary and 20 bootstrap heads) evaluated under CKKS, with fail-closed input validation.
+\item \textbf{Neuro-symbolic evidence packs} that check gene order and hierarchy with a pushdown automaton for type III secretion systems (T3SS), antimicrobial resistance (AMR), and AB5 toxins.
+\end{enumerate}
+
+\section{Related Work}
+\textbf{Pathogenicity prediction.} WSPC \cite{wspc2022} trains a random forest on widely spread protein families using a curated set of 641 genomes. PathogenFinder2 \cite{pf2} predicts pathogenic capacity on novel bacteria with protein language models and provides the partitioned data and labels that we use; we do not reproduce its method. BacSPaD \cite{bacspad} is a curated resource of strain pathogenicity metadata. We did not use it for training or selection and list it as a future external test.
+
+\textbf{DNA language models and adaptation.} DNABERT-S \cite{dnabert_s} produces species-aware DNA embeddings. We keep it as the encoder and adapt it with low-rank adapters \cite{lora}, implemented locally to avoid changing the inference environment.
+
+\textbf{Calibration.} Neural scores are often over-confident \cite{guo2017}. We use temperature scaling fitted on calibration genomes disjoint from training.
+
+\textbf{Privacy.} CKKS \cite{ckks} is implemented in TenSEAL \cite{tenseal}. Our threat model is an honest-but-curious server; we make no claim against a malicious server.
+
+\textbf{Homology control.} FracMinHash sketches \cite{sourmash} give fast containment and ANI estimates. We use them for grouping, for novelty stratification of the holdout, and for the familiarity index.
+
+\section{Data and Leakage Control}
+\subsection{Source and labels}
+Genomes come from PathogenFinder2 development partitions 1--4: 16{,}944 records (13{,}038 pathogenic, 3{,}906 non-pathogenic) from 745 genera \cite{pf2}. Labels are operational proxies for pathogenic capacity toward humans, not clinical outcomes. Genus nearly determines the label in this resource: 452 of 694 development taxon clusters are entirely non-pathogenic, and the 20 largest clusters hold 72\% of pathogenic genomes. We selected 9{,}200 candidates (6{,}400 pathogenic, 2{,}800 non-pathogenic, 719 genera) with a seeded, ranked procedure after a quality filter (current assembly, taxonomy check not failed, 0.5--13\,Mb, at most 2{,}000 contigs). All were downloaded from NCBI.
+
+\subsection{Grouping, roles and the sealed holdout}
+FracMinHash sketches ($k{=}31$, scale 1000) were used to link genomes with ANI $\ge 0.98$ into groups, which are never split across roles. A separate promotion pool, drawn from a different PathogenFinder2 file and excluding every v1 record, supplied the holdout. Development genomes that were near-identical copies of a holdout genome (max-containment $\ge 0.90$) were dropped (39 genomes). The initial rule (ANI $\ge 0.98$) would have removed 3{,}167 genomes and was relaxed before any model was fit; the change is in the deviation log. After removing 94 genomes with ambiguity fraction above $0.02$, 9{,}067 were eligible. Table~\ref{tab:roles} gives the roles.
+
+\begin{table}[!t]
+\caption{Dataset roles. Pathogenic (P) and non-pathogenic (N) counts.}
+\label{tab:roles}
+\centering
+\small
+\begin{tabular}{@{}lrrrp{2.2cm}@{}}
+\toprule
+Role & $n$ & P & N & Constraint \\
+\midrule
+Train & 5{,}600 & 3{,}920 & 1{,}680 & 421 genera \\
+Selection & 1{,}200 & 656 & 544 & genus-disjoint \\
+Calibration, unseen & 552 & 260 & 292 & genus-disjoint \\
+Calibration, seen & 600 & 454 & 146 & group-disjoint \\
+Unused & 1{,}115 & -- & -- & -- \\
+\midrule
+Sealed holdout & 200 & 144 & 56 & 84 genera, hashed \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The holdout list was hashed (SHA-256 \texttt{a9f8e512\ldots 59ed90f}) before any v2 inference. Each holdout genome's nearest development ANI was recorded in advance: 78 genomes have ANI $<0.95$ (``novel'': 55 P, 23 N) and 122 have ANI $\ge 0.98$ (``close'': 89 P, 33 N). A first role draft was rejected before any use because a check failed; its files are kept.
+
+\section{Method}
+\subsection{Encoder and features}
+Each genome is represented by a fixed bank of 64 windows of 2{,}000 bases. DNABERT-S (pinned revision \texttt{00e47f96}, 117{,}068{,}544 parameters) maps each window to a 768-dimensional vector; window vectors are mean-pooled and normalised. Embeddings are computed in fp32 for determinism.
+
+\subsection{Frozen and tuned models}
+\emph{v2 frozen} fits a logistic head on frozen embeddings. \emph{v2 tuned} adds LoRA adapters (rank 16, $\alpha{=}32$, dropout 0.1, on the fused query/key/value and attention output projections of all 12 layers; 1{,}327{,}104 trainable parameters) trained jointly with the head by weighted binary cross-entropy on the pooled genome logit, with 16 random windows per genome per epoch, 50\% reverse-complement augmentation, bf16 autocast and AdamW. Three variants were declared in advance: A (plain), B (cluster-capped sampling of 100 genomes per cluster per epoch) and C (B plus adapters on the feed-forward layers, 2{,}949{,}120 parameters). The epoch and variant were chosen by selection-set AUROC, then macro-F1, then MCC. The deployed head is the jointly trained one; a head refitted after merging the adapter scored lower on the selection set (AUROC $0.672$ against $0.733$) and was not used. This is logged as a deviation.
+
+\subsection{Calibration, confidence tier and familiarity}
+A temperature is fitted on the calibration genomes and the operating threshold is set to $0.35$. Twenty bootstrap heads give a score spread that covers the head only, not the encoder. A selective policy chooses scores at which the system gives a lean rather than abstaining. The strict policy (accepted error $\le 10\%$ per class) accepted nothing. An \emph{exploratory} policy with a 15\% cap was therefore adopted, and it is labelled exploratory because it was chosen after seeing calibration data; it accepts 63.4\% of calibration genomes at 14.8\% error (known genera: 84\% coverage, 7.4\% error; unseen genera: 41.5\%, 31\%).
+
+The \emph{familiarity index} is the maximum containment of the query sketch in any of the 5{,}600 training sketches, binned into VERY\_FAMILIAR ($\ge0.30$), FAMILIAR ($0.05$--$0.30$), DISTANT ($0.005$--$0.05$) and UNFAMILIAR ($<0.005$). The report shows a three-way lean (pathogenic capacity likely, unlikely, or uncertain), the tier (HIGH, MEDIUM, LOW), and the band. A size guard (0.5--13\,Mb, at least 250{,}000 clean bases, at least 16 windows) rejects inputs outside the training regime.
+
+\subsection{Encrypted scoring}
+The client embeds the genome and encrypts the 768-d vector with CKKS (TenSEAL). The server holds the 21 head weight vectors, computes 21 encrypted dot products, and returns ciphertexts; only the client decrypts. The bundle is versioned, and the server rejects version mismatches, malformed ciphertexts, extra fields, wrong dimensions, and short bundles (fail-closed).
+
+\subsection{Symbolic evidence}
+Gene-level evidence packs encode what must be present and in what order. For T3SS (a Salmonella SPI-1 island), AMR (a research annotation of a reference genome), and the cholera toxin AB5 operon (\emph{ctxB}, \emph{ctxA}, \emph{zot}, \emph{ace} in strain N16961), a pushdown automaton checks hierarchical structure; on the AB5 pack, the full automaton uniquely rejects 6 hierarchical errors that weaker checks accept. The AB5 architecture and cholera toxin background follow \cite{ab5,ctx}. Evidence supports the screening lean and is never used to override the score. The router trusts the user-declared domain, and viral and fungal inputs are disabled by scope.
+
+\subsection{Pre-declared promotion rule}
+The holdout is scored once. v2 replaces v1 only if all five \emph{must} conditions hold: paired group-bootstrap probability that macro-F1 improves $\ge 0.90$; macro-F1 gain $\ge 0.03$; MCC gain $\ge 0.03$; specificity $\ge$ v1 and $\ge 0.60$; CKKS decision agreement 100\% with logit error $<10^{-3}$. Five \emph{guards} must also hold: sensitivity loss $\le 0.05$; AUROC loss $\le 0.02$; calibrated Brier not worse than raw; calibrated ECE $\le 0.12$ and not worse than raw; and, on the 78 novel genomes, macro-F1 not worse than v1. If any condition fails, v1 stays active and no tuning follows.
+
+\begin{figure*}[!t]
+\centering
+\begin{tikzpicture}[
+  node distance=6mm and 5mm,
+  blk/.style={draw, rounded corners=2pt, align=center, minimum height=9mm, minimum width=19mm, font=\scriptsize, fill=gray!8},
+  enc/.style={blk, fill=blue!10},
+  srv/.style={blk, fill=orange!15},
+  sym/.style={blk, fill=green!10},
+  arr/.style={-{Stealth[length=1.8mm]}, thick}]
+\node[blk] (fa) {FASTA\\assembly};
+\node[blk, right=of fa] (win) {64 windows\\$\times$ 2000 bp};
+\node[blk, right=of win] (enc) {DNABERT-S\\+ LoRA};
+\node[blk, right=of enc] (emb) {768-d\\embedding};
+\node[enc, right=of emb] (ck) {CKKS\\encrypt};
+\node[srv, right=of ck] (sv) {Server: 21\\encrypted heads};
+\node[enc, right=of sv] (dec) {Decrypt\\(client)};
+\node[blk, below=7mm of dec] (cal) {Temperature\\calibration};
+\node[blk, left=of cal] (unc) {Bootstrap\\spread};
+\node[blk, left=of unc] (fam) {Familiarity\\band (sketch)};
+\node[blk, left=of fam] (tier) {Confidence\\tier};
+\node[sym, below=7mm of win] (pda) {Evidence packs\\T3SS / AMR / AB5\\(pushdown check)};
+\node[blk, left=of tier, fill=yellow!20] (out) {Report: lean,\\tier, band,\\evidence};
+\draw[arr] (fa)--(win); \draw[arr] (win)--(enc); \draw[arr] (enc)--(emb);
+\draw[arr] (emb)--(ck); \draw[arr] (ck)--(sv); \draw[arr] (sv)--(dec);
+\draw[arr] (dec)--(cal); \draw[arr] (cal)--(unc); \draw[arr] (unc)--(fam);
+\draw[arr] (fam)--(tier); \draw[arr] (tier)--(out);
+\draw[arr] (fa.south) |- (pda.west);
+\draw[arr] (pda.east) -| ([xshift=-3mm]out.north) ;
+\end{tikzpicture}
+\caption{\hg{} v2 workflow. The server (orange) sees only ciphertexts and holds no secret key. Blue steps run on the client. The symbolic evidence branch (green) works from gene annotations and does not alter the score.}
+\label{fig:arch}
+\end{figure*}
+
+\section{Results}
+All values come from the frozen result files listed in Section~\ref{sec:repro}. Confidence intervals are 95\% group bootstrap intervals unless stated.
+
+\subsection{Development sets and model selection}
+Table~\ref{tab:dev} compares the frozen model, the tuned model, and a 6-mer composition baseline on development sets the model never trained on. On genera absent from training (selection set) tuning raised AUROC from $0.644$ to $0.733$, but the interval is wide, and on the independent unseen-genus calibration set the gain shrinks to $0.635\rightarrow0.662$. On known genera, tuning did not help ($0.925\rightarrow0.907$) and the simple 6-mer model matches the encoder. We therefore describe tuning as a modest, noisy improvement, not a settled one.
+
+\begin{table}[!t]
+\caption{Development AUROC (calibrated). Unseen = genera absent from training.}
+\label{tab:dev}
+\centering
+\small
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Model & Selection & Calib.\ unseen & Calib.\ seen \\
+ & ($n{=}1200$) & ($n{=}552$) & ($n{=}600$) \\
+\midrule
+v2 frozen & 0.644 & 0.635 & 0.925 \\
+v2 tuned & 0.733 & 0.662 & 0.907 \\
+6-mer + linear & 0.710 & 0.571 & 0.917 \\
+\bottomrule
+\end{tabular}
+
+\vspace{2pt}
+{\footnotesize 95\% CIs: selection frozen [0.574, 0.713], tuned [0.639, 0.812], 6-mer [0.619, 0.782]; unseen calibration, tuned [0.570, 0.738].}
+\end{table}
+
+Selection-set AUROC by epoch (Fig.~\ref{fig:lora}) swings by $0.05$--$0.10$ between epochs and seeds: variant A peaked at $0.723$ (epoch 2, deployed), B at $0.688$, C at $0.687$, and a second seed of A at $0.727$ in epoch 3. The ranking among A, B, C and the second seed is therefore within noise. We kept the pre-declared choice rather than re-selecting on the second seed. The number of windows matters for the frozen model: AUROC on the selection set is $0.597$ with 16 windows, $0.646$ with 32, $0.644$ with 64, and $0.654$ with length-weighted pooling. Concatenating 6-mer features with the embedding ($0.627$) and late fusion of the two scores did not give a reliable gain.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=0.32\textwidth]{fig_a_roc_sealed_holdout.png}\hfill
+\includegraphics[width=0.32\textwidth]{fig_b_reliability_sealed_holdout.png}\hfill
+\includegraphics[width=0.32\textwidth]{fig_f_holdout_auroc_bars.png}
+\caption{Sealed holdout ($n{=}200$). Left: ROC curves for v1, v2 frozen and v2 tuned. Centre: reliability diagrams for v1 (uncalibrated) and v2 tuned (temperature-scaled); ECE $0.203$ and $0.110$. Right: AUROC on all 200, the 78 novel (ANI $<0.95$) and the 122 close (ANI $\ge0.98$) genomes.}
+\label{fig:holdout}
+\end{figure*}
+
+\subsection{Is it learning biology or taxonomy?}
+Two experiments address this. The learning curve (Fig.~\ref{fig:lc}, left) trains a frozen-encoder head on 700 to 5{,}600 genomes. AUROC on known genera rises from $0.866$ to $0.922$, while AUROC on never-seen genera does not rise ($0.743$, $0.652$, $0.682$, $0.650$). More data of the same kind helps only where the genus is already represented.
+
+The taxonomy diagnostic compares the model with a genus-prior alone. On known genera the model scores AUROC $0.907$ and the prior $0.877$. Ranking genomes \emph{within} a taxon cluster gives AUROC $0.652$ on known genera but $0.495$ and $0.503$ on the two unseen-genus sets, which is chance. Most of the signal is therefore taxonomic, with a smaller within-cluster component that appears only when the cluster was seen. Table~\ref{tab:v1v2dev} adds a like-for-like check against v1. On the known-genus set v2 tuned beats v1 ($0.912$ versus $0.792$, difference $+0.120$, CI $+0.075$ to $+0.179$). On genera unseen by \emph{both} models, both are near chance (selection, $n{=}400$: v1 $0.481$, v2 $0.568$; unseen calibration, $n{=}262$: v1 $0.668$, v2 $0.608$). The apparent v1 advantage on the whole unseen-genus calibration set ($0.749$ versus $0.656$) arises because v1 had seen many of those genera.
+
+\begin{table}[!t]
+\caption{v1 versus v2 tuned on development genomes that v1 never saw (AUROC).}
+\label{tab:v1v2dev}
+\centering
+\small
+\begin{tabular}{@{}lrcc@{}}
+\toprule
+Subset & $n$ & v1 & v2 tuned \\
+\midrule
+Known-genus set & 600 & 0.792 & 0.912 \\
+Unseen-genus calibration (all) & 552 & 0.749 & 0.656 \\
+Unseen by both: selection & 400 & 0.481 & 0.568 \\
+Unseen by both: calibration & 262 & 0.668 & 0.608 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=0.32\textwidth]{fig_d_learning_curve.png}\hfill
+\includegraphics[width=0.32\textwidth]{fig_e_auroc_by_familiarity_band.png}\hfill
+\includegraphics[width=0.32\textwidth]{fig_c_lora_selection_auroc_per_epoch.png}
+\caption{Left: learning curve; more training data raises AUROC on known genera but not on unseen genera. Centre: development AUROC by familiarity band ($n=103/387/718/1144$). Right: selection-set AUROC per epoch for LoRA variants A, B, C and a second seed of A.}
+\label{fig:lc}
+\label{fig:lora}
+\end{figure*}
+
+\subsection{Familiarity as a trust signal}
+Development AUROC falls steadily with decreasing familiarity: $0.964$ (VERY\_FAMILIAR, $n{=}103$), $0.907$ (FAMILIAR, 387), $0.758$ (DISTANT, 718) and $0.691$ (UNFAMILIAR, 1{,}144) (Fig.~\ref{fig:lc}, centre). The band is therefore informative about expected reliability on development data. On the holdout the pattern was not monotonic (accuracy $0.872$, $0.783$, $0.724$, $0.821$ for $n=86,46,29,39$); with so few genomes per band, we report this without claiming either way.
+
+\subsection{Sealed holdout}
+Table~\ref{tab:holdout} gives the one-time result. v2 tuned improves AUROC, AUPRC, accuracy, macro-F1, MCC and Brier score over v1, and raises sensitivity from $0.722$ to $0.938$. Specificity falls from $0.661$ to $0.518$: the new model over-calls pathogenic capacity among the 56 non-pathogenic genomes. AUROC 95\% intervals on the full cohort are $0.615$--$0.805$ (v1), $0.713$--$0.866$ (v2 frozen) and $0.740$--$0.883$ (v2 tuned); they overlap, so the AUROC gain alone is suggestive, not conclusive. The paired group bootstrap gives $P(\text{macro-F1}_{v2}>\text{macro-F1}_{v1})=0.98$ with a difference interval of $[+0.006,+0.155]$, whose lower end is close to zero.
+
+\begin{table}[!t]
+\caption{Sealed holdout, $n{=}200$ (144 P, 56 N). v1 uses threshold $0.6$; v2 models use their calibrated operating thresholds.}
+\label{tab:holdout}
+\centering
+\small
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Metric & v1 & v2 frozen & v2 tuned \\
+\midrule
+AUROC & 0.713 & 0.792 & \textbf{0.814} \\
+AUPRC & 0.813 & 0.898 & \textbf{0.907} \\
+Accuracy & 0.705 & 0.805 & \textbf{0.820} \\
+Sensitivity & 0.722 & \textbf{0.938} & \textbf{0.938} \\
+Specificity & \textbf{0.661} & 0.464 & 0.518 \\
+Macro-F1 & 0.668 & 0.723 & \textbf{0.750} \\
+MCC & 0.353 & 0.475 & \textbf{0.521} \\
+Brier $\downarrow$ & 0.220 & 0.158 & \textbf{0.156} \\
+ECE $\downarrow$ & 0.203 & \textbf{0.082} & 0.110 \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Novel subset, $n{=}78$ (ANI $<0.95$)}} \\
+AUROC & 0.788 & 0.864 & \textbf{0.892} \\
+Macro-F1 & 0.675 & 0.759 & \textbf{0.798} \\
+\multicolumn{4}{@{}l}{\emph{Close subset, $n{=}122$ (ANI $\ge0.98$)}} \\
+AUROC & 0.662 & 0.747 & \textbf{0.758} \\
+Macro-F1 & 0.658 & 0.689 & \textbf{0.715} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The novel subset scores higher than the close subset for all three models. This is the opposite of what simple leakage would predict, but the subsets hold 23 and 33 non-pathogenic genomes and the difference was not tested, so we do not interpret it. For the confidence tier on the holdout, HIGH ($n{=}102$) has accuracy $0.853$, MEDIUM ($n{=}16$) $0.875$ and LOW ($n{=}82$) $0.768$: HIGH is more accurate than LOW, though the tier was set on development data.
+
+\subsection{Promotion decision}
+Nine of the ten conditions pass (Table~\ref{tab:gates}). The failed condition is specificity ($0.518$; the rule requires at least $0.661$ and at least $0.60$). As declared, the decision is \textsc{NOT\_PROMOTED}: v1 remains the default release. v2 tuned is available as a labelled research release (\texttt{--release v2}); v2 frozen is retained as the ablation. No threshold or model change followed the result, because the holdout cannot be reused.
+
+\begin{table}[!t]
+\caption{Promotion conditions on the sealed holdout.}
+\label{tab:gates}
+\centering
+\small
+\begin{tabular}{@{}lp{5.6cm}c@{}}
+\toprule
+Type & Condition & Pass \\
+\midrule
+Must & $P(\Delta$macro-F1$>0)\ge0.90$ ($0.98$) & yes \\
+Must & macro-F1 gain $\ge0.03$ ($+0.082$) & yes \\
+Must & MCC gain $\ge0.03$ ($+0.168$) & yes \\
+Must & specificity $\ge$ v1 and $\ge0.60$ ($0.518$) & \textbf{no} \\
+Must & CKKS agreement 100\%, error $<10^{-3}$ & yes \\
+Guard & sensitivity loss $\le0.05$ & yes \\
+Guard & AUROC loss $\le0.02$ & yes \\
+Guard & calibrated Brier not worse than raw & yes \\
+Guard & calibrated ECE $\le0.12$, not worse & yes \\
+Guard & novel-subset macro-F1 not below v1 & yes \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Encrypted scoring}
+On the five-genome development check the maximum logit error was $2.67\times10^{-6}$. On all 200 holdout genomes the maximum error over the 21 heads was $1.09\times10^{-5}$, every decision matched plaintext, and the server held no secret key. Server compute was about $0.39$\,s and wall time about $1.75$\,s per genome after embedding; a full analysis, from FASTA to report, took about $11.4$\,s on one RTX 5080 GPU. All five fail-closed tests (version mismatch, malformed ciphertext, extra field, wrong dimension, short bundle) were rejected.
+
+\section{Discussion and Limitations}
+\textbf{Taxonomy dominates.} Most apparent skill comes from recognising the genus. The v2 gain over v1 is large on the known-genus set ($+0.120$ AUROC) and absent on genera that neither model saw. We therefore do not claim reliable prediction for novel genera. The 78-genome ``novel'' holdout subset (ANI $<0.95$ to development) is favourable, but it measures similarity to the development set, not absence of the genus; 49 of the 200 holdout genomes belong to genera absent from training, and we have not yet analysed that subset separately.
+
+\textbf{Small negative class.} The holdout has 56 non-pathogenic genomes (23 in the novel subset), so specificity has wide uncertainty and the failed gate rests on a small sample. We nevertheless honoured the rule as written.
+
+\textbf{Exploratory components.} The 15\% confidence tier was chosen after seeing calibration data. The bootstrap spread covers the classifier head only. Selection noise ($0.05$--$0.10$ AUROC) is comparable to several of the gaps between variants.
+
+\textbf{Labels and scope.} Labels are operational. The tool covers bacteria only, is not clinically validated, and must not be used for diagnosis. CKKS protects the embedding from an honest-but-curious server; it does not hide input size or timing, and offers no guarantee against a malicious server.
+
+\textbf{Not yet done.} BacSPaD as an external cohort, v2 on the report-only cohorts (PathogenFinder2 partition 5 and the v1 temporal set), and a threshold chosen to lift specificity (which would require a new holdout).
+
+\section{Conclusion}
+Under a protocol fixed in advance, tuning DNABERT-S with low-rank adapters improved a bacterial pathogenic-capacity screen over the earlier release on a sealed holdout (AUROC $0.814$ versus $0.713$) but failed the specificity condition, so the earlier release stays active. The more durable result is methodological: grouping, a genus-prior baseline, and a hash-sealed holdout showed that most apparent accuracy is taxonomic and that data volume does not fix unseen-genus performance. Combined with encrypted scoring, a familiarity band and symbolic evidence, \hg{} reports not only a score but how much that score should be trusted. Next steps are an external test on BacSPaD, more non-pathogenic genomes from distinct genera, and threshold selection on a fresh holdout.
+
+\section*{Reproducibility}
+\label{sec:repro}
+Seeds: development 20261109, promotion 20261110, training 20261111 (second seed 20261112). Result files are listed in \texttt{docs/V2\_DELIVERABLES\_INDEX.md} in the project repository (holdout result, release manifest, learning curve, taxonomy diagnostic). Role receipts record configuration hash \texttt{c29f964a\ldots}; training and holdout receipts record \texttt{406a4b42\ldots}, because the configuration was amended (deviation log, 10 November 2026) after roles were frozen. Calibration genomes total 1{,}152 (600 seen, 552 unseen). Command: \texttt{helixguard analyze --release v2}.
+
+\begin{thebibliography}{99}
+\bibitem{pf2} A.~Ferrer~Florensa \emph{et al.}, ``Whole-genome prediction of bacterial pathogenic capacity on novel bacteria using protein language models with PathogenFinder2,'' \emph{Bioinformatics}, vol.~42, no.~5, p.~btag129, 2026, doi:10.1093/bioinformatics/btag129.
+\bibitem{wspc2022} S.~Naor-Hoffmann \emph{et al.}, ``Predicting the pathogenicity of bacterial genomes using widely spread protein families,'' \emph{BMC Bioinformatics}, vol.~23, p.~253, 2022, doi:10.1186/s12859-022-04777-w.
+\bibitem{bacspad} S.~Ribeiro \emph{et al.}, ``BacSPaD: A robust bacterial strains' pathogenicity resource based on integrated and curated genomic metadata,'' \emph{Pathogens}, vol.~13, no.~8, p.~672, 2024, doi:10.3390/pathogens13080672.
+\bibitem{dnabert_s} Z.~Zhou \emph{et al.}, ``DNABERT-S: Pioneering species differentiation with species-aware DNA embeddings,'' \emph{Bioinformatics}, vol.~41, suppl.~1, pp.~i255--i264, 2025, doi:10.1093/bioinformatics/btaf188.
+\bibitem{lora} E.~J. Hu \emph{et al.}, ``LoRA: Low-rank adaptation of large language models,'' arXiv:2106.09685, 2021.
+\bibitem{guo2017} C.~Guo, G.~Pleiss, Y.~Sun, and K.~Q. Weinberger, ``On calibration of modern neural networks,'' in \emph{Proc. ICML}, 2017, pp.~1321--1330.
+\bibitem{ckks} J.~H. Cheon, A.~Kim, M.~Kim, and Y.~Song, ``Homomorphic encryption for arithmetic of approximate numbers,'' in \emph{Advances in Cryptology -- ASIACRYPT 2017}, LNCS, Springer, 2017, pp.~409--437, doi:10.1007/978-3-319-70694-8\_15.
+\bibitem{tenseal} A.~Benaissa, B.~Retiat, B.~Cebere, and A.~E. Belfedhal, ``TenSEAL: A library for encrypted tensor operations using homomorphic encryption,'' arXiv:2104.03152, 2021.
+\bibitem{sourmash} L.~Irber \emph{et al.}, ``sourmash v4: A multitool to quickly search, compare, and analyze genomic and metagenomic data sets,'' \emph{J. Open Source Softw.}, vol.~9, no.~98, p.~6830, 2024, doi:10.21105/joss.06830.
+\bibitem{spanseq} A.~Ferrer~Florensa \emph{et al.}, ``SpanSeq: Similarity-based sequence data splitting method for improved development and assessment of deep learning projects,'' \emph{NAR Genom. Bioinform.}, vol.~6, no.~3, p.~lqae106, 2024, doi:10.1093/nargab/lqae106.
+\bibitem{ab5} P.~I. Brown, A.~Ojiakor, A.~J. Chemello, and C.~C. Fowler, ``The diverse landscape of AB5-type toxins,'' \emph{Eng. Microbiol.}, vol.~3, no.~4, p.~100104, 2023, doi:10.1016/j.engmic.2023.100104.
+\bibitem{ctx} J.~Sanchez and J.~Holmgren, ``Cholera toxin -- a foe \& a friend,'' \emph{Indian J. Med. Res.}, vol.~133, pp.~153--163, 2011.
+\end{thebibliography}
+
+\end{document}

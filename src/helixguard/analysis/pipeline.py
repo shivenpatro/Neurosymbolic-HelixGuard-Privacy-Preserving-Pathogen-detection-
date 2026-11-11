@@ -123,6 +123,89 @@ def reconcile_prevalidated_evidence(
     return value
 
 
+EVIDENCE_ONLY_CLAIM = "source-supported cholera-toxin annotation evidence"
+
+
+def build_evidence_only_report(
+    *,
+    record: dict[str, Any],
+    events: Sequence[dict[str, Any]],
+    rule_pack: BiologicalRulePack,
+    source_manifest_id: str,
+    scenario_note: str,
+    analysis_id: str,
+    claim_wording: str = EVIDENCE_ONLY_CLAIM,
+) -> dict[str, Any]:
+    """Strict v1 report for a source-bound evidence bundle with NO neural/CKKS channel.
+
+    The feature, model and CKKS channels are ``NOT_RUN`` (the existing disabled-route
+    pattern) so a missing score is reported as ``NO_RESULT`` and never as a negative.
+    The evidence and PDA channels stay separate and no disposition can claim alignment
+    with a model decision that does not exist.
+    """
+    validated = [BiologicalEvent.from_dict(item) for item in events]
+    results = compare_variants(validated, rule_pack)
+    full = results["FULL_PDA"]
+    evidence_accessions = {
+        str(event.payload["genomic_location"]["accession"])
+        for event in validated if isinstance(event.payload.get("genomic_location"), dict)
+    }
+    accession_compatible = bool(record.get("accession")) and evidence_accessions == {record["accession"]}
+    complete = full.status == "FORMALLY_COMPLETE" and accession_compatible
+    serialized = [
+        {"schema_version": e.schema_version, "event_id": e.event_id, "record_id": e.record_id,
+         "event_type": e.event_type, "payload": e.payload, "source": e.source}
+        for e in validated
+    ]
+    route = route_domain(domain="bacteria", molecule_type="DNA")
+    report = {
+        "schema_version": ANALYSIS_REPORT_SCHEMA_VERSION,
+        "analysis_id": analysis_id,
+        "created_at_utc": datetime.now(timezone.utc).isoformat(),
+        "record": record,
+        "route": {**route.to_dict(), "status": "VALIDATED_BACTERIAL_ROUTE"},
+        "features": {"status": "NOT_RUN", "dimension": None, "windows": [], "manifest_sha256": None,
+                     "encoder_release_id": None, "tokenizer_release_id": None, "pooling": None,
+                     "vector_sha256": None},
+        "model": {"status": "NOT_RUN", "release_id": None, "head_sha256": None, "threshold": None,
+                  "raw_probability": None, "threshold_decision": None,
+                  "calibration_status": "NOT_CALIBRATED", "uncertainty_status": "NOT_AVAILABLE"},
+        "ckks": {"status": "NOT_RUN", "parameter_id": None, "head_version": None,
+                 "prediction_agreement": None, "receipt": None},
+        "evidence": {
+            "status": ("SOURCE_BOUND_COMPLETE" if complete else
+                       "SOURCE_BOUND_ACCESSION_MISMATCH" if full.status == "FORMALLY_COMPLETE" else "NOT_COMPLETE"),
+            "events": serialized, "source_manifest_id": source_manifest_id,
+        },
+        "pda": {"status": full.status, "rule_id": full.rule_id, "rule_pack_version": full.rule_version,
+                "trace": list(full.trace),
+                "comparators": {name: result.to_dict() for name, result in results.items()}},
+        # The model channel is absent, so even a complete hierarchy can only be an incomplete overall result.
+        "disposition": "INCOMPLETE_EVIDENCE_REVIEW" if (complete or full.status == "INCOMPLETE") else "CONFLICT_REVIEW",
+        "requires_review": True,
+        "limitations": [
+            "Research screening prototype; not a clinical diagnosis",
+            f"Evidence channel: {claim_wording} for the pinned assembly; it is not a pathogen label",
+            "Model channel: NO_RESULT. No neural score exists for this assembly in this demonstration; "
+            "NO_RESULT is never a negative result and the evidence channel does not substitute for it",
+            "The CKKS channel was not run because there is no model score to encrypt",
+            "Cholera toxin is one toxin mechanism; presence or absence says nothing about organism "
+            "pathogenicity in general",
+            scenario_note,
+            "PDA completeness is not a pathogen label",
+        ],
+        "artifact_hashes": {
+            "input": record["input_sha256"],
+            "evidence_events": _json_hash(serialized),
+            "evidence_rule": _json_hash({"rule_id": rule_pack.rule_id, "rule_version": rule_pack.rule_version,
+                                         "status": rule_pack.status}),
+            "evidence_source_manifest": source_manifest_id,
+        },
+    }
+    validate_analysis_report(report)
+    return report
+
+
 def _json_hash(value: Any) -> str:
     return hashlib.sha256(json.dumps(value, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
 

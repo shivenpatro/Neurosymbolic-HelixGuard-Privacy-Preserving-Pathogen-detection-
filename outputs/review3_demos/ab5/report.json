@@ -1,0 +1,1125 @@
+{
+  "analysis_id": "review3-ab5-GCF_000006745.1-v1",
+  "artifact_hashes": {
+    "evidence_events": "6276e0eca47eeea5e4b439a5f621671cc916344e3c73bdcba2ab91f5aaeaa6f1",
+    "evidence_rule": "611a24ef50b365f832182661d866e6d41557dd5346ab6fbee7b549e76606bf0d",
+    "evidence_source_manifest": "d340f6e09422ba8bd21ced5be53b6d0622b6e13b794c4e8a713f35ae4019e8ac",
+    "input": "0f5e667c2e0b4462fca3d655335c538131c30fcd2731596c6eec5242696313d9"
+  },
+  "ckks": {
+    "head_version": null,
+    "parameter_id": null,
+    "prediction_agreement": null,
+    "receipt": null,
+    "status": "NOT_RUN"
+  },
+  "created_at_utc": "2026-11-09T17:57:17.390072+00:00",
+  "disposition": "INCOMPLETE_EVIDENCE_REVIEW",
+  "evidence": {
+    "events": [
+      {
+        "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E001",
+        "event_type": "RECORD_BEGIN",
+        "payload": {
+          "accession": "GCF_000006745.1",
+          "biosample": "SAMN02603969",
+          "domain": "bacteria",
+          "organism": "Vibrio cholerae O1 biovar El Tor str. N16961",
+          "tax_id": 243277
+        },
+        "record_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5",
+        "schema_version": "helixguard-biological-event-v1",
+        "source": {
+          "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+          "annotation_software_version": "6.8",
+          "database": "NCBI_PGAP",
+          "evidence_basis": "ncbi_refseq_pgap_annotation",
+          "gff_sha256": "a3252c0a42340352dd20e9d834746a14d8f75279b95150af014ebb5a3d3edbfd",
+          "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000006745.1/",
+          "release": "GCF_000006745.1-RS_2024_08_23",
+          "retrieved_at": "2026-11-09T22:33:33+05:30",
+          "source_package_sha256": "35291bccc336fbe790020cd8d79062c3ca1f3635d0fefdc4aa01c56d1bc29c36"
+        }
+      },
+      {
+        "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E002",
+        "event_type": "REGION_BEGIN",
+        "payload": {
+          "genomic_location": {
+            "accession": "GCF_000006745.1",
+            "contig_id": "NC_002505.1",
+            "coordinate_system": "1-based-inclusive",
+            "end": 2961149,
+            "start": 1,
+            "strand": "."
+          },
+          "region_id": "NC_002505.1",
+          "region_kind": "contig"
+        },
+        "record_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5",
+        "schema_version": "helixguard-biological-event-v1",
+        "source": {
+          "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+          "annotation_software_version": "6.8",
+          "database": "NCBI_PGAP",
+          "evidence_basis": "ncbi_refseq_pgap_annotation",
+          "gff_sha256": "a3252c0a42340352dd20e9d834746a14d8f75279b95150af014ebb5a3d3edbfd",
+          "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000006745.1/",
+          "release": "GCF_000006745.1-RS_2024_08_23",
+          "retrieved_at": "2026-11-09T22:33:33+05:30",
+          "source_package_sha256": "35291bccc336fbe790020cd8d79062c3ca1f3635d0fefdc4aa01c56d1bc29c36"
+        }
+      },
+      {
+        "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E003",
+        "event_type": "REGION_BEGIN",
+        "payload": {
+          "genomic_location": {
+            "accession": "GCF_000006745.1",
+            "contig_id": "NC_002505.1",
+            "coordinate_system": "1-based-inclusive",
+            "end": 1569702,
+            "start": 1566967,
+            "strand": "."
+          },
+          "interval_derivation": "Interval derived by HelixGuard as the union of the mapped ctxA, ctxB, zot and ace PGAP CDS coordinates. It is a source-bounded annotation interval, not an independently curated CTXphi prophage boundary.",
+          "region_id": "NC_002505.1:CTXphi-bounded",
+          "region_kind": "source_bounded_interval"
+        },
+        "record_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5",
+        "schema_version": "helixguard-biological-event-v1",
+        "source": {
+          "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+          "annotation_software_version": "6.8",
+          "database": "NCBI_PGAP",
+          "evidence_basis": "ncbi_refseq_pgap_annotation",
+          "gff_sha256": "a3252c0a42340352dd20e9d834746a14d8f75279b95150af014ebb5a3d3edbfd",
+          "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000006745.1/",
+          "release": "GCF_000006745.1-RS_2024_08_23",
+          "retrieved_at": "2026-11-09T22:33:33+05:30",
+          "source_package_sha256": "35291bccc336fbe790020cd8d79062c3ca1f3635d0fefdc4aa01c56d1bc29c36"
+        }
+      },
+      {
+        "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E004",
+        "event_type": "CLUSTER_BEGIN",
+        "payload": {
+          "cluster_id": "NC_002505.1:ctxAB",
+          "cluster_label": "ctxAB locus (cholera toxin A and B subunit genes)",
+          "genomic_location": {
+            "accession": "GCF_000006745.1",
+            "contig_id": "NC_002505.1",
+            "coordinate_system": "1-based-inclusive",
+            "end": 1568114,
+            "start": 1566967,
+            "strand": "."
+          },
+          "interval_derivation": "union of the mapped annotations whose roles are: catalytic_a_subunit, receptor_binding_b_subunit"
+        },
+        "record_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5",
+        "schema_version": "helixguard-biological-event-v1",
+        "source": {
+          "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+          "annotation_software_version": "6.8",
+          "database": "NCBI_PGAP",
+          "evidence_basis": "ncbi_refseq_pgap_annotation",
+          "gff_sha256": "a3252c0a42340352dd20e9d834746a14d8f75279b95150af014ebb5a3d3edbfd",
+          "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000006745.1/",
+          "release": "GCF_000006745.1-RS_2024_08_23",
+          "retrieved_at": "2026-11-09T22:33:33+05:30",
+          "source_package_sha256": "35291bccc336fbe790020cd8d79062c3ca1f3635d0fefdc4aa01c56d1bc29c36"
+        }
+      },
+      {
+        "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E005",
+        "event_type": "MECHANISM_BEGIN",
+        "payload": {
+          "mechanism_type": "ab5_cholera_toxin",
+          "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1"
+        },
+        "record_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5",
+        "schema_version": "helixguard-biological-event-v1",
+        "source": {
+          "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+          "annotation_software_version": "6.8",
+          "database": "NCBI_PGAP",
+          "evidence_basis": "ncbi_refseq_pgap_annotation",
+          "gff_sha256": "a3252c0a42340352dd20e9d834746a14d8f75279b95150af014ebb5a3d3edbfd",
+          "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000006745.1/",
+          "release": "GCF_000006745.1-RS_2024_08_23",
+          "retrieved_at": "2026-11-09T22:33:33+05:30",
+          "source_package_sha256": "35291bccc336fbe790020cd8d79062c3ca1f3635d0fefdc4aa01c56d1bc29c36"
+        }
+      },
+      {
+        "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E006",
+        "event_type": "SOURCE_ASSERTION",
+        "payload": {
+          "assertion": "Exact NCBI PGAP CDS annotations satisfy the pinned cholera-toxin role mapping",
+          "mapping_file": "ab5_ctxab_GCF_000006745.1_mapping_v1.json"
+        },
+        "record_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5",
+        "schema_version": "helixguard-biological-event-v1",
+        "source": {
+          "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+          "annotation_software_version": "6.8",
+          "database": "NCBI_PGAP",
+          "evidence_basis": "ncbi_refseq_pgap_annotation",
+          "gff_sha256": "a3252c0a42340352dd20e9d834746a14d8f75279b95150af014ebb5a3d3edbfd",
+          "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000006745.1/",
+          "release": "GCF_000006745.1-RS_2024_08_23",
+          "retrieved_at": "2026-11-09T22:33:33+05:30",
+          "source_package_sha256": "35291bccc336fbe790020cd8d79062c3ca1f3635d0fefdc4aa01c56d1bc29c36"
+        }
+      },
+      {
+        "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E007",
+        "event_type": "CONTEXT_ASSERTION",
+        "payload": {
+          "context": "pinned reference-genome annotation research screening; no host, clinical or outbreak claim",
+          "host_metadata": [
+            {
+              "name": "strain",
+              "value": "N16961"
+            },
+            {
+              "name": "serotype",
+              "value": "O1"
+            },
+            {
+              "name": "biotype",
+              "value": "El Tor"
+            }
+          ]
+        },
+        "record_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5",
+        "schema_version": "helixguard-biological-event-v1",
+        "source": {
+          "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+          "annotation_software_version": "6.8",
+          "database": "NCBI_PGAP",
+          "evidence_basis": "ncbi_refseq_pgap_annotation",
+          "gff_sha256": "a3252c0a42340352dd20e9d834746a14d8f75279b95150af014ebb5a3d3edbfd",
+          "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000006745.1/",
+          "release": "GCF_000006745.1-RS_2024_08_23",
+          "retrieved_at": "2026-11-09T22:33:33+05:30",
+          "source_package_sha256": "35291bccc336fbe790020cd8d79062c3ca1f3635d0fefdc4aa01c56d1bc29c36"
+        }
+      },
+      {
+        "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E008",
+        "event_type": "GENE_ANNOTATION",
+        "payload": {
+          "annotation_inference": "COORDINATES: similar to AA sequence:RefSeq:WP_000593522.1",
+          "gene_id": "cds-WP_000593522.1",
+          "gene_symbol": "ctxB",
+          "genomic_location": {
+            "accession": "GCF_000006745.1",
+            "contig_id": "NC_002505.1",
+            "coordinate_system": "1-based-inclusive",
+            "end": 1567341,
+            "start": 1566967,
+            "strand": "-"
+          },
+          "locus_tag": "VC_RS07050",
+          "mechanism_role": "receptor_binding_b_subunit",
+          "product": "cholera enterotoxin binding subunit CtxB",
+          "protein_id": "WP_000593522.1"
+        },
+        "record_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5",
+        "schema_version": "helixguard-biological-event-v1",
+        "source": {
+          "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+          "annotation_software_version": "6.8",
+          "database": "NCBI_PGAP",
+          "evidence_basis": "ncbi_refseq_pgap_annotation",
+          "gff_sha256": "a3252c0a42340352dd20e9d834746a14d8f75279b95150af014ebb5a3d3edbfd",
+          "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000006745.1/",
+          "release": "GCF_000006745.1-RS_2024_08_23",
+          "retrieved_at": "2026-11-09T22:33:33+05:30",
+          "source_package_sha256": "35291bccc336fbe790020cd8d79062c3ca1f3635d0fefdc4aa01c56d1bc29c36"
+        }
+      },
+      {
+        "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E009",
+        "event_type": "GENE_ANNOTATION",
+        "payload": {
+          "annotation_inference": "COORDINATES: similar to AA sequence:RefSeq:WP_001881225.1",
+          "gene_id": "cds-WP_001881225.1",
+          "gene_symbol": "ctxA",
+          "genomic_location": {
+            "accession": "GCF_000006745.1",
+            "contig_id": "NC_002505.1",
+            "coordinate_system": "1-based-inclusive",
+            "end": 1568114,
+            "start": 1567338,
+            "strand": "-"
+          },
+          "locus_tag": "VC_RS07055",
+          "mechanism_role": "catalytic_a_subunit",
+          "product": "cholera enterotoxin catalytic subunit CtxA",
+          "protein_id": "WP_001881225.1"
+        },
+        "record_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5",
+        "schema_version": "helixguard-biological-event-v1",
+        "source": {
+          "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+          "annotation_software_version": "6.8",
+          "database": "NCBI_PGAP",
+          "evidence_basis": "ncbi_refseq_pgap_annotation",
+          "gff_sha256": "a3252c0a42340352dd20e9d834746a14d8f75279b95150af014ebb5a3d3edbfd",
+          "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000006745.1/",
+          "release": "GCF_000006745.1-RS_2024_08_23",
+          "retrieved_at": "2026-11-09T22:33:33+05:30",
+          "source_package_sha256": "35291bccc336fbe790020cd8d79062c3ca1f3635d0fefdc4aa01c56d1bc29c36"
+        }
+      },
+      {
+        "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E010",
+        "event_type": "GENE_ANNOTATION",
+        "payload": {
+          "annotation_inference": "COORDINATES: similar to AA sequence:RefSeq:WP_000021609.1",
+          "gene_id": "cds-WP_000021616.1",
+          "gene_symbol": "zot",
+          "genomic_location": {
+            "accession": "GCF_000006745.1",
+            "contig_id": "NC_002505.1",
+            "coordinate_system": "1-based-inclusive",
+            "end": 1569412,
+            "start": 1568213,
+            "strand": "-"
+          },
+          "locus_tag": "VC_RS07060",
+          "mechanism_role": "ctx_phage_context",
+          "product": "zonula occludens toxin ZOT",
+          "protein_id": "WP_000021616.1"
+        },
+        "record_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5",
+        "schema_version": "helixguard-biological-event-v1",
+        "source": {
+          "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+          "annotation_software_version": "6.8",
+          "database": "NCBI_PGAP",
+          "evidence_basis": "ncbi_refseq_pgap_annotation",
+          "gff_sha256": "a3252c0a42340352dd20e9d834746a14d8f75279b95150af014ebb5a3d3edbfd",
+          "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000006745.1/",
+          "release": "GCF_000006745.1-RS_2024_08_23",
+          "retrieved_at": "2026-11-09T22:33:33+05:30",
+          "source_package_sha256": "35291bccc336fbe790020cd8d79062c3ca1f3635d0fefdc4aa01c56d1bc29c36"
+        }
+      },
+      {
+        "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E011",
+        "event_type": "GENE_ANNOTATION",
+        "payload": {
+          "annotation_inference": "COORDINATES: similar to AA sequence:RefSeq:WP_000979342.1",
+          "gene_id": "cds-WP_000979342.1",
+          "gene_symbol": "ace",
+          "genomic_location": {
+            "accession": "GCF_000006745.1",
+            "contig_id": "NC_002505.1",
+            "coordinate_system": "1-based-inclusive",
+            "end": 1569702,
+            "start": 1569409,
+            "strand": "-"
+          },
+          "locus_tag": "VC_RS07065",
+          "mechanism_role": "ctx_phage_context",
+          "product": "accessory cholera enterotoxin",
+          "protein_id": "WP_000979342.1"
+        },
+        "record_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5",
+        "schema_version": "helixguard-biological-event-v1",
+        "source": {
+          "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+          "annotation_software_version": "6.8",
+          "database": "NCBI_PGAP",
+          "evidence_basis": "ncbi_refseq_pgap_annotation",
+          "gff_sha256": "a3252c0a42340352dd20e9d834746a14d8f75279b95150af014ebb5a3d3edbfd",
+          "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000006745.1/",
+          "release": "GCF_000006745.1-RS_2024_08_23",
+          "retrieved_at": "2026-11-09T22:33:33+05:30",
+          "source_package_sha256": "35291bccc336fbe790020cd8d79062c3ca1f3635d0fefdc4aa01c56d1bc29c36"
+        }
+      },
+      {
+        "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E012",
+        "event_type": "MECHANISM_END",
+        "payload": {},
+        "record_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5",
+        "schema_version": "helixguard-biological-event-v1",
+        "source": {
+          "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+          "annotation_software_version": "6.8",
+          "database": "NCBI_PGAP",
+          "evidence_basis": "ncbi_refseq_pgap_annotation",
+          "gff_sha256": "a3252c0a42340352dd20e9d834746a14d8f75279b95150af014ebb5a3d3edbfd",
+          "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000006745.1/",
+          "release": "GCF_000006745.1-RS_2024_08_23",
+          "retrieved_at": "2026-11-09T22:33:33+05:30",
+          "source_package_sha256": "35291bccc336fbe790020cd8d79062c3ca1f3635d0fefdc4aa01c56d1bc29c36"
+        }
+      },
+      {
+        "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E013",
+        "event_type": "CLUSTER_END",
+        "payload": {},
+        "record_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5",
+        "schema_version": "helixguard-biological-event-v1",
+        "source": {
+          "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+          "annotation_software_version": "6.8",
+          "database": "NCBI_PGAP",
+          "evidence_basis": "ncbi_refseq_pgap_annotation",
+          "gff_sha256": "a3252c0a42340352dd20e9d834746a14d8f75279b95150af014ebb5a3d3edbfd",
+          "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000006745.1/",
+          "release": "GCF_000006745.1-RS_2024_08_23",
+          "retrieved_at": "2026-11-09T22:33:33+05:30",
+          "source_package_sha256": "35291bccc336fbe790020cd8d79062c3ca1f3635d0fefdc4aa01c56d1bc29c36"
+        }
+      },
+      {
+        "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E014",
+        "event_type": "REGION_END",
+        "payload": {},
+        "record_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5",
+        "schema_version": "helixguard-biological-event-v1",
+        "source": {
+          "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+          "annotation_software_version": "6.8",
+          "database": "NCBI_PGAP",
+          "evidence_basis": "ncbi_refseq_pgap_annotation",
+          "gff_sha256": "a3252c0a42340352dd20e9d834746a14d8f75279b95150af014ebb5a3d3edbfd",
+          "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000006745.1/",
+          "release": "GCF_000006745.1-RS_2024_08_23",
+          "retrieved_at": "2026-11-09T22:33:33+05:30",
+          "source_package_sha256": "35291bccc336fbe790020cd8d79062c3ca1f3635d0fefdc4aa01c56d1bc29c36"
+        }
+      },
+      {
+        "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E015",
+        "event_type": "REGION_END",
+        "payload": {},
+        "record_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5",
+        "schema_version": "helixguard-biological-event-v1",
+        "source": {
+          "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+          "annotation_software_version": "6.8",
+          "database": "NCBI_PGAP",
+          "evidence_basis": "ncbi_refseq_pgap_annotation",
+          "gff_sha256": "a3252c0a42340352dd20e9d834746a14d8f75279b95150af014ebb5a3d3edbfd",
+          "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000006745.1/",
+          "release": "GCF_000006745.1-RS_2024_08_23",
+          "retrieved_at": "2026-11-09T22:33:33+05:30",
+          "source_package_sha256": "35291bccc336fbe790020cd8d79062c3ca1f3635d0fefdc4aa01c56d1bc29c36"
+        }
+      },
+      {
+        "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E016",
+        "event_type": "RECORD_END",
+        "payload": {},
+        "record_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5",
+        "schema_version": "helixguard-biological-event-v1",
+        "source": {
+          "annotation_pipeline": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP)",
+          "annotation_software_version": "6.8",
+          "database": "NCBI_PGAP",
+          "evidence_basis": "ncbi_refseq_pgap_annotation",
+          "gff_sha256": "a3252c0a42340352dd20e9d834746a14d8f75279b95150af014ebb5a3d3edbfd",
+          "reference": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000006745.1/",
+          "release": "GCF_000006745.1-RS_2024_08_23",
+          "retrieved_at": "2026-11-09T22:33:33+05:30",
+          "source_package_sha256": "35291bccc336fbe790020cd8d79062c3ca1f3635d0fefdc4aa01c56d1bc29c36"
+        }
+      }
+    ],
+    "source_manifest_id": "d340f6e09422ba8bd21ced5be53b6d0622b6e13b794c4e8a713f35ae4019e8ac",
+    "status": "SOURCE_BOUND_COMPLETE"
+  },
+  "features": {
+    "dimension": null,
+    "encoder_release_id": null,
+    "manifest_sha256": null,
+    "pooling": null,
+    "status": "NOT_RUN",
+    "tokenizer_release_id": null,
+    "vector_sha256": null,
+    "windows": []
+  },
+  "limitations": [
+    "Research screening prototype; not a clinical diagnosis",
+    "Evidence channel: source-supported cholera-toxin annotation evidence for the pinned assembly; it is not a pathogen label",
+    "Model channel: NO_RESULT. No neural score exists for this assembly in this demonstration; NO_RESULT is never a negative result and the evidence channel does not substitute for it",
+    "The CKKS channel was not run because there is no model score to encrypt",
+    "Cholera toxin is one toxin mechanism; presence or absence says nothing about organism pathogenicity in general",
+    "Single pinned reference genome (Vibrio cholerae O1 biovar El Tor str. N16961, NCBI PGAP release GCF_000006745.1-RS_2024_08_23); integration demonstration only, not generalization evidence. N16961 is not a PathogenFinder2 database record (accession/name search, zero hits); no similarity audit was performed",
+    "PDA completeness is not a pathogen label"
+  ],
+  "model": {
+    "calibration_status": "NOT_CALIBRATED",
+    "head_sha256": null,
+    "raw_probability": null,
+    "release_id": null,
+    "status": "NOT_RUN",
+    "threshold": null,
+    "threshold_decision": null,
+    "uncertainty_status": "NOT_AVAILABLE"
+  },
+  "pda": {
+    "comparators": {
+      "FLAT_RULES": {
+        "events_processed": 16,
+        "findings": [],
+        "maximum_stack_depth": 0,
+        "required_roles_found": [
+          "catalytic_a_subunit",
+          "receptor_binding_b_subunit"
+        ],
+        "required_roles_missing": [],
+        "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+        "rule_version": "1.0.0",
+        "status": "FORMALLY_COMPLETE",
+        "trace": [],
+        "variant": "FLAT_RULES"
+      },
+      "FSM": {
+        "events_processed": 16,
+        "findings": [],
+        "maximum_stack_depth": 0,
+        "required_roles_found": [
+          "catalytic_a_subunit",
+          "receptor_binding_b_subunit"
+        ],
+        "required_roles_missing": [],
+        "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+        "rule_version": "1.0.0",
+        "status": "FORMALLY_COMPLETE",
+        "trace": [],
+        "variant": "FSM"
+      },
+      "FULL_PDA": {
+        "events_processed": 16,
+        "findings": [],
+        "maximum_stack_depth": 5,
+        "required_roles_found": [
+          "catalytic_a_subunit",
+          "receptor_binding_b_subunit"
+        ],
+        "required_roles_missing": [],
+        "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+        "rule_version": "1.0.0",
+        "status": "FORMALLY_COMPLETE",
+        "trace": [
+          {
+            "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E001",
+            "event_index": 0,
+            "event_type": "RECORD_BEGIN",
+            "operation": "PUSH_RECORD",
+            "outcome": "PASS",
+            "stack_after": [
+              "record"
+            ],
+            "stack_before": []
+          },
+          {
+            "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E002",
+            "event_index": 1,
+            "event_type": "REGION_BEGIN",
+            "operation": "PUSH_REGION",
+            "outcome": "PASS",
+            "stack_after": [
+              "record",
+              "region"
+            ],
+            "stack_before": [
+              "record"
+            ]
+          },
+          {
+            "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E003",
+            "event_index": 2,
+            "event_type": "REGION_BEGIN",
+            "operation": "PUSH_REGION",
+            "outcome": "PASS",
+            "stack_after": [
+              "record",
+              "region",
+              "region"
+            ],
+            "stack_before": [
+              "record",
+              "region"
+            ]
+          },
+          {
+            "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E004",
+            "event_index": 3,
+            "event_type": "CLUSTER_BEGIN",
+            "operation": "PUSH_CLUSTER",
+            "outcome": "PASS",
+            "stack_after": [
+              "record",
+              "region",
+              "region",
+              "cluster"
+            ],
+            "stack_before": [
+              "record",
+              "region",
+              "region"
+            ]
+          },
+          {
+            "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E005",
+            "event_index": 4,
+            "event_type": "MECHANISM_BEGIN",
+            "operation": "PUSH_MECHANISM",
+            "outcome": "PASS",
+            "stack_after": [
+              "record",
+              "region",
+              "region",
+              "cluster",
+              "mechanism"
+            ],
+            "stack_before": [
+              "record",
+              "region",
+              "region",
+              "cluster"
+            ]
+          },
+          {
+            "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E006",
+            "event_index": 5,
+            "event_type": "SOURCE_ASSERTION",
+            "operation": "BIND_SOURCE",
+            "outcome": "PASS",
+            "stack_after": [
+              "record",
+              "region",
+              "region",
+              "cluster",
+              "mechanism"
+            ],
+            "stack_before": [
+              "record",
+              "region",
+              "region",
+              "cluster",
+              "mechanism"
+            ]
+          },
+          {
+            "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E007",
+            "event_index": 6,
+            "event_type": "CONTEXT_ASSERTION",
+            "operation": "BIND_CONTEXT",
+            "outcome": "PASS",
+            "stack_after": [
+              "record",
+              "region",
+              "region",
+              "cluster",
+              "mechanism"
+            ],
+            "stack_before": [
+              "record",
+              "region",
+              "region",
+              "cluster",
+              "mechanism"
+            ]
+          },
+          {
+            "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E008",
+            "event_index": 7,
+            "event_type": "GENE_ANNOTATION",
+            "operation": "BIND_GENE_ROLE",
+            "outcome": "PASS",
+            "stack_after": [
+              "record",
+              "region",
+              "region",
+              "cluster",
+              "mechanism"
+            ],
+            "stack_before": [
+              "record",
+              "region",
+              "region",
+              "cluster",
+              "mechanism"
+            ]
+          },
+          {
+            "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E009",
+            "event_index": 8,
+            "event_type": "GENE_ANNOTATION",
+            "operation": "BIND_GENE_ROLE",
+            "outcome": "PASS",
+            "stack_after": [
+              "record",
+              "region",
+              "region",
+              "cluster",
+              "mechanism"
+            ],
+            "stack_before": [
+              "record",
+              "region",
+              "region",
+              "cluster",
+              "mechanism"
+            ]
+          },
+          {
+            "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E010",
+            "event_index": 9,
+            "event_type": "GENE_ANNOTATION",
+            "operation": "BIND_GENE_ROLE",
+            "outcome": "PASS",
+            "stack_after": [
+              "record",
+              "region",
+              "region",
+              "cluster",
+              "mechanism"
+            ],
+            "stack_before": [
+              "record",
+              "region",
+              "region",
+              "cluster",
+              "mechanism"
+            ]
+          },
+          {
+            "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E011",
+            "event_index": 10,
+            "event_type": "GENE_ANNOTATION",
+            "operation": "BIND_GENE_ROLE",
+            "outcome": "PASS",
+            "stack_after": [
+              "record",
+              "region",
+              "region",
+              "cluster",
+              "mechanism"
+            ],
+            "stack_before": [
+              "record",
+              "region",
+              "region",
+              "cluster",
+              "mechanism"
+            ]
+          },
+          {
+            "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E012",
+            "event_index": 11,
+            "event_type": "MECHANISM_END",
+            "operation": "POP_MECHANISM",
+            "outcome": "PASS",
+            "stack_after": [
+              "record",
+              "region",
+              "region",
+              "cluster"
+            ],
+            "stack_before": [
+              "record",
+              "region",
+              "region",
+              "cluster",
+              "mechanism"
+            ]
+          },
+          {
+            "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E013",
+            "event_index": 12,
+            "event_type": "CLUSTER_END",
+            "operation": "POP_CLUSTER",
+            "outcome": "PASS",
+            "stack_after": [
+              "record",
+              "region",
+              "region"
+            ],
+            "stack_before": [
+              "record",
+              "region",
+              "region",
+              "cluster"
+            ]
+          },
+          {
+            "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E014",
+            "event_index": 13,
+            "event_type": "REGION_END",
+            "operation": "POP_REGION",
+            "outcome": "PASS",
+            "stack_after": [
+              "record",
+              "region"
+            ],
+            "stack_before": [
+              "record",
+              "region",
+              "region"
+            ]
+          },
+          {
+            "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E015",
+            "event_index": 14,
+            "event_type": "REGION_END",
+            "operation": "POP_REGION",
+            "outcome": "PASS",
+            "stack_after": [
+              "record"
+            ],
+            "stack_before": [
+              "record",
+              "region"
+            ]
+          },
+          {
+            "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E016",
+            "event_index": 15,
+            "event_type": "RECORD_END",
+            "operation": "POP_RECORD",
+            "outcome": "PASS",
+            "stack_after": [],
+            "stack_before": [
+              "record"
+            ]
+          }
+        ],
+        "variant": "FULL_PDA"
+      },
+      "STACK_DISABLED": {
+        "events_processed": 16,
+        "findings": [],
+        "maximum_stack_depth": 0,
+        "required_roles_found": [
+          "catalytic_a_subunit",
+          "receptor_binding_b_subunit"
+        ],
+        "required_roles_missing": [],
+        "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+        "rule_version": "1.0.0",
+        "status": "FORMALLY_COMPLETE",
+        "trace": [],
+        "variant": "STACK_DISABLED"
+      }
+    },
+    "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+    "rule_pack_version": "1.0.0",
+    "status": "FORMALLY_COMPLETE",
+    "trace": [
+      {
+        "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E001",
+        "event_index": 0,
+        "event_type": "RECORD_BEGIN",
+        "operation": "PUSH_RECORD",
+        "outcome": "PASS",
+        "stack_after": [
+          "record"
+        ],
+        "stack_before": []
+      },
+      {
+        "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E002",
+        "event_index": 1,
+        "event_type": "REGION_BEGIN",
+        "operation": "PUSH_REGION",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region"
+        ],
+        "stack_before": [
+          "record"
+        ]
+      },
+      {
+        "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E003",
+        "event_index": 2,
+        "event_type": "REGION_BEGIN",
+        "operation": "PUSH_REGION",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region",
+          "region"
+        ],
+        "stack_before": [
+          "record",
+          "region"
+        ]
+      },
+      {
+        "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E004",
+        "event_index": 3,
+        "event_type": "CLUSTER_BEGIN",
+        "operation": "PUSH_CLUSTER",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region",
+          "region",
+          "cluster"
+        ],
+        "stack_before": [
+          "record",
+          "region",
+          "region"
+        ]
+      },
+      {
+        "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E005",
+        "event_index": 4,
+        "event_type": "MECHANISM_BEGIN",
+        "operation": "PUSH_MECHANISM",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region",
+          "region",
+          "cluster",
+          "mechanism"
+        ],
+        "stack_before": [
+          "record",
+          "region",
+          "region",
+          "cluster"
+        ]
+      },
+      {
+        "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E006",
+        "event_index": 5,
+        "event_type": "SOURCE_ASSERTION",
+        "operation": "BIND_SOURCE",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region",
+          "region",
+          "cluster",
+          "mechanism"
+        ],
+        "stack_before": [
+          "record",
+          "region",
+          "region",
+          "cluster",
+          "mechanism"
+        ]
+      },
+      {
+        "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E007",
+        "event_index": 6,
+        "event_type": "CONTEXT_ASSERTION",
+        "operation": "BIND_CONTEXT",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region",
+          "region",
+          "cluster",
+          "mechanism"
+        ],
+        "stack_before": [
+          "record",
+          "region",
+          "region",
+          "cluster",
+          "mechanism"
+        ]
+      },
+      {
+        "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E008",
+        "event_index": 7,
+        "event_type": "GENE_ANNOTATION",
+        "operation": "BIND_GENE_ROLE",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region",
+          "region",
+          "cluster",
+          "mechanism"
+        ],
+        "stack_before": [
+          "record",
+          "region",
+          "region",
+          "cluster",
+          "mechanism"
+        ]
+      },
+      {
+        "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E009",
+        "event_index": 8,
+        "event_type": "GENE_ANNOTATION",
+        "operation": "BIND_GENE_ROLE",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region",
+          "region",
+          "cluster",
+          "mechanism"
+        ],
+        "stack_before": [
+          "record",
+          "region",
+          "region",
+          "cluster",
+          "mechanism"
+        ]
+      },
+      {
+        "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E010",
+        "event_index": 9,
+        "event_type": "GENE_ANNOTATION",
+        "operation": "BIND_GENE_ROLE",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region",
+          "region",
+          "cluster",
+          "mechanism"
+        ],
+        "stack_before": [
+          "record",
+          "region",
+          "region",
+          "cluster",
+          "mechanism"
+        ]
+      },
+      {
+        "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E011",
+        "event_index": 10,
+        "event_type": "GENE_ANNOTATION",
+        "operation": "BIND_GENE_ROLE",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region",
+          "region",
+          "cluster",
+          "mechanism"
+        ],
+        "stack_before": [
+          "record",
+          "region",
+          "region",
+          "cluster",
+          "mechanism"
+        ]
+      },
+      {
+        "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E012",
+        "event_index": 11,
+        "event_type": "MECHANISM_END",
+        "operation": "POP_MECHANISM",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region",
+          "region",
+          "cluster"
+        ],
+        "stack_before": [
+          "record",
+          "region",
+          "region",
+          "cluster",
+          "mechanism"
+        ]
+      },
+      {
+        "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E013",
+        "event_index": 12,
+        "event_type": "CLUSTER_END",
+        "operation": "POP_CLUSTER",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region",
+          "region"
+        ],
+        "stack_before": [
+          "record",
+          "region",
+          "region",
+          "cluster"
+        ]
+      },
+      {
+        "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E014",
+        "event_index": 13,
+        "event_type": "REGION_END",
+        "operation": "POP_REGION",
+        "outcome": "PASS",
+        "stack_after": [
+          "record",
+          "region"
+        ],
+        "stack_before": [
+          "record",
+          "region",
+          "region"
+        ]
+      },
+      {
+        "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E015",
+        "event_index": 14,
+        "event_type": "REGION_END",
+        "operation": "POP_REGION",
+        "outcome": "PASS",
+        "stack_after": [
+          "record"
+        ],
+        "stack_before": [
+          "record",
+          "region"
+        ]
+      },
+      {
+        "event_id": "GCF_000006745.1:NC_002505.1:CTXAB-AB5:E016",
+        "event_index": 15,
+        "event_type": "RECORD_END",
+        "operation": "POP_RECORD",
+        "outcome": "PASS",
+        "stack_after": [],
+        "stack_before": [
+          "record"
+        ]
+      }
+    ]
+  },
+  "record": {
+    "accession": "GCF_000006745.1",
+    "bases": 4033464,
+    "contigs": 2,
+    "host_context": "reference-genome annotation research screen; no host or clinical context",
+    "input_sha256": "0f5e667c2e0b4462fca3d655335c538131c30fcd2731596c6eec5242696313d9",
+    "isolate_or_strain": "N16961",
+    "record_id": "ab5-GCF_000006745.1-cholera-toxin-evidence-demo",
+    "taxon_id": "243277",
+    "taxon_name": "Vibrio cholerae O1 biovar El Tor str. N16961"
+  },
+  "requires_review": true,
+  "route": {
+    "preprocessing_contract": "helixguard-bacterial-dna-v1",
+    "reason": "Bacterial DNA is the only enabled capstone domain.",
+    "route": "bacterial_dna",
+    "status": "VALIDATED_BACTERIAL_ROUTE"
+  },
+  "schema_version": "helixguard-analysis-report-v1"
+}
