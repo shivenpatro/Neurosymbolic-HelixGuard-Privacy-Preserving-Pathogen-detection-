@@ -37,12 +37,15 @@ def build_index() -> dict:
 
 
 def nearest(index: dict, query: np.ndarray, exclude_owner: int | None = None) -> tuple[float, int]:
-    pos = np.searchsorted(index["hashes"], query)
-    pos[pos >= index["hashes"].size] = index["hashes"].size - 1
-    hit = index["hashes"][pos] == query
-    if not hit.any():
+    # Post-hoc correction (2026-11-12): exact multi-owner counting (see pipeline_v2.nearest).
+    hashes = index["hashes"]
+    left = np.searchsorted(hashes, query, side="left")
+    right = np.searchsorted(hashes, query, side="right")
+    counts = right - left
+    if int(counts.sum()) == 0:
         return 0.0, -1
-    shared = np.bincount(index["owner"][pos[hit]], minlength=index["sizes"].size)
+    positions = np.concatenate([np.arange(a, b) for a, b in zip(left[counts > 0], right[counts > 0])])
+    shared = np.bincount(index["owner"][positions], minlength=index["sizes"].size)
     containment = shared / np.minimum(index["sizes"], query.size)
     best = int(containment.argmax())
     return float(containment[best]), best

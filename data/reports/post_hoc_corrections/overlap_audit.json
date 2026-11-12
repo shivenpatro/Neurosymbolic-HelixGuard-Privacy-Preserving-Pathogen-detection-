@@ -1,0 +1,508 @@
+{
+  "status": "POST_HOC_CORRECTION",
+  "written": "2026-11-12",
+  "note": "Computed after the sealed holdout was opened. Frozen results are unchanged; these are corrections.",
+  "self_test": "passed",
+  "counts": {
+    "development_records_indexed": 9067,
+    "training_records": 5600,
+    "holdout": 200
+  },
+  "holdout_nearest_ani": {
+    "recorded_in_frozen_manifest (zeros = no edge >= 0.98 found)": {
+      "<0.95": 78,
+      "0.95-0.98": 0,
+      ">=0.98": 122
+    },
+    "recomputed_vs_retained_development_exact": {
+      "<0.95": 52,
+      "0.95-0.98": 30,
+      ">=0.98": 118
+    },
+    "recomputed_vs_training_exact": {
+      "<0.95": 82,
+      "0.95-0.98": 30,
+      ">=0.98": 88
+    },
+    "recomputed_vs_retained_development_with_old_first_owner_lookup": {
+      "<0.95": 58,
+      "0.95-0.98": 88,
+      ">=0.98": 54
+    },
+    "holdout_genomes_recorded_zero": 78,
+    "recorded_zero_but_true_ani_ge_0.95": 28,
+    "near_identical_containment_ge_0.90_to_retained_development": 0
+  },
+  "holdout_subsets_corrected": {
+    "vs_retained_development": {
+      "all_200": {
+        "n": 200,
+        "positives": 144,
+        "negatives": 56,
+        "auroc_v1": 0.713,
+        "auroc_v1_ci95_group_bootstrap": [
+          0.611,
+          0.801
+        ],
+        "auroc_v2a": 0.792,
+        "auroc_v2a_ci95_group_bootstrap": [
+          0.714,
+          0.863
+        ],
+        "auroc_v2": 0.814,
+        "auroc_v2_ci95_group_bootstrap": [
+          0.737,
+          0.881
+        ],
+        "macro_f1_sens_spec_v1_thr0.6": [
+          0.668,
+          0.722,
+          0.661
+        ],
+        "macro_f1_sens_spec_v2_thr0.35": [
+          0.75,
+          0.938,
+          0.518
+        ]
+      },
+      "ani_lt_0.95": {
+        "n": 52,
+        "positives": 33,
+        "negatives": 19,
+        "auroc_v1": 0.872,
+        "auroc_v1_ci95_group_bootstrap": [
+          0.759,
+          0.954
+        ],
+        "auroc_v2a": 0.887,
+        "auroc_v2a_ci95_group_bootstrap": [
+          0.773,
+          0.968
+        ],
+        "auroc_v2": 0.923,
+        "auroc_v2_ci95_group_bootstrap": [
+          0.842,
+          0.984
+        ],
+        "macro_f1_sens_spec_v1_thr0.6": [
+          0.745,
+          0.697,
+          0.842
+        ],
+        "macro_f1_sens_spec_v2_thr0.35": [
+          0.8,
+          0.939,
+          0.632
+        ]
+      },
+      "ani_0.95_to_0.98": {
+        "n": 30,
+        "positives": 25,
+        "negatives": 5,
+        "auroc_v1": 0.536,
+        "auroc_v1_ci95_group_bootstrap": [
+          0.071,
+          0.929
+        ],
+        "auroc_v2a": 0.856,
+        "auroc_v2a_ci95_group_bootstrap": [
+          0.63,
+          1.0
+        ],
+        "auroc_v2": 0.816,
+        "auroc_v2_ci95_group_bootstrap": [
+          0.551,
+          1.0
+        ],
+        "macro_f1_sens_spec_v1_thr0.6": [
+          0.549,
+          0.64,
+          0.6
+        ],
+        "macro_f1_sens_spec_v2_thr0.35": [
+          0.804,
+          0.96,
+          0.6
+        ]
+      },
+      "ani_ge_0.98": {
+        "n": 118,
+        "positives": 86,
+        "negatives": 32,
+        "auroc_v1": 0.652,
+        "auroc_v1_ci95_group_bootstrap": [
+          0.515,
+          0.788
+        ],
+        "auroc_v2a": 0.735,
+        "auroc_v2a_ci95_group_bootstrap": [
+          0.629,
+          0.841
+        ],
+        "auroc_v2": 0.75,
+        "auroc_v2_ci95_group_bootstrap": [
+          0.641,
+          0.859
+        ],
+        "macro_f1_sens_spec_v1_thr0.6": [
+          0.647,
+          0.756,
+          0.562
+        ],
+        "macro_f1_sens_spec_v2_thr0.35": [
+          0.704,
+          0.93,
+          0.438
+        ]
+      }
+    },
+    "vs_training_only": {
+      "all_200": {
+        "n": 200,
+        "positives": 144,
+        "negatives": 56,
+        "auroc_v1": 0.713,
+        "auroc_v1_ci95_group_bootstrap": [
+          0.611,
+          0.801
+        ],
+        "auroc_v2a": 0.792,
+        "auroc_v2a_ci95_group_bootstrap": [
+          0.714,
+          0.863
+        ],
+        "auroc_v2": 0.814,
+        "auroc_v2_ci95_group_bootstrap": [
+          0.737,
+          0.881
+        ],
+        "macro_f1_sens_spec_v1_thr0.6": [
+          0.668,
+          0.722,
+          0.661
+        ],
+        "macro_f1_sens_spec_v2_thr0.35": [
+          0.75,
+          0.938,
+          0.518
+        ]
+      },
+      "ani_lt_0.95": {
+        "n": 82,
+        "positives": 58,
+        "negatives": 24,
+        "auroc_v1": 0.866,
+        "auroc_v1_ci95_group_bootstrap": [
+          0.778,
+          0.941
+        ],
+        "auroc_v2a": 0.832,
+        "auroc_v2a_ci95_group_bootstrap": [
+          0.72,
+          0.923
+        ],
+        "auroc_v2": 0.876,
+        "auroc_v2_ci95_group_bootstrap": [
+          0.794,
+          0.942
+        ],
+        "macro_f1_sens_spec_v1_thr0.6": [
+          0.715,
+          0.69,
+          0.833
+        ],
+        "macro_f1_sens_spec_v2_thr0.35": [
+          0.758,
+          0.879,
+          0.625
+        ]
+      },
+      "ani_0.95_to_0.98": {
+        "n": 30,
+        "positives": 24,
+        "negatives": 6,
+        "auroc_v1": 0.465,
+        "auroc_v1_ci95_group_bootstrap": [
+          0.08,
+          0.827
+        ],
+        "auroc_v2a": 0.882,
+        "auroc_v2a_ci95_group_bootstrap": [
+          0.69,
+          1.0
+        ],
+        "auroc_v2": 0.806,
+        "auroc_v2_ci95_group_bootstrap": [
+          0.578,
+          1.0
+        ],
+        "macro_f1_sens_spec_v1_thr0.6": [
+          0.549,
+          0.667,
+          0.5
+        ],
+        "macro_f1_sens_spec_v2_thr0.35": [
+          0.76,
+          0.958,
+          0.5
+        ]
+      },
+      "ani_ge_0.98": {
+        "n": 88,
+        "positives": 62,
+        "negatives": 26,
+        "auroc_v1": 0.639,
+        "auroc_v1_ci95_group_bootstrap": [
+          0.476,
+          0.787
+        ],
+        "auroc_v2a": 0.764,
+        "auroc_v2a_ci95_group_bootstrap": [
+          0.643,
+          0.873
+        ],
+        "auroc_v2": 0.773,
+        "auroc_v2_ci95_group_bootstrap": [
+          0.652,
+          0.883
+        ],
+        "macro_f1_sens_spec_v1_thr0.6": [
+          0.653,
+          0.774,
+          0.538
+        ],
+        "macro_f1_sens_spec_v2_thr0.35": [
+          0.732,
+          0.984,
+          0.423
+        ]
+      }
+    }
+  },
+  "v1_overlap_audit": {
+    "holdout_vs_v1": {
+      "exact": {
+        "temporal_or_other": {
+          "ani_ge_0.98": 59,
+          "ani_ge_0.99": 29,
+          "near_identical_ani_ge_0.99_and_containment_ge_0.90": 2
+        },
+        "test": {
+          "ani_ge_0.98": 11,
+          "ani_ge_0.99": 6,
+          "near_identical_ani_ge_0.99_and_containment_ge_0.90": 0
+        },
+        "train": {
+          "ani_ge_0.98": 51,
+          "ani_ge_0.99": 29,
+          "near_identical_ani_ge_0.99_and_containment_ge_0.90": 2
+        },
+        "validation": {
+          "ani_ge_0.98": 12,
+          "ani_ge_0.99": 4,
+          "near_identical_ani_ge_0.99_and_containment_ge_0.90": 0
+        }
+      },
+      "original_first_owner_lookup": {
+        "temporal_or_other": {
+          "ani_ge_0.98": 6,
+          "ani_ge_0.99": 2,
+          "near_identical_ani_ge_0.99_and_containment_ge_0.90": 0
+        },
+        "test": {
+          "ani_ge_0.98": 9,
+          "ani_ge_0.99": 1,
+          "near_identical_ani_ge_0.99_and_containment_ge_0.90": 0
+        },
+        "train": {
+          "ani_ge_0.98": 32,
+          "ani_ge_0.99": 7,
+          "near_identical_ani_ge_0.99_and_containment_ge_0.90": 0
+        },
+        "validation": {
+          "ani_ge_0.98": 7,
+          "ani_ge_0.99": 3,
+          "near_identical_ani_ge_0.99_and_containment_ge_0.90": 0
+        }
+      }
+    },
+    "v1_assemblies_indexed": 1233,
+    "v1_splits": {
+      "validation": 191,
+      "train": 554,
+      "test": 188,
+      "temporal_or_other": 300
+    },
+    "development_vs_v1": {
+      "exact": {
+        "temporal_or_other": {
+          "ani_ge_0.98": 2029,
+          "ani_ge_0.99": 930,
+          "near_identical_ani_ge_0.99_and_containment_ge_0.90": 60
+        },
+        "test": {
+          "ani_ge_0.98": 3,
+          "ani_ge_0.99": 0,
+          "near_identical_ani_ge_0.99_and_containment_ge_0.90": 0
+        },
+        "train": {
+          "ani_ge_0.98": 3231,
+          "ani_ge_0.99": 1837,
+          "near_identical_ani_ge_0.99_and_containment_ge_0.90": 312
+        },
+        "validation": {
+          "ani_ge_0.98": 732,
+          "ani_ge_0.99": 325,
+          "near_identical_ani_ge_0.99_and_containment_ge_0.90": 105
+        }
+      },
+      "original_first_owner_lookup": {
+        "temporal_or_other": {
+          "ani_ge_0.98": 89,
+          "ani_ge_0.99": 33,
+          "near_identical_ani_ge_0.99_and_containment_ge_0.90": 4
+        },
+        "test": {
+          "ani_ge_0.98": 0,
+          "ani_ge_0.99": 0,
+          "near_identical_ani_ge_0.99_and_containment_ge_0.90": 0
+        },
+        "train": {
+          "ani_ge_0.98": 2337,
+          "ani_ge_0.99": 836,
+          "near_identical_ani_ge_0.99_and_containment_ge_0.90": 150
+        },
+        "validation": {
+          "ani_ge_0.98": 532,
+          "ani_ge_0.99": 182,
+          "near_identical_ani_ge_0.99_and_containment_ge_0.90": 48
+        }
+      }
+    }
+  },
+  "cross_role_integrity": {
+    "selection": {
+      "n": 1200,
+      "ani_ge_0.98_to_a_training_genome": 0,
+      "ani_ge_0.95_to_a_training_genome": 5,
+      "median_ani_to_training": 0.8391
+    },
+    "calibration_unseen": {
+      "n": 552,
+      "ani_ge_0.98_to_a_training_genome": 0,
+      "ani_ge_0.95_to_a_training_genome": 0,
+      "median_ani_to_training": 0.8374
+    },
+    "calibration_seen": {
+      "n": 600,
+      "ani_ge_0.98_to_a_training_genome": 0,
+      "ani_ge_0.95_to_a_training_genome": 302,
+      "median_ani_to_training": 0.9511
+    }
+  },
+  "familiarity_development_sets": {
+    "status": "POST_HOC_CORRECTION",
+    "records": 2352,
+    "note": "Band cut-offs are unchanged (not retuned); only the containment computation is corrected.",
+    "bands_original_lookup_reproduced": [
+      {
+        "band": "very familiar (>= 0.30)",
+        "n": 0
+      },
+      {
+        "band": "familiar (0.05-0.30)",
+        "n": 0
+      },
+      {
+        "band": "distant (0.005-0.05)",
+        "n": 0
+      },
+      {
+        "band": "unfamiliar (< 0.005)",
+        "n": 2352,
+        "pos": 1370,
+        "neg": 982,
+        "auroc": 0.787
+      }
+    ],
+    "bands_exact_lookup": [
+      {
+        "band": "very familiar (>= 0.30)",
+        "n": 235,
+        "pos": 188,
+        "neg": 47,
+        "auroc": 0.968
+      },
+      {
+        "band": "familiar (0.05-0.30)",
+        "n": 331,
+        "pos": 237,
+        "neg": 94,
+        "auroc": 0.917
+      },
+      {
+        "band": "distant (0.005-0.05)",
+        "n": 818,
+        "pos": 425,
+        "neg": 393,
+        "auroc": 0.76
+      },
+      {
+        "band": "unfamiliar (< 0.005)",
+        "n": 968,
+        "pos": 520,
+        "neg": 448,
+        "auroc": 0.674
+      }
+    ],
+    "median_nearest_containment_original": 0.0,
+    "median_nearest_containment_exact": 0.0081,
+    "share_with_higher_exact_containment": 0.974
+  },
+  "holdout_accuracy_by_band": {
+    "original_lookup": [
+      {
+        "band": "very familiar (>= 0.30)",
+        "n": 65,
+        "accuracy": 0.831
+      },
+      {
+        "band": "familiar (0.05-0.30)",
+        "n": 45,
+        "accuracy": 0.867
+      },
+      {
+        "band": "distant (0.005-0.05)",
+        "n": 31,
+        "accuracy": 0.71
+      },
+      {
+        "band": "unfamiliar (< 0.005)",
+        "n": 59,
+        "accuracy": 0.831
+      }
+    ],
+    "exact_lookup": [
+      {
+        "band": "very familiar (>= 0.30)",
+        "n": 112,
+        "accuracy": 0.821
+      },
+      {
+        "band": "familiar (0.05-0.30)",
+        "n": 25,
+        "accuracy": 0.92
+      },
+      {
+        "band": "distant (0.005-0.05)",
+        "n": 32,
+        "accuracy": 0.75
+      },
+      {
+        "band": "unfamiliar (< 0.005)",
+        "n": 31,
+        "accuracy": 0.806
+      }
+    ]
+  }
+}
