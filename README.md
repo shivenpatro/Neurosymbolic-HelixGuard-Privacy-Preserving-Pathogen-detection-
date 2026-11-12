@@ -211,3 +211,15 @@ These additions do not change any bacterial v1 or v2 model, threshold or metric.
 - **Paper.** `paper/helixguard_ieee.pdf` (6 pages, IEEE format; author names are placeholders).
 
 The complete description of the project, datasets, training and all metrics is in `HELIXGUARD_COMPLETE_PROJECT_GUIDE.md` (section 16 covers this addendum).
+
+## Post-hoc corrections (12 November 2026)
+
+An external review found real bookkeeping defects. They are fixed as clearly labelled **post hoc corrections**; no model was retrained, no
+threshold changed, and the sealed evaluation was not re-run, so every frozen result (AUROC 0.713 / 0.792 / 0.814, NOT_PROMOTED) is unchanged.
+
+- Holdout "novel" subset: 78 genomes were recorded with ANI 0 because only edges with ANI >= 0.98 were stored. Recomputed true nearest ANI:
+  52 below 0.95, 30 at 0.95-0.98, 118 at >= 0.98 (see `data/reports/post_hoc_corrections/overlap_audit.json`).
+- Familiarity lookup now counts every genome that shares a hash (`pipeline_v2.py::nearest`, test in `tests/analysis/test_familiarity_lookup.py`). Cut-offs unchanged; bands shift toward "familiar".
+- v1 overlap audit: more near-identical v2/v1 pairs than first reported (312 vs 150 development genomes; 2 holdout genomes).
+- Pilot permutation null redone per subset: `data/reports/pilot/pilot_permutation_null_post_hoc.md`.
+- Full list, with before/after values: `paper/CHANGELOG_POST_HOC_CORRECTIONS.md`.

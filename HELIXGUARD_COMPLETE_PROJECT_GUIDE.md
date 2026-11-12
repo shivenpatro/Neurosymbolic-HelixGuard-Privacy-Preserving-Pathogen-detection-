@@ -488,3 +488,23 @@ The local web app now has three pages: **Screen a genome** (the live v2 tuned sc
 
 ### 16.5 Safety net
 A read-only snapshot of all models, results, manifests, code and the paper exists at `capstone-final-BACKUP-2026-11-11-v2-final` (created by `tools/maintenance/backup_snapshot.ps1`, SHA-256 manifest included), and the git tag `v2-final-2026-11-11` marks the finished bacterial state before this addendum.
+
+
+---
+
+## 17. Addendum (12 November 2026): post-hoc corrections after the external review
+
+An external review of the paper found defects that were checked in the code and confirmed. They were corrected on branch `fix/post-hoc-corrections` under these rules:
+no retraining, no threshold retuning, no re-run of the sealed evaluation (`tools/training/v2_sealed_holdout.py` is overwrite-protected and was not run),
+frozen results, manifests, receipts, models and calibrators unchanged, and every recomputed number labelled post hoc. A hash-verified snapshot was taken first
+(`capstone-final-BACKUP-2026-11-12-pre-correction`).
+
+What was wrong and what changed (full before/after table: `paper/CHANGELOG_POST_HOC_CORRECTIONS.md`):
+
+1. **Holdout "novel" subset.** `tools/data/v2_group.py` stores only edges with ANI >= 0.98, so a genome with no such edge was written with nearest ANI 0 and counted as "< 0.95". Recomputed against retained development genomes the holdout is 52 / 30 / 118 genomes at ANI < 0.95 / 0.95-0.98 / >= 0.98 (not 78 / 0 / 122). v2 tuned AUROC is 0.923 / 0.816 / 0.750 on these. The promotion decision is unchanged.
+2. **Familiarity lookup.** A hash shared by several training genomes was credited to the first only. Fixed to exact counting in `src/helixguard/analysis/pipeline_v2.py` and `tools/training/v2_familiarity.py`. Band cut-offs are unchanged, so more genomes fall in the familiar bands. The application's probability and verdict are unaffected; only the familiarity band and anything derived from it change. Holdout confidence-tier accuracies were withdrawn rather than recomputed.
+3. **v1 overlap.** The same lookup error undercounted near-identical v1/v2 genome pairs (312 instead of 150 development genomes; 2 holdout genomes). Disclosed in the paper; groups and manifests were not regenerated.
+4. **Pilot permutation null.** The old null gave each clade a random label. The new one (`tools/pilot/post_hoc_null.py`) permutes the observed labels across genomes within each analysed subset. See `data/reports/pilot/pilot_permutation_null_post_hoc.md`; the conclusion is worded "does not establish dependable cross-clade performance".
+5. **Wording and format.** Statistical wording fixed, related work added, IEEE conference template, redrawn figures; see the change log.
+
+Viva points: v2 was not promoted; unseen-genus performance is near chance; 118 of 200 holdout genomes have a close development relative; the holdout is "sealed" but not fully independent; the pilot is exploratory; the corrections were made after the holdout was opened and are labelled as such.

@@ -1,0 +1,166 @@
+{
+  "status": "POST_HOC_CORRECTION",
+  "written": "2026-11-12",
+  "supersedes": "permutation_null_unseen_group_auroc in data/reports/pilot/*_pilot_results*.json (defective: random label per clade)",
+  "method": [
+    "POST-HOC CORRECTION of the pilot permutation null (written 2026-11-12)."
+  ],
+  "runs": {
+    "fungi_all": {
+      "all|dnabert_s": {
+        "n": 52,
+        "positives": 24,
+        "groups": 42,
+        "auroc_unseen_clade": 0.5535714285714286,
+        "auroc_ci95_group_bootstrap": [
+          0.35539463097066787,
+          0.7757888888888889
+        ],
+        "null_mean": 0.5032514880952381,
+        "null_p95": 0.6717261904761902,
+        "null_p99": 0.7544791666666666,
+        "permutations": 200,
+        "p_value_label_permutation": 0.34328358208955223
+      },
+      "all|kmer4_baseline": {
+        "n": 52,
+        "positives": 24,
+        "groups": 42,
+        "auroc_unseen_clade": 0.5044642857142857,
+        "auroc_ci95_group_bootstrap": [
+          0.3110028949545079,
+          0.7688707843880257
+        ],
+        "null_mean": 0.5014136904761906,
+        "null_p95": 0.6685267857142856,
+        "null_p99": 0.7410863095238095,
+        "permutations": 200,
+        "p_value_label_permutation": 0.5174129353233831
+      }
+    },
+    "virus_ge2000_primary": {
+      "all|dnabert_s": {
+        "n": 384,
+        "positives": 155,
+        "groups": 79,
+        "auroc_unseen_clade": 0.5901958022256656,
+        "auroc_ci95_group_bootstrap": [
+          0.5162892306410402,
+          0.6608925312635378
+        ],
+        "null_mean": 0.5002683476545993,
+        "null_p95": 0.5621256515002113,
+        "null_p99": 0.587721791801662,
+        "permutations": 200,
+        "p_value_label_permutation": 0.014925373134328358
+      },
+      "all|kmer4_baseline": {
+        "n": 384,
+        "positives": 155,
+        "groups": 79,
+        "auroc_unseen_clade": 0.6491618537822228,
+        "auroc_ci95_group_bootstrap": [
+          0.5881870008306704,
+          0.7085559150957084
+        ],
+        "null_mean": 0.49609959149175936,
+        "null_p95": 0.5456789688688548,
+        "null_p99": 0.5873790674742921,
+        "permutations": 100,
+        "p_value_label_permutation": 0.009900990099009901
+      },
+      "human_vs_vertebrate_negatives|dnabert_s": {
+        "n": 307,
+        "positives": 155,
+        "groups": 41,
+        "auroc_unseen_clade": 0.5538200339558574,
+        "auroc_ci95_group_bootstrap": [
+          0.4867690427707051,
+          0.6189580805974675
+        ],
+        "null_mean": 0.5027251697792869,
+        "null_p95": 0.5655921052631578,
+        "null_p99": 0.6082865025466894,
+        "permutations": 100,
+        "p_value_label_permutation": 0.09900990099009901
+      },
+      "human_vs_vertebrate_negatives|kmer4_baseline": {
+        "n": 307,
+        "positives": 155,
+        "groups": 41,
+        "auroc_unseen_clade": 0.5592105263157895,
+        "auroc_ci95_group_bootstrap": [
+          0.49071980099611723,
+          0.626164218192643
+        ],
+        "null_mean": 0.5012548811544991,
+        "null_p95": 0.5641765704584041,
+        "null_p99": 0.6037782258064517,
+        "permutations": 100,
+        "p_value_label_permutation": 0.0891089108910891
+      }
+    },
+    "virus_ge6000_sensitivity": {
+      "all|dnabert_s": {
+        "n": 286,
+        "positives": 128,
+        "groups": 60,
+        "auroc_unseen_clade": 0.5406447784810127,
+        "auroc_ci95_group_bootstrap": [
+          0.4670733397277868,
+          0.616951178623386
+        ],
+        "null_mean": 0.5016742484177216,
+        "null_p95": 0.5800608188291139,
+        "null_p99": 0.5929052116297471,
+        "permutations": 100,
+        "p_value_label_permutation": 0.21782178217821782
+      },
+      "all|kmer4_baseline": {
+        "n": 286,
+        "positives": 128,
+        "groups": 60,
+        "auroc_unseen_clade": 0.608534414556962,
+        "auroc_ci95_group_bootstrap": [
+          0.5410227141375795,
+          0.6802315318730482
+        ],
+        "null_mean": 0.4997394185126583,
+        "null_p95": 0.5772213706487341,
+        "null_p99": 0.5991913073575951,
+        "permutations": 100,
+        "p_value_label_permutation": 0.019801980198019802
+      },
+      "human_vs_vertebrate_negatives|dnabert_s": {
+        "n": 239,
+        "positives": 128,
+        "groups": 33,
+        "auroc_unseen_clade": 0.5206925675675675,
+        "auroc_ci95_group_bootstrap": [
+          0.4583572059997745,
+          0.5881527399058021
+        ],
+        "null_mean": 0.503638795045045,
+        "null_p95": 0.5860501126126126,
+        "null_p99": 0.6079071649774775,
+        "permutations": 100,
+        "p_value_label_permutation": 0.3564356435643564
+      },
+      "human_vs_vertebrate_negatives|kmer4_baseline": {
+        "n": 239,
+        "positives": 128,
+        "groups": 33,
+        "auroc_unseen_clade": 0.5671452702702703,
+        "auroc_ci95_group_bootstrap": [
+          0.48678905852417304,
+          0.6333999824191646
+        ],
+        "null_mean": 0.49421663851351355,
+        "null_p95": 0.5729923282657657,
+        "null_p99": 0.5855250563063064,
+        "permutations": 100,
+        "p_value_label_permutation": 0.12871287128712872
+      }
+    }
+  }
+}

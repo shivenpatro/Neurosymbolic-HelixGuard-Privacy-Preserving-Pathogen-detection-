@@ -1,0 +1,59 @@
+{
+  "status": "POST_HOC_CORRECTION",
+  "records": 2352,
+  "note": "Band cut-offs are unchanged (not retuned); only the containment computation is corrected.",
+  "bands_original_lookup_reproduced": [
+    {
+      "band": "very familiar (>= 0.30)",
+      "n": 0
+    },
+    {
+      "band": "familiar (0.05-0.30)",
+      "n": 0
+    },
+    {
+      "band": "distant (0.005-0.05)",
+      "n": 0
+    },
+    {
+      "band": "unfamiliar (< 0.005)",
+      "n": 2352,
+      "pos": 1370,
+      "neg": 982,
+      "auroc": 0.787
+    }
+  ],
+  "bands_exact_lookup": [
+    {
+      "band": "very familiar (>= 0.30)",
+      "n": 235,
+      "pos": 188,
+      "neg": 47,
+      "auroc": 0.968
+    },
+    {
+      "band": "familiar (0.05-0.30)",
+      "n": 331,
+      "pos": 237,
+      "neg": 94,
+      "auroc": 0.917
+    },
+    {
+      "band": "distant (0.005-0.05)",
+      "n": 818,
+      "pos": 425,
+      "neg": 393,
+      "auroc": 0.76
+    },
+    {
+      "band": "unfamiliar (< 0.005)",
+      "n": 968,
+      "pos": 520,
+      "neg": 448,
+      "auroc": 0.674
+    }
+  ],
+  "median_nearest_containment_original": 0.0,
+  "median_nearest_containment_exact": 0.0081,
+  "share_with_higher_exact_containment": 0.974
+}
