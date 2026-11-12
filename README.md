@@ -198,3 +198,16 @@ Documents and figures:
 - Citation audit: `docs/references/V2_CITATION_AUDIT.csv`
 - Evidence manifest (SHA-256 of key artifacts): `data/reports/capstone_v2_evidence_pack_manifest.json`
 - Index of everything: `docs/V2_DELIVERABLES_INDEX.md`
+
+
+## Neuro-symbolic verification and virus/fungi pilot (12 November 2026)
+
+These additions do not change any bacterial v1 or v2 model, threshold or metric.
+
+- **Reconciliation policy.** The v2 report combines the neural lean with the hierarchical evidence verifier (PDA) into a review outcome. The policy covers every pair of lean and verifier status, never changes the verdict or probability, and is tested in `tests/analysis/test_reconciliation_v2.py`. An UNCERTAIN lean with complete evidence now has its own outcome, `NEURAL_UNCERTAIN_EVIDENCE_COMPLETE_REVIEW`.
+- **Mutation study.** `python tools/evidence/neurosymbolic_mutation_study.py` corrupts the three real evidence bundles (T3SS, AMR, AB5) in 144 ways. The full PDA flagged all 100 hierarchy and binding corruptions, against 4% for flat, order-only and count-only checks, with 0 false alarms on 12 harmless rewrites. The corruptions were written to target checks the PDA implements, so this is a soundness test, not independent validation. See `docs/NEUROSYMBOLIC_DESIGN_AND_EVIDENCE.md` and `data/reports/neurosymbolic/`.
+- **Virus and fungi pilot (exploratory, not in the app).** `tools/pilot/` builds weakly labelled sets (virus: Virus-Host DB, phages removed; fungi: WHO priority list against model and plant species) and evaluates frozen DNABERT-S embeddings with whole families or genera held out. No run exceeded the shuffled-label null (held-out AUROC 0.554 fungi, 0.590 virus), and a 4-mer baseline matched or beat the language model. Viral and fungal inputs remain `DISABLED_BY_SCOPE`. Results: `data/reports/pilot/`.
+- **Frontend.** The web app has three pages (Screen a genome, How it works, Model and results). Sample inputs: `python tools/demo/make_test_inputs.py` writes `test_inputs/`.
+- **Paper.** `paper/helixguard_ieee.pdf` (6 pages, IEEE format; author names are placeholders).
+
+The complete description of the project, datasets, training and all metrics is in `HELIXGUARD_COMPLETE_PROJECT_GUIDE.md` (section 16 covers this addendum).

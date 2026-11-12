@@ -433,3 +433,58 @@ Last verified test status: analysis 33 passed (1 skipped), application 21, evide
 - **PDA:** pushdown automaton, a rule engine that checks gene order and nesting.
 - **Tier:** HIGH / MEDIUM / LOW confidence label from the selective policy.
 - **Familiarity band:** how close a query genome is to the training genomes.
+
+
+---
+
+## 16. Addendum (12 November 2026): neuro-symbolic strengthening, virus/fungi pilot, final paper
+
+This addendum covers work finished after sections 1 to 15 were written. Nothing here changes any bacterial v1 or v2 model, threshold, or metric: the bacterial release files were compared byte for byte against a read-only backup after all of this work, with 0 differences.
+
+### 16.1 Neuro-symbolic layer: what is now implemented and measured
+**Reconciliation policy.** The neural lean and the hierarchical verifier (pushdown automaton, PDA) are combined into a review outcome. The policy is total over three leans and five verifier statuses, and is covered by tests (`tests/analysis/test_reconciliation_v2.py`).
+
+| Neural lean \ verifier status | FORMALLY_COMPLETE | INCOMPLETE or UNSUPPORTED (including no annotation supplied) | VIOLATION or CONFLICT |
+|---|---|---|---|
+| LIKELY | EVIDENCE_ALIGNED_RESEARCH_SCREEN_REVIEW | INCOMPLETE_EVIDENCE_REVIEW | CONFLICT_REVIEW |
+| UNLIKELY | CONFLICT_REVIEW | INCOMPLETE_EVIDENCE_REVIEW | CONFLICT_REVIEW |
+| UNCERTAIN | NEURAL_UNCERTAIN_EVIDENCE_COMPLETE_REVIEW | INCOMPLETE_EVIDENCE_REVIEW | CONFLICT_REVIEW |
+
+The verdict string and probability pass through unchanged. Evidence only decides the review outcome and is never used as a label. The `NEURAL_UNCERTAIN_EVIDENCE_COMPLETE_REVIEW` outcome is new: previously an UNCERTAIN verdict with complete evidence was labelled `INCOMPLETE_EVIDENCE_REVIEW`, which was misleading.
+
+**Mutation study** (`tools/evidence/neurosymbolic_mutation_study.py`, results in `data/reports/neurosymbolic/`). The three real evidence bundles (T3SS SPI-1, AMR control, AB5 cholera toxin) were corrupted in 144 controlled, schema-valid ways, plus 12 harmless rewrites. A corruption counts as detected when the verifier's status is not FORMALLY_COMPLETE.
+
+| Error class | n | Flat rules | Order only | Count only | Full PDA |
+|---|---|---|---|---|---|
+| Missing parts | 13 | 100% | 100% | 100% | 100% |
+| Order and balance | 31 | 0% | 61% | 39% | 100% |
+| Hierarchy and binding | 100 | 4% | 4% | 4% | 100% |
+| Harmless rewrites wrongly flagged | 12 | 0% | 0% | 0% | 0% |
+
+What this shows: the hierarchical verifier is sound and strictly stronger than weaker checks. What it does not show: independent validation (the corruptions target checks the PDA implements) or any improvement in detection accuracy (only three reference genomes carry rule packs). Evidence must be supplied as an annotation file; it is not derived from the uploaded DNA. Details and wording for the defence: `docs/NEUROSYMBOLIC_DESIGN_AND_EVIDENCE.md`.
+
+### 16.2 Virus and fungi: exploratory pilot (not part of the app)
+Scripts: `tools/pilot/`. Label manifests: `data/manifests/pilot/`. Results: `data/reports/pilot/`. Small saved heads: `outputs/virus_pilot/` and `outputs/fungi_pilot/`. All pilot outputs are marked `EXPLORATORY_NOT_FOR_APP`; the router still disables viral and fungal inputs.
+
+- **Encoder:** frozen base DNABERT-S (no LoRA adapter, which was trained on bacterial labels). **Head:** class-balanced ridge linear classifier. **Evaluation:** whole virus families or fungal genera held out; no sealed holdout is possible at this size.
+- **Virus labels:** Virus-Host DB (human recorded as a host) after removing bacteriophages and unclassified families, because the database also lists phages and gut-metagenome entries with a human "host". Labels are weak and partly noisy.
+- **Fungal labels:** hand-curated from the WHO Fungal Priority Pathogens List plus established human pathogens, against model, industrial and plant species.
+- **Minimum genome length:** 2,000 clean bases, fixed in advance on coverage grounds (one full window); a 6,000-base run is reported only as a sensitivity check.
+
+| Set | n | DNABERT-S AUROC (95% CI), clade held out | 4-mer baseline | Shuffled-label 95th percentile |
+|---|---|---|---|---|
+| Fungi, by genus | 52 | 0.554 (0.36 to 0.78) | 0.504 | 0.693 |
+| Virus, at least 2,000 bases, by family | 384 | 0.590 (0.52 to 0.66) | 0.649 | 0.610 |
+| Virus vs non-human vertebrate hosts | 307 | 0.547 (0.47 to 0.61) | 0.574 | 0.610 |
+| Virus, at least 6,000 bases (sensitivity) | 286 | 0.541 (0.47 to 0.62) | 0.609 | 0.609 |
+
+Conclusion: no run exceeds what shuffled labels produce, and a simple 4-mer composition baseline does as well as or better than the language model. The pilot shows that the data pipelines and evaluation method work. It does not show a usable virus or fungal detector, and the validated scope remains bacterial.
+
+### 16.3 Frontend (simplified)
+The local web app now has three pages: **Screen a genome** (the live v2 tuned screening flow, with optional annotation upload for the evidence check), **How it works**, and **Model and results**. The result view shows the verdict first, then confidence tier, similarity band, model, encrypted-scoring and evidence panels, and a plain-language explanation of the review outcome. A test battery against the running service (`tools/demo/frontend_v2_test.py`, report in `data/reports/v2/frontend_test_report.json`) recorded 36 passed and 0 failed; it ran before the page was simplified and before the reconciliation change, and the application test suite was not re-run afterwards. Ready-made inputs are generated by `tools/demo/make_test_inputs.py` into `test_inputs/`.
+
+### 16.4 Paper
+`paper/helixguard_ieee.tex` and `paper/helixguard_ieee.pdf`: a 6-page IEEE-format paper covering the bacterial study, the neuro-symbolic verification and the virus and fungi extension, with figures generated by `docs/make_v2_figures.py` and `docs/make_neurosymbolic_figures.py`. Author names are placeholders to be filled in.
+
+### 16.5 Safety net
+A read-only snapshot of all models, results, manifests, code and the paper exists at `capstone-final-BACKUP-2026-11-11-v2-final` (created by `tools/maintenance/backup_snapshot.ps1`, SHA-256 manifest included), and the git tag `v2-final-2026-11-11` marks the finished bacterial state before this addendum.
