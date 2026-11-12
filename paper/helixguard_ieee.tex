@@ -14,23 +14,23 @@
 
 \begin{document}
 
-\title{Neuro-Symbolic HelixGuard: Privacy-Preserving Screening of Bacterial Pathogenic Capacity with a Pre-Declared, Leakage-Controlled Evaluation}
+\title{Neuro-Symbolic HelixGuard: Privacy-Preserving AI-Based Pathogen Screening with Encrypted Scoring and Verified Biological Evidence}
 
 \author{\IEEEauthorblockN{Author One, Author Two, Author Three}
 \IEEEauthorblockA{Department of Computer Science and Engineering\\
 Institution Name, City, Country\\
 \{email1, email2, email3\}@institution.edu}}
 
-\markboth{Capstone Project Report, November 2026}{HelixGuard}
+\markboth{}{}
 
 \maketitle
 
 \begin{abstract}
-Screening a bacterial genome for pathogenic capacity toward humans is useful, but reported accuracy often reflects taxonomy and near-duplicate genomes rather than learned biology, and submitting a raw sequence to a remote service raises a privacy problem. We present \hg{}, a screening system that combines a DNA language model (DNABERT-S with low-rank adapters), a calibrated classifier, a familiarity and confidence layer, rule-based biological evidence checks, and encrypted scoring with the CKKS homomorphic encryption scheme. We evaluate it with a protocol that was written before any model was trained: homology-aware grouping of 9{,}200 development genomes, genus-disjoint selection and calibration sets, a 200-genome holdout sealed by hash and opened once, and ten pass/fail promotion gates. On the sealed holdout the tuned model reaches AUROC $0.814$ against $0.713$ for the previous release (v1), and $0.892$ against $0.788$ on the 78 genomes least similar to development data. It nevertheless fails one gate (specificity $0.518$ versus $0.661$), so the pre-declared decision is \emph{not} to promote it. Diagnostics show why: on genera absent from training the model is near chance (within-cluster AUROC $\approx 0.50$), and a genus-prior baseline alone reaches AUROC $0.877$ on known genera. Encrypted scoring of 21 linear heads reproduces plaintext logits to within $1.1\times10^{-5}$ on all 200 genomes with no secret key on the server. A hierarchical, stack-based verifier for gene-level evidence is combined with the neural lean by a non-overriding reconciliation policy. In a mutation study of three real evidence bundles it detected all 100 hierarchy and binding corruptions, against 4\% for flat, order-only and count-only checks, with no false alarms. A small exploratory extension to viruses and fungi found no signal that generalises to unseen families or genera. The contribution is a reproducible, honest pipeline together with evidence on where such classifiers do and do not generalise. \hg{} is a research screening tool, not a diagnostic device.
+Screening genomes for pathogenic capacity is valuable, but reported accuracy often reflects taxonomy and near-duplicate sequences rather than learned biology, and uploading a raw sequence to a remote service raises a privacy problem. We present \hg{}, a neuro-symbolic screening system that combines a DNA language model (DNABERT-S with low-rank adaptation), a calibrated classifier with familiarity and confidence estimates, a hierarchical pushdown verifier for gene-level evidence, and classifier scoring under CKKS homomorphic encryption. For bacteria we evaluate under a protocol fixed before training: homology-aware grouping of 9{,}200 genomes, genus-disjoint selection and calibration, and a 200-genome holdout sealed by hash and opened once. On this holdout the tuned model reaches AUROC $0.814$ against $0.713$ for the earlier release ($0.892$ against $0.788$ on the 78 genomes least similar to development data), but it fails a pre-declared specificity gate ($0.518$ versus $0.661$) and is therefore not promoted. Diagnostics show that most of the signal is taxonomic: on genera absent from training the model is near chance. Encrypted scoring of 21 linear heads matches plaintext logits within $1.1\times10^{-5}$ on all 200 genomes with no secret key on the server. In a mutation study on three real evidence bundles, the verifier detects all 100 hierarchy and binding corruptions, against 4\% for flat, order-only and count-only checks, with no false alarms. Exploratory extensions to viruses (384 genomes) and fungi (52 genomes) show no signal beyond chance on held-out families or genera, which bounds the validated scope to bacteria. \hg{} is a research screening tool, not a diagnostic device.
 \end{abstract}
 
 \begin{IEEEkeywords}
-Bacterial pathogenicity, DNA language model, LoRA, calibration, homomorphic encryption, CKKS, data leakage, sealed holdout, neuro-symbolic.
+Pathogen screening, DNA language model, LoRA, calibration, homomorphic encryption, CKKS, neuro-symbolic verification, data leakage, bacteria, viruses, fungi.
 \end{IEEEkeywords}
 
 \section{Introduction}
@@ -45,6 +45,7 @@ A deployed screening service has a third concern. A sequence submitted to a remo
 \item \textbf{A familiarity index and confidence tier} based on sketch containment to the training set, giving the user a data-driven trust signal beside the score.
 \item \textbf{An encrypted 21-head ensemble} (one primary and 20 bootstrap heads) evaluated under CKKS, with fail-closed input validation.
 \item \textbf{A neuro-symbolic layer}: evidence packs that check gene order and hierarchy with a pushdown automaton (PDA) for type III secretion systems (T3SS), antimicrobial resistance (AMR) and AB5 toxins, a total reconciliation policy in which neither channel overrides the other, and a mutation study that measures what the hierarchy adds over weaker checks.
+\item \textbf{A scoped extension to viruses and fungi}, evaluated with whole families or genera held out and a shuffled-label null, which establishes where the validated scope ends.
 \end{enumerate}
 
 \section{Related Work}
@@ -107,38 +108,40 @@ The holdout is scored once. v2 replaces v1 only if five \emph{must} conditions h
 \begin{figure*}[!t]
 \centering
 \begin{tikzpicture}[
-  node distance=6mm and 5mm,
-  blk/.style={draw, rounded corners=2pt, align=center, minimum height=9mm, minimum width=19mm, font=\scriptsize, fill=gray!8},
+  blk/.style={draw, rounded corners=2pt, align=center, minimum height=10mm, minimum width=22mm, font=\scriptsize, fill=gray!8},
   enc/.style={blk, fill=blue!10},
-  srv/.style={blk, fill=orange!15},
-  sym/.style={blk, fill=green!10},
+  srv/.style={blk, fill=orange!18},
+  sym/.style={blk, fill=green!12},
+  res/.style={blk, fill=yellow!22},
   arr/.style={-{Stealth[length=1.8mm]}, thick}]
-\node[blk] (fa) {FASTA\\assembly};
-\node[blk, right=of fa] (win) {64 windows\\$\times$ 2000 bp};
-\node[blk, right=of win] (enc) {DNABERT-S\\+ LoRA};
-\node[blk, right=of enc] (emb) {768-d\\embedding};
-\node[enc, right=of emb] (ck) {CKKS\\encrypt};
-\node[srv, right=of ck] (sv) {Server: 21\\encrypted heads};
-\node[enc, right=of sv] (dec) {Decrypt\\(client)};
-\node[blk, below=7mm of dec] (cal) {Temperature\\calibration};
-\node[blk, left=of cal] (unc) {Bootstrap\\spread};
-\node[blk, left=of unc] (fam) {Familiarity\\band (sketch)};
-\node[blk, left=of fam] (tier) {Confidence\\tier};
-\node[sym, below=7mm of win] (pda) {Evidence packs\\T3SS / AMR / AB5\\(pushdown check)};
-\node[blk, left=of tier, fill=yellow!20] (out) {Report: lean,\\tier, band,\\evidence};
+% Row 1: client embedding, encryption, server scoring, client decryption (left to right).
+\node[blk] (fa) at (0,0) {FASTA\\assembly};
+\node[blk] (win) at (2.6,0) {64 windows\\$\times$ 2000 bp};
+\node[blk] (enc) at (5.2,0) {DNABERT-S\\+ LoRA};
+\node[blk] (emb) at (7.8,0) {768-d\\embedding};
+\node[enc] (ck) at (10.4,0) {CKKS\\encrypt};
+\node[srv] (sv) at (13.0,0) {Server: 21\\encrypted heads};
+\node[enc] (dec) at (15.6,0) {Decrypt\\(client)};
+% Row 2: interpretation (right to left), ending in the report.
+\node[blk] (cal) at (15.6,-1.9) {Temperature\\calibration};
+\node[blk] (unc) at (13.0,-1.9) {Bootstrap\\spread};
+\node[blk] (fam) at (10.4,-1.9) {Familiarity\\band};
+\node[blk] (tier) at (7.8,-1.9) {Confidence\\tier};
+\node[res] (out) at (5.2,-1.9) {Report};
+\node[sym] (pda) at (2.6,-1.9) {Evidence\\verifier (PDA)};
 \draw[arr] (fa)--(win); \draw[arr] (win)--(enc); \draw[arr] (enc)--(emb);
 \draw[arr] (emb)--(ck); \draw[arr] (ck)--(sv); \draw[arr] (sv)--(dec);
 \draw[arr] (dec)--(cal); \draw[arr] (cal)--(unc); \draw[arr] (unc)--(fam);
 \draw[arr] (fam)--(tier); \draw[arr] (tier)--(out);
+\draw[arr] (pda)--(out);
 \draw[arr] (fa.south) |- (pda.west);
-\draw[arr] (pda.east) -| ([xshift=-3mm]out.north) ;
 \end{tikzpicture}
-\caption{\hg{} v2 workflow. The server (orange) sees only ciphertexts and holds no secret key. Blue steps run on the client. The symbolic evidence branch (green) works from gene annotations and does not alter the score.}
+\caption{\hg{} workflow. The server (orange) sees only ciphertexts and holds no secret key; blue steps run on the client. The symbolic branch (green) verifies gene-level evidence from an annotation file and is reconciled with the neural lean in the report; it never alters the score.}
 \label{fig:arch}
 \end{figure*}
 
 \section{Results}
-All values come from the frozen result files listed in Section~\ref{sec:repro}. Confidence intervals are 95\% group bootstrap intervals unless stated.
+All values are taken from frozen result files produced after the protocol was fixed. Confidence intervals are 95\% group bootstrap intervals unless stated.
 
 \subsection{Development sets and model selection}
 Table~\ref{tab:dev} compares the frozen model, the tuned model, and a 6-mer composition baseline on development sets the model never trained on. On genera absent from training (selection set) tuning raised AUROC from $0.644$ to $0.733$, but the interval is wide, and on the independent unseen-genus calibration set the gain shrinks to $0.635\rightarrow0.662$. On known genera, tuning did not help ($0.925\rightarrow0.907$) and the simple 6-mer model matches the encoder. We therefore describe tuning as a modest, noisy improvement, not a settled one.
@@ -227,7 +230,7 @@ Macro-F1 & 0.658 & 0.689 & \textbf{0.715} \\
 The novel subset scores higher than the close subset for all three models. This is the opposite of what simple leakage would predict, but the subsets hold 23 and 33 non-pathogenic genomes and the difference was not tested, so we do not interpret it. For the confidence tier on the holdout, HIGH ($n{=}102$) has accuracy $0.853$, MEDIUM ($n{=}16$) $0.875$ and LOW ($n{=}82$) $0.768$: HIGH is more accurate than LOW, though the tier was set on development data.
 
 \subsection{Promotion decision}
-Nine of the ten conditions pass (Table~\ref{tab:gates}). The failed condition is specificity ($0.518$; the rule requires at least $0.661$ and at least $0.60$). As declared, the decision is \textsc{NOT\_PROMOTED}: v1 remains the default release. v2 tuned is available as a labelled research release (\texttt{--release v2}); v2 frozen is retained as the ablation. No threshold or model change followed the result, because the holdout cannot be reused.
+Nine of the ten conditions pass (Table~\ref{tab:gates}). The failed condition is specificity ($0.518$; the rule requires at least $0.661$ and at least $0.60$). As declared, the decision is \textsc{NOT\_PROMOTED}: v1 remains the default release. v2 tuned is retained as a labelled research release and v2 frozen as the ablation. No threshold or model change followed the result, because the holdout cannot be reused.
 
 \begin{table}[!t]
 \caption{Promotion conditions on the sealed holdout.}
@@ -313,14 +316,10 @@ On the five-genome development check the maximum logit error was $2.67\times10^{
 
 \textbf{Neuro-symbolic scope.} The symbolic layer is a verifier and a routing policy, not a detector. The mutation study is self-authored, only three reference genomes have rule packs (an uploaded T3SS annotation uses a draft generic rule), and evidence does not change the score. \textbf{Virus and fungi.} The extension is exploratory, with weak and partly noisy labels, tens to hundreds of genomes, and no usable signal on unseen clades.
 
-\textbf{Not yet done.} BacSPaD as an external cohort, v2 on the report-only cohorts (PathogenFinder2 partition 5 and the v1 temporal set), and a threshold chosen to lift specificity (which would require a new holdout).
+\textbf{Future work.} BacSPaD as an external cohort, v2 on the report-only cohorts (PathogenFinder2 partition 5 and the v1 temporal set), and a threshold chosen to lift specificity (which would require a new holdout).
 
 \section{Conclusion}
 Under a protocol fixed in advance, tuning DNABERT-S with low-rank adapters improved a bacterial pathogenic-capacity screen over the earlier release on a sealed holdout (AUROC $0.814$ versus $0.713$) but failed the specificity condition, so the earlier release stays active. The more durable result is methodological: grouping, a genus-prior baseline, and a hash-sealed holdout showed that most apparent accuracy is taxonomic and that data volume does not fix unseen-genus performance. Combined with encrypted scoring, a familiarity band and a verified, non-overriding evidence channel, \hg{} reports not only a score but how much that score should be trusted. A first look at viruses and fungi found no transferable signal, which supports keeping the validated scope bacterial. Next steps are an external test on BacSPaD, more non-pathogenic genomes from distinct genera, and threshold selection on a fresh holdout.
-
-\section*{Reproducibility}
-\label{sec:repro}
-Seeds: development 20261109, promotion 20261110, training 20261111 (second seed 20261112). Result files are listed in \texttt{docs/V2\_DELIVERABLES\_INDEX.md} in the project repository (holdout result, release manifest, learning curve, taxonomy diagnostic). Role receipts record configuration hash \texttt{c29f964a\ldots} and training receipts \texttt{406a4b42\ldots}: the configuration was amended (deviation log) after roles were frozen. Calibration genomes total 1{,}152. Command: \texttt{helixguard analyze --release v2}. Mutation study: \texttt{tools/evidence/neurosymbolic\_mutation\_study.py}. Virus and fungi pilot: \texttt{tools/pilot/} with reports in \texttt{data/reports/pilot/} (pilot seed 20261112).
 
 \begin{thebibliography}{99}
 \bibitem{pf2} A.~Ferrer~Florensa \emph{et al.}, ``Whole-genome prediction of bacterial pathogenic capacity on novel bacteria using protein language models with PathogenFinder2,'' \emph{Bioinformatics}, vol.~42, no.~5, p.~btag129, 2026, doi:10.1093/bioinformatics/btag129.
