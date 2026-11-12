@@ -102,7 +102,7 @@ def main() -> int:
         ax.plot(fx, fy, color=COL[m], lw=2, label=f"{NAME[m]}: AUROC {RES['results']['all_200']['models'][m]['auroc']:.3f}")
     ax.plot([0, 1], [0, 1], ls=":", color="k", lw=1)
     ax.set(xlabel="False-positive rate (1 - specificity)", ylabel="True-positive rate (sensitivity)",
-           title=f"Sealed holdout ROC (n={n}: {npos} pathogenic, {n - npos} non-pathogenic)")
+           title=f"Sealed holdout ROC (n={n})")
     ax.legend(loc="lower right", fontsize=8)
     save(fig, "fig_a_roc_sealed_holdout.png")
 
@@ -154,7 +154,7 @@ def main() -> int:
                         ("selection", "never-seen genera (selection, n=1,200)", "#7f7f7f")):
         ax.errorbar([int(s) for s in sizes], [lc[s][key][0] for s in sizes], yerr=[lc[s][key][1] for s in sizes], fmt="o-", color=c, capsize=3, label=lab)
     ax.set(xscale="log", xlabel="Training genomes (log scale)", ylabel="AUROC (frozen DNABERT-S + linear head)", xticks=[int(s) for s in sizes],
-           title="Learning curve: mean of 3 random subsets, error bar = SD (full set: 1 fit)")
+           title="Learning curve (mean of 3 subsets, bars = SD)")
     ax.get_xaxis().set_major_formatter(matplotlib.ticker.ScalarFormatter())
     ax.legend(fontsize=8)
     save(fig, "fig_d_learning_curve.png")
@@ -186,7 +186,7 @@ def main() -> int:
         for i, vv in enumerate(v):
             ax.text(i + (j - 1) * w, 0.52, f"{vv:.3f}", ha="center", fontsize=7, color="white", rotation=90)
     ax.set(xticks=range(3), xticklabels=[f"{lab}" for _, lab in subs], ylim=(0.5, 1.0), ylabel="AUROC",
-           title="Sealed holdout AUROC (95% group-bootstrap CI shown for the full 200 only)")
+           title="Sealed holdout AUROC (95% CI, full set)")
     ax.legend(fontsize=8, loc="upper right")
     save(fig, "fig_f_holdout_auroc_bars.png")
     return 0

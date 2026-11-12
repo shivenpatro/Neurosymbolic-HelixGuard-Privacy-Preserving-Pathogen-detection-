@@ -77,6 +77,21 @@
     PATHOGEN_CAPACITY_UNCERTAIN: "UNCERTAIN", NO_RESULT_INPUT_NOT_SUPPORTED: "NO RESULT"
   };
   const TIER_CLASS = { HIGH: "teal-chip", MEDIUM: "neutral", LOW: "amber-chip" };
+  // Neither channel overrides the other: the lean above is never changed by the evidence; only this review outcome is.
+  const DISPOSITION_LABEL = {
+    EVIDENCE_ALIGNED_RESEARCH_SCREEN_REVIEW: "Neural lean and evidence agree",
+    CONFLICT_REVIEW: "Channels disagree or evidence invalid",
+    INCOMPLETE_EVIDENCE_REVIEW: "No complete evidence supplied",
+    NEURAL_UNCERTAIN_EVIDENCE_COMPLETE_REVIEW: "Lean uncertain, evidence complete",
+    INPUT_NOT_SUPPORTED_NO_RESULT: "No result (input not supported)"
+  };
+  const DISPOSITION_MEANING = {
+    EVIDENCE_ALIGNED_RESEARCH_SCREEN_REVIEW: "The neural lean is positive and the supplied gene evidence forms a complete, valid mechanism hierarchy. The channels agree; expert review is still required.",
+    CONFLICT_REVIEW: "Either the neural lean is negative while the mechanism hierarchy is complete, or the verifier found a violation or contradiction in the evidence. The score is not changed; the case is flagged for review.",
+    INCOMPLETE_EVIDENCE_REVIEW: "No complete, valid evidence hierarchy was supplied, so only the neural lean is available. This is the normal outcome when no annotation file is uploaded.",
+    NEURAL_UNCERTAIN_EVIDENCE_COMPLETE_REVIEW: "The neural lean is uncertain while the supplied evidence forms a complete, valid mechanism hierarchy. The evidence is reported but does not resolve the uncertainty.",
+    INPUT_NOT_SUPPORTED_NO_RESULT: "The input was outside the supported range, so no screening result was produced."
+  };
   const readText = async input => (input.files.length ? input.files[0].text() : null);
   const readJson = async input => {
     const text = await readText(input);
@@ -143,8 +158,9 @@
       ["Evidence status", report.evidence.status],
       ["Gene events", String(report.evidence.events.length)],
       ["Rule check (PDA)", report.pda.status],
-      ["Disposition", report.disposition]
+      ["Review outcome", DISPOSITION_LABEL[report.disposition] || report.disposition]
     ]);
+    setText("disposition-note", DISPOSITION_MEANING[report.disposition] || "");
     listItems("limitations", report.limitations);
     byId("download-json").href = `/api/v2/analyses/${report.analysis_id}/report.json`;
     byId("download-markdown").href = `/api/v2/analyses/${report.analysis_id}/report.md`;

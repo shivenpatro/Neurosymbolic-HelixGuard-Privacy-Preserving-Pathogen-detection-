@@ -1,0 +1,434 @@
+{
+  "packs": {
+    "T3SS (Salmonella SPI-1)": {
+      "rule_id": "bacteria.t3ss.spi1.ncbi-pgap.v1",
+      "event_count": 21,
+      "baseline": {
+        "FLAT_RULES": "FORMALLY_COMPLETE",
+        "FSM": "FORMALLY_COMPLETE",
+        "STACK_DISABLED": "FORMALLY_COMPLETE",
+        "FULL_PDA": "FORMALLY_COMPLETE"
+      },
+      "classes": {
+        "completeness": {
+          "FLAT_RULES": [
+            6,
+            6
+          ],
+          "FSM": [
+            6,
+            6
+          ],
+          "STACK_DISABLED": [
+            6,
+            6
+          ],
+          "FULL_PDA": [
+            6,
+            6
+          ]
+        },
+        "order_balance": {
+          "FLAT_RULES": [
+            0,
+            16
+          ],
+          "FSM": [
+            12,
+            16
+          ],
+          "STACK_DISABLED": [
+            4,
+            16
+          ],
+          "FULL_PDA": [
+            16,
+            16
+          ]
+        },
+        "hierarchy_binding": {
+          "FLAT_RULES": [
+            1,
+            60
+          ],
+          "FSM": [
+            1,
+            60
+          ],
+          "STACK_DISABLED": [
+            1,
+            60
+          ],
+          "FULL_PDA": [
+            60,
+            60
+          ]
+        }
+      },
+      "schema_rejected": 0,
+      "benign": {
+        "FLAT_RULES": [
+          0,
+          4
+        ],
+        "FSM": [
+          0,
+          4
+        ],
+        "STACK_DISABLED": [
+          0,
+          4
+        ],
+        "FULL_PDA": [
+          0,
+          4
+        ]
+      },
+      "pda_codes": {
+        "BIO-PDA-022": 13,
+        "BIO-PDA-012": 15,
+        "BIO-PDA-019": 8,
+        "BIO-PDA-021": 4,
+        "BIO-PDA-014": 33,
+        "BIO-PDA-013": 11,
+        "BIO-PDA-002": 11,
+        "BIO-PDA-008": 1,
+        "BIO-PDA-009": 2,
+        "BIO-PDA-016": 4,
+        "BIO-PDA-006": 1,
+        "BIO-PDA-007": 1,
+        "BIO-PDA-010": 1,
+        "BIO-PDA-011": 1,
+        "BIO-PDA-001": 1
+      },
+      "only_full_pda": [
+        "gene_outside_region@6",
+        "gene_wrong_accession@6",
+        "gene_wrong_contig@6",
+        "gene_unlisted_source@6",
+        "gene_other_record@6",
+        "gene_outside_region@7",
+        "gene_wrong_accession@7",
+        "gene_wrong_contig@7",
+        "gene_unlisted_source@7",
+        "gene_other_record@7",
+        "gene_outside_region@8",
+        "gene_wrong_accession@8"
+      ],
+      "only_full_pda_count": 59
+    },
+    "AMR (E. faecalis lsa(A) control)": {
+      "rule_id": "bacteria.amr.GCF_000147475.1.microbigge-control.v1",
+      "event_count": 10,
+      "baseline": {
+        "FLAT_RULES": "FORMALLY_COMPLETE",
+        "FSM": "FORMALLY_COMPLETE",
+        "STACK_DISABLED": "FORMALLY_COMPLETE",
+        "FULL_PDA": "FORMALLY_COMPLETE"
+      },
+      "classes": {
+        "completeness": {
+          "FLAT_RULES": [
+            3,
+            3
+          ],
+          "FSM": [
+            3,
+            3
+          ],
+          "STACK_DISABLED": [
+            3,
+            3
+          ],
+          "FULL_PDA": [
+            3,
+            3
+          ]
+        },
+        "order_balance": {
+          "FLAT_RULES": [
+            0,
+            6
+          ],
+          "FSM": [
+            2,
+            6
+          ],
+          "STACK_DISABLED": [
+            4,
+            6
+          ],
+          "FULL_PDA": [
+            6,
+            6
+          ]
+        },
+        "hierarchy_binding": {
+          "FLAT_RULES": [
+            1,
+            9
+          ],
+          "FSM": [
+            1,
+            9
+          ],
+          "STACK_DISABLED": [
+            1,
+            9
+          ],
+          "FULL_PDA": [
+            9,
+            9
+          ]
+        }
+      },
+      "schema_rejected": 0,
+      "benign": {
+        "FLAT_RULES": [
+          0,
+          4
+        ],
+        "FSM": [
+          0,
+          4
+        ],
+        "STACK_DISABLED": [
+          0,
+          4
+        ],
+        "FULL_PDA": [
+          0,
+          4
+        ]
+      },
+      "pda_codes": {
+        "BIO-PDA-022": 10,
+        "BIO-PDA-012": 5,
+        "BIO-PDA-019": 8,
+        "BIO-PDA-021": 4,
+        "BIO-PDA-014": 3,
+        "BIO-PDA-013": 1,
+        "BIO-PDA-002": 1,
+        "BIO-PDA-008": 1,
+        "BIO-PDA-009": 2,
+        "BIO-PDA-016": 4,
+        "BIO-PDA-006": 1,
+        "BIO-PDA-007": 1,
+        "BIO-PDA-010": 1,
+        "BIO-PDA-011": 1
+      },
+      "only_full_pda": [
+        "gene_outside_region@5",
+        "gene_wrong_accession@5",
+        "gene_wrong_contig@5",
+        "gene_other_record@5",
+        "cluster_outside_region",
+        "region_wrong_accession",
+        "mechanism_wrong_rule",
+        "mechanism_wrong_type"
+      ],
+      "only_full_pda_count": 8
+    },
+    "AB5 (V. cholerae ctxAB)": {
+      "rule_id": "bacteria.ab5.cholera-toxin.vibrio-cholerae-n16961.ncbi-pgap.v1",
+      "event_count": 16,
+      "baseline": {
+        "FLAT_RULES": "FORMALLY_COMPLETE",
+        "FSM": "FORMALLY_COMPLETE",
+        "STACK_DISABLED": "FORMALLY_COMPLETE",
+        "FULL_PDA": "FORMALLY_COMPLETE"
+      },
+      "classes": {
+        "completeness": {
+          "FLAT_RULES": [
+            4,
+            4
+          ],
+          "FSM": [
+            4,
+            4
+          ],
+          "STACK_DISABLED": [
+            4,
+            4
+          ],
+          "FULL_PDA": [
+            4,
+            4
+          ]
+        },
+        "order_balance": {
+          "FLAT_RULES": [
+            0,
+            9
+          ],
+          "FSM": [
+            5,
+            9
+          ],
+          "STACK_DISABLED": [
+            4,
+            9
+          ],
+          "FULL_PDA": [
+            9,
+            9
+          ]
+        },
+        "hierarchy_binding": {
+          "FLAT_RULES": [
+            2,
+            31
+          ],
+          "FSM": [
+            2,
+            31
+          ],
+          "STACK_DISABLED": [
+            2,
+            31
+          ],
+          "FULL_PDA": [
+            31,
+            31
+          ]
+        }
+      },
+      "schema_rejected": 0,
+      "benign": {
+        "FLAT_RULES": [
+          0,
+          4
+        ],
+        "FSM": [
+          0,
+          4
+        ],
+        "STACK_DISABLED": [
+          0,
+          4
+        ],
+        "FULL_PDA": [
+          0,
+          4
+        ]
+      },
+      "pda_codes": {
+        "BIO-PDA-022": 15,
+        "BIO-PDA-012": 7,
+        "BIO-PDA-019": 8,
+        "BIO-PDA-021": 4,
+        "BIO-PDA-025": 4,
+        "BIO-PDA-023": 4,
+        "BIO-PDA-024": 4,
+        "BIO-PDA-013": 4,
+        "BIO-PDA-002": 4,
+        "BIO-PDA-026": 4,
+        "BIO-PDA-028": 1,
+        "BIO-PDA-027": 1,
+        "BIO-PDA-008": 1,
+        "BIO-PDA-009": 1,
+        "BIO-PDA-016": 3,
+        "BIO-PDA-006": 1,
+        "BIO-PDA-010": 1,
+        "BIO-PDA-011": 1,
+        "BIO-PDA-001": 1
+      },
+      "only_full_pda": [
+        "gene_outside_region@7",
+        "gene_wrong_accession@7",
+        "gene_wrong_contig@7",
+        "gene_other_record@7",
+        "gene_outside_region@8",
+        "gene_wrong_accession@8",
+        "gene_wrong_contig@8",
+        "gene_other_record@8",
+        "gene_outside_region@9",
+        "gene_wrong_accession@9",
+        "gene_wrong_contig@9",
+        "gene_unlisted_source@9"
+      ],
+      "only_full_pda_count": 29
+    }
+  },
+  "variants": [
+    "FLAT_RULES",
+    "FSM",
+    "STACK_DISABLED",
+    "FULL_PDA"
+  ],
+  "overall": {
+    "completeness": {
+      "FLAT_RULES": [
+        13,
+        13
+      ],
+      "FSM": [
+        13,
+        13
+      ],
+      "STACK_DISABLED": [
+        13,
+        13
+      ],
+      "FULL_PDA": [
+        13,
+        13
+      ]
+    },
+    "order_balance": {
+      "FLAT_RULES": [
+        0,
+        31
+      ],
+      "FSM": [
+        19,
+        31
+      ],
+      "STACK_DISABLED": [
+        12,
+        31
+      ],
+      "FULL_PDA": [
+        31,
+        31
+      ]
+    },
+    "hierarchy_binding": {
+      "FLAT_RULES": [
+        4,
+        100
+      ],
+      "FSM": [
+        4,
+        100
+      ],
+      "STACK_DISABLED": [
+        4,
+        100
+      ],
+      "FULL_PDA": [
+        100,
+        100
+      ]
+    }
+  },
+  "overall_benign_false_alarms": {
+    "FLAT_RULES": [
+      0,
+      12
+    ],
+    "FSM": [
+      0,
+      12
+    ],
+    "STACK_DISABLED": [
+      0,
+      12
+    ],
+    "FULL_PDA": [
+      0,
+      12
+    ]
+  }
+}

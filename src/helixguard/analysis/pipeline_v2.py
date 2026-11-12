@@ -339,13 +339,8 @@ class V2AnalysisPipeline:
         verdict = assessed["verdict"]
 
         pda_status = evidence["pda_status"]
-        if pda_status == "FORMALLY_COMPLETE":
-            disposition = {"PATHOGEN_CAPACITY_LIKELY": "EVIDENCE_ALIGNED_RESEARCH_SCREEN_REVIEW",
-                           "PATHOGEN_CAPACITY_UNLIKELY": "CONFLICT_REVIEW"}.get(verdict, "INCOMPLETE_EVIDENCE_REVIEW")
-        elif pda_status in {"VIOLATION", "CONFLICT"}:
-            disposition = "CONFLICT_REVIEW"
-        else:
-            disposition = "INCOMPLETE_EVIDENCE_REVIEW"
+        # Non-overriding reconciliation: only the review disposition depends on the evidence; verdict is untouched.
+        disposition = assessment_v2.reconcile_disposition(verdict, pda_status)
 
         limitations = list(REQUIRED_LIMITATIONS) + [evidence["limitation"], "PDA completeness is not a pathogen label",
             "The CKKS fidelity numbers compare the decrypted logits with a plaintext reference computed only for benchmarking; "

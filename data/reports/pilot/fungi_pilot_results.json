@@ -1,0 +1,114 @@
+{
+  "domain": "fungi",
+  "status": "EXPLORATORY_NOT_FOR_APP",
+  "genomes": 52,
+  "positives": 24,
+  "negatives": 28,
+  "groups": 42,
+  "requested": 53,
+  "label_manifest": "data\\manifests\\pilot\\fungi_pilot_manifest.csv",
+  "label_manifest_sha256": "b12560600b4c4c13b41b0f059ab44d1f436e7d730515b69ca625a7e35dcd9d9d",
+  "evaluations": {
+    "dnabert_s": {
+      "all": {
+        "unseen_group": {
+          "n": 52,
+          "positives": 24,
+          "auroc": 0.5535714285714286,
+          "auprc": 0.6282739983715813,
+          "sensitivity": 0.3333333333333333,
+          "specificity": 0.7142857142857143,
+          "macro_f1": 0.5125000000000001,
+          "mcc": 0.05143444998736397,
+          "auroc_ci95_group_bootstrap": [
+            0.35539463097066787,
+            0.7757888888888889
+          ]
+        },
+        "random_folds": {
+          "n": 52,
+          "positives": 24,
+          "auroc": 0.7321428571428571,
+          "auprc": 0.7783742581626137,
+          "sensitivity": 0.625,
+          "specificity": 0.75,
+          "macro_f1": 0.6881559220389805,
+          "mcc": 0.3783937343321348,
+          "auroc_ci95_group_bootstrap": [
+            0.5103789511494253,
+            0.8780689964157705
+          ]
+        }
+      }
+    },
+    "kmer4_baseline": {
+      "all": {
+        "unseen_group": {
+          "n": 52,
+          "positives": 24,
+          "auroc": 0.5044642857142857,
+          "auprc": 0.530572232935423,
+          "sensitivity": 0.3333333333333333,
+          "specificity": 0.6785714285714286,
+          "macro_f1": 0.49670925280681366,
+          "mcc": 0.012651641222001362,
+          "auroc_ci95_group_bootstrap": [
+            0.3110028949545079,
+            0.7688707843880257
+          ]
+        },
+        "random_folds": {
+          "n": 52,
+          "positives": 24,
+          "auroc": 0.6785714285714286,
+          "auprc": 0.6730720367399381,
+          "sensitivity": 0.5833333333333334,
+          "specificity": 0.75,
+          "macro_f1": 0.6670433145009417,
+          "mcc": 0.3386670053338413,
+          "auroc_ci95_group_bootstrap": [
+            0.48436299923195086,
+            0.8496837797619047
+          ]
+        }
+      }
+    },
+    "gc_only_baseline": {
+      "all": {
+        "unseen_group": {
+          "n": 52,
+          "positives": 24,
+          "auroc": 0.5877976190476191,
+          "auprc": 0.516610715033878,
+          "sensitivity": 0.4583333333333333,
+          "specificity": 0.6428571428571429,
+          "macro_f1": 0.5495291902071563,
+          "mcc": 0.10280962661920183,
+          "auroc_ci95_group_bootstrap": [
+            0.4157495256166983,
+            0.7511246237000547
+          ]
+        },
+        "random_folds": {
+          "n": 52,
+          "positives": 24,
+          "auroc": 0.6175595238095238,
+          "auprc": 0.569068055085688,
+          "sensitivity": 0.4583333333333333,
+          "specificity": 0.6428571428571429,
+          "macro_f1": 0.5495291902071563,
+          "mcc": 0.10280962661920183,
+          "auroc_ci95_group_bootstrap": [
+            0.4230023777173913,
+            0.7919836956521739
+          ]
+        }
+      }
+    }
+  },
+  "permutation_null_unseen_group_auroc": {
+    "mean": 0.4536926371350313,
+    "p95": 0.6929315476190476,
+    "runs": 20
+  }
+}

@@ -1,0 +1,401 @@
+virus_tax_id,name,family,label,kind,accessions,host_classes
+31551,Human papillomavirus type 35H,Papillomaviridae,1,human,NC_075267,vertebrate
+41856,Hepatitis C virus genotype 1,Hepaciviridae,1,human,NC_004102,vertebrate
+1529909,Norovirus GI/Hu/JP/2007/GI.P3_GI.3/Shimizu/KK2866,Caliciviridae,1,human,NC_039897,vertebrate
+1055684,Human papillomavirus 126,Papillomaviridae,1,human,NC_016157,vertebrate
+682382,HMO Astrovirus A,Astroviridae,1,human,NC_013443,vertebrate
+12701,Human astrovirus 2,Astroviridae,1,human,KF039911,vertebrate
+10243,Cowpox virus,Poxviridae,1,human,NC_003663,vertebrate
+388737,SARS coronavirus GDH-BJH01,Coronaviridae,1,human,DQ640652,vertebrate
+37954,Human papillomavirus 22,Papillomaviridae,1,human,U31780,vertebrate
+546987,Norovirus Hu/GII-4/Kumamoto5/2006/JP,Caliciviridae,1,human,AB447463,vertebrate
+1535290,Torque teno mini virus ALA22,Anelloviridae,1,human,NC_025726,vertebrate
+273341,Ilesha virus,Peribunyaviridae,1,human,NC_043585;NC_043586;NC_043587,vertebrate
+10244,Monkeypox virus,Poxviridae,1,human,NC_003310;NC_063383,vertebrate
+1175309,Norovirus Hu/GII/10002/2009/VNM,Caliciviridae,1,human,JQ911595,vertebrate
+2913478,Mundri virus,Rhabdoviridae,1,human,NC_077192,vertebrate
+44024,Kokobera virus,Flaviviridae,1,human,NC_009029,invertebrate;vertebrate
+1406800,Norovirus Hu/GII.4/NIHIC27.2/2012/USA,Caliciviridae,1,human,KF712497,vertebrate
+1330491,Cosavirus A,Picornaviridae,1,human,NC_012800,vertebrate
+3052302,Mammarenavirus chapareense,Arenaviridae,1,human,NC_010562;NC_010563,vertebrate
+289365,Human parvovirus 4,Parvoviridae,1,human,KM390024,vertebrate
+1331847,Norovirus Hu/GII.4/C00007941/2011/UK,Caliciviridae,1,human,HF952134,vertebrate
+1203539,MW polyomavirus,Polyomaviridae,1,human,NC_018102,vertebrate
+1261195,Norovirus Hu/Norwalk/10034/2009/VNM,Caliciviridae,1,human,KC175342,vertebrate
+884096,Measles virus strain MVi/Arizona.USA/11.08/2,Paramyxoviridae,1,human,JN635406,vertebrate
+2065053,Torque teno midi virus 12,Anelloviridae,1,human,NC_038359,vertebrate
+10886,Mammalian orthoreovirus 3 Dearing,Spinareoviridae,1,human,NC_077837;NC_077838;NC_077839;NC_077840;NC_077841;NC_077842;NC_077843;NC_077844;NC_077845;NC_077846,vertebrate
+186540,Sudan ebolavirus,Filoviridae,1,human,NC_006432,vertebrate
+687373,Torque teno mini virus 5,Anelloviridae,1,human,NC_014089,vertebrate
+114654,DG-75 Murine leukemia virus,Retroviridae,1,human,AF221065,vertebrate
+1987020,Ekpoma virus 1,Rhabdoviridae,1,human,NC_038282,vertebrate
+47510,Echovirus E24,Picornaviridae,1,human,AY302548,vertebrate
+1511785,pasivirus A2,Picornaviridae,1,human,JX491648,vertebrate
+42769,Coxsackievirus A10,Picornaviridae,1,human,HQ728262,vertebrate
+46924,Human adenovirus 22,Adenoviridae,1,human,FJ404771,vertebrate
+33745,Hepatitis C virus genotype 4,Hepaciviridae,1,human,NC_009825,vertebrate
+1261236,Norovirus Hu/Norwalk/10325/2010/VNM,Caliciviridae,1,human,KC175383,vertebrate
+10528,Human adenovirus 18,Adenoviridae,1,human,GU191019,vertebrate
+37122,Human papillomavirus type 6a,Papillomaviridae,1,human,L41216,vertebrate
+45999,Echovirus E27,Picornaviridae,1,human,AY302551,vertebrate
+362784,Human parechovirus 4,Picornaviridae,1,human,AM235750;DQ315670,vertebrate
+489450,HBV genotype A1,Hepadnaviridae,1,human,HE974370;HE974375;HE974381,vertebrate
+449278,West Nile virus SPU116/89,Flaviviridae,1,human,EF429197,vertebrate
+1406147,Norovirus Hu/GI.2/Jingzhou/2013401/CHN,Caliciviridae,1,human,KF306212,vertebrate
+166122,Human endogenous retrovirus K113,Retroviridae,1,human,NC_022518,vertebrate
+1623310,Tataguine virus,Peribunyaviridae,1,human,NC_043606;NC_043607;NC_043608,invertebrate;vertebrate
+228407,SARS coronavirus BJ01,Coronaviridae,1,human,AY278488,vertebrate
+466217,Chikungunya virus Wuerzburg 1,Togaviridae,1,human,EU037962,vertebrate
+585088,Simian adenovirus 31.2,Adenoviridae,1,human,FJ025904,vertebrate
+47503,Echovirus E15,Picornaviridae,1,human,AY302541,vertebrate
+1048854,Munguba virus,Phenuiviridae,1,human,NC_033830;NC_033831;NC_033847,vertebrate
+47514,Echovirus E32,Picornaviridae,1,human,AY302555,vertebrate
+3052223,Henipavirus hendraense,Paramyxoviridae,1,human,NC_001906,vertebrate
+46936,Human adenovirus 36,Adenoviridae,1,human,GQ384080,vertebrate
+93838,Influenza A virus (A/goose/Guangdong/1/1996(H5N1)),Orthomyxoviridae,1,human,NC_007357;NC_007358;NC_007359;NC_007360;NC_007361;NC_007362;NC_007363;NC_007364,vertebrate
+404135,Bovine coronavirus isolate Alpaca,Coronaviridae,1,human,DQ915164,vertebrate
+1704090,Human hepegivirus,Hepaciviridae,1,human,NC_038436,vertebrate
+80941,Guaroa virus,Peribunyaviridae,1,human,NC_034486;NC_034487;NC_034506,vertebrate
+2571082,Human lung-associated vientovirus FB,Redondoviridae,1,human,NC_055523,vertebrate
+28875,Rotavirus A,Sedoreoviridae,1,human,NC_011500;NC_011501;NC_011502;NC_011503;NC_011504;NC_011505;NC_011506;NC_011507;NC_011508;NC_011509;NC_011510,vertebrate
+10598,human papillomavirus 58,Papillomaviridae,1,human,D90400,vertebrate
+12475,Hepatitis delta virus,Kolmioviridae,1,human,NC_001653,other;vertebrate
+10249,Vaccinia virus Copenhagen,Poxviridae,1,human,M35027,vertebrate
+3052470,Orthohantavirus bayoui,Hantaviridae,1,human,NC_038298;NC_038299;NC_038300,vertebrate
+1070418,Human papillomavirus 145,Papillomaviridae,1,human,HM999997,vertebrate
+162145,human metapneumovirus,Pneumoviridae,1,human,NC_039199,vertebrate
+720708,Human papillomavirus 117,Papillomaviridae,1,human,GQ246950,vertebrate
+338478,Macaque simian foamy virus,Retroviridae,1,human,X54482,vertebrate
+430048,Human bocavirus WLL-2,Parvoviridae,1,human,EF441262,vertebrate
+126794,Vaccinia virus Ankara,Poxviridae,1,human,AM501482,vertebrate
+943084,Micro Torque teno virus,Anelloviridae,1,human,FR751515,vertebrate
+1070411,Human papillomavirus 138,Papillomaviridae,1,human,HM999990,vertebrate
+518987,Influenza B virus (B/Lee/1940),Orthomyxoviridae,1,human,NC_002204;NC_002205;NC_002206;NC_002207;NC_002208;NC_002209;NC_002210;NC_002211,vertebrate
+68558,Adeno-associated virus - 6,Parvoviridae,1,human,AF028704,vertebrate
+493803,Merkel cell polyomavirus,Polyomaviridae,1,human,NC_010277,vertebrate
+627442,SARS coronavirus P2,Coronaviridae,1,human,FJ882963,vertebrate
+11085,Langat virus,Flaviviridae,1,human,NC_003690,vertebrate
+1788433,Bat mastadenovirus WIV11,Adenoviridae,1,human,NC_029902,vertebrate
+378831,Lake Victoria marburgvirus - DRC1999,Filoviridae,1,human,DQ447652,vertebrate
+484894,Hepatitis C virus subtype 1g,Hepaciviridae,1,human,AM910652,vertebrate
+1729141,Human pegivirus 2,Hepaciviridae,1,human,NC_027998,vertebrate
+1108927,Human bocavirus isolate SH3,Parvoviridae,1,human,FJ375129,vertebrate
+11553,Influenza C virus (C/Ann Arbor/1/50),Orthomyxoviridae,1,human,NC_006306;NC_006307;NC_006308;NC_006309;NC_006310;NC_006311;NC_006312,vertebrate
+10255,Variola virus,Poxviridae,1,human,NC_001611,vertebrate
+1972755,Human adenovirus 81,Adenoviridae,1,human,AB765926,vertebrate
+1820159,Human feces smacovirus 3,Smacoviridae,1,human,NC_035474;NC_075341,vertebrate
+3052225,Henipavirus nipahense,Paramyxoviridae,1,human,NC_002728,vertebrate
+687374,Torque teno mini virus 6,Anelloviridae,1,human,NC_014095,vertebrate
+585085,simian adenovirus 28.1,Adenoviridae,1,human,FJ025914,vertebrate
+742923,Cyclovirus NG14,Circoviridae,1,human,NC_038417,vertebrate
+1208062,Hepatitis C virus subtype 4v,Hepaciviridae,1,human,JX227960,vertebrate
+57483,European bat lyssavirus 2,Rhabdoviridae,1,human,NC_009528,vertebrate
+46839,Colorado tick fever virus,Spinareoviridae,1,human,NC_004180;NC_004181;NC_004182;NC_004183;NC_004184;NC_004185;NC_004186;NC_004187;NC_004188;NC_004189;NC_004190;NC_004191,invertebrate;vertebrate
+1306931,Human betacoronavirus 2c Jordan-N3/2012,Coronaviridae,1,human,KC776174,vertebrate
+356391,Hepatitis C virus (isolate 6a33),Hepaciviridae,1,human,AY859526,vertebrate
+68742,Adeno-associated virus 3B,Parvoviridae,1,human,AF028705,vertebrate
+46930,Human adenovirus 28,Adenoviridae,1,human,FJ824826,vertebrate
+164416,Wesselsbron virus,Flaviviridae,1,human,NC_012735,vertebrate
+687377,Torque teno mini virus 9,Anelloviridae,1,human,NC_002195,vertebrate
+884093,Measles virus strain MVi/New York.USA/26.09/3,Paramyxoviridae,1,human,JN635402,vertebrate
+40057,Lebombo virus,Sedoreoviridae,1,human,NC_038594;NC_038595;NC_038596;NC_038597;NC_038598;NC_038599;NC_038600;NC_038601;NC_038602;NC_038603,vertebrate
+57579,Adeno-associated virus - 4,Parvoviridae,1,human,NC_001829,vertebrate
+32604,Human betaherpesvirus 6B,Orthoherpesviridae,1,human,NC_000898,vertebrate
+1231709,MX polyomavirus,Polyomaviridae,1,human,JX259273,vertebrate
+449277,West Nile virus SA93/01,Flaviviridae,1,human,EF429198,vertebrate
+59304,Una virus,Togaviridae,1,human,NC_043403,invertebrate;vertebrate
+228415,SARS coronavirus CUHK-W1,Coronaviridae,1,human,AY278554,vertebrate
+884098,Measles virus strain MVi/New Jersey.USA/45.05,Paramyxoviridae,1,human,JN635408,vertebrate
+128952,"Ebola virus - Mayinga, Zaire, 1976",Filoviridae,1,human,AF086833,vertebrate
+649604,Banna virus strain JKT-6423,Sedoreoviridae,1,human,NC_004198;NC_004200;NC_004201;NC_004202;NC_004203;NC_004204;NC_004211;NC_004217;NC_004218;NC_004219;NC_004220;NC_004221,invertebrate;vertebrate
+194540,Nairobi sheep disease virus,Nairoviridae,1,human,NC_034386;NC_034387;NC_034391,invertebrate;vertebrate
+40012,Saumarez Reef virus,Flaviviridae,1,human,NC_033726,vertebrate
+687355,Torque teno virus 16,Anelloviridae,1,human,NC_014091,vertebrate
+1608453,Parvovirus NIH-CQV-Co,Oomyviridae,1,human,KM105951,vertebrate
+2169936,Human associated huchismacovirus 3,Smacoviridae,1,human,NC_039063,vertebrate
+687351,Torque teno virus 12,Anelloviridae,1,human,NC_014075,vertebrate
+511432,SARS coronavirus BJ182a,Coronaviridae,1,human,EU371560,vertebrate
+2560318,avian paramyxovirus 8,Paramyxoviridae,1,human,NC_039195,vertebrate
+1247113,Astrovirus VA4,Astroviridae,1,human,NC_019027,vertebrate
+11234,Measles morbillivirus,Paramyxoviridae,1,human,NC_001498,vertebrate
+1608084,Tacheng Tick Virus 2,Phenuiviridae,1,human,NC_055425;NC_055426,invertebrate;vertebrate
+1247114,Astrovirus MLB3,Astroviridae,1,human,NC_019028,vertebrate
+2169991,Mammarenavirus juninense,Arenaviridae,1,human,NC_005080;NC_005081,vertebrate
+318848,Le Dantec virus,Rhabdoviridae,1,human,NC_034443,vertebrate
+356663,Xenotropic MuLV-related virus VP35,Retroviridae,1,human,DQ241301,vertebrate
+1208309,Deltapolyomavirus decihominis,Polyomaviridae,1,human,JX262162,vertebrate
+1352534,Parvo-like hybrid virus UC1,Oomyviridae,1,human,KF170373,vertebrate
+11963,Human spumaretrovirus,Retroviridae,1,human,U21247,vertebrate
+35514,Keystone virus,Peribunyaviridae,1,human,NC_043627;NC_043628;NC_043629,invertebrate;vertebrate
+204269,Great Island virus,Sedoreoviridae,1,human,NC_014522;NC_014523;NC_014524;NC_014525;NC_014526;NC_014527;NC_014528;NC_014529;NC_014530;NC_014531,invertebrate;vertebrate
+166124,Human enteric coronavirus 4408,Coronaviridae,1,human,FJ415324,vertebrate
+356466,Hepatitis C virus subtype 2k,Hepaciviridae,1,human,JX227953,vertebrate
+1987021,Ekpoma virus 2,Rhabdoviridae,1,human,NC_038283,vertebrate
+10298,Human alphaherpesvirus 1,Orthoherpesviridae,1,human,NC_001806,vertebrate
+2038721,Human associated cyclovirus 3,Circoviridae,1,human,GQ404846,vertebrate
+46350,Adeno-associated virus - 3,Parvoviridae,1,human,NC_001729,vertebrate
+1965344,LI polyomavirus,Polyomaviridae,1,human,NC_034253,vertebrate
+370522,Influenza A virus (A/New York/602/1996(H3N2)),Orthomyxoviridae,1,human,CY011136;CY011137;CY011138;CY011139;CY011140;CY011141;CY011142;CY011143,vertebrate
+57482,European bat lyssavirus 1,Rhabdoviridae,1,human,NC_009527,vertebrate
+2039230,Tai Forest reovirus,Spinareoviridae,1,human,NC_078006;NC_078007;NC_078009;NC_078010;NC_078011;NC_078015,invertebrate;other;vertebrate
+273345,Fort Sherman virus,Peribunyaviridae,1,human,NC_043615;NC_043616;NC_043617,invertebrate;vertebrate
+449279,West Nile virus SA381/00,Flaviviridae,1,human,EF429199,vertebrate
+2773471,human bocavirus 2c,Parvoviridae,1,human,FJ170278,vertebrate
+1000646,Echarate virus,Phenuiviridae,1,human,NC_055339;NC_055340;NC_055341,vertebrate
+992212,SFTS virus HB29,Phenuiviridae,1,human,NC_018136;NC_018137;NC_018138,invertebrate;vertebrate
+2847137,hepatitis B virus genotype D,Hepadnaviridae,1,human,AB554016;AB554023;AB554024,vertebrate
+933438,Murine leukemia virus N417,Retroviridae,1,human,HQ246218,vertebrate
+1428581,Upolu virus,Orthomyxoviridae,1,human,NC_078649;NC_078650;NC_078651;NC_078652;NC_078653;NC_078654,vertebrate
+1615758,Tofla virus,Nairoviridae,1,human,NC_029122;NC_029123;NC_029124,invertebrate;vertebrate
+318279,Human T-lymphotropic virus 4,Retroviridae,1,human,NC_011800,vertebrate
+35741,Human astrovirus 5,Astroviridae,1,human,DQ028633,vertebrate
+1345637,Human cyclovirus VS5700009,Circoviridae,1,human,NC_021568,vertebrate
+2083199,Mosso das Pedras virus,Togaviridae,1,human,NC_038857,invertebrate;vertebrate
+11086,Louping ill virus,Flaviviridae,1,human,NC_001809,invertebrate;vertebrate
+152219,Menangle virus,Paramyxoviridae,1,human,NC_039197,vertebrate
+1965018,Human PoSCV5-like circular virus,Circoviridae,1,human,NC_075996,vertebrate
+211044,Influenza A virus (A/Puerto Rico/8/1934(H1N1)),Orthomyxoviridae,1,human,NC_002016;NC_002017;NC_002018;NC_002019;NC_002020;NC_002021;NC_002022;NC_002023,vertebrate
+253182,Human Respiratory syncytial virus 9320,Pneumoviridae,1,human,AY353550,vertebrate
+132475,Yaba-like disease virus,Poxviridae,1,human,NC_002642,vertebrate
+35515,Melao virus,Peribunyaviridae,1,human,NC_043633;NC_043634;NC_043635,invertebrate;vertebrate
+1277649,STL polyomavirus,Polyomaviridae,1,human,NC_020106,vertebrate
+1822365,Bovine retrovirus CH15,Retroviridae,0,hard_negative,NC_029852,vertebrate
+2560314,avian paramyxovirus 20,Paramyxoviridae,0,hard_negative,NC_040796,vertebrate
+2054615,Rodent Torque teno virus 8,Anelloviridae,0,hard_negative,NC_076207,vertebrate
+228675,Influenza B virus (B/Memphis/12/97-MA),Orthomyxoviridae,0,hard_negative,AY260949;AY260950;AY260951;AY260952;AY260953;AY260954;AY260955;AY260956,vertebrate
+2848082,simian adenovirus 55,Adenoviridae,0,hard_negative,NC_032105,vertebrate
+2170409,Capra aegagrus polyomavirus 1,Polyomaviridae,0,hard_negative,NC_055557,vertebrate
+1281440,Canine kobuvirus CH-1,Picornaviridae,0,hard_negative,JQ911763,vertebrate
+660955,Nova virus,Hantaviridae,0,hard_negative,NC_034464;NC_034465;NC_034470,vertebrate
+12618,Chicken anemia virus,Anelloviridae,0,hard_negative,NC_001427,vertebrate
+248060,Bandia virus,Nairoviridae,0,hard_negative,NC_078251;NC_078252;NC_078253,invertebrate;vertebrate
+1219896,Raccoon polyomavirus,Polyomaviridae,0,hard_negative,NC_023845,vertebrate
+2364646,Macaca mulatta papillomavirus 6,Papillomaviridae,0,hard_negative,NC_040727,vertebrate
+376852,Goatpox virus Pellor,Poxviridae,0,hard_negative,NC_004003,vertebrate
+1827005,Tunisian small ruminant pestivirus,Tulasviridae,0,hard_negative,NC_077146,vertebrate
+687384,Torque teno felis virus,Anelloviridae,0,hard_negative,NC_014072,vertebrate
+1590370,Betacoronavirus HKU24,Coronaviridae,0,hard_negative,NC_026011,vertebrate
+2682608,Rabovirus B1,Picornaviridae,0,hard_negative,NC_055156,vertebrate
+2017714,Lupine bocavirus,Parvoviridae,0,hard_negative,NC_040533,vertebrate
+129727,Bovine papular stomatitis virus,Poxviridae,0,hard_negative,NC_005337,vertebrate
+323364,Lynx rufus papillomavirus 1,Papillomaviridae,0,hard_negative,AY904722,vertebrate
+3052148,Cuevavirus lloviuense,Filoviridae,0,hard_negative,NC_016144,vertebrate
+1508224,Lucheng Rn rat coronavirus,Coronaviridae,0,hard_negative,NC_032730,vertebrate
+2029306,Rhinolophus simulator polyomavirus 3,Polyomaviridae,0,hard_negative,NC_040677,vertebrate
+1194444,Ovine enterovirus,Picornaviridae,0,hard_negative,JQ277724,vertebrate
+1399914,African elephant polyomavirus 1,Polyomaviridae,0,hard_negative,NC_022519,vertebrate
+2985438,Boana pugnax lyssa-like virus 1,Rhabdoviridae,0,hard_negative,NC_131414,vertebrate
+3050275,Proboscivirus elephantidbeta5,Orthoherpesviridae,0,hard_negative,KF921519,vertebrate
+1006061,avihepatovirus A1,Picornaviridae,0,hard_negative,NC_008250,vertebrate
+698419,SARS coronavirus wtic-MB,Coronaviridae,0,hard_negative,FJ882935,vertebrate
+2170125,Porcine associated porprismacovirus 9,Smacoviridae,0,hard_negative,NC_024774,vertebrate
+3071315,Wuhan redfin culter dimarhabdovirus,Rhabdoviridae,0,hard_negative,NC_076627,vertebrate
+47000,Equine rhinitis A virus,Picornaviridae,0,hard_negative,NC_039209,vertebrate
+436911,Steller sea lion vesivirus,Caliciviridae,0,hard_negative,NC_011050,vertebrate
+55987,Isavirus salaris,Orthomyxoviridae,0,hard_negative,NC_006498;NC_006499;NC_006500;NC_006501;NC_006502;NC_006503,vertebrate
+1906173,Bastrovirus/VietNam/Porcine/17489_85,Astroviridae,0,hard_negative,NC_032423,vertebrate
+707882,Duck astrovirus 1,Astroviridae,0,hard_negative,FJ919226,vertebrate
+40067,Wad Medani virus,Sedoreoviridae,0,hard_negative,NC_027533;NC_027539;NC_027540;NC_027541;NC_027542;NC_027543;NC_027544;NC_027545;NC_027546;NC_027547,invertebrate;vertebrate
+1072176,Lyssavirus bokeloh,Rhabdoviridae,0,hard_negative,NC_025251,vertebrate
+2902768,megrivirus A2,Picornaviridae,0,hard_negative,NC_024120,vertebrate
+2003309,Bat associated circovirus 4,Circoviridae,0,hard_negative,NC_028045,vertebrate
+348014,Bruconha virus,Peribunyaviridae,0,hard_negative,NC_077982;NC_077983;NC_077984,vertebrate
+688438,Lake Chad virus,Orthomyxoviridae,0,hard_negative,NC_052680;NC_052681;NC_052682;NC_052683;NC_052684;NC_052685;NC_052686,vertebrate
+3342918,bajarodino virus 3,Inoviridae,0,hard_negative,PQ006097;PQ006178,other;vertebrate
+89623,Snow goose hepatitis B virus,Hepadnaviridae,0,hard_negative,NC_005950,vertebrate
+2928256,Porcine ephemerovirus 1,Rhabdoviridae,0,hard_negative,NC_077153,vertebrate
+2582874,Tortoise genomovirus 13,Genomoviridae,0,hard_negative,NC_076377,vertebrate
+11874,Avian retrovirus IC10,Retroviridae,0,hard_negative,X13744,vertebrate
+3052494,Orthohantavirus robinaense,Hantaviridae,0,hard_negative,NC_055632;NC_055633;NC_055634,vertebrate
+1836608,Canine kobuvirus,Picornaviridae,0,hard_negative,NC_034971,vertebrate
+3342971,bajarodino virus 78,Inoviridae,0,hard_negative,PQ006116,other;vertebrate
+2109365,Chicken associated cyclovirus 2,Circoviridae,0,hard_negative,NC_040639,vertebrate
+2170000,Deer mastadenovirus B,Adenoviridae,0,hard_negative,NC_034834,vertebrate
+2170117,Porcine associated porprismacovirus 10,Smacoviridae,0,hard_negative,NC_030126,vertebrate
+2025338,Sus scrofa papillomavirus 2,Papillomaviridae,0,hard_negative,NC_035478,vertebrate
+160796,Skunkpox virus,Poxviridae,0,hard_negative,NC_031038,vertebrate
+1985399,Pteropus associated gemycircularvirus 5,Genomoviridae,0,hard_negative,NC_038488,vertebrate
+2907958,Infectious salmon anemia virus,Orthomyxoviridae,0,hard_negative,NC_006497;NC_006505,vertebrate
+1604874,Bornean orang-utan polyomavirus,Polyomaviridae,0,hard_negative,NC_013439,vertebrate
+3428658,Felismacovirus canid1,Smacoviridae,0,hard_negative,NC_116670,vertebrate
+1482734,aalivirus A1,Picornaviridae,0,hard_negative,NC_023985,vertebrate
+864596,Bat coronavirus BM48-31/BGR/2008,Coronaviridae,0,hard_negative,NC_014470,vertebrate
+463719,Murine norovirus GV/CR3/2005/USA,Caliciviridae,0,hard_negative,EU004673,vertebrate
+369584,Rousettus aegyptiacus papillomavirus 1,Papillomaviridae,0,hard_negative,NC_008298,vertebrate
+1843757,Sheep faeces associated smacovirus 2,Smacoviridae,0,hard_negative,NC_030122,vertebrate
+133704,Porcine circovirus 1,Circoviridae,0,hard_negative,NC_001792,vertebrate
+2716318,Lepus torque teno virus 1,Anelloviridae,0,hard_negative,NC_076483,vertebrate
+10570,Alphapapillomavirus 12,Papillomaviridae,0,hard_negative,NC_001678,vertebrate
+154334,Macacine gammaherpesvirus 5,Orthoherpesviridae,0,hard_negative,NC_003401,vertebrate
+3342963,bajarodino virus 70,Inoviridae,0,hard_negative,PQ006123,other;vertebrate
+1530454,Feline cyclovirus,Circoviridae,0,hard_negative,NC_024700,vertebrate
+1868218,Bat associated circovirus 1,Circoviridae,0,hard_negative,NC_038385,vertebrate
+464980,Canis familiaris papillomavirus 4,Papillomaviridae,0,hard_negative,NC_010226,vertebrate
+1028329,Murine norovirus GV/NIH-A114/2006/USA,Caliciviridae,0,hard_negative,JF320652,vertebrate
+463714,Murine norovirus GV/WU23/2005/USA,Caliciviridae,0,hard_negative,EU004668,vertebrate
+3342970,bajarodino virus 77,Inoviridae,0,hard_negative,PQ006117,other;vertebrate
+1965067,Porcine reproductive and respiratory syndrome virus 2,Arteriviridae,0,hard_negative,NC_038291,vertebrate
+1843758,Sheep faeces associated smacovirus 3,Smacoviridae,0,hard_negative,NC_030120,vertebrate
+3431830,Porprismacovirus bovas3,Smacoviridae,0,hard_negative,NC_129518,vertebrate
+1819305,Thimiri virus,Peribunyaviridae,0,hard_negative,NC_077828;NC_077829;NC_077830,vertebrate
+2170404,Glis glis polyomavirus 1,Polyomaviridae,0,hard_negative,NC_040821,vertebrate
+1604873,Yak astrovirus,Astroviridae,0,hard_negative,KM822593,vertebrate
+479168,Porcine circovirus 2 S0255/210/03,Circoviridae,0,hard_negative,EU057188,vertebrate
+2911956,Bat associated cyclovirus 17,Circoviridae,0,hard_negative,NC_077166,vertebrate
+465447,American grass carp reovirus,Spinareoviridae,0,hard_negative,NC_010584;NC_010585;NC_010586;NC_010587;NC_010588;NC_010589;NC_010590;NC_010591;NC_010592;NC_010593;NC_010594,vertebrate
+11938,Rauscher murine leukemia virus,Retroviridae,0,hard_negative,U94692,vertebrate
+1548191,Bovine herpesvirus type 1.2 strain SM023,Orthoherpesviridae,0,hard_negative,KM258882,vertebrate
+1689785,Porcine pestivirus 1,Pestiviridae,0,hard_negative,NC_038964,vertebrate
+2811341,Ruloma virus,Paramyxoviridae,0,hard_negative,NC_076941,vertebrate
+2926920,Pheasant-associated gyrovirus,Anelloviridae,0,hard_negative,NC_117067,vertebrate
+1747359,Cervus elaphus papillomavirus 2,Papillomaviridae,0,hard_negative,NC_039042,vertebrate
+86385,Porcine circovirus type 2-D,Circoviridae,0,hard_negative,AF117753,vertebrate
+1239437,Avastrovirus 1,Astroviridae,0,hard_negative,Y15936,vertebrate
+694008,Pipistrellus bat coronavirus HKU5,Coronaviridae,0,hard_negative,NC_009020,vertebrate
+1543419,Torque teno Tadarida brasiliensis virus,Anelloviridae,0,hard_negative,NC_024908,vertebrate
+2202225,Hepacivirus P,Hepaciviridae,0,hard_negative,NC_040815,vertebrate
+11809,Moloney murine sarcoma virus,Retroviridae,0,hard_negative,NC_001502,vertebrate
+272636,Adeno-associated virus,Parvoviridae,0,hard_negative,NC_040671,vertebrate
+138184,Alcelaphine gammaherpesvirus 2,Orthoherpesviridae,0,hard_negative,NC_024382,vertebrate
+12288,Nodamura virus,Nodaviridae,0,hard_negative,NC_002690;NC_002691,invertebrate;vertebrate
+1964806,Coronavirus AcCoV-JC34,Coronaviridae,0,hard_negative,NC_034972,vertebrate
+2767010,Perkerra virus,Phenuiviridae,0,hard_negative,NC_078355;NC_078356;NC_078357,invertebrate;vertebrate
+944969,Cynomolgus macaque cytomegalovirus strain Ottawa,Orthoherpesviridae,0,hard_negative,NC_016154,vertebrate
+2116438,Wenling hagfish virus,Hantaviridae,0,hard_negative,NC_055174,vertebrate
+1548718,Parrot bornavirus 4,Bornaviridae,0,hard_negative,NC_030688,vertebrate
+936059,Tursiops truncatus papillomavirus 1,Papillomaviridae,0,hard_negative,NC_011109,vertebrate
+402584,Bovine viral diarrhea virus 3 Th/04_KhonKaen,Pestiviridae,0,hard_negative,NC_012812,vertebrate
+1562038,Norway rat hepacivirus 1,Hepaciviridae,0,hard_negative,NC_025672,vertebrate
+2877507,Longquan Niviventer coninga ledantevirus 1,Rhabdoviridae,0,hard_negative,NC_077130,vertebrate
+11144,Murine hepatitis virus strain JHM,Coronaviridae,0,hard_negative,AC_000192,vertebrate
+129953,Bovine mastadenovirus A,Adenoviridae,0,hard_negative,AC_000191,vertebrate
+424365,Bat coronavirus HKU5-3,Coronaviridae,0,hard_negative,EF065511,vertebrate
+1073950,California sea lion adeno-associated virus 1,Parvoviridae,0,hard_negative,NC_038539,vertebrate
+1678146,Chirohepevirus eptesici,Hepeviridae,0,hard_negative,NC_018382,vertebrate
+1546178,Southwest baboon virus 1,Arteriviridae,0,hard_negative,NC_025113,vertebrate
+35265,Porcine adenovirus 3,Adenoviridae,0,hard_negative,AC_000189;NC_044935,vertebrate
+1574628,simian adenovirus 52,Adenoviridae,0,hard_negative,KM591902,vertebrate
+2928979,Wenzhou Myotis davidii paramyxovirus 1,Paramyxoviridae,0,hard_negative,NC_117099,vertebrate
+1208310,Porcine partetravirus,Parvoviridae,0,hard_negative,NC_022104,vertebrate
+1843753,Bovine faeces associated smacovirus 5,Smacoviridae,0,hard_negative,NC_030125,vertebrate
+3052330,Mammarenavirus wenzhouense,Arenaviridae,0,hard_negative,NC_026018;NC_026019,vertebrate
+1861840,Feline anellovirus,Anelloviridae,0,hard_negative,NC_076153,vertebrate
+2773314,red squirrel adenovirus 1,Adenoviridae,0,hard_negative,NC_035207,vertebrate
+463718,Murine norovirus GV/CR1/2005/USA,Caliciviridae,0,hard_negative,EU004672,vertebrate
+3052229,Orthohepacivirus glareoli,Hepaciviridae,0,hard_negative,NC_038429,vertebrate
+1131483,Eidolon helvum (bat) parvovirus,Parvoviridae,0,hard_negative,NC_016744,vertebrate
+1608532,Anubis baboon polyomavirus,Polyomaviridae,0,hard_negative,KJ577598,vertebrate
+2560316,avian paramyxovirus 6,Paramyxoviridae,0,hard_negative,NC_039194,vertebrate
+1400425,Bowe virus,Hantaviridae,0,hard_negative,NC_034405;NC_034406;NC_034407,vertebrate
+59509,Lumpy skin disease virus,Poxviridae,0,hard_negative,AF325528,vertebrate
+188938,Pronghorn antelope pestivirus,Pestiviridae,0,hard_negative,NC_024018,vertebrate
+1579460,Parapoxvirus red deer/HL953,Poxviridae,0,hard_negative,NC_025963,vertebrate
+1038068,PreXMRV-1,Retroviridae,0,hard_negative,NC_007815,vertebrate
+1329649,Bat bocavirus,Parvoviridae,0,hard_negative,NC_029300,vertebrate
+2202565,Genomoviridae sp.,Genomoviridae,0,hard_negative,NC_075288;NC_075305;NC_075306;NC_076296;NC_076297;NC_076298;NC_076299;NC_076300;NC_076301;NC_076302;NC_076303;NC_076304,other;vertebrate
+3052319,Mammarenavirus merinoense,Arenaviridae,0,hard_negative,NC_023763;NC_023764,vertebrate
+3070923,Kwanza virus,Arenaviridae,0,hard_negative,NC_078697;NC_078698,vertebrate
+10546,Bovine adenovirus 1,Adenoviridae,0,hard_negative,NC_044934,vertebrate
+344971,Mouse parvovirus 2,Parvoviridae,0,hard_negative,DQ196319,vertebrate
+380436,Kolongo virus,Rhabdoviridae,0,hard_negative,NC_076935,vertebrate
+2171381,Murine bocavirus,Parvoviridae,0,hard_negative,NC_055487,vertebrate
+3052609,Pegivirus neotomae,Hepaciviridae,0,hard_negative,KC815311,vertebrate
+2748201,Acara virus,Peribunyaviridae,0,hard_negative,NC_078977;NC_078978;NC_078979,vertebrate
+1236400,Pan troglodytes troglodytes polyomavirus 1,Polyomaviridae,0,hard_negative,NC_027532,vertebrate
+2848418,Rio Claro virus,Phenuiviridae,0,hard_negative,NC_078053;NC_078054;NC_078055,vertebrate
+1027248,Bovine astrovirus B76/HK,Astroviridae,0,hard_negative,NC_023629,vertebrate
+1885248,Variegated squirrel bornavirus 1,Bornaviridae,0,hard_negative,NC_030701,vertebrate
+1667587,Papio ursinus cytomegalovirus,Orthoherpesviridae,0,hard_negative,NC_027016,vertebrate
+2039267,Eidolon helvum adenovirus,Adenoviridae,0,hard_negative,NC_075453,vertebrate
+3342934,bajarodino virus 44,Inoviridae,0,hard_negative,PQ006153,other;vertebrate
+1138484,Torque teno felis virus-Fc-TTV2,Anelloviridae,0,hard_negative,NC_076124,vertebrate
+1398177,Andrias davidianus ranavirus,Iridoviridae,0,hard_negative,KC865735,vertebrate
+1307803,Equine pegivirus 1,Hepaciviridae,0,hard_negative,NC_020902,vertebrate
+1980456,Orthohantavirus andesense,Hantaviridae,0,hard_negative,NC_003466;NC_003467;NC_003468,vertebrate
+380178,Rana grylio virus,Iridoviridae,0,hard_negative,JQ654586,vertebrate
+1160949,Norovirus cat/GIV.2/CU081210E/USA/2010,Caliciviridae,0,hard_negative,JF781268,vertebrate
+2602440,Hayes Yard virus,Rhabdoviridae,0,hard_negative,NC_076261,vertebrate
+1714622,Borna disease virus 2,Bornaviridae,0,hard_negative,NC_030692,vertebrate
+2748233,Timboteua virus,Peribunyaviridae,0,hard_negative,NC_078891;NC_078892;NC_078893,vertebrate
+723802,Simian retrovirus 4,Retroviridae,0,hard_negative,NC_014474,vertebrate
+11657,Bovine immunodeficiency virus,Retroviridae,0,hard_negative,NC_001413,vertebrate
+1980631,Bipolaris maydis partitivirus 1,Partitiviridae,0,easy_negative,NC_034514;NC_034524,fungus
+1833824,Maize yellow dwarf virus-RMV2,Solemoviridae,0,easy_negative,NC_029990,plant
+2590571,Persimmon polerovirus,Solemoviridae,0,easy_negative,NC_115668,other
+312008,Citrus sudden death-associated virus,Tymoviridae,0,easy_negative,NC_006950,plant
+2169727,Dioscorea bacilliform RT virus 1,Caulimoviridae,0,easy_negative,NC_038986,plant
+67761,Cowpea mild mottle virus,Betaflexiviridae,0,easy_negative,NC_014730,plant
+33765,Tobacco vein banding mosaic virus,Potyviridae,0,easy_negative,NC_009994,plant
+70823,Dulcamara mottle virus,Tymoviridae,0,easy_negative,NC_007609,plant
+2703488,Hadaka virus 1,Hadakaviridae,0,easy_negative,NC_078568;NC_078569;NC_078570;NC_078571;NC_078572;NC_078573;NC_078574;NC_078575;NC_078576;NC_078577;NC_078578,fungus
+1758878,Tongilchon virus 1,Rhabdoviridae,0,easy_negative,NC_028484,invertebrate
+1972568,Vesiculovirus jurona,Rhabdoviridae,0,easy_negative,NC_039206,invertebrate
+2846448,Tico virus,Phenuiviridae,0,easy_negative,NC_078083;NC_078084;NC_078085,invertebrate
+1685742,Lake Sarah-associated circular virus-16,Draupnirviridae,0,easy_negative,NC_029596;NC_138389,other
+2686504,Plasmopara viticola lesion associated ourmia-like virus 35,Botourmiaviridae,0,easy_negative,NC_076765,other
+1685784,Lake Sarah-associated circular virus-7,Adamaviridae,0,easy_negative,NC_029584,other
+871521,Sida golden mosaic Florida virus-Malvastrum,Geminiviridae,0,easy_negative,NC_014446;NC_014447,plant
+371463,Siegesbeckia yellow vein virus-[GD13],Geminiviridae,0,easy_negative,AM183224,plant
+2108200,Nephila clavipes virus 3,Virgaviridae,0,easy_negative,NC_040613,invertebrate
+1945738,Agaricus bisporus endornavirus 1,Endornaviridae,0,easy_negative,NC_055468,fungus
+2056547,Yado-kari virus 4,Yadokariviridae,0,easy_negative,NC_076600,fungus
+876170,Chilli leaf curl virus-[Bhavanisagar:India:2010],Geminiviridae,0,easy_negative,NC_055130,plant
+12302,Brome mosaic virus,Bromoviridae,0,easy_negative,NC_002026;NC_002027;NC_002028,plant
+101281,Tuberose mild mosaic virus,Potyviridae,0,easy_negative,ON116187,plant
+2582945,Capybara genomovirus 6,Genomoviridae,0,easy_negative,NC_076363,other
+1963260,Sunflower ring blotch virus,Potyviridae,0,easy_negative,NC_034208,plant
+2593979,Allium polerovirus A,Solemoviridae,0,easy_negative,NC_115690,other
+1923453,Shahe qinvirus-like virus 1,Qinviridae,0,easy_negative,NC_033287;NC_033288,other
+2951259,Calfel virus LSF31_cyc420,Circoviridae,0,easy_negative,NC_077207,other
+1922652,Beihai rhabdo-like virus 2,Artoviridae,0,easy_negative,NC_032558,other
+222445,Bean golden yellow mosaic virus-[Dominican Republic],Geminiviridae,0,easy_negative,NC_038790;NC_038791,plant
+2304034,Colletotrichum fructicola chrysovirus 1,Chrysoviridae,0,easy_negative,NC_040485;NC_040486;NC_040487;NC_040488;NC_040489;NC_040490;NC_040491,fungus
+497136,Chaetoceros tenuissimus RNA virus 01,Marnaviridae,0,easy_negative,NC_038321,other
+1408895,Dill cryptic virus 1,Partitiviridae,0,easy_negative,NC_022614;NC_022615,plant
+2304514,Culex circovirus-like virus,Circoviridae,0,easy_negative,NC_040576;NC_040833,other
+1742596,Pavonia yellow mosaic virus,Geminiviridae,0,easy_negative,NC_029105;NC_037611,plant
+1269028,Acanthamoeba polyphaga moumouvirus,Mimiviridae,0,easy_negative,NC_020104,other
+2293720,Mashua virus Y,Potyviridae,0,easy_negative,NC_055496,plant
+503396,Tomato yellow leaf curl virus-Israel [Japan:Tosa:2005],Geminiviridae,0,easy_negative,AB192965,plant
+188333,Begomovirus agerati,Geminiviridae,0,easy_negative,NC_003434,plant
+2660760,Emaravirus kiwii,Fimoviridae,0,easy_negative,NC_055646;NC_055647;NC_055648;NC_055649;NC_055650;NC_055651,plant
+31770,Shallot virus X,Alphaflexiviridae,0,easy_negative,NC_003795,plant
+89471,Melon yellow spot virus,Tospoviridae,0,easy_negative,NC_008300;NC_008306;NC_008307,plant
+1840528,Sclerotinia sclerotiorum mycoreovirus 4,Spinareoviridae,0,easy_negative,NC_030152;NC_030153;NC_030154;NC_030155;NC_030156;NC_030157;NC_030158;NC_030159;NC_030160;NC_030161;NC_030162;NC_030163,fungus
+2664940,Ocimum golden mosaic virus,Geminiviridae,0,easy_negative,NC_055591;NC_060092,plant
+3431157,Ninurtavirus waseris,Kanorauviridae,0,easy_negative,NC_096645,other
+1527523,Macrophomina phaseolina tobamo-like virus,Tobaliviridae,0,easy_negative,NC_025674,fungus
+1367203,Hemileuca sp. nucleopolyhedrovirus,Baculoviridae,0,easy_negative,NC_021923,invertebrate
+81877,Grapevine berry inner necrosis virus,Betaflexiviridae,0,easy_negative,NC_015220,plant
+2582944,Capybara genomovirus 5,Genomoviridae,0,easy_negative,NC_076362,other
+2364201,Blechomonas wendygibsoni narnavirus 1,Narnaviridae,0,easy_negative,NC_040641,other
+2054920,Chequa iflavirus,Iflaviridae,0,easy_negative,NC_036389,invertebrate
+557419,Dweet mottle virus,Betaflexiviridae,0,easy_negative,FJ009367,plant
+10454,Spodoptera exigua multiple nucleopolyhedrovirus,Baculoviridae,0,easy_negative,NC_002169;NC_076246,invertebrate
+1618254,Avon-Heathcote Estuary associated circular virus 3,Kanorauviridae,0,easy_negative,NC_026625;NC_138336,other
+426786,Frijoles virus,Phenuiviridae,0,easy_negative,NC_086346;NC_086347;NC_086348,invertebrate
+3052128,Circovirus pichong,Circoviridae,0,easy_negative,NC_055123,invertebrate
+596957,Yam chlorotic necrotic mosaic virus,Potyviridae,0,easy_negative,NC_038561,plant
+1608088,Tacheng Tick Virus 6,Lispiviridae,0,easy_negative,NC_031270,other
+2847850,Mos8Chu0 chuvirus,Chuviridae,0,easy_negative,NC_076158,invertebrate
+426791,Soldado virus,Nairoviridae,0,easy_negative,NC_078167;NC_078168;NC_078169,invertebrate
+1272945,Kwatta virus,Rhabdoviridae,0,easy_negative,NC_055456,invertebrate
+2509395,Botrylloides leachii nidovirus,Medioniviridae,0,easy_negative,NC_055538,invertebrate
+2741672,Grapevine line pattern virus,Bromoviridae,0,easy_negative,NC_078670;NC_078671;NC_078672,plant
+264076,Horseradish latent virus,Caulimoviridae,0,easy_negative,NC_018858,plant
+3430573,Macochavirus kuci,Pecoviridae,0,easy_negative,NC_131356,other
+431317,Triticum mosaic virus,Potyviridae,0,easy_negative,NC_012799,plant
+2814367,Grapevine-associated mononega-like virus 3,Mymonaviridae,0,easy_negative,NC_077107,plant
+245101,Cryphonectria hypovirus 4,Parahypoviridae,0,easy_negative,NC_006431,fungus
+2509616,Homarus gammarus nudivirus,Nudiviridae,0,easy_negative,NC_055571,invertebrate
+157777,Pea streak virus,Betaflexiviridae,0,easy_negative,NC_027527,plant
+425010,Botryotinia fuckeliana partitivirus 1,Partitiviridae,0,easy_negative,NC_010349;NC_010350;NC_010351,fungus
+2970074,Guiyang fiers-like virus 5,Fiersviridae,0,easy_negative,NC_139125,plant
+1816487,Cronartium ribicola mitovirus 4,Mitoviridae,0,easy_negative,NC_030397,fungus
+1462682,Luffa aphid-borne yellows virus,Solemoviridae,0,easy_negative,NC_027703,plant
+2586645,Euonymus yellow mottle associated virus,Alphaflexiviridae,0,easy_negative,NC_055574,plant
+2152567,Dragonfly associated cyclovirus,Circoviridae,0,easy_negative,NC_040826,invertebrate
+37138,Galleria mellonella densovirus,Parvoviridae,0,easy_negative,NC_004286,invertebrate
+2686509,Plasmopara viticola lesion associated ourmia-like virus 4,Botourmiaviridae,0,easy_negative,NC_076739,other
+12162,Citrus tristeza virus,Closteroviridae,0,easy_negative,NC_001661,plant
+2584398,Plant associated genomovirus 4,Genomoviridae,0,easy_negative,NC_076272,plant

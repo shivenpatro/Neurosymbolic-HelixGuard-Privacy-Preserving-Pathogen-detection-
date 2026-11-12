@@ -1,0 +1,43 @@
+{
+  "bacterial_release_vs_backup": {
+    "files_checked": 17,
+    "mismatches": []
+  },
+  "virus": {
+    "manifest_rows": 400,
+    "kinds": {
+      "human": 160,
+      "hard_negative": 160,
+      "easy_negative": 80
+    },
+    "families": 80,
+    "files_present": 400,
+    "usable_ge_6000_clean_bases": 286,
+    "below_threshold_or_missing": 114,
+    "clean_bases_min_median_max": [
+      1219,
+      8908,
+      1021348
+    ],
+    "largest_family_share": 0.0425,
+    "positive_families": 33,
+    "families_with_both_classes": 27
+  },
+  "fungi": {
+    "manifest_rows": 53,
+    "present": 52,
+    "missing": [
+      "Pichia kudriavzeveii"
+    ],
+    "positives_present": 24,
+    "negatives_present": 28,
+    "genera": 42,
+    "genera_with_both_classes": [
+      "Aspergillus",
+      "Fusarium"
+    ],
+    "total_fasta_megabytes": 1713.5
+  },
+  "scripts_compile": true,
+  "encoder_present": true
+}

@@ -1,0 +1,13 @@
+{
+  "status": "EXPLORATORY_NOT_FOR_APP",
+  "domain": "virus",
+  "encoder": "frozen DNABERT-S (no LoRA adapter)",
+  "min_clean_bases": 2000,
+  "encoder_revision": "00e47f96cdea35e4b6f5df89e5419cbe47d490c6",
+  "head": "class-balanced ridge linear classifier, lambda=1.0, scores >= 0 are positive",
+  "head_sha256": "d041ba912afe82c7975caa8c6c48468302edfe4f778b23246d78380accd3923a",
+  "genomes": 384,
+  "seed": 20261112,
+  "created_utc": "2026-11-11T22:54:05Z",
+  "note": "Not integrated in the application, router or any release. Metrics are cross-validated estimates on a small weak-label set."
+}
