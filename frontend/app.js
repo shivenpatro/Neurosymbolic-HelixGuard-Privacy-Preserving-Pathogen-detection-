@@ -90,29 +90,21 @@
 
   // ---------- navigation ----------
   function setupNavigation() {
-    const labels = { screen: "Bacteria", virus: "Viruses", fungi: "Fungi", how: "How it works", results: "Bacterial model results" };
+    const labels = { screen: "Bacterial screening", virus: "Viral pilot", fungi: "Fungal pilot", how: "System design", results: "Bacterial results" };
     const pages = Array.from(document.querySelectorAll(".page"));
     const links = Array.from(document.querySelectorAll("[data-route]"));
-    const sidebar = byId("sidebar");
-    const menuButton = byId("menu-button");
     let current = "";
 
-    const toggleMenu = open => {
-      sidebar.classList.toggle("is-open", open);
-      menuButton.setAttribute("aria-expanded", String(open));
-      menuButton.setAttribute("aria-label", open ? "Close navigation" : "Open navigation");
-    };
     const render = focusHeading => {
       const requested = window.location.hash.slice(1);
+      if (requested === "main-content" && current) return;
       const route = Object.hasOwn(labels, requested) ? requested : "screen";
       pages.forEach(page => { page.hidden = page.id !== route; });
       links.forEach(link => {
         if (link.dataset.route === route) link.setAttribute("aria-current", "page");
         else link.removeAttribute("aria-current");
       });
-      setText("current-page", labels[route]);
       document.title = `${labels[route]} · HelixGuard`;
-      toggleMenu(false);
       if (current !== route) {
         window.scrollTo({ top: 0, behavior: "auto" });
         if (focusHeading) byId(`${route}-title`).focus({ preventScroll: true });
@@ -120,19 +112,6 @@
       }
       current = route;
     };
-    menuButton.addEventListener("click", () => toggleMenu(menuButton.getAttribute("aria-expanded") !== "true"));
-    links.forEach(link => link.addEventListener("click", () => {
-      if (link.dataset.route === current && menuButton.getAttribute("aria-expanded") === "true") {
-        toggleMenu(false);
-        byId(`${current}-title`).focus();
-      }
-    }));
-    document.addEventListener("keydown", event => {
-      if (event.key === "Escape" && menuButton.getAttribute("aria-expanded") === "true") {
-        toggleMenu(false);
-        menuButton.focus();
-      }
-    });
     window.addEventListener("hashchange", () => render(true));
     render(false);
   }
@@ -143,20 +122,20 @@
       const response = await fetch("/api/health", { method: "GET", headers: { Accept: "application/json" }, cache: "no-store" });
       const body = await response.json();
       const ok = response.ok && body.status === "OK";
-      setText("service-status", ok ? "ONLINE · LOCAL ONLY" : "UNAVAILABLE");
-      byId("service-dot").className = `dot ${ok ? "teal" : "amber"}`;
-    } catch (error) {
-      setText("service-status", "UNAVAILABLE");
-      byId("service-dot").className = "dot amber";
+      setText("service-status", ok ? "Local service online" : "Service unavailable");
+      byId("service-dot").className = `dot ${ok ? "online" : "offline"}`;
+    } catch {
+      setText("service-status", "Service unavailable");
+      byId("service-dot").className = "dot offline";
     }
   }
 
   // ---------- screening ----------
   const VERDICT_LABEL = {
-    PATHOGEN_CAPACITY_LIKELY: "LIKELY", PATHOGEN_CAPACITY_UNLIKELY: "UNLIKELY",
-    PATHOGEN_CAPACITY_UNCERTAIN: "UNCERTAIN", NO_RESULT_INPUT_NOT_SUPPORTED: "NO RESULT"
+    PATHOGEN_CAPACITY_LIKELY: "Likely", PATHOGEN_CAPACITY_UNLIKELY: "Unlikely",
+    PATHOGEN_CAPACITY_UNCERTAIN: "Uncertain", NO_RESULT_INPUT_NOT_SUPPORTED: "No result"
   };
-  const TIER_CLASS = { HIGH: "teal-chip", MEDIUM: "neutral", LOW: "amber-chip" };
+  const TIER_CLASS = { HIGH: "blue-chip", MEDIUM: "neutral", LOW: "amber-chip" };
   // Neither channel overrides the other: the lean above is never changed by the evidence; only this review outcome is.
   const DISPOSITION_LABEL = {
     EVIDENCE_ALIGNED_RESEARCH_SCREEN_REVIEW: "Positive lean, evidence complete",
@@ -185,7 +164,7 @@
     const noResult = report.verdict === "NO_RESULT_INPUT_NOT_SUPPORTED";
     const verdictNode = byId("verdict");
     verdictNode.dataset.verdict = report.verdict;
-    setText("verdict", `Pathogen capacity: ${VERDICT_LABEL[report.verdict] || "NO RESULT"}`);
+    setText("verdict", noResult ? "No result" : `Pathogen capacity: ${VERDICT_LABEL[report.verdict] || "No result"}`);
     const guardNode = byId("guard-message");
     const warningNode = byId("familiarity-warning");
     const tier = byId("tier");
@@ -195,16 +174,16 @@
 
     if (noResult) {
       setText("probability", "No score was computed.");
-      tier.textContent = "NO RESULT";
+      tier.textContent = "No score";
       tier.className = "chip amber-chip";
-      setText("tier-reason", "NO RESULT is never a negative result.");
+      setText("tier-reason", "The assembly did not pass the input checks.");
       guardNode.textContent = `Input not supported: ${report.input_guard.reason}.`;
       factList("model-facts", [["Model", "not run"], ["Input check", report.input_guard.status]]);
       factList("privacy-facts", [["Encrypted scoring", "not run"]]);
     } else {
       const { model, uncertainty, familiarity, ckks, confidence } = report;
       setText("probability", `Calibrated probability ${fixed(model.calibrated_probability, 3)} · operating threshold ${fixed(model.operating_threshold, 2)}`);
-      tier.textContent = `CONFIDENCE ${confidence.tier} · EXPLORATORY`;
+      tier.textContent = `${confidence.tier.toLowerCase()} · Exploratory confidence`;
       tier.className = `chip ${TIER_CLASS[confidence.tier] || "neutral"}`;
       setText("tier-reason", confidence.reason);
       setText("familiarity-band", familiarity.band.replace("_", " "));
@@ -247,13 +226,49 @@
     byId("result").hidden = false;
   }
 
+  function setupFileDrop() {
+    const target = byId("fasta-drop");
+    const input = byId("fasta");
+    const progress = byId("progress");
+    input.addEventListener("change", () => {
+      const file = input.files[0];
+      target.classList.toggle("has-file", Boolean(file));
+      setText("fasta-name", file?.name || "Choose a FASTA file");
+      setText("fasta-hint", file ? `${new Intl.NumberFormat().format(file.size)} bytes · ready for input checks` : "Browse or drop an assembled genome here.");
+      progress.dataset.state = "ready";
+      progress.textContent = "Ready for a local analysis.";
+    });
+    target.addEventListener("dragover", event => {
+      event.preventDefault();
+      if (!input.disabled) target.classList.add("is-dragging");
+    });
+    target.addEventListener("dragleave", event => {
+      if (!target.contains(event.relatedTarget)) target.classList.remove("is-dragging");
+    });
+    target.addEventListener("drop", event => {
+      event.preventDefault();
+      target.classList.remove("is-dragging");
+      if (input.disabled || !event.dataTransfer.files.length) return;
+      if (event.dataTransfer.files.length !== 1) {
+        progress.dataset.state = "error";
+        progress.textContent = "Choose one FASTA file for each analysis.";
+        return;
+      }
+      input.files = event.dataTransfer.files;
+      input.dispatchEvent(new Event("change", { bubbles: true }));
+    });
+  }
+
   function setupForm() {
     byId("screen-form").addEventListener("submit", async event => {
       event.preventDefault();
       const progress = byId("progress");
       const submit = byId("submit");
+      const fasta = byId("fasta");
       submit.disabled = true;
+      fasta.disabled = true;
       byId("result").hidden = true;
+      progress.dataset.state = "pending";
       progress.textContent = "Reading the FASTA file…";
       try {
         const payload = {
@@ -261,7 +276,7 @@
           record_id: byId("record-id").value.trim(),
           domain: "bacteria", molecule_type: "DNA",
           host_context: byId("host-context").value.trim(),
-          fasta_text: await readText(byId("fasta"))
+          fasta_text: await readText(fasta)
         };
         const accession = byId("accession").value.trim();
         const taxonName = byId("taxon-name").value.trim();
@@ -284,18 +299,22 @@
         const report = await response.json();
         if (!response.ok) throw new Error(report.message || "Analysis failed");
         renderReport(report);
-        byId("result").scrollIntoView({ behavior: "smooth", block: "start" });
-        progress.textContent = "Complete · research screening, expert review advised";
+        if (!byId("screen").hidden) byId("report-title").focus();
+        progress.dataset.state = "ready";
+        progress.textContent = "Report ready for expert review.";
       } catch (error) {
+        progress.dataset.state = "error";
         progress.textContent = `Analysis stopped: ${error.message}`;
       } finally {
         submit.disabled = false;
+        fasta.disabled = false;
       }
     });
   }
 
   setupPilotViews();
   setupNavigation();
+  setupFileDrop();
   setupForm();
   checkHealth();
 })();

@@ -4,7 +4,6 @@ from __future__ import annotations
 
 import argparse
 import json
-import mimetypes
 import re
 import sys
 import threading
@@ -21,6 +20,15 @@ STATIC_FILES = {
     "/index.html": FRONTEND / "index.html",
     "/styles.css": FRONTEND / "styles.css",
     "/app.js": FRONTEND / "app.js",
+    "/art/dna-cyanotype.webp": FRONTEND / "art" / "dna-cyanotype.webp",
+    "/art/viral-cyanotype.webp": FRONTEND / "art" / "viral-cyanotype.webp",
+    "/art/fungal-cyanotype.webp": FRONTEND / "art" / "fungal-cyanotype.webp",
+}
+STATIC_MEDIA_TYPES = {
+    ".html": "text/html; charset=utf-8",
+    ".css": "text/css; charset=utf-8",
+    ".js": "text/javascript; charset=utf-8",
+    ".webp": "image/webp",
 }
 API_METHODS = {
     "/api/health": "health",
@@ -221,8 +229,7 @@ class ReadOnlyHandler(BaseHTTPRequestHandler):
                 path = STATIC_FILES[decoded].resolve()
                 path.relative_to(FRONTEND.resolve())
                 payload = path.read_bytes()
-                media_type = mimetypes.guess_type(path.name)[0] or "application/octet-stream"
-                self._bytes(HTTPStatus.OK, payload, f"{media_type}; charset=utf-8")
+                self._bytes(HTTPStatus.OK, payload, STATIC_MEDIA_TYPES[path.suffix])
                 return
             self._error(HTTPStatus.NOT_FOUND, "NOT_FOUND", "The requested route is not allowlisted")
         except KeyError:

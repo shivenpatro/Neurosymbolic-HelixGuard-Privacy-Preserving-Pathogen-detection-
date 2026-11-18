@@ -255,6 +255,12 @@ class ApplicationTests(unittest.TestCase):
             status, _, body = running.request("GET", "/")
             self.assertEqual(status, 200)
             self.assertIn(b"HelixGuard", body)
+            for name in ("dna", "viral", "fungal"):
+                status, headers, image = running.request("GET", f"/art/{name}-cyanotype.webp")
+                self.assertEqual(status, 200)
+                self.assertEqual(headers["content-type"], "image/webp")
+                self.assertEqual(image[8:12], b"WEBP")
+            self.assertEqual(running.request("GET", "/art/unlisted.webp")[0], 404)
             status, headers, body = running.request("GET", "/documents/threat-model")
             self.assertEqual(status, 200)
             self.assertTrue(headers["content-type"].startswith("text/markdown"))

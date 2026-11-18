@@ -18,6 +18,12 @@ assert.equal(new Set(ids).size, ids.length, "HTML IDs must be unique");
 
 assert.match(html, /href="\.\/styles\.css"/, "Local stylesheet reference is missing");
 assert.match(html, /src="\.\/app\.js"/, "Local script reference is missing");
+for (const study of ["dna", "viral", "fungal"]) {
+  const asset = `art/${study}-cyanotype.webp`;
+  assert.ok(html.includes(`src="/${asset}"`), `${study} illustration is missing from the study page`);
+  const file = await readFile(join(root, asset));
+  assert.equal(file.subarray(8, 12).toString("ascii"), "WEBP", `${asset} must be a WebP image`);
+}
 assert.equal((styles.match(/\{/g) ?? []).length, (styles.match(/\}/g) ?? []).length, "CSS braces are unbalanced");
 assert.doesNotMatch(`${html}\n${styles}\n${script}`, /https?:\/\//i, "External URLs are not permitted in frontend assets");
 
@@ -52,13 +58,13 @@ for (const id of ["screen-form", "fasta", "record-id", "host-context", "submit",
 }
 assert.ok(html.indexOf('id="verdict"') < html.indexOf('id="model-facts"'), "headline must precede the detail panels");
 assert.match(html, /Research screening, not a diagnosis; expert review advised\./, "disclaimer ribbon is missing");
-assert.match(html, /NOT A DIAGNOSTIC TOOL/, "research-use banner is missing");
+assert.match(html, /Research prototype.*Expert review required/, "research-use guidance is missing");
 assert.match(script, /NO_RESULT_INPUT_NOT_SUPPORTED/, "unsupported-input handling is missing");
 assert.match(script, /familiarity\.band === "UNFAMILIAR"/, "unfamiliar-genome warning is missing");
 assert.match(script, /familiarity\.band === "DISTANT"/, "distant-genome warning is missing");
-assert.match(script, /EXPLORATORY/, "exploratory tier label is missing");
-assert.match(html, /<tr><td>AUROC<\/td><td>0\.713<\/td><td>0\.792<\/td><td><strong>0\.814<\/strong>/, "holdout AUROC row changed");
-assert.match(html, /v1 REMAINS DEFAULT/, "promotion outcome must be shown");
+assert.match(script, /Exploratory confidence/, "exploratory tier label is missing");
+assert.match(html, /<tr><th scope="row">AUROC<\/th><td>0\.713<\/td><td>0\.792<\/td><td><strong>0\.814<\/strong>/, "holdout AUROC row changed");
+assert.match(html, /v1 remains the CLI default/, "promotion outcome must be shown");
 assert.doesNotMatch(`${html}\n${script}`, /\bdiagnos(?:is|e|tic) (?:positive|confirmed)|confirmed pathogen/i, "Diagnostic claims are not permitted");
 
 console.log(`Unique HTML IDs: ${ids.length}`);
