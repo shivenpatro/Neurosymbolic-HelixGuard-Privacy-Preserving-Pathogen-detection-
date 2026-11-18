@@ -157,6 +157,9 @@ h1 em { color: var(--blue); font-weight: inherit; }
 .secondary:hover { background: var(--blue-pale); }
 .form-status { flex: 1 1 180px; color: var(--muted); font-size: .79rem; overflow-wrap: anywhere; }
 .form-status[data-state=error] { color: #8c382e; }
+.qc-status { margin-top: 10px; }
+.qc-facts { margin-block: 14px; }
+.sequence-workbench { margin-bottom: 36px; }
 .screening-link { color: var(--blue); font-size: .79rem; font-weight: 650; text-underline-offset: 3px; }
 
 .boundary { border-top: 3px solid var(--blue); background: var(--inset); padding: 20px clamp(16px, 2vw, 26px) 23px; }

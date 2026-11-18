@@ -1,6 +1,6 @@
 "use strict";
 
-// Same-origin research console for bacterial screening and saved pilot results.
+// Research console with local bacterial screening and browser-only FASTA checks.
 (() => {
   const byId = id => document.getElementById(id);
   const setText = (id, value) => { byId(id).textContent = String(value); };
@@ -201,20 +201,7 @@
     byId("result").hidden = false;
   }
 
-  function setupFileDrop() {
-    const target = byId("fasta-drop");
-    const input = byId("fasta");
-    const progress = byId("progress");
-    input.addEventListener("change", () => {
-      const file = input.files[0];
-      target.classList.toggle("has-file", Boolean(file));
-      setText("fasta-name", file?.name || "Choose a FASTA file");
-      setText("fasta-hint", file ? `${new Intl.NumberFormat().format(file.size)} bytes · ready for input checks` : "Browse or drop an assembled genome here.");
-      if (screeningAvailable) {
-        progress.dataset.state = "ready";
-        progress.textContent = "Ready for a local analysis.";
-      }
-    });
+  function bindFileDrop(target, input, progress) {
     target.addEventListener("dragover", event => {
       event.preventDefault();
       if (!input.disabled) target.classList.add("is-dragging");
@@ -234,6 +221,168 @@
       input.files = event.dataTransfer.files;
       input.dispatchEvent(new Event("change", { bubbles: true }));
     });
+  }
+
+  function setupFileDrop() {
+    const target = byId("fasta-drop");
+    const input = byId("fasta");
+    const progress = byId("progress");
+    input.addEventListener("change", () => {
+      const file = input.files[0];
+      target.classList.toggle("has-file", Boolean(file));
+      setText("fasta-name", file?.name || "Choose a FASTA file");
+      setText("fasta-hint", file ? `${new Intl.NumberFormat().format(file.size)} bytes · ready for input checks` : "Browse or drop an assembled genome here.");
+      if (screeningAvailable) {
+        progress.dataset.state = "ready";
+        progress.textContent = "Ready for a local analysis.";
+      }
+    });
+    bindFileDrop(target, input, progress);
+  }
+
+  const QUALITY_FILE_LIMIT = 64 * 1024 * 1024;
+  const QUALITY_DEMO_FASTA = ">synthetic_example_1\nACGTACGTACGTACGTACGTACGTACGTACGTNNACGTACGT\n>synthetic_example_2\nTGCAATGCTGCAATGCTGCAATGCNN\n";
+  const displayCount = new Intl.NumberFormat();
+
+  function summarizeFasta(text) {
+    const summary = { records: 0, nucleotides: 0, shortest_record: null, longest_record: 0, ambiguous_bases: 0 };
+    let length = null;
+
+    const finishRecord = () => {
+      if (length === null) return;
+      if (length === 0) throw new Error(`Record ${summary.records} has no sequence.`);
+      summary.shortest_record = Math.min(summary.shortest_record ?? length, length);
+      summary.longest_record = Math.max(summary.longest_record, length);
+      summary.nucleotides += length;
+    };
+
+    for (const [raw] of text.matchAll(/[^\r\n]+/g)) {
+      const line = raw.trim();
+      if (!line) continue;
+      if (line.startsWith(">")) {
+        finishRecord();
+        if (!line.slice(1).trim()) throw new Error("Each FASTA record needs a header after >.");
+        summary.records += 1;
+        length = 0;
+        continue;
+      }
+      if (length === null) throw new Error("The first FASTA record must start with a > header.");
+      const bases = line.replace(/[ \t]/g, "");
+      if (!/^[ACGTURYSWKMBDHVN]+$/i.test(bases)) {
+        throw new Error(`Record ${summary.records} contains a character outside the nucleotide FASTA alphabet.`);
+      }
+      length += bases.length;
+      summary.ambiguous_bases += bases.replace(/[ACGTU]/gi, "").length;
+    }
+    finishRecord();
+    if (!summary.records) throw new Error("The file contains no FASTA records.");
+    return summary;
+  }
+
+  function qualityFacts(summary) {
+    const count = value => displayCount.format(value);
+    const ambiguousPercent = fixed(100 * summary.ambiguous_bases / summary.nucleotides, 2);
+    return [
+      ["Sequence records", count(summary.records)],
+      ["Total nucleotides", count(summary.nucleotides)],
+      ["Shortest record", `${count(summary.shortest_record)} nt`],
+      ["Longest record", `${count(summary.longest_record)} nt`],
+      ["Ambiguous bases", `${count(summary.ambiguous_bases)} (${ambiguousPercent}%)`]
+    ];
+  }
+
+  function downloadQualityReport(report, format) {
+    const markdown = ["# Sequence quality report", "", "FASTA validation passed.", "",
+      `Workspace: ${report.workspace}`,
+      `Input: ${report.input.source === "synthetic_demo" ? "Synthetic demo" : "Local FASTA file"}`,
+      "", ...qualityFacts(report.summary).map(([label, value]) => `- ${label}: ${value}`), ""].join("\n");
+    const data = format === "json" ? `${JSON.stringify(report, null, 2)}\n` : markdown;
+    const mediaType = format === "json" ? "application/json" : "text/markdown;charset=utf-8";
+    const url = URL.createObjectURL(new Blob([data], { type: mediaType }));
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = `${report.workspace}-sequence-quality.${format}`;
+    document.body.append(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  }
+
+  function setupSequenceChecks() {
+    const template = byId("sequence-check-template");
+    for (const view of document.querySelectorAll("[data-sequence-check]")) {
+      const page = view.closest(".page");
+      const workspace = page.id;
+      view.append(template.content.cloneNode(true));
+      const get = key => view.querySelector(`[data-qc-${key}]`);
+      const form = get("form");
+      const input = get("input");
+      const drop = get("drop");
+      const demo = get("demo");
+      const submit = get("submit");
+      const status = get("status");
+      const output = get("report");
+      let selectedFile;
+      let source;
+      let report;
+
+      function select(file, inputSource) {
+        selectedFile = file;
+        source = inputSource;
+        report = null;
+        output.hidden = true;
+        drop.classList.toggle("has-file", Boolean(file));
+        get("filename").textContent = file?.name || "Choose a FASTA file";
+        submit.disabled = !file;
+        status.dataset.state = "ready";
+        status.textContent = !file ? "Choose a file or load the demo."
+          : inputSource === "synthetic_demo" ? "Synthetic demo selected. Select Check FASTA to run it."
+          : "File selected. Select Check FASTA to inspect it locally.";
+      }
+
+      bindFileDrop(drop, input, status);
+      input.addEventListener("change", () => select(input.files[0], "local_file"));
+      demo.addEventListener("click", () => {
+        input.value = "";
+        const file = new File([QUALITY_DEMO_FASTA], `${workspace}-synthetic-demo.fasta`, { type: "text/plain" });
+        select(file, "synthetic_demo");
+      });
+      get("json").addEventListener("click", () => downloadQualityReport(report, "json"));
+      get("markdown").addEventListener("click", () => downloadQualityReport(report, "md"));
+
+      form.addEventListener("submit", async event => {
+        event.preventDefault();
+        if (!selectedFile || submit.disabled) return;
+        output.hidden = true;
+        submit.disabled = input.disabled = demo.disabled = true;
+        status.dataset.state = "pending";
+        status.textContent = "Checking the FASTA in your browser…";
+        try {
+          if (selectedFile.size > QUALITY_FILE_LIMIT) throw new Error("Choose a plain-text FASTA file up to 64 MiB.");
+          const summary = summarizeFasta(await selectedFile.text());
+          report = {
+            schema_version: "helixguard-sequence-quality-v1",
+            workspace,
+            input: { source, filename: selectedFile.name, size_bytes: selectedFile.size },
+            validation: "passed",
+            summary
+          };
+          get("source").textContent = source === "synthetic_demo" ? "Synthetic demo" : "Local FASTA";
+          get("report-filename").textContent = selectedFile.name;
+          get("facts").replaceChildren(...qualityFacts(summary).map(([label, value]) =>
+            element("div", {}, [element("dt", { text: label }), element("dd", { text: value })])));
+          output.hidden = false;
+          status.dataset.state = "ready";
+          status.textContent = "Sequence quality report ready.";
+          if (!page.hidden) get("heading").focus();
+        } catch (error) {
+          status.dataset.state = "error";
+          status.textContent = `FASTA check stopped. ${error.message}`;
+        } finally {
+          submit.disabled = input.disabled = demo.disabled = false;
+        }
+      });
+    }
   }
 
   function setupForm() {
@@ -291,6 +440,7 @@
   }
 
   setupPilotViews();
+  setupSequenceChecks();
   setupNavigation();
   setupFileDrop();
   setupForm();

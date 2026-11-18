@@ -51,8 +51,12 @@ assert.doesNotMatch(html, /connect-src \*/i, "CSP must not allow arbitrary conne
 for (const domain of ["virus", "fungi"]) {
   const section = html.split(`<section id="${domain}"`)[1].split("</section>")[0];
   assert.match(section, /data-pilot-view/, `${domain} is missing the saved results view`);
-  assert.doesNotMatch(section, /<form|type="file"/, `${domain} must show aggregate study results only`);
+  assert.match(section, /data-sequence-check/, `${domain} is missing the local FASTA check`);
 }
+assert.match(html, /<template id="sequence-check-template">/, "The local FASTA check template is missing");
+assert.match(html, /Use synthetic demo file/, "The recording fixture control is missing");
+assert.match(script, /helixguard-sequence-quality-v1/, "Sequence quality reports must identify their type");
+assert.equal([...script.matchAll(/method:\s*"POST"/g)].length, 1, "Only the existing bacterial flow submits files to the service");
 
 // Result view contract.
 for (const id of ["screen-form", "fasta", "record-id", "host-context", "submit", "progress", "result", "verdict", "probability",
