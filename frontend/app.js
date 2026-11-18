@@ -21,25 +21,19 @@
       element("div", {}, [element("dt", { text: term }), element("dd", { text: value })])));
   };
 
-  const pilotViews = new Map();
-  let pilotRequest;
+  let screeningAvailable = false;
 
   function setupPilotViews() {
     const template = byId("pilot-template");
+    const snapshot = typeof HELIXGUARD_PILOT_SNAPSHOT === "undefined" ? null : HELIXGUARD_PILOT_SNAPSHOT;
     for (const view of document.querySelectorAll("[data-pilot-view]")) {
       const domain = view.closest(".page").id;
       view.append(template.content.cloneNode(true));
-      view.querySelector("[data-pilot-retry]").addEventListener("click", () => showPilot(domain));
-      pilotViews.set(domain, view);
+      if (snapshot?.schema_version !== "helixguard-pilot-results-api-v1" || !snapshot[domain]?.length) continue;
+      renderPilot(view, snapshot[domain], domain === "virus" ? "families" : "genera");
+      view.querySelector(".pilot-status").hidden = true;
+      view.querySelector(".pilot-result").hidden = false;
     }
-  }
-
-  async function fetchPilotResults() {
-    const response = await fetch("/api/pilot-results", { headers: { Accept: "application/json" } });
-    if (!response.ok) throw new Error("Pilot results unavailable");
-    const data = await response.json();
-    if (data.schema_version !== "helixguard-pilot-results-api-v1") throw new Error("Unexpected pilot results format");
-    return data;
   }
 
   function renderPilot(view, rows, groupLabel) {
@@ -62,32 +56,6 @@
     view.querySelector("tbody").replaceChildren(...tableRows);
   }
 
-  async function showPilot(domain) {
-    const view = pilotViews.get(domain);
-    if (!view || view.dataset.state === "ready" || view.dataset.state === "loading") return;
-
-    const result = view.querySelector(".pilot-result");
-    const status = view.querySelector(".pilot-status");
-    const retry = view.querySelector("[data-pilot-retry]");
-    view.dataset.state = "loading";
-    status.textContent = "Loading saved results…";
-    status.hidden = false;
-    retry.hidden = true;
-    try {
-      pilotRequest ??= fetchPilotResults();
-      const results = await pilotRequest;
-      renderPilot(view, results[domain], domain === "virus" ? "families" : "genera");
-      view.dataset.state = "ready";
-      status.hidden = true;
-      result.hidden = false;
-    } catch {
-      pilotRequest = undefined;
-      view.dataset.state = "error";
-      status.textContent = "Saved pilot results could not be loaded. Check that the local service is running and try again.";
-      retry.hidden = false;
-    }
-  }
-
   // ---------- navigation ----------
   function setupNavigation() {
     const labels = { screen: "Bacterial screening", virus: "Viral pilot", fungi: "Fungal pilot", how: "System design", results: "Bacterial results" };
@@ -108,7 +76,6 @@
       if (current !== route) {
         window.scrollTo({ top: 0, behavior: "auto" });
         if (focusHeading) byId(`${route}-title`).focus({ preventScroll: true });
-        showPilot(route);
       }
       current = route;
     };
@@ -118,16 +85,24 @@
 
   // ---------- service health ----------
   async function checkHealth() {
-    try {
-      const response = await fetch("/api/health", { method: "GET", headers: { Accept: "application/json" }, cache: "no-store" });
-      const body = await response.json();
-      const ok = response.ok && body.status === "OK";
-      setText("service-status", ok ? "Local service online" : "Service unavailable");
-      byId("service-dot").className = `dot ${ok ? "online" : "offline"}`;
-    } catch {
-      setText("service-status", "Service unavailable");
-      byId("service-dot").className = "dot offline";
+    if (window.location.protocol !== "file:") {
+      try {
+        const response = await fetch("/api/health", { method: "GET", headers: { Accept: "application/json" }, cache: "no-store" });
+        if (response.ok) {
+          const body = await response.json();
+          screeningAvailable = body.schema_version === "helixguard-local-health-v1" && body.status === "OK";
+        }
+      } catch {
+        // A static host can serve the saved studies without a screening service.
+      }
     }
+    setText("service-status", screeningAvailable ? "Local service online" : "Preview mode");
+    byId("service-dot").className = `dot ${screeningAvailable ? "online" : "offline"}`;
+    byId("submit").disabled = !screeningAvailable;
+    setText("progress", screeningAvailable ? "Ready for a local analysis." : "Live screening requires the local HelixGuard service.");
+    const localLink = byId("local-screening");
+    localLink.hidden = screeningAvailable || window.location.origin === new URL(localLink.href).origin;
+    for (const link of document.querySelectorAll("[data-local-document]")) link.hidden = !screeningAvailable;
   }
 
   // ---------- screening ----------
@@ -235,8 +210,10 @@
       target.classList.toggle("has-file", Boolean(file));
       setText("fasta-name", file?.name || "Choose a FASTA file");
       setText("fasta-hint", file ? `${new Intl.NumberFormat().format(file.size)} bytes · ready for input checks` : "Browse or drop an assembled genome here.");
-      progress.dataset.state = "ready";
-      progress.textContent = "Ready for a local analysis.";
+      if (screeningAvailable) {
+        progress.dataset.state = "ready";
+        progress.textContent = "Ready for a local analysis.";
+      }
     });
     target.addEventListener("dragover", event => {
       event.preventDefault();
@@ -262,6 +239,7 @@
   function setupForm() {
     byId("screen-form").addEventListener("submit", async event => {
       event.preventDefault();
+      if (!screeningAvailable) return;
       const progress = byId("progress");
       const submit = byId("submit");
       const fasta = byId("fasta");

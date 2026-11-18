@@ -5,7 +5,7 @@ import { fileURLToPath } from "node:url";
 
 const root = dirname(fileURLToPath(import.meta.url));
 const contents = {};
-for (const asset of ["index.html", "styles.css", "app.js"]) {
+for (const asset of ["index.html", "styles.css", "pilot-snapshot.js", "app.js"]) {
   contents[asset] = await readFile(join(root, asset), "utf8");
   assert.ok(contents[asset].length > 0, `${asset} must not be empty`);
   console.log(`Readable asset: ${asset}`);
@@ -18,14 +18,17 @@ assert.equal(new Set(ids).size, ids.length, "HTML IDs must be unique");
 
 assert.match(html, /href="\.\/styles\.css"/, "Local stylesheet reference is missing");
 assert.match(html, /src="\.\/app\.js"/, "Local script reference is missing");
+assert.ok(html.indexOf('src="./pilot-snapshot.js"') >= 0 && html.indexOf('src="./pilot-snapshot.js"') < html.indexOf('src="./app.js"'),
+  "The saved results must load before the app and work from a directory preview");
 for (const study of ["dna", "viral", "fungal"]) {
   const asset = `art/${study}-cyanotype.webp`;
-  assert.ok(html.includes(`src="/${asset}"`), `${study} illustration is missing from the study page`);
+  assert.ok(html.includes(`src="./${asset}"`), `${study} illustration must use a relative path`);
   const file = await readFile(join(root, asset));
   assert.equal(file.subarray(8, 12).toString("ascii"), "WEBP", `${asset} must be a WebP image`);
 }
 assert.equal((styles.match(/\{/g) ?? []).length, (styles.match(/\}/g) ?? []).length, "CSS braces are unbalanced");
-assert.doesNotMatch(`${html}\n${styles}\n${script}`, /https?:\/\//i, "External URLs are not permitted in frontend assets");
+const withoutLocalLink = html.replace('href="http://127.0.0.1:4173/#screen"', '');
+assert.doesNotMatch(`${withoutLocalLink}\n${styles}\n${script}`, /https?:\/\//i, "External URLs are not permitted in frontend assets");
 
 const navRoutes = new Set([...html.matchAll(/data-route="([^"]+)"/g)].map(match => match[1]));
 const pages = new Set([...html.matchAll(/<section id="([^"]+)" class="page"/g)].map(match => match[1]));
@@ -36,9 +39,10 @@ const jsTargetIds = new Set([...script.matchAll(/byId\("([A-Za-z0-9_-]+)"\)/g)].
 for (const targetId of jsTargetIds) assert.ok(ids.includes(targetId), `JavaScript target #${targetId} is missing from index.html`);
 for (const route of navRoutes) assert.ok(ids.includes(`${route}-title`), `page title #${route}-title is missing`);
 
-// Same-origin health and pilot GETs, and one bounded bacterial analysis POST.
+// Only live bacterial screening requires the local API.
 assert.match(script, /fetch\("\/api\/health"/, "Health check is missing");
-assert.match(script, /fetch\("\/api\/pilot-results"/, "Saved pilot results must come from the receipt-backed API");
+assert.match(script, /HELIXGUARD_PILOT_SNAPSHOT/, "Pilot pages must read the bundled results");
+assert.doesNotMatch(script, /fetch\("\/api\/pilot-results"/, "Pilot results must work without the local service");
 assert.match(script, /fetch\("\/api\/v2\/analyses"/, "v2 analysis endpoint is missing");
 assert.match(script, /method:\s*"POST"/, "Analysis submission must use POST");
 assert.doesNotMatch(script, /method:\s*"(?:PUT|PATCH|DELETE)"/, "Unsupported mutation methods are not permitted");

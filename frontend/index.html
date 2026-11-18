@@ -8,6 +8,7 @@
   <meta name="color-scheme" content="light">
   <title>HelixGuard · Research console</title>
   <link rel="stylesheet" href="./styles.css">
+  <script src="./pilot-snapshot.js" defer></script>
   <script src="./app.js" defer></script>
 </head>
 <body>
@@ -42,7 +43,7 @@
           <p class="research-note">Research prototype <span aria-hidden="true">·</span> Expert review required</p>
         </div>
         <figure class="study-plate">
-          <img src="/art/dna-cyanotype.webp" alt="" width="1536" height="1024" fetchpriority="high">
+          <img src="./art/dna-cyanotype.webp" alt="" width="1536" height="1024" fetchpriority="high">
           <figcaption><span>DNA double helix</span><span>Illustration</span></figcaption>
         </figure>
       </header>
@@ -72,7 +73,7 @@
               <label>T3SS role mapping JSON<input id="role-mapping" type="file" accept=".json"></label>
             </div>
           </details>
-          <div class="analysis-actions"><button class="button primary" id="submit" type="submit">Run screening <span aria-hidden="true">→</span></button><span id="progress" class="form-status" role="status">Ready for a local analysis.</span></div>
+          <div class="analysis-actions"><button class="button primary" id="submit" type="submit" disabled>Run screening <span aria-hidden="true">→</span></button><span id="progress" class="form-status" role="status">Checking the local screening service…</span><a class="screening-link" id="local-screening" href="http://127.0.0.1:4173/#screen" hidden>Open local screening</a></div>
         </form>
 
         <aside class="boundary" aria-labelledby="boundary-title">
@@ -124,7 +125,7 @@
           <p class="page-description">The study compared sequence representations for recorded human-host association, with entire viral families held out. This page shows saved cohort results.</p>
         </div>
         <figure class="study-plate">
-          <img src="/art/viral-cyanotype.webp" alt="" width="1536" height="1024" loading="lazy">
+          <img src="./art/viral-cyanotype.webp" alt="" width="1536" height="1024" loading="lazy">
           <figcaption><span>Capsid forms</span><span>Illustration</span></figcaption>
         </figure>
       </header>
@@ -143,7 +144,7 @@
           <p class="page-description">The study evaluated a curated cohort of fungal assemblies with entire genera held out. The saved results include uncertainty intervals for both feature sets.</p>
         </div>
         <figure class="study-plate">
-          <img src="/art/fungal-cyanotype.webp" alt="" width="1536" height="1024" loading="lazy">
+          <img src="./art/fungal-cyanotype.webp" alt="" width="1536" height="1024" loading="lazy">
           <figcaption><span>Hyphal forms</span><span>Illustration</span></figcaption>
         </figure>
       </header>
@@ -155,8 +156,7 @@
     </section>
 
     <template id="pilot-template">
-      <p class="pilot-status" role="status">Loading saved results…</p>
-      <button class="button secondary" type="button" data-pilot-retry hidden>Retry loading results</button>
+      <p class="pilot-status" role="status">The saved results file is missing from this preview.</p>
       <div class="pilot-result" hidden>
         <dl class="pilot-summary" aria-label="Primary cohort summary"></dl>
         <article class="table-region">
@@ -167,7 +167,7 @@
               <tbody></tbody>
             </table>
           </div>
-          <p class="panel-note">Parentheses show 95% intervals from clade bootstrapping over saved out-of-fold scores. <a href="/documents/pilot-results" target="_blank" rel="noopener">Read the saved analysis notes</a>.</p>
+          <p class="panel-note">Parentheses show 95% intervals from clade bootstrapping over saved out-of-fold scores. <a href="/documents/pilot-results" target="_blank" rel="noopener" data-local-document hidden>Read the saved analysis notes</a></p>
         </article>
       </div>
     </template>

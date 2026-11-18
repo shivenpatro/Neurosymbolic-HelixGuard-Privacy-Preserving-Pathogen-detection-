@@ -6,7 +6,7 @@
 
 ## Active and historical surfaces
 
-The browser uses the bounded bacterial `POST /api/v2/analyses` route and allowlisted report retrieval. `POST /api/v1/analyses` is also available. The Viruses and Fungi pages use `GET /api/pilot-results` for saved aggregate pilot metrics. Historical capstone, governance and evidence endpoints provide read-only context.
+The browser uses the bounded bacterial `POST /api/v2/analyses` route and allowlisted report retrieval. `POST /api/v1/analyses` is also available. The Viruses and Fungi pages read a bundled copy of the aggregate results served by `GET /api/pilot-results`. Historical capstone, governance and evidence endpoints provide read-only context.
 
 ## Analysis data flow
 

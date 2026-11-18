@@ -20,6 +20,7 @@ STATIC_FILES = {
     "/index.html": FRONTEND / "index.html",
     "/styles.css": FRONTEND / "styles.css",
     "/app.js": FRONTEND / "app.js",
+    "/pilot-snapshot.js": FRONTEND / "pilot-snapshot.js",
     "/art/dna-cyanotype.webp": FRONTEND / "art" / "dna-cyanotype.webp",
     "/art/viral-cyanotype.webp": FRONTEND / "art" / "viral-cyanotype.webp",
     "/art/fungal-cyanotype.webp": FRONTEND / "art" / "fungal-cyanotype.webp",
