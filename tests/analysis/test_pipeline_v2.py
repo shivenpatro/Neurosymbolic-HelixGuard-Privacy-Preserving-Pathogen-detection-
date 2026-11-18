@@ -11,7 +11,7 @@ from v2_fixtures import (  # noqa: E402
 )
 
 from helixguard.analysis.contracts_v2 import (  # noqa: E402
-    AnalysisContractError, REQUIRED_LIMITATIONS, validate_analysis_report_v2,
+    AnalysisContractError, LEGACY_GENERALISATION_LIMITATION, REQUIRED_LIMITATIONS, validate_analysis_report_v2,
 )
 from helixguard.analysis.pipeline_v2 import V2Release, V2ReleaseError, nearest, window_statistics  # noqa: E402
 from helixguard.analysis.reporting_v2 import persist_report_v2, render_markdown_v2  # noqa: E402
@@ -29,6 +29,15 @@ class ContractV2Tests(unittest.TestCase):
 
     def test_valid_scored_report(self):
         validate_analysis_report_v2(copy.deepcopy(self.report))
+
+    def test_new_reports_emit_corrected_generalisation_wording(self):
+        self.assertIn(REQUIRED_LIMITATIONS[1], self.report["limitations"])
+        self.assertNotIn(LEGACY_GENERALISATION_LIMITATION, self.report["limitations"])
+
+    def test_frozen_report_with_legacy_wording_remains_valid(self):
+        value = copy.deepcopy(self.report)
+        value["limitations"][value["limitations"].index(REQUIRED_LIMITATIONS[1])] = LEGACY_GENERALISATION_LIMITATION
+        validate_analysis_report_v2(value)
 
     def test_unknown_field_rejected_at_every_level(self):
         for path in ((), ("record",), ("model",), ("ckks",), ("confidence",), ("familiarity",), ("uncertainty",)):

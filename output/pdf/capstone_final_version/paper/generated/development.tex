@@ -1,0 +1,19 @@
+% Generated from saved evidence by tools/paper/finalize_paper.py
+\begin{table}[t]
+\caption{Development AUROC; these sets informed model or policy choices.}
+\label{tab:development}
+\centering
+\small
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Model & Selection & Calib.\ unseen & Calib.\ seen \\
+& $n=1{,}200$ & $n=552$ & $n=600$ \\
+\midrule
+Frozen v2 & 0.644 & 0.635 & 0.925 \\
+Tuned v2 & 0.733 & 0.662 & 0.907 \\
+6-mer & 0.710 & 0.571 & 0.917 \\
+\bottomrule
+\end{tabular}
+
+\par\smallskip\parbox{\columnwidth}{\footnotesize Selection chose adapter/epoch; unseen calibration also informed head choice. Full intervals are in Supplement S1.}
+\end{table}

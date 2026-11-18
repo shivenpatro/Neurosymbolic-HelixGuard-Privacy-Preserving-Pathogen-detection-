@@ -24,19 +24,25 @@ assert.doesNotMatch(`${html}\n${styles}\n${script}`, /https?:\/\//i, "External U
 const navRoutes = new Set([...html.matchAll(/data-route="([^"]+)"/g)].map(match => match[1]));
 const pages = new Set([...html.matchAll(/<section id="([^"]+)" class="page"/g)].map(match => match[1]));
 assert.deepEqual(navRoutes, pages, "Every navigation route must have one matching page");
-assert.deepEqual([...navRoutes].sort(), ["how", "results", "screen"], "Navigation routes changed unexpectedly");
+assert.deepEqual([...navRoutes].sort(), ["fungi", "how", "results", "screen", "virus"], "Navigation must include all study domains");
 
 const jsTargetIds = new Set([...script.matchAll(/byId\("([A-Za-z0-9_-]+)"\)/g)].map(match => match[1]));
 for (const targetId of jsTargetIds) assert.ok(ids.includes(targetId), `JavaScript target #${targetId} is missing from index.html`);
 for (const route of navRoutes) assert.ok(ids.includes(`${route}-title`), `page title #${route}-title is missing`);
 
-// Same-origin only, one health GET and one bounded analysis POST.
+// Same-origin health and pilot GETs, and one bounded bacterial analysis POST.
 assert.match(script, /fetch\("\/api\/health"/, "Health check is missing");
+assert.match(script, /fetch\("\/api\/pilot-results"/, "Saved pilot results must come from the receipt-backed API");
 assert.match(script, /fetch\("\/api\/v2\/analyses"/, "v2 analysis endpoint is missing");
 assert.match(script, /method:\s*"POST"/, "Analysis submission must use POST");
 assert.doesNotMatch(script, /method:\s*"(?:PUT|PATCH|DELETE)"/, "Unsupported mutation methods are not permitted");
 assert.match(html, /connect-src 'self'/, "CSP must allow only same-origin connections");
 assert.doesNotMatch(html, /connect-src \*/i, "CSP must not allow arbitrary connections");
+for (const domain of ["virus", "fungi"]) {
+  const section = html.split(`<section id="${domain}"`)[1].split("</section>")[0];
+  assert.match(section, /data-pilot-view/, `${domain} is missing the saved results view`);
+  assert.doesNotMatch(section, /<form|type="file"/, `${domain} must show aggregate study results only`);
+}
 
 // Result view contract.
 for (const id of ["screen-form", "fasta", "record-id", "host-context", "submit", "progress", "result", "verdict", "probability",

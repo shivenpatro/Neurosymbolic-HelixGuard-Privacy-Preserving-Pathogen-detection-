@@ -6,10 +6,7 @@
 
 ## Active and historical surfaces
 
-Historical capstone/governance/evidence pages remain read-only. The active
-bacteria-only analysis surface adds one bounded `POST /api/v1/analyses` route
-and allowlisted report retrieval routes. Historical governance records are
-display context; they do not authorize or block the capstone runtime.
+The browser uses the bounded bacterial `POST /api/v2/analyses` route and allowlisted report retrieval. `POST /api/v1/analyses` is also available. The Viruses and Fungi pages use `GET /api/pilot-results` for saved aggregate pilot metrics. Historical capstone, governance and evidence endpoints provide read-only context.
 
 ## Analysis data flow
 
@@ -38,8 +35,7 @@ Invalid requests return structured 400/413/422 responses. Missing analysis IDs
 return 404. Pipeline failures return a structured error without inventing a
 biological result. Virus and fungus requests return `DISABLED_BY_SCOPE`.
 
-All active model outputs remain `NOT_CALIBRATED`,
-`uncertainty_status: NOT_AVAILABLE` and `requires_review: true`.
+v1 reports `NOT_CALIBRATED` and `uncertainty_status: NOT_AVAILABLE`. v2 includes calibration and bootstrap-head disagreement. Both report `requires_review: true`.
 
 ## Deployment boundary
 

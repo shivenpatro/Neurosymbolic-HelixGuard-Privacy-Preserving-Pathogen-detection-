@@ -21,10 +21,10 @@ RIBBON = "Research screening, not a diagnosis; expert review advised."
 def familiarity_warning(band: str) -> str | None:
     if band == "UNFAMILIAR":
         return ("Warning: this genome has almost no close relative among the training genomes. "
-                "For such genomes the model is close to chance; treat the verdict as unreliable.")
+                "Generalisation is limited and has not been independently validated; expert review is required.")
     if band == "DISTANT":
         return ("Warning: this genome is only distantly related to the training genomes. "
-                "Accuracy is lower than for familiar genomes.")
+                "Development discrimination was lower in this band; individual accuracy is not guaranteed.")
     return None
 
 
@@ -80,7 +80,7 @@ def render_markdown_v2(report: dict[str, Any]) -> str:
         lines += [
             f"- {ckks['head_count']}-head bundle `{ckks['bundle_version']}`, parameters `{ckks['parameter_id']}`",
             f"- Max absolute logit error vs benchmark plaintext (`{ckks['fidelity_receipt_label']}`): "
-            f"`{ckks['max_abs_logit_error']:.2e}`; decision agreement: `{ckks['decision_agreement']}`",
+            f"`{ckks['max_abs_logit_error']:.2e}`; raw-logit sign agreement at zero: `{ckks['decision_agreement']}`",
             f"- Server secret key present: `{ckks['server_secret_key_present']}`; server decryption attempt: "
             f"`{ckks['server_decryption_attempt']}`",
             f"- Timings: {timings}",

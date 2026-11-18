@@ -1,7 +1,7 @@
 """v2 assessment layer: input size guard, familiarity band, verdict and confidence tier.
 
 Pure functions with no model, file or network access, so every rule is unit-testable.  Thresholds come from
-development data only (see outputs/v2_familiarity_evidence.json and outputs/v2_release/selective_policy_exploratory15.json).
+development data only (see outputs/v2_familiarity_evidence_corrected.json and outputs/v2_release/selective_policy_exploratory15.json).
 The verdict is a screening lean, never a clinical diagnosis.
 """
 
@@ -15,7 +15,8 @@ MIN_CLEAN_BASES = 250_000         # A/C/G/T bases usable for windows
 MIN_WINDOWS = 16
 
 # nearest-training-genome containment (FracMinHash, k=31, scaled=1000) -> band.  AUROC by band on development
-# genomes: 0.964, 0.907, 0.758, 0.691 (outputs/v2_familiarity_evidence.json).
+# genomes after the lookup correction: 0.968, 0.917, 0.760, 0.674
+# (outputs/v2_familiarity_evidence_corrected.json). Cut-offs are unchanged.
 FAMILIARITY_BANDS = (("VERY_FAMILIAR", 0.30), ("FAMILIAR", 0.05), ("DISTANT", 0.005), ("UNFAMILIAR", 0.0))
 
 VERDICT_LIKELY = "PATHOGEN_CAPACITY_LIKELY"
@@ -71,7 +72,7 @@ def confidence_tier(probability: float, head_disagreement: float, policy: dict[s
     else:
         tier, why = "LOW", "borderline probability, head disagreement, or no accepting policy"
     if band == "UNFAMILIAR":
-        tier, why = "LOW", "the genome has almost no close relative in the training genomes; the model cannot separate pathogens from non-pathogens inside an unseen genus"
+        tier, why = "LOW", "the genome has almost no close relative in the training genomes; generalisation is limited and has not been independently validated"
     return {
         "tier": tier, "reason": why, "policy_status": policy.get("status"), "familiarity_band": band,
         "policy_is_exploratory": True,
@@ -95,7 +96,7 @@ def assess(probability: float, head_disagreement: float, nearest_containment: fl
 
 
 # ---------------------------------------------------------------------------------------------------------------
-# Neuro-symbolic reconciliation.  Two independent channels meet here:
+# Neuro-symbolic reconciliation. Two separate channels meet here:
 #   neural channel   -> the three-way screening lean from the calibrated probability (never modified below)
 #   symbolic channel -> the hierarchical verifier status for the supplied gene-annotation evidence
 # The result is a REVIEW DISPOSITION.  By design neither channel overrides the other: the verdict string and the
@@ -111,9 +112,10 @@ D_UNCERTAIN_COMPLETE = "NEURAL_UNCERTAIN_EVIDENCE_COMPLETE_REVIEW"
 
 DISPOSITION_MEANING = {
     D_ALIGNED: "Neural lean is positive and the supplied gene evidence forms a complete, valid mechanism hierarchy. "
-               "The two channels agree; expert review is still required.",
-    D_CONFLICT: "The channels disagree or the evidence is unusable: either the neural lean is negative while the "
-                "mechanism hierarchy is complete, or the verifier found a violation or contradiction in the evidence.",
+               "This is a review-routing outcome, not biological confirmation; expert review is still required.",
+    D_CONFLICT: "Conservative review routing: either the neural lean is negative while the mechanism hierarchy is "
+                "complete, or the verifier found invalid evidence. These conditions do not establish a biological "
+                "contradiction, and the neural score is unchanged.",
     D_INCOMPLETE: "No complete, valid evidence hierarchy was supplied, so only the neural lean is available.",
     D_UNCERTAIN_COMPLETE: "The neural lean is uncertain while the supplied evidence forms a complete, valid mechanism "
                           "hierarchy. The evidence is reported but does not resolve the uncertainty.",

@@ -1,6 +1,6 @@
 "use strict";
 
-// HelixGuard screening console. Same-origin only: GET /api/health and one bounded POST /api/v2/analyses.
+// Same-origin research console for bacterial screening and saved pilot results.
 (() => {
   const byId = id => document.getElementById(id);
   const setText = (id, value) => { byId(id).textContent = String(value); };
@@ -21,9 +21,76 @@
       element("div", {}, [element("dt", { text: term }), element("dd", { text: value })])));
   };
 
+  const pilotViews = new Map();
+  let pilotRequest;
+
+  function setupPilotViews() {
+    const template = byId("pilot-template");
+    for (const view of document.querySelectorAll("[data-pilot-view]")) {
+      const domain = view.closest(".page").id;
+      view.append(template.content.cloneNode(true));
+      view.querySelector("[data-pilot-retry]").addEventListener("click", () => showPilot(domain));
+      pilotViews.set(domain, view);
+    }
+  }
+
+  async function fetchPilotResults() {
+    const response = await fetch("/api/pilot-results", { headers: { Accept: "application/json" } });
+    if (!response.ok) throw new Error("Pilot results unavailable");
+    const data = await response.json();
+    if (data.schema_version !== "helixguard-pilot-results-api-v1") throw new Error("Unexpected pilot results format");
+    return data;
+  }
+
+  function renderPilot(view, rows, groupLabel) {
+    const primary = rows[0];
+    const summary = [
+      ["Primary cohort", `${primary.n} records · ${primary.groups} ${groupLabel}`],
+      ["DNABERT-S AUROC", fixed(primary.dnabert_s.auroc, 3)],
+      ["4-mer baseline AUROC", fixed(primary.kmer4.auroc, 3)]
+    ];
+    view.querySelector(".pilot-summary").replaceChildren(...summary.map(([label, value]) =>
+      element("div", {}, [element("dt", { text: label }), element("dd", { text: value })])));
+
+    const metric = ({ auroc, interval95 }) => `${fixed(auroc, 3)} (${interval95.map(value => fixed(value, 3)).join("–")})`;
+    const tableRows = rows.map(row => {
+      const cohort = element("th", { text: row.label });
+      cohort.scope = "row";
+      const cells = [`${row.positives} / ${row.n - row.positives}`, `${row.groups} ${groupLabel}`, metric(row.dnabert_s), metric(row.kmer4)];
+      return element("tr", {}, [cohort, ...cells.map(value => element("td", { text: value }))]);
+    });
+    view.querySelector("tbody").replaceChildren(...tableRows);
+  }
+
+  async function showPilot(domain) {
+    const view = pilotViews.get(domain);
+    if (!view || view.dataset.state === "ready" || view.dataset.state === "loading") return;
+
+    const result = view.querySelector(".pilot-result");
+    const status = view.querySelector(".pilot-status");
+    const retry = view.querySelector("[data-pilot-retry]");
+    view.dataset.state = "loading";
+    status.textContent = "Loading saved results…";
+    status.hidden = false;
+    retry.hidden = true;
+    try {
+      pilotRequest ??= fetchPilotResults();
+      const results = await pilotRequest;
+      renderPilot(view, results[domain], domain === "virus" ? "families" : "genera");
+      view.dataset.state = "ready";
+      status.hidden = true;
+      result.hidden = false;
+    } catch {
+      pilotRequest = undefined;
+      view.dataset.state = "error";
+      status.textContent = "Saved pilot results could not be loaded. Check that the local service is running and try again.";
+      retry.hidden = false;
+    }
+  }
+
   // ---------- navigation ----------
   function setupNavigation() {
-    const labels = { screen: "Screen a genome", how: "How it works", results: "Model & results" };
+    const labels = { screen: "Bacteria", virus: "Viruses", fungi: "Fungi", how: "How it works", results: "Bacterial model results" };
     const pages = Array.from(document.querySelectorAll(".page"));
     const links = Array.from(document.querySelectorAll("[data-route]"));
     const sidebar = byId("sidebar");
@@ -33,6 +100,7 @@
     const toggleMenu = open => {
       sidebar.classList.toggle("is-open", open);
       menuButton.setAttribute("aria-expanded", String(open));
+      menuButton.setAttribute("aria-label", open ? "Close navigation" : "Open navigation");
     };
     const render = focusHeading => {
       const requested = window.location.hash.slice(1);
@@ -48,11 +116,23 @@
       if (current !== route) {
         window.scrollTo({ top: 0, behavior: "auto" });
         if (focusHeading) byId(`${route}-title`).focus({ preventScroll: true });
+        showPilot(route);
       }
       current = route;
     };
     menuButton.addEventListener("click", () => toggleMenu(menuButton.getAttribute("aria-expanded") !== "true"));
-    document.addEventListener("keydown", event => { if (event.key === "Escape") toggleMenu(false); });
+    links.forEach(link => link.addEventListener("click", () => {
+      if (link.dataset.route === current && menuButton.getAttribute("aria-expanded") === "true") {
+        toggleMenu(false);
+        byId(`${current}-title`).focus();
+      }
+    }));
+    document.addEventListener("keydown", event => {
+      if (event.key === "Escape" && menuButton.getAttribute("aria-expanded") === "true") {
+        toggleMenu(false);
+        menuButton.focus();
+      }
+    });
     window.addEventListener("hashchange", () => render(true));
     render(false);
   }
@@ -79,15 +159,15 @@
   const TIER_CLASS = { HIGH: "teal-chip", MEDIUM: "neutral", LOW: "amber-chip" };
   // Neither channel overrides the other: the lean above is never changed by the evidence; only this review outcome is.
   const DISPOSITION_LABEL = {
-    EVIDENCE_ALIGNED_RESEARCH_SCREEN_REVIEW: "Neural lean and evidence agree",
-    CONFLICT_REVIEW: "Channels disagree or evidence invalid",
+    EVIDENCE_ALIGNED_RESEARCH_SCREEN_REVIEW: "Positive lean, evidence complete",
+    CONFLICT_REVIEW: "Review flag: lean/evidence combination",
     INCOMPLETE_EVIDENCE_REVIEW: "No complete evidence supplied",
     NEURAL_UNCERTAIN_EVIDENCE_COMPLETE_REVIEW: "Lean uncertain, evidence complete",
     INPUT_NOT_SUPPORTED_NO_RESULT: "No result (input not supported)"
   };
   const DISPOSITION_MEANING = {
-    EVIDENCE_ALIGNED_RESEARCH_SCREEN_REVIEW: "The neural lean is positive and the supplied gene evidence forms a complete, valid mechanism hierarchy. The channels agree; expert review is still required.",
-    CONFLICT_REVIEW: "Either the neural lean is negative while the mechanism hierarchy is complete, or the verifier found a violation or contradiction in the evidence. The score is not changed; the case is flagged for review.",
+    EVIDENCE_ALIGNED_RESEARCH_SCREEN_REVIEW: "The neural lean is positive and the supplied annotation hierarchy is complete under the rule pack. This review outcome is not biological confirmation; expert review is still required.",
+    CONFLICT_REVIEW: "Either the neural lean is negative while the annotation hierarchy is complete, or the verifier found invalid evidence. This is conservative review routing and does not establish a biological contradiction. The score is unchanged.",
     INCOMPLETE_EVIDENCE_REVIEW: "No complete, valid evidence hierarchy was supplied, so only the neural lean is available. This is the normal outcome when no annotation file is uploaded.",
     NEURAL_UNCERTAIN_EVIDENCE_COMPLETE_REVIEW: "The neural lean is uncertain while the supplied evidence forms a complete, valid mechanism hierarchy. The evidence is reported but does not resolve the uncertainty.",
     INPUT_NOT_SUPPORTED_NO_RESULT: "The input was outside the supported range, so no screening result was produced."
@@ -131,10 +211,10 @@
       const genus = familiarity.nearest_training_genus ? ` · nearest genus ${familiarity.nearest_training_genus}` : "";
       setText("familiarity-detail", `Nearest training genome shares ${fixed(familiarity.nearest_training_containment * 100, 1)}% of its k-mer sketch${genus}`);
       if (familiarity.band === "UNFAMILIAR") {
-        warningNode.textContent = "This genome has almost no close relative among the training genomes. For such genomes the model is close to chance; treat this verdict as unreliable.";
+        warningNode.textContent = "This genome has almost no close relative among the training genomes. Generalisation is limited and has not been independently validated; expert review is required.";
         warningNode.hidden = false;
       } else if (familiarity.band === "DISTANT") {
-        warningNode.textContent = "This genome is only distantly related to the training genomes. Accuracy is lower than for familiar genomes.";
+        warningNode.textContent = "This genome is only distantly related to the training genomes. Development discrimination was lower in this band; individual accuracy is not guaranteed.";
         warningNode.hidden = false;
       }
       factList("model-facts", [
@@ -148,7 +228,7 @@
       factList("privacy-facts", [
         ["Heads scored on ciphertext", String(ckks.head_count)],
         ["Max error vs plaintext benchmark", Number(ckks.max_abs_logit_error).toExponential(2)],
-        ["Decision agreement (all heads)", String(ckks.decision_agreement)],
+        ["Raw-logit sign agreement at zero", String(ckks.decision_agreement)],
         ["Server secret key", ckks.server_secret_key_present ? "PRESENT (INVALID)" : "NEVER PRESENT"],
         ["Server evaluation time", `${fixed(ckks.timings_ms.server_encrypted_evaluation, 0)} ms`],
         ["Total scoring time", `${fixed(ckks.timings_ms.scoring_total, 0)} ms`]
@@ -214,6 +294,7 @@
     });
   }
 
+  setupPilotViews();
   setupNavigation();
   setupForm();
   checkHealth();

@@ -120,3 +120,22 @@ outputs/virus_pilot/*
 outputs/fungi_pilot/*
 !outputs/virus_pilot/pilot_manifest.json
 !outputs/fungi_pilot/pilot_manifest.json
+
+# Keep the selected capstone deliverables in Git. Local report packages,
+# earlier exports, presentation scratch files, and LaTeX builds stay local.
+/.chart-data-*/
+/output/*
+!/output/pdf/
+!/output/presentations/
+/output/presentations/*
+!/output/presentations/helixguard_capstone_20Nov2026_CAP4001.pptx
+/output/pdf/*
+!/output/pdf/capstone_final_version.pdf
+!/output/pdf/capstone_final_version/
+/output/pdf/capstone_final_version/**/*.aux
+/output/pdf/capstone_final_version/**/*.out
+/thesis/
+/paper/helixguard_supervisor_*.pdf
+/paper/review/
+/paper/PROSE_REVISION_NOTES.md
+/paper/prose_revision_manifest.json

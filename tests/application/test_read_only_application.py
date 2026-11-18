@@ -93,6 +93,25 @@ class ApplicationTests(unittest.TestCase):
         self.assertEqual(data["fitted_head_ckks"]["status"], "FITTED_DNABERT_HEAD_CKKS_INTEGRATION_PASSED")
         self.assertTrue(data["fitted_head_ckks"]["prediction_agreement"])
 
+    def test_pilot_endpoint_projects_saved_aggregate_cohorts(self) -> None:
+        receipt = json.loads((ROOT / SOURCE_PATHS["pilot_results"]).read_text(encoding="utf-8"))["runs"]
+        primary = receipt["virus_ge2000_primary"]["all|dnabert_s"]
+        with RunningServer(self.service) as running:
+            status, _, body = running.request("GET", "/api/pilot-results")
+            self.assertEqual(status, 200)
+            self.assertEqual(running.request("POST", "/api/pilot-results")[0], 405)
+            self.assertEqual(running.request("GET", "/documents/pilot-results")[0], 200)
+        pilots = json.loads(body)
+        self.assertEqual(pilots["schema_version"], "helixguard-pilot-results-api-v1")
+        self.assertEqual([row["n"] for row in pilots["virus"]], [384, 307, 286, 239])
+        self.assertEqual([row["n"] for row in pilots["fungi"]], [52])
+        virus = pilots["virus"][0]
+        self.assertEqual(set(virus), {"label", "n", "positives", "groups", "dnabert_s", "kmer4"})
+        self.assertEqual(virus["dnabert_s"], {
+            "auroc": primary["auroc_unseen_clade"],
+            "interval95": primary["auroc_ci95_group_bootstrap"],
+        })
+
     def test_real_bacterial_vertical_slice_preserves_all_channels(self) -> None:
         data = self.service.biological_vertical_slice()
         self.assertEqual(data["status"], "REAL_BACTERIAL_VERTICAL_SLICE_PASSED")
@@ -188,6 +207,9 @@ class ApplicationTests(unittest.TestCase):
                 target.parent.mkdir(parents=True, exist_ok=True)
                 shutil.copyfile(source, target)
             service = ProjectDataService(temporary_root)
+            (temporary_root / SOURCE_PATHS["pilot_results"]).write_text('{"status":"POST_HOC_CORRECTION"}', encoding="utf-8")
+            with self.assertRaisesRegex(SourceDataError, "invalid pilot result"):
+                service.pilot_results()
             (temporary_root / SOURCE_PATHS["capstone_evaluation"]).write_text("{broken", encoding="utf-8")
             with self.assertRaisesRegex(SourceDataError, "invalid JSON source"):
                 service.validate_sources()

@@ -1,0 +1,273 @@
+% Select the IEEE Times family before XeTeX initialises class fonts.
+\def\rmdefault{ptm}
+\RequirePackage[T1]{fontenc}
+\documentclass[conference]{IEEEtran}
+\usepackage{cite}
+\usepackage{amsmath,amssymb,graphicx,booktabs,array,tikz}
+\usetikzlibrary{arrows.meta}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\hg}{HelixGuard}
+\graphicspath{{../figures/}}
+\setlength{\textfloatsep}{10pt plus 2pt minus 2pt}
+\setlength{\dbltextfloatsep}{10pt plus 2pt minus 2pt}
+\setlength{\floatsep}{8pt plus 2pt minus 2pt}
+\setlength{\dblfloatsep}{8pt plus 2pt minus 2pt}
+\begin{document}
+\raggedbottom
+\title{Neuro-Symbolic HelixGuard: Privacy-Preserving AI-Based Pathogen Detection}
+\author{\IEEEauthorblockN{Chirra Venkata Ramireddy}
+\IEEEauthorblockA{\textit{School of Computer Science}\\
+\textit{and Engineering}\\
+\textit{VIT-AP University}\\
+venkataramireddy.chirra@vitap.ac.in}
+\and
+\IEEEauthorblockN{Shiven Patro}
+\IEEEauthorblockA{\textit{Department of Computer Science}\\
+\textit{and Engineering}\\
+\textit{VIT-AP University}\\
+shivenpatro2018@gmail.com}
+\and
+\IEEEauthorblockN{Devananditha V}
+\IEEEauthorblockA{\textit{Department of Computer Science}\\
+\textit{and Engineering}\\
+\textit{VIT-AP University}\\
+devanandithav355@gmail.com}
+\and[\hfill\break\vspace{-\baselineskip}\mbox{}\hfill]
+\IEEEauthorblockN{Siddhant Lal}
+\IEEEauthorblockA{\textit{Department of Computer Science}\\
+\textit{and Engineering}\\
+\textit{VIT-AP University}\\
+siddhantlal103@gmail.com}
+\and
+\IEEEauthorblockN{Harikrishnan R}
+\IEEEauthorblockA{\textit{Department of Computer Science}\\
+\textit{and Engineering}\\
+\textit{VIT-AP University}\\
+harikrishnanr781@gmail.com}}
+\maketitle
+\begin{abstract}
+Pathogenic status screening, based on genome differences, is constrained by questionable identifications and taxonomical rapidities and sensitive sequence inputs. HelixGuard is a research prototype for bacterial research that integrates the DNABERT-S representations, the low-rank adaptation and the calibrated linear scoring under the CKKS homo-morphic encryption with a separate verifier for structured annotations. The versioned study draws 5,600 genomes for training but employs two additional analyses that are fairly common: the use of a genus-disjoint selection and a hash-sealed 200-gene holdout. In the tuned model, the AUROC and macro-F1 scores are 0.814 and 0.750 respectively, compared with 0.713 and 0.668 of the previous model. Specificity drops from 0.661 to 0.518, which is below the claiming criterion \textquotedblleft{}-Promotion\textquotedblright{} and the previous release is still in effect. Generalisation is correlated with taxonomic familiarity, and a post hoc audit allows for modifying of faulty nearest neighbour statistics but maintains models, thresholds and original scores the same. The difference between encrypted scoring of 21 heads and plaintext is at most logit points 1.09 \ensuremath{\times} 10\ensuremath{-}5. Biological validation is still non-existent and there is a lack of reliable cross-clade transfer with the smaller-sized virus and fungal pilots. HelixGuard offers an audit trail of screening processes, encryption of the scoring process and a complete non-overriding evidence verification system.
+\end{abstract}
+\begin{IEEEkeywords}
+genomic screening, neuro-symbolic verification, homomorphic encryption, calibration, bacterial pathogenic ca-pacity
+\end{IEEEkeywords}
+
+\section{Introduction}
+Genomic assemblies provide research screening for bacterial pathogenic capability in humans. However, their classifier scores may be related to taxonomy and correlated sampling rather than to transferable information from a phenotype. If the raw assembly file is uploaded to a remote service, the sequence is also uploaded. To build a functional screening prototype one needs to show proof of the capability of scoring, and proof of the validity of the prediction results provided by the system.
+
+HelixGuard's operation is to encode sequences locally and to be able to do encrypted scoring of linear heads and an-notation verification using an independent communication network. The system creates a screening lean, as well as an exploration confidence level and a familiarity band. This paper presents (1) a measured client/scorer boundary for 21 encrypted heads, (2) a typed annotation verification and a total, non-overriding review policy, and (3) a traceable evalu-ation reporting a failing criterion of promotion and reporting of a similarity correction, removing the erroneous criterion. The study examines the relationship of the different parts of the proposed system. The foundation model and the encryption scheme used are robust ones that are in practice. The active application is based on bacteria, with exploratory virus and fungal applications.
+
+\section{Related Work}
+Among the protein based bacterial predictors, WSPC leverages on a set of well-known protein families [1] and PathogenFinder2 is based on protein language models and provides us with our operational labels and source partitions [2]. Sequence-based screen-ing is not new either: PathoLM is the applicability of DNA foundation models to bacterial and viral pathogenicity [3] and DeePaC and DeePaC-F is the application of sequence-to-pathogenic-potential models to bacterial and fungal pathogenicity [4, 5] and delivery of fungal host-range resources. We have no smaller pilots to replace these larger ones, nor to facilitate notional comparisons with accurate reports of accuracy for various tasks. This is not a novelty claim for DNA-model screening, or for cross-domain classification.
+
+Adopting the species-aware embeddings of DNABERT-S [6] along with widely adopted methods for LoRA adaptation and temperature scaling [7, 8]. Akavia et al. have shown encrypted vi-ral strain classification [9]. We are at a task that involves both encrypted linear heads for bacterial source labels and verification of annotations. CKKS/TenSEAL library offers approximate arithmetic of encrypted numbers [10, 11]. FracMinHash computes similarity [12] and the existing literature shows that similarity-aware splitting is feasible [13]. The contribution here is the integration and its action.
+
+\begin{figure*}[t]
+\centering
+\resizebox{0.9\textwidth}{!}{%
+\begin{tikzpicture}[
+  box/.style={draw=black,line width=0.45pt,
+    fill=white,align=center,inner sep=3pt,font=\fontsize{8.1}{9.3}\selectfont},
+  flow/.style={-{Stealth[length=1.5mm]},draw=black,line width=0.65pt},
+  dep/.style={flow,dashed,draw=black},
+  note/.style={font=\fontsize{8}{9.3}\selectfont,align=center,text=black},
+  title/.style={font=\fontsize{9}{10}\selectfont\bfseries,anchor=west},
+  section/.style={font=\fontsize{8.8}{10}\selectfont\bfseries,anchor=west},
+  bridge/.style={preaction={draw=white,line width=2.8pt}}]
+
+% A: inputs. These are private client inputs, not scorer-side resources.
+\filldraw[fill=white,draw=black] (0,-0.55) rectangle (2.82,-10.95);
+\node[title,text=black] at (0.12,-0.80) {A. Inputs};
+\node[box,text width=23mm,minimum height=14mm] (fasta) at (1.41,-2.00)
+  {\textbf{Bacterial assembly}\\FASTA\\Local input guards};
+\node[box,text width=23mm,minimum height=16mm] (annotation) at (1.41,-5.85)
+  {\textbf{Optional annotation}\\PGAP GFF3\\AMRFinderPlus TSV};
+\node[box,text width=23mm,minimum height=10mm] (bundle) at (1.41,-8.45)
+  {\textbf{Evidence bundles}\\Reference data or\\upload metadata};
+\node[note,text width=25mm] at (1.41,-9.70)
+  {Uploaded annotations:\\sequence identity\\not authenticated.};
+
+% B: trusted client. The base is frozen during LoRA training; the released
+% adapted model is fixed at inference. All plaintext operations stay here.
+\draw[draw=black,dashed,line width=0.85pt] (3.05,0) rectangle (13.90,-10.95);
+\node[title,text=black] at (3.28,-0.31)
+  {B. Trusted client \normalfont\fontsize{8.5}{10}\selectfont (sequence and secret key stay local)};
+
+\filldraw[fill=white,draw=black] (3.45,-0.92) rectangle (13.70,-4.55);
+\node[section,fill=white,inner sep=3pt] at (3.60,-0.92) {B1. Sequence encoding and encryption};
+\node[box,text width=25mm,minimum height=12mm] (windows) at (4.95,-2.05)
+  {\textbf{Windows}\\Up to 64\\2-kb target\\512-token cap};
+\node[box,text width=25mm,minimum height=12mm] (encoder) at (8.25,-2.05)
+  {\textbf{DNABERT-S}\\+ LoRA\\Local inference};
+\node[box,text width=25mm,minimum height=12mm] (embedding) at (11.55,-2.05)
+  {\textbf{Mean pooling}\\Token/window\\768-d vector};
+\node[box,text width=25mm,minimum height=12mm] (standard) at (8.25,-3.80)
+  {\textbf{Standardise}\\Training mean\\and scale};
+\node[box,text width=25mm,minimum height=12mm] (encrypt) at (11.55,-3.80)
+  {\textbf{CKKS encrypt}\\TenSEAL\\Ciphertext};
+\draw[flow] (fasta.east)--(3.27,-2.00)--(3.27,-2.05)--(windows.west);
+\fill[black] (3.27,-2.00) circle (0.035);
+\draw[flow] (windows)--(encoder); \draw[flow] (encoder)--(embedding);
+\draw[flow] (embedding.south)--(11.55,-3.00)--(8.25,-3.00)--(standard.north); \draw[flow] (standard)--(encrypt);
+
+\filldraw[fill=white,draw=black] (3.45,-4.95) rectangle (13.70,-6.85);
+\node[section,fill=white,inner sep=3pt] at (3.60,-4.95) {B2. Annotation evidence verification};
+\node[box,text width=23mm,minimum height=8mm] (events) at (4.88,-5.95)
+  {\textbf{Typed events}\\Roles, coordinates\\and sources};
+\node[box,text width=25mm,minimum height=8mm] (verifier) at (8.03,-5.95)
+  {\textbf{Stack-based verifier}\\Nesting, roles, sources};
+\node[box,text width=34mm,minimum height=8mm,font=\fontsize{7.8}{9}\selectfont] (status) at (11.70,-5.95)
+  {\textbf{Verifier status}\\Complete / incomplete\\Unsupported / violation / conflict};
+\draw[flow,bridge] (annotation.east)--(events.west);
+\draw[flow] (bundle.east)--(2.98,-8.45)--(2.98,-6.60)--(4.88,-6.60)--(events.south);
+\draw[flow] (events)--(verifier); \draw[flow] (verifier)--(status);
+
+\filldraw[fill=white,draw=black] (3.45,-7.25) rectangle (13.70,-10.90);
+\node[section,fill=white,inner sep=3pt] at (3.60,-7.25) {B3. Assessment and review};
+\node[box,text width=20mm,minimum height=10mm] (familiarity) at (4.78,-8.25)
+  {\textbf{Familiarity}\\FracMinHash\\5,600 train refs};
+\node[box,text width=20mm,minimum height=10mm] (assess) at (7.35,-8.25)
+  {\textbf{Lean + tier}\\Three-way lean\\Exploratory tier};
+\node[box,text width=22mm,minimum height=10mm] (calibrate) at (10.05,-8.25)
+  {\textbf{Calibrate}\\Temperature $T$\\20-head spread};
+\node[box,text width=17mm,minimum height=10mm] (decrypt) at (12.56,-8.25)
+  {\textbf{Decrypt}\\21 logits\\Client key};
+\node[box,text width=25mm,minimum height=6mm] (review) at (7.35,-9.70)
+  {\textbf{Review routing}\\Score/lean unchanged};
+\node[box,text width=39mm,minimum height=6mm] (report) at (11.00,-9.70)
+  {\textbf{Research report}\\Probability, lean, tier\\Review flag and trace};
+\draw[flow] (3.27,-2.00)--(3.27,-8.25)--(familiarity.west);
+\draw[flow] (familiarity)--(assess); \draw[flow] (decrypt)--(calibrate);
+\draw[flow] (calibrate)--(assess); \draw[flow] (assess)--(review);
+\draw[flow] (review)--(report);
+% Route status through the free gap; a white bridge marks the one line crossing.
+\draw[flow,bridge] (status.south)--(11.70,-7.05)--(8.79,-7.05)--(8.79,-10.65)--(7.35,-10.65)--(review.south);
+
+% C: implemented loopback service, under an honest-but-curious threat model.
+\filldraw[fill=white,draw=black] (14.20,0) rectangle (18.00,-10.95);
+\node[font=\fontsize{9}{10.3}\selectfont\bfseries,text=black,align=center] at (16.10,-0.42)
+  {C. Separate CKKS scorer\\\normalfont\fontsize{8.4}{9.5}\selectfont Honest-but-curious};
+\node[box,text width=29mm,minimum height=12mm,fill=white] (heads) at (16.10,-3.80)
+  {\textbf{21 linear heads}\\1 primary; 20 bootstrap\\{\fontsize{10}{11}\selectfont$\ell=w^{\top}\tilde E+b$}};
+\node[box,text width=27mm,minimum height=7mm,fill=white] (logits) at (16.10,-5.25)
+  {\textbf{Encrypted logits}\\{\fontsize{10}{11}\selectfont$\operatorname{Enc}(\ell_1,\ldots,\ell_{21})$}};
+\draw[flow] (encrypt.east)--(heads.west);
+\node[note] at (14.12,-3.25) {CKKS};
+\draw[flow] (heads)--(logits);
+\draw[flow] (logits.west)--(14.02,-5.25)--(14.02,-8.25)--(decrypt.east);
+\node[note,rotate=90,fill=white,inner sep=1pt] at (14.02,-6.85) {Encrypted return};
+\node[box,text width=28mm,minimum height=13mm] at (16.10,-1.80)
+  {\textbf{Scorer material}\\Public/eval. context\\Plaintext head weights\\No secret key};
+\node[box,text width=28mm,minimum height=13mm] at (16.10,-7.90)
+  {\textbf{Transport}\\Local Python process\\Loopback TCP socket\\One request per process};
+
+% D: local dependencies. Source partitions are not model versions.
+\filldraw[fill=white,draw=black] (0,-11.25) rectangle (13.90,-13.15);
+\node[section,text=black] at (0.15,-11.55) {D. Local data, rules and study artifacts};
+\node[box,text width=29mm,minimum height=8mm] (labels) at (1.87,-12.50)
+  {\textbf{PathogenFinder2}\\Source labels\\Partitions 1--4};
+\node[box,text width=27mm,minimum height=8mm] (rules) at (5.20,-12.50)
+  {\textbf{Pinned rule packs}\\T3SS / AMR control\\AB5-related reference};
+\node[box,text width=30mm,minimum height=8mm] (model) at (8.61,-12.50)
+  {\textbf{Model and config}\\Adapter, scaler\\Calibration, policy};
+\node[box,text width=28mm,minimum height=8mm] (evaluation) at (12.05,-12.50)
+  {\textbf{Study provenance}\\Holdout-200, hashes\\Protocol deviations};
+\draw[dep] (rules.north)--(5.20,-10.95);
+\draw[dep] (model.north)--(8.61,-10.95);
+\draw[dep] (evaluation.north)--(12.05,-10.95);
+\node[note,text width=34mm,align=left] at (16.10,-12.25)
+  {\textbf{Scope: bacterial v2 research path.}\\Virus/fungi: separate frozen-base pilots; application routes disabled.};
+
+% Monochrome legend: arrow and boundary conventions only.
+\draw[draw=black] (0,-13.50) rectangle (18.00,-14.25);
+\node[section] at (0.22,-13.87) {Legend};
+\draw[flow] (2.25,-13.87)--(3.00,-13.87);
+\node[note,anchor=west] at (3.15,-13.87) {Data flow};
+\draw[dep] (6.15,-13.87)--(6.90,-13.87);
+\node[note,anchor=west] at (7.05,-13.87) {Dependency};
+\draw[draw=black,dashed] (11.15,-14.04) rectangle (11.85,-13.70);
+\node[note,anchor=west] at (12.00,-13.87) {Trust boundary};
+\end{tikzpicture}%
+}
+\caption{HelixGuard architecture and client/scorer trust boundary.}
+\label{fig:workflow}
+\end{figure*}
+
+\section{Data and Experimental Design}
+\input{generated/roles.tex}
+\subsection{Labels, selection and roles}
+The 4 sequence blocks of pathogenifered (1-4) comprise 16,944 records (13,038 positive and 3906 negative) across 745 genera. From the output of the filtered genus/label ranking filtering with various assembly metadata and using current status, taxonomy was not failed, 0.5 Mb - 13 Mb of assembly size and at most 2,000 contigs, 9,200 candidates were selected for analysis. The source labels were left unchanged and are based on operational human pathogenic capacity, which has no proof from patient outcomes. There were 94 ambiguity exclusions and 39 similarity exclusions, leaving 9,067. A distinction between actively developed, unused records and holdout separated is given in Table I.
+
+Groups are added to shared BioSamples, species/strain identifiers, exact sequence hashes or to ANI \ensuremath{\ge} 0.98 (k = 31, scale 1,000). Active roles have no common groups, and there is no selection or seen calibration on training genera. These separations are endloses separations and not independence for the future. The 200-record holdout was drawn from the stand-alone 2024-strain source file, followed by v2 hash-sealing. Version control will be used for local record but there is no external enforcement of custody.
+
+\subsection{Pre-Holdout Protocol Updates and Multi-Owner Lookup Audit}
+The protocol documents the amendments during the development phase such as the similarity exclusion rule and role composition and selection criterion. There is also been no separation of all head choice from the unseen calibration, and therefore another set that informed head choice. The stringent selection policy was unsuccessful and a new exploratory selection policy was selected using data from a calibration run. These decisions were made BEFORE the holdout comparison.
+
+In a later census, it has been documented that the missing ANI-\ensuremath{\ge} 0.98 ties were recorded as zero and taken to be ANI < 0.95, which is incorrect. It also discovered a lookup which allocated the shared hashes to the first person who trained them. If multi-owner counting is performed using exact volumes, containment will also be corrected, but ANI will still be a sketch estimate. All 9,067 retained records (including unused records) are used in the post hoc descriptive analyses against which the corrected strata are presented in Table III. There are 2 holdout genomes that are close to the near identically to v1 training genomes and 118 that have a close retained-development relative with estimated ANI \ensuremath{\ge} 0.98. After the audit, No regrouping or refitting, no changing of thresholds or second sealed evaluation. The audit provenance can be found in Supplement S2.
+
+\begin{figure*}[!t]
+\centering\includegraphics[width=0.9\textwidth]{fig_final_holdout.pdf}
+\caption{Original 200-record holdout: ROC and reliability. Neither panel selects a new threshold.}
+\label{fig:holdout}
+\par\vspace{4pt}
+\centering\includegraphics[width=0.9\textwidth]{fig_final_diagnostics.pdf}
+\caption{(a) Learning curve: means and standard deviations over three smaller subsamples of the data. (b) Corrected development familiarity bands. These bands are descriptive and do not guarantee accuracy on an individual basis.}
+\label{fig:diagnostics}
+\end{figure*}
+
+\section{Integrated Method}
+\subsection{Representations and models}
+The previously released version v1 employed the frozen version of DNABERT-S model, 16 sam-pled windows, and a logistic head trained on 554 assemblies consisting of 258 training assemblies and 191 validation assemblies. This paper's comparison is a 200-record test, unlike the original test which has fewer. FROZEN v2 requires as many as 64 windows for each assembly and a refurbished logistic head. Windows: 2000 bases of clean runs and maximum of 512 tokens; shorter banks and shorter windows are possible. The averaged window-based tokens of the masked token means is used to create an 768-dimensional vector. The vector is normalized concurrently with the training, and is not unit length normalized.
+
+Tuned v2 is the same base revision (00e47f96) RPC0, but it features a locally appended LoRA adapter and jointly equipped head. It is based on the 117,068,544 frozen parameters of the selected adapter with 1,327,104 trainable parameters. Selection-set AUROC, macro F1 and macro MCC between variants A/B/C and epochs was compared. Variant A, seed 1, epoch 2 was kept. Epoch: 16 windows, Final: 64 windows. A post-merge head refit was not as effective as the joint head, and classed it as a development choice. Training and variation in the seeds is stipulated in the Supplementary S1.
+
+\subsection{Client-Side CKKS Encryption and Tier Calibration}
+The trusted client keeps the secret key \textendash{} CKKS. The system executes two operations, one extracting the embeddings, another standardization before sending the data in the encrypted form. The system passes public evaluation context and ciphertext to separate loopback scorer which works independently. The system saves plaintext weights to use for a primary linear model and 20 linear models for bootstrapping. The logits are encrypted and sent back to the client for decryption. The client coordinates all the encoding/calibrating tasks with the evidence verification and familiarity processing, using the same original plain text system (according to Figure 1). The system boundary assumes that the scorer will be anonymous and have the integrity for his/her opera-tions. Transport authentication, malicious-server integrity or endpoint compromise protection is not part of the limited scope of the system.
+
+TenSEAL 0.3.18 uses degree 8,192, coefficient-modulus bits [60, 40, 40, 60] and scale 240. The temperature scaling (T = 1.817) and threshold value 0.35 for the operation of the meter were calibrated from the calibration data. The bootstrap spread method enables us to figure out how much spread will be influenced by head disagreements. No policy provided acceptable error of 10\% was found under the strict constraint; with right-hand-15\% acceptable-error the in-sample coverage was 63.4\% and the error was 14.8\% expected. Independent thresholds: the three-way lean becomes defined with thresholds at values of 0.206 and 0.625. The disagreement and familiarity heuristics adjust tiers, but do not guarantee any accuracy.
+
+Using corrected multi-owner lookup, familiarity is the top containing sketch of 5600 training genomes. The cutoff values of 0.30 and 0.05 and 0.005 remain the same. Input guards need to have 0.5 - 13Mb of capacity, 250,000 or more usable clean bases and 16 candidate windows. Assemblies which fail these guards do not get a result and cannot be automatically given a "minus" Prediction.
+
+\subsection{Annotation verification and reconciliation}
+For the provided PGAP GFF3 or AMRFinderPlus annotations, the events in both ends of a region, cluster or mechanism are typed as record/region events, mechanism events and cluster events respectively. A verifier of the stack type verifies nesting, coordinates, source identifiers, role cardinality, and role ordering. The three pinned annotation bundles are examining an AMR control area and an AB5 reference area [14] and [15]. These structural checks are not sufficient to verify the function of the mechanism nor its pathogenicity. Arbitrary uploads are based on provided metadata, without any authentication against the metadata-provided FASTA\textquoteright{}s sequence hash.
+
+All combi-nations of three neural leans and five verifier statuses receive review dispositions in a total policy. All outputs with positive lean and all evidence will be directed as aligned. Any output for which the lean is negative and the complete evidence (or invalid evidence) is available, will, however, be brought to conflict review. The terms used for each output are only a method of highlighting for the reviewers and they cannot be interpreted as being contradictory in the annotation. Even if all the evidence is present, an un-tabled output with an unclear \textquotedblleft{}lean\textquotedblright{} still has an unclear result. All output must be reviewed and the reviewers override the probability and verdict.
+
+
+
+
+\section{Results}
+\input{generated/development.tex}
+\input{generated/holdout.tex}
+\input{generated/pilots.tex}
+\subsection{Checkpoint Selection and Genus-Prior Baselines}
+Then, Table II shows that the tuned-model has given better performance on the selection and unseen calibration datasets and no better performance on the already-seen calibration dataset consisting of the known-genus. The performance of the models on the selection set is probably over-optimistic because these sets were chosen to have the highest possible performance of these models. For example, a second seed for model A had a score of 0.727 whereas the 16-window scoring method (when the same parameters were used to generate both the original and second seed) in the retained model run was 0.723. The performance got its highest score of 0.733 on 64 window scoring. Also, because of the range of performance by seed or epoch in each model, definite conclusions regarding model rankings are not warranted.
+
+The tuned models achieved better AUROC performance of 0.907 for the known genera than a genus-prior baseline model that obtained a performance of 0.877. When the mean logit for each cluster of data was subtracted from the data features, and the data in each cluster identified by data labels were pooled, a performance of 0.652 was achieved on the known genera, 0.495 on the unseen calibration data, and 0.503 on the unseen selection data. This is not a pure same-cluster pairwise test, nor is it the AUROC for the whole cluster, but rather values around 0.50 are expected for this diagnostic based on the calculation of the residu-alises to clusters of mixtures defined by the experimenter. As increasing amounts of data were fed into the models, the performance on the known-genus calibration dataset increased; performance on the unseen-genus calibration dataset did not show a clear pattern as the models were trained on more data, as shown in Figure 3. The question remains whether it would be beneficial if more or other data had been added.
+
+
+\subsection{Original holdout and promotion decision}
+This is the same as in the original full-cohort comparison (Table III) wherein the tuned v2 had lower specificity and higher ranking and sensitivity. The pair-wise group bootstrapped interval for the difference in macro-F1 is [0.006, 0.155] and 0.9814 of resamples are consistent with v2. The fraction shows the actual resamples which do not represent either a posterior probability or a confirmation of deployment system effectiveness. The individual AUROC intervals fail to show the linked statistical evaluation which determines AUROC score differences. Only groups are selected at random, not following the written protocol which called for selection by class; the initial estimates remain, and this deviation is published.
+
+The declared rule called for macro-F1/MCC to be improved, bootstrap support must be at least 50\%, the agreement to be encrypted-scored must be both signed and meet the criterion v1 at least 60\%, and the usage must have at least 5 guards. v1 is 0.661 and the recorded outcome is NOT\_PROMOTED: specificity 0.518. The old novelty guard is labelled exactly differently and the corrected stratum analysis that is therefore descriptive cannot restore the integrity of the guard's confirmative interpretation. It doesn't affect the misfire specificity condition. The AUROC outcome v1 compared to v2 is not only caused by the change of LoRA, and a frozen v2 achieves already 0.792, while tuned v2 reaches 0.814.
+
+
+\subsection{Post hoc similarity and familiarity}
+Corrected strata are used for describing similarity, not for identifying the presence of \textquotedblleft{}undetected\textquotedblright{} genera. Their estimates have significant uncertainty because there are only 19, 5 and 32 negative genomes present, and there were no tests done examining differences between strata. Fifty-nine holdout genomes were assigned\textemdash{}49 of them did not belong to training; their value is not discussed here. On corrected familiarity bands the development AUROCs drop from 0.968 to 0.674, whereas the holdout band accuracies are not monotonic. Earlier holdout tier accuracies are no longer available; Tier not re-done or re-evaluated after the lookup correction.
+
+
+\subsection{Verification and encrypted computation}
+The maximum absolute logit error is 1.09 \ensuremath{\times} 10\ensuremath{-}5 for all of the saved 200-genome CKKS check, and the 21-head raw-logit signs are all equal to zero. Does not individually verify each cut off or routing. The secret key is not stored in any context of the server. There are 5 mal-formed/version/dimension/bundle checks that all result in a closing assessment of 'failed'. The average encrypted-head evaluation for five development records was 0.390 s. A sample full simulation run, around 11.4 s on an RTX 5080 Laptop GPU. These are not the latency of the production system and are different to various benchmarks.
+
+\subsection{Leave-One-Clade-Out Viral and Fungal Transfer Checks}
+Frozen base encoder combination is used with a fixed class-balanced ridge head in each pilot, without using the bacterial adapter. Totally excluded families and genera of the whole families. Virus labels in the Virus-Host DB [16] do not infer the lack of the ability to infect humans. The project curates fungal labels based on priorities on pathogens from the list of fungi recommended by WHO [17] and additional information about fungal species; this is not a complete complete ground truth of the fungal species with or without capability of infecting humans. They are definitional labels other than that of data containing bacteria definitions and the relatively small number of these datasets reflect the choices made by the project, and not a proven lack of other datasets.
+
+A point estimate shows a higher increase in the 4-mer comparator in the analysis of the whole virus database, but scientists have to back up what are the results of fungal and complex viral comparisons (Table IV)? The data are insufficient to prove ability to transfer features accurately and reliably among clades, nor show superiority of a features over a composition-based features. The explorative global-label randomisation diagnostics are restricted to Supplement S3, along with the exchangeability assumptions made. All operational functions that allows deployment of viral/fungal pathogen have been disabled.
+
+\section{Discussion and Conclusion}
+HelixGuard's useful addition to the mix is provided by its client/scorer bound-ary which can both be inspected separately and without the need to override an existing annotation channel. Taxonomy is related to the performance of the classifiers in the light of moderate performance. The 200-held out is from the same general resource and has near relatives of development. It doesn't make it biologically independent to seal it with hash. The small number of negative classes and the opera-tional labels are constraining for more than just being able to make accurate estimates of the calibration and specificity metrics. The head bootstrap method is used to estimate the variability at the very head of the system, disregarding variability caused by the other sources within the system. Evidence uploaded does not verify sequence identity, function or causality between components of the system under a certain rule pack.
+
+The enhancement of discrimination proved not adequate to encourage the model. Post hoc corrections were reported with the model not being retuned. Confirm any findings found on this results of course requires independent and well characterised cohorts in the future, like the appropriately audited BacSPaD cohort [18] and a new analysis of the model and/or the threshold. The system is not a diagnostic system, it is a research screening prototype.
+
+\input{references.tex}
+\end{document}

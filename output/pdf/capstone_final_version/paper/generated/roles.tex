@@ -1,0 +1,22 @@
+% Generated from saved evidence by tools/paper/finalize_paper.py
+\begin{table}[t]
+\caption{Data roles; P/N denote source positive/negative labels.}
+\label{tab:roles}
+\centering
+\small
+\begin{tabular}{@{}lrrrl@{}}
+\toprule
+Role & $n$ & P & N & Constraint \\
+\midrule
+Training & 5,600 & 3,920 & 1,680 & 421 genera \\
+Selection & 1,200 & 656 & 544 & genus-disjoint \\
+Calib., unseen & 552 & 260 & 292 & genus-disjoint \\
+Calib., seen & 600 & 454 & 146 & group-disjoint \\
+Unused & 1,115 & 1,035 & 80 & excluded from fitting \\
+\midrule
+Holdout & 200 & 144 & 56 & 84 genera \\
+\bottomrule
+\end{tabular}
+
+\par\smallskip\parbox{\columnwidth}{\footnotesize Retained development: 9,067; active development: 7,952. The 200-record holdout is separate.}
+\end{table}

@@ -4,12 +4,13 @@ The original null in train_pilot.py::permutation_null drew a random 0/1 label pe
 permute the observed labels, and one all-virus null was reused for every subset. This script replaces it:
 
   * each reported row is analysed independently (train and evaluate on that subset only);
-  * the null permutes the observed labels across ALL genomes of that subset (exact test of independence
-    between features and labels; class balance is preserved), 200 permutations, same grouped
-    leave-one-clade-out pipeline;
+  * the null permutes observed labels across ALL genomes of that subset, preserving total class counts,
+    and repeats the grouped leave-one-clade-out pipeline; saved analyses use 100 or 200 draws;
   * p = (1 + #{null >= observed}) / (1 + runs).
 
-A clade-block permutation is not used: many clades contain both labels, so it is degenerate for them.
+A global exchangeability assumption is required; held-out clades do not establish it. Clade dependence
+can invalidate unrestricted shuffling for other hypotheses. These are exploratory, unadjusted Monte
+Carlo diagnostics, not exact clade-aware tests. A non-small p-value does not prove no signal.
 The original sealed pilot results are NOT modified; output is written to *_post_hoc.json / .md.
 No retraining of any release, no threshold changes. Run: python tools/pilot/post_hoc_null.py
 """
@@ -85,7 +86,7 @@ def main():
     d = ROOT / "data/reports/pilot"
     (d / "pilot_permutation_null_post_hoc.json").write_text(json.dumps(out, indent=2), encoding="utf-8")
     lines = ["# Pilot permutation null, post-hoc correction", "",
-             "Full label permutation within each analysed subset (200 runs), same leave-one-clade-out pipeline. Replaces the defective per-clade random-label null.", "",
+             "Global label permutation within each analysed subset, preserving total class counts; the same leave-one-clade-out pipeline is repeated. Saved analyses have 100 or 200 Monte Carlo draws; inspect each JSON row's permutations field. This exploratory diagnostic assumes global label exchangeability and is not an exact clade-aware test. Replaces the defective per-clade random-label null.", "",
              "| Run | Subset | Features | n | AUROC | 95% CI | Null p95 | p |", "|---|---|---|---|---|---|---|---|"]
     for name, rows in out["runs"].items():
         for key, r in rows.items():

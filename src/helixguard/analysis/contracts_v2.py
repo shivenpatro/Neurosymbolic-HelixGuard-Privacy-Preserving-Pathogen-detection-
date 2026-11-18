@@ -28,10 +28,12 @@ BANDS = {"VERY_FAMILIAR", "FAMILIAR", "DISTANT", "UNFAMILIAR"}
 TIERS = {"HIGH", "MEDIUM", "LOW"}
 CKKS_TOLERANCE = 1e-3
 
-# Required limitation statements (exact text so a client can rely on them).
+# New reports emit the current wording; the validator also accepts the historical
+# generalisation sentence so existing frozen reports remain verifiable.
+LEGACY_GENERALISATION_LIMITATION = "Accuracy for genera absent from the training genomes is near chance"
 REQUIRED_LIMITATIONS = (
     "Research screening prototype; not a diagnosis",
-    "Accuracy for genera absent from the training genomes is near chance",
+    "Generalisation to genera absent from training is limited and has not been independently validated",
     "Genus strongly predicts the label in the source data, so part of the signal is taxonomic",
     "Head-bootstrap uncertainty is not total uncertainty",
     "The confidence tier uses an exploratory selective policy chosen on development data",
@@ -224,7 +226,8 @@ def validate_analysis_report_v2(value: Any) -> dict[str, Any]:
     limitations = report["limitations"]
     _require(isinstance(limitations, list) and all(isinstance(item, str) for item in limitations),
              "limitations must be an array of strings")
-    missing = [item for item in REQUIRED_LIMITATIONS if item not in limitations]
+    missing = [item for item in REQUIRED_LIMITATIONS if item not in limitations
+               and not (item == REQUIRED_LIMITATIONS[1] and LEGACY_GENERALISATION_LIMITATION in limitations)]
     _require(not missing, f"required limitations are missing: {missing}")
     hashes = report["artifact_hashes"]
     _require(isinstance(hashes, dict) and hashes, "artifact_hashes must be a non-empty object")

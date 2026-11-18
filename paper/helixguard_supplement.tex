@@ -1,0 +1,69 @@
+% Select the IEEE Times family before XeTeX initialises class fonts.
+\def\rmdefault{ptm}
+\RequirePackage[T1]{fontenc}
+\documentclass[conference]{IEEEtran}
+\usepackage{amsmath,amssymb,graphicx,booktabs,array}
+\usepackage[hidelinks]{hyperref}
+\graphicspath{{../figures/}}
+\begin{document}
+\raggedbottom
+\title{HelixGuard: Supplementary Evidence and Reproducibility Notes}
+\author{\IEEEauthorblockN{Companion to the six-page manuscript}\IEEEauthorblockA{Publication revision, 13 November 2026\\Detailed methods, audits and statistical notes}}
+\maketitle
+\section*{S1. Models and development results}
+The main paper's v1, frozen v2 and tuned v2 refer to different experimental conditions, not independent replications. v1 trains a 769-value logistic head over frozen 16-window embeddings using 554 training and 191 validation assemblies. Its original 188-record source test is not the 200-record holdout used in the main comparison. The source v1 population contains 933 usable exact assemblies out of 1,000 proposed records; 67 suppressed source versions were excluded without replacement.
+
+The v2 development roles contain 5,600 training, 1,200 selection, 552 unseen-genus calibration and 600 seen-genus calibration records. An additional 1,115 are unused. Biological groups do not cross active roles; training and unused can share a group. LoRA A uses rank 16, alpha 32, dropout 0.10 and attention projections across 12 layers (1,327,104 parameters). B caps sampling per taxon cluster; C also adapts additional projections (2,949,120 parameters). Training uses genome-level weighted BCE, AdamW, bf16 autocast, 16 windows per genome per epoch, reverse-complement augmentation, effective batch eight, warm-up/cosine scheduling and early stopping. Final embeddings use fp32, masked pooling and 64-window banks; reproducibility depends on the pinned environment and deterministic settings.
+
+Seeds recorded by the protocol are 20261109 (development), 20261110 (promotion) and 20261111 (training); the second A seed is 20261112. A runs three epochs, selecting epoch 2 (selection AUROC 0.723 under 16-window scoring); B and C select epoch 1 (0.688 and 0.687). A's second seed peaks at 0.727 in epoch 3 and was not used to reselect the deployed adapter. Selection and unseen calibration later informed head choice. The joint head is retained; calibration results are therefore not independent of all model choices.
+\input{generated/supp_development.tex}
+\begin{figure*}[t]\centering\includegraphics[width=\textwidth]{fig_final_lora.pdf}
+\caption{Saved per-epoch selection AUROC. Epoch scoring uses 16 windows; the 6-mer reference is from the separate full development comparison. Different scoring protocols should not be conflated.}\end{figure*}
+
+Temperature and Platt scaling were compared by five-fold biological-group cross-validation on pooled calibration data. Temperature $T=1.8169$ was selected and the macro-F1 operating threshold is 0.35 (frozen v2: 0.40; v1: 0.60). Threshold optimisation and selective-policy coverage/error on calibration are development descriptions. Twenty bootstrap heads are fitted on training embeddings by stratified biological-group resampling; their disagreement is not total uncertainty.
+
+The strict accepted-error cap of 10\% with at least 50 accepted calls per predicted class found no valid policy. The later exploratory 15\% policy has positive/negative cut-offs 0.624840/0.205786 and maximum disagreement 0.076223. It accepts 535 positive and 195 negative calibration calls (730/1,152, coverage 0.633681) at overall error 0.147945. HIGH/MEDIUM/LOW combine this acceptance with familiarity. No out-of-sample error guarantee is implied, and the earlier holdout tier-accuracy figures are withdrawn after the lookup correction. The deployed rules are unchanged by this publication revision.
+
+\section*{S2. Similarity audit and statistical provenance}
+FracMinHash uses $k=31$, scaled=1,000; the study estimates ANI as maximum containment to the power $1/31$. Exact multi-owner hash counting corrects the numerical lookup, not the limitations of the estimator. The original stored nearest-ANI field used only edges at estimated ANI at least 0.98 and defaulted missing edges to zero. It did not establish that the 78 zero-valued records were below 0.95.
+
+The post hoc audit indexes 9,067 retained records, including unused ones. Its holdout partition is 52 below 0.95, 30 from 0.95 to below 0.98, and 118 at least 0.98. The respective P/N counts are 33/19, 25/5 and 86/32. Against training alone the partition is 82/30/88, a different reference population; the first group has tuned AUROC 0.876. The full numeric audit stores intervals for every model and both reference populations. These audits use unchanged cached embeddings/heads and do not rerun sequence encoding or the sealed evaluation.
+
+Exact overlap counting finds two holdout records near-identical to v1 training (estimated ANI at least 0.99 and containment at least 0.90). Among active development records, 312 have such a v1-training match, versus 150 under the defective lookup. Exact cross-role checks find no selection/calibration record at estimated ANI at least 0.98 to training. Five selection and zero unseen-calibration records reach 0.95; 302 seen-calibration records reach 0.95. None of these findings justifies claiming fully independent cohorts.
+
+The original full-cohort AUROC intervals use 5,000 unstratified group-bootstrap resamples; the protocol had specified class stratification. The macro-F1 difference interval is [0.005851,0.155299]; 0.9814 of bootstrap differences are greater than zero. This fraction is not a posterior probability or a direct paired AUROC test. Audit stratum intervals use 2,000 later group-bootstrap draws and can differ slightly even for the full cohort. Neither run captures every model-selection source of variability.
+
+Corrected development familiarity bands contain 235/331/818/968 records with AUROC 0.968/0.917/0.760/0.674. Corrected holdout band counts are 112/25/32/31 and binary operating-threshold accuracies 0.821/0.920/0.750/0.806. The holdout order is not monotonic. The audit's columns named ``original lookup reproduced'' used a broader index than the released training index and do not faithfully reconstruct the release; they are not evidence for original band values. The original frozen report remains the historical record.
+
+The taxonomy diagnostic keeps mixed-label clusters with at least eight records, subtracts each cluster's mean logit and pools the residuals. It covers 15 clusters/410 known-genus genomes, nine/336 unseen-calibration genomes and 16/493 selection genomes. This is not a pure within-cluster pairwise AUROC. The learning curve has three smaller random subsamples but one full-size fit. It supports a descriptive trend in this experiment, not a general law about data volume.
+
+\section*{S3. Exploratory pilot randomisation}
+The original pilot null assigned a random binary label per clade and is superseded. The corrected analysis fits/evaluates each subset separately with leave-one-clade-out scores. Within each subset, it permutes the observed labels over genomes while preserving the total class counts. It repeats the full cross-validation pipeline and reports $p=(1+\#\{AUC_b\ge AUC_{obs}\})/(B+1)$. The actual draws vary by analysis (Table~\ref{tab:suppnull}); the old blanket description of 200 draws was inaccurate.
+\input{generated/supp_permutations.tex}
+
+The plus-one convention follows Phipson and Smyth \cite{phipson}. This is an exploratory global-label randomisation diagnostic. It assumes labels are exchangeable under its specified global null; clade dependence can make unrestricted shuffling unsuitable for other hypotheses. Holding clades out during evaluation does not establish that permutation assumption. The values are Monte Carlo estimates, unadjusted for multiple analyses, and not exact clade-aware significance tests. A value above 0.05 does not prove absence of signal. A higher 4-mer point estimate does not identify the mechanism of a language model's signal. No strong biological or transfer claim rests on these p-values.
+
+The pilot uses frozen base DNABERT-S (no bacterial adapter), up to 64 windows, a class-balanced ridge classifier with fixed regularisation 1.0, and fold-local standardisation. The original tables also contain repeated random folds; those are secondary because related taxa may be shared. Virus labels are human-host association, with phages/unclassified families removed; negative labels reflect incomplete host knowledge. The 2,000-base minimum was chosen for sequence coverage; 6,000 bases is a sensitivity analysis. Fungal labels are a small curated list; absence from the WHO priority list is not proof of non-pathogenicity. Neither pilot constitutes an independent sealed benchmark.
+
+\section*{S4. Verification, privacy and artifact access}
+Annotation-event testing uses three pinned bundles and 144 controlled corruptions plus 12 benign rewrites. Full checks include properties intentionally omitted by flat/order/count comparators. The experiment evaluates the implemented checks together and does not isolate a theoretical expressiveness advantage of an unbounded stack. An AMR annotation is not a pathogenicity label. Provenance and internal coordinate consistency do not authenticate uploaded evidence against the uploaded sequence.
+
+The CKKS benchmark uses TenSEAL 0.3.18, degree 8,192, modulus bits [60,40,40,60] and scale $2^{40}$. On five development records mean encrypted compute is 390.093 ms and mean scorer wall time 1.753 s. On 200 holdout records the maximum absolute logit error is $1.09\times10^{-5}$; the stored agreement flag compares signs at zero. The prototype also computes a plaintext benchmark reference on the trusted client, while published inference outputs use decrypted ciphertext results. It is not an authenticated remote service or malicious-server proof.
+
+\subsection*{Source package and reproduction}
+The project package retains the original frozen result, later audit, corrected familiarity report and pilot-randomisation report separately. Table generation reads saved CSV/JSON only. The additive publication manifest records SHA-256 hashes for both PDFs, generated tables, figures and source reports; the baseline manifest binds 220 protected artifacts. Original evidence manifests are not regenerated. The pre-correction snapshot and version history retain superseded code/documents.
+
+From the project root, using the pinned Python 3.11 environment, run the following publication-only commands:
+\begin{flushleft}\small\ttfamily
+python tools/paper/finalize\_paper.py build\\
+python tools/paper/build\_figures.py\\
+python tools/paper/finalize\_paper.py check
+\end{flushleft}
+Then compile the main and supplementary LaTeX files from the paper directory with the local Tectonic executable. Run the checker after any numerical edit, and generate the additive finalisation manifest only after PDF verification. These commands do not fit a model. Do not rerun the one-time sealed evaluation script. Model weights, sequence archives and embedding caches are ignored by Git and require separate access; a source clone alone is insufficient. No public download address is asserted, and submission-specific repository/anonymity requirements remain to be arranged.
+
+\subsection*{Interpretation boundaries}
+The system estimates source-defined capacity for a research assembly, not disease in a patient, clinical resistance or function of an annotation. Review routing never changes the neural score. The title names the project; it does not broaden the evaluated scope to a universal pathogen detector.
+\begin{thebibliography}{1}
+\bibitem{phipson} B.~Phipson and G.~K. Smyth, ``Permutation p-values should never be zero: calculating exact p-values when permutations are randomly drawn,'' \emph{Stat. Appl. Genet. Mol. Biol.}, vol.~9, no.~1, Art.~39, 2010, doi:10.2202/1544-6115.1585.
+\end{thebibliography}
+\end{document}

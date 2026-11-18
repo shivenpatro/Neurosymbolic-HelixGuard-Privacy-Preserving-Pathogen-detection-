@@ -26,6 +26,7 @@ API_METHODS = {
     "/api/health": "health",
     "/api/project-status": "project_status",
     "/api/capstone-results": "capstone_results",
+    "/api/pilot-results": "pilot_results",
     "/api/biological-vertical-slice": "biological_vertical_slice",
     "/api/governance-summary": "governance",
     "/api/feature-contract": "feature_contract",
@@ -39,6 +40,7 @@ API_REQUIRED_KEYS = {
     "/api/health": {"schema_version", "status", "read_only"},
     "/api/project-status": {"schema_version", "governance_readiness", "classifier_status", "model_result"},
     "/api/capstone-results": {"schema_version", "status", "scope", "population", "validation", "test", "fitted_head_ckks"},
+    "/api/pilot-results": {"schema_version", "virus", "fungi"},
     "/api/biological-vertical-slice": {"schema_version", "status", "record", "neural_channel", "formal_verifier_channel", "privacy_channel", "disposition"},
     "/api/governance-summary": {"schema_version", "summary", "splits", "quarantine"},
     "/api/feature-contract": {"schema_version", "open_count", "items"},
@@ -323,7 +325,7 @@ def main() -> int:
         print(f"HelixGuard local service failed to start: {exc}", file=sys.stderr)
         return 1
     print(f"HelixGuard localhost research prototype: http://127.0.0.1:{args.port}/")
-    print("Historical pages are read-only; bacterial analysis is available at POST /api/v1/analyses and POST /api/v2/analyses.")
+    print("Bacterial screening and saved viral and fungal pilot results are available in the browser console.")
     try:
         server.serve_forever()
     except KeyboardInterrupt:

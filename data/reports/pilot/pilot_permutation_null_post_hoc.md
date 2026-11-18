@@ -1,6 +1,8 @@
 # Pilot permutation null, post-hoc correction
 
-Full label permutation within each analysed subset (200 runs), same leave-one-clade-out pipeline. Replaces the defective per-clade random-label null.
+Global label permutation within each analysed subset, preserving total class counts, with the leave-one-clade-out pipeline repeated. Replaces the defective per-clade random-label null. Saved analyses use **100 or 200 Monte Carlo draws**, as recorded per row in the unchanged JSON: both fungi rows and the full 2,000-base DNABERT-S row use 200; all other rows use 100.
+
+These are exploratory, unadjusted diagnostics under a global label-exchangeability assumption. Clade dependence can make unrestricted shuffling unsuitable for other hypotheses; holding out clades does not establish exchangeability. They are not exact clade-aware significance tests. A non-small p-value does not prove absence of signal, and a higher baseline point estimate does not identify the language model's signal mechanism.
 
 | Run | Subset | Features | n | AUROC | 95% CI | Null p95 | p |
 |---|---|---|---|---|---|---|---|

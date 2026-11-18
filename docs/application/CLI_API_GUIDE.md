@@ -57,6 +57,7 @@ Routes:
 - `GET /api/v1/analyses/{analysis_id}`
 - `GET /api/v1/analyses/{analysis_id}/report.json`
 - `GET /api/v1/analyses/{analysis_id}/report.md`
+- `GET /api/pilot-results` serves saved viral and fungal cohort counts, AUROC values and 95% intervals.
 
 The POST body is the strict `helixguard-analysis-request-v1` JSON object and is
 limited to 64 MiB. Raw filesystem paths are not accepted. The server binds to
@@ -182,7 +183,7 @@ with the same no-result shape. NO_RESULT is never a negative result.
 ### Limitations
 
 - Research screening prototype; not a diagnosis. `requires_review` is always true.
-- Accuracy for genera absent from the training genomes is near chance. A DISTANT or
+- Generalisation to genera absent from training is limited and has not been independently validated. A DISTANT or
   UNFAMILIAR familiarity band means the verdict should not be relied on.
 - Genus strongly predicts the label in the source data, so part of the signal is
   taxonomic rather than mechanistic.

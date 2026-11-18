@@ -43,12 +43,12 @@ Reading: every verifier catches missing parts. Only the full PDA catches structu
 ## 4. What this does and does not show
 
 Shows:
-- the hierarchical verifier is sound on the cases it was designed for, and strictly stronger than flat, order-only and count-only checks;
+- the full verifier detects all 144 tested event corruptions; its comparators deliberately omit some of the checks, so this does not isolate a general theoretical expressiveness advantage;
 - harmless rewrites, including a consistent coordinate shift, are not flagged;
 - the reconciliation policy is total (every verdict and status combination is defined and tested).
 
 Does not show:
-- **Independent validation.** The mutants were written by the project team to target checks that the PDA implements. This is a soundness and ablation test of the verifier, not evidence from an outside benchmark.
+- **Independent validation.** The event corruptions were written by the project team to target checks that the verifier implements. This is controlled fault injection and ablation evidence, not a proof of formal soundness or evidence from an outside biological benchmark.
 - **That evidence improves detection accuracy.** With only three reference genomes carrying rule packs, no accuracy ablation is possible. The neural score is not altered by evidence, by design.
 - **Generality of the rule packs.** The T3SS pack is supported for the pinned Salmonella package, the AMR pack is a single-gene control for one genome, and the AB5 pack covers V. cholerae N16961. An uploaded T3SS annotation uses a draft generic rule.
 - **Automatic evidence.** Evidence is not derived from the uploaded DNA. It needs a user-supplied annotation file, otherwise the outcome is "No complete evidence supplied".

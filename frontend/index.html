@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="HelixGuard: privacy-preserving screening of bacterial pathogenic capacity with a DNA language model and encrypted classifier scoring.">
+  <meta name="description" content="HelixGuard research console for encrypted bacterial screening and exploratory viral and fungal study results.">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; font-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'">
   <meta name="color-scheme" content="dark">
   <title>HelixGuard · Pathogen Screening</title>
@@ -18,18 +18,25 @@
         <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M12 5c0 14 16 16 16 30M28 5c0 14-16 16-16 30M13 10h14M16 17h8M16 23h8M13 30h14"/></svg>
         <span>HelixGuard<small>PATHOGEN SCREENING</small></span>
       </a>
-      <p class="nav-caption">WORKSPACE</p>
       <nav class="primary-nav" aria-label="Primary">
-        <a href="#screen" data-route="screen" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM8 9h8M8 13h8M8 17h5"/></svg>Screen a genome</a>
-        <a href="#how" data-route="how"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8 3v6c0 5-8 9-8 9s-8-4-8-9V6zM9 11h6v5H9zM10 11V9a2 2 0 0 1 4 0v2"/></svg>How it works</a>
-        <a href="#results" data-route="results"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V4M4 20h16M8 15h2M12 11h2M16 7h2"/></svg>Model &amp; results</a>
+        <div class="nav-group" role="group" aria-label="Study domains">
+          <p class="nav-caption">Domains</p>
+          <a href="#screen" data-route="screen" aria-current="page">Bacteria <small class="nav-mode">Screening</small></a>
+          <a href="#virus" data-route="virus">Viruses <small class="nav-mode">Pilot</small></a>
+          <a href="#fungi" data-route="fungi">Fungi <small class="nav-mode">Pilot</small></a>
+        </div>
+        <div class="nav-group" role="group" aria-label="Project documentation">
+          <p class="nav-caption">Project</p>
+          <a href="#how" data-route="how">How it works</a>
+          <a href="#results" data-route="results">Bacterial model results</a>
+        </div>
       </nav>
       <div class="sidebar-bottom"><span class="local-icon" aria-hidden="true">⌘</span><div>Local research service<small id="service-status">CHECKING…</small></div><span class="dot teal" id="service-dot" aria-hidden="true"></span></div>
     </aside>
 
     <div class="workspace">
-      <header class="topbar"><button class="icon-button menu-button" id="menu-button" type="button" aria-label="Open navigation" aria-controls="sidebar" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button><div class="breadcrumb"><span>Neuro-Symbolic HelixGuard</span><span aria-hidden="true">/</span><strong id="current-page">Screen a genome</strong></div></header>
-      <div class="demo-notice" role="note"><span class="notice-symbol" aria-hidden="true">!</span><strong>RESEARCH PROTOTYPE · NOT A DIAGNOSTIC TOOL</strong><span>Bacteria only. The result is a screening lean for expert review.</span></div>
+      <header class="topbar"><button class="icon-button menu-button" id="menu-button" type="button" aria-label="Open navigation" aria-controls="sidebar" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button><div class="breadcrumb"><span>Neuro-Symbolic HelixGuard</span><span aria-hidden="true">/</span><strong id="current-page">Bacteria</strong></div></header>
+      <div class="demo-notice" role="note"><span class="notice-symbol" aria-hidden="true">!</span><strong>RESEARCH PROTOTYPE · NOT A DIAGNOSTIC TOOL</strong></div>
 
       <main id="main-content" tabindex="-1">
 
@@ -45,7 +52,7 @@
             </div>
             <details class="optional-evidence">
               <summary>Optional: add gene annotation evidence (T3SS or AMR)</summary>
-              <p class="panel-note">Without annotation files the symbolic evidence check reports "incomplete", which is expected. Provide either a PGAP GFF3 with a role mapping, or an AMRFinderPlus table, plus the metadata file.</p>
+              <p class="panel-note">Without annotations the evidence check reports "incomplete". Supply a PGAP GFF3 with a role mapping, or an AMRFinderPlus table, plus metadata. The check verifies annotation structure; it does not authenticate the annotations against the uploaded sequence.</p>
               <div class="analysis-grid">
                 <label>Assembly accession<input id="accession" placeholder="GCF_000000001.1" pattern="(GCF|GCA)_[0-9]+\.[0-9]+" autocomplete="off"></label>
                 <label>Taxon name<input id="taxon-name" placeholder="Optional" autocomplete="off"></label>
@@ -80,15 +87,63 @@
             <div class="definition-grid">
               <article><span class="step-label">VERDICT</span><h3>Likely / Unlikely / Uncertain</h3><p>The calibrated probability is compared with two cut-offs fixed on development data. Above the upper cut-off is "Likely", below the lower one is "Unlikely", and in between is "Uncertain".</p></article>
               <article><span class="step-label">CONFIDENCE TIER</span><h3>High / Medium / Low</h3><p>High: decisive probability, the 20 bootstrap heads agree, and the genome is familiar. Medium: decisive but only distantly related to the training set. Low: borderline, heads disagree, or unfamiliar genome. Exploratory.</p></article>
-              <article><span class="step-label">SIMILARITY</span><h3>Very familiar to Unfamiliar</h3><p>How closely the genome resembles the 5,600 training genomes. For unfamiliar genomes the model is close to chance.</p></article>
+              <article><span class="step-label">SIMILARITY</span><h3>Very familiar to Unfamiliar</h3><p>How closely the genome resembles the 5,600 training genomes. Generalisation to unfamiliar genomes remains limited and needs independent validation.</p></article>
               <article><span class="step-label">NO RESULT</span><h3>Input not supported</h3><p>Too small, too large or too little clean sequence. This is never a negative result.</p></article>
             </div>
           </article>
         </section>
 
-        <!-- ============ PAGE 2: HOW IT WORKS ============ -->
+        <section id="virus" class="page" hidden aria-labelledby="virus-title">
+          <div class="page-heading">
+            <div>
+              <h1 id="virus-title" tabindex="-1">Viral pilot</h1>
+              <p class="page-description">The study evaluated whether sequence representations could distinguish recorded human-host associations when entire viral families were held out. This page shows saved cohort results.</p>
+            </div>
+            <span class="chip amber-chip">Exploratory study</span>
+          </div>
+          <div class="pilot-stack" data-pilot-view></div>
+          <div class="overview-grid pilot-context">
+            <article class="panel"><h2>Study design</h2><p>The project compared frozen DNABERT-S with a 4-mer composition baseline using leave-one-family-out evaluation. The bacterial adapter was excluded from both pilots.</p></article>
+            <article class="panel"><h2>What the results support</h2><p>The 4-mer baseline scored higher on the primary cohort. Missing human-host records may reflect incomplete annotation. The observed results provide limited evidence for transfer to other families.</p></article>
+          </div>
+        </section>
+
+        <section id="fungi" class="page" hidden aria-labelledby="fungi-title">
+          <div class="page-heading">
+            <div>
+              <h1 id="fungi-title" tabindex="-1">Fungal pilot</h1>
+              <p class="page-description">The study evaluated a small curated cohort of fungal assemblies, holding out entire genera. This page shows saved cohort results, with uncertainty for both feature sets.</p>
+            </div>
+            <span class="chip amber-chip">Exploratory study</span>
+          </div>
+          <div class="pilot-stack" data-pilot-view></div>
+          <div class="overview-grid pilot-context">
+            <article class="panel"><h2>Study design</h2><p>The project compared frozen DNABERT-S with a 4-mer composition baseline using leave-one-genus-out evaluation. The team curated labels using WHO priorities and published species information.</p></article>
+            <article class="panel"><h2>What the results support</h2><p>The cohort is small and both intervals are wide. Absence from the WHO priority list alone provides no evidence about a species’ pathogenicity. Transfer to other genera remains uncertain.</p></article>
+          </div>
+        </section>
+
+        <template id="pilot-template">
+          <div class="pilot-status" role="status">Loading saved results…</div>
+          <button class="button secondary" type="button" data-pilot-retry hidden>Retry loading results</button>
+          <div class="pilot-result" hidden>
+            <dl class="pilot-summary" aria-label="Primary cohort summary"></dl>
+            <article class="panel pilot-table">
+              <h2>Cohort comparisons</h2>
+              <div class="table-scroll" tabindex="0" role="region" aria-label="Pilot AUROC results">
+                <table>
+                  <thead><tr><th scope="col">Cohort</th><th scope="col">Source labels + / −</th><th scope="col">Groups</th><th scope="col">DNABERT-S AUROC</th><th scope="col">4-mer AUROC</th></tr></thead>
+                  <tbody></tbody>
+                </table>
+              </div>
+              <p class="panel-note">Parentheses show 95% intervals from clade bootstrapping over saved out-of-fold scores. <a href="/documents/pilot-results" target="_blank" rel="noopener">Read the saved analysis notes</a>.</p>
+            </article>
+          </div>
+        </template>
+
+        <!-- ============ BACTERIAL ARCHITECTURE ============ -->
         <section id="how" class="page" hidden aria-labelledby="how-title">
-          <div class="page-heading"><div><p class="eyebrow">ARCHITECTURE <span class="eyebrow-divider">/</span> PRIVACY MODEL</p><h1 id="how-title" tabindex="-1">How HelixGuard works.</h1><p class="page-description">A DNA language model turns the genome into a numeric embedding. The embedding is encrypted before scoring, so the scoring service never sees it in readable form. Gene-level evidence is checked separately by a rule-based verifier.</p></div></div>
+          <div class="page-heading"><div><p class="eyebrow">BACTERIAL ARCHITECTURE</p><h1 id="how-title" tabindex="-1">How screening works</h1><p class="page-description">The local Python client encodes the assembly. A separate process scores the encrypted embedding, and the client checks supplied annotations independently. The <a href="#virus">viral</a> and <a href="#fungi">fungal</a> studies evaluated frozen representations offline.</p></div></div>
           <div class="definition-grid">
             <article><span class="step-label">1 · INPUT</span><h3>FASTA and checks</h3><p>The genome is cleaned and checked: 0.5 to 13 Mb, at least 250,000 clean bases, at least 16 windows.</p></article>
             <article><span class="step-label">2 · EMBEDDING</span><h3>DNABERT-S + LoRA</h3><p>64 windows of 2,000 bases go through a 117 M-parameter DNA language model with a small trained adapter (1.33 M parameters). The windows are pooled into one 768-number vector.</p></article>
@@ -100,13 +155,13 @@
               <ul class="readiness-list">
                 <li><span class="component-number">A</span><div><strong>Gene events</strong><p>Annotation files (PGAP GFF3 or AMRFinderPlus) are converted to typed events.</p></div></li>
                 <li><span class="component-number">B</span><div><strong>Pushdown-automaton check</strong><p>Gene order and hierarchy for T3SS, AMR and AB5 toxin packs are verified against a rule pack.</p></div></li>
-                <li><span class="component-number">C</span><div><strong>Reconciliation</strong><p>If the neural lean and the evidence disagree, the case is routed to review. Neither channel overrides the other, and the score is never rewritten.</p></div></li>
+                <li><span class="component-number">C</span><div><strong>Reconciliation</strong><p>The lean and annotation status determine conservative review routing. Annotation completeness is not a pathogenicity label. The score and lean are never rewritten.</p></div></li>
               </ul>
             </article>
             <article class="panel"><div class="panel-heading"><div><p class="eyebrow">PRIVACY BOUNDARY</p><h2>What is and is not protected</h2></div><span class="chip teal-chip">Verified</span></div>
               <ul class="readiness-list">
                 <li><span class="component-number">✓</span><div><strong>Server never holds the secret key</strong><p>The scoring process checks this on every request and refuses to run otherwise.</p></div></li>
-                <li><span class="component-number">✓</span><div><strong>Encrypted scores match plaintext</strong><p>Maximum logit error 1.09e-5 across 200 genomes and 21 heads; every decision agreed.</p></div></li>
+                <li><span class="component-number">✓</span><div><strong>Encrypted scoring fidelity</strong><p>Maximum logit error 1.09e-5 across 200 genomes and 21 heads; raw-logit signs agreed at zero. Calibrated cut-offs were not separately checked by this flag.</p></div></li>
                 <li><span class="component-number">!</span><div><strong>Embedding runs in the clear on the client</strong><p>Only the classifier-head scoring is encrypted. This is not end-to-end encrypted AI inference.</p></div></li>
                 <li><span class="component-number">!</span><div><strong>Honest-but-curious server only</strong><p>No protection against a malicious server, and input size and timing are visible.</p></div></li>
               </ul>
@@ -116,13 +171,13 @@
 
         <!-- ============ PAGE 3: MODEL & RESULTS ============ -->
         <section id="results" class="page" hidden aria-labelledby="results-title">
-          <div class="page-heading"><div><p class="eyebrow">EVALUATION <span class="eyebrow-divider">/</span> SEALED HOLDOUT</p><h1 id="results-title" tabindex="-1">Model and results.</h1><p class="page-description">The v2 model was trained on 5,600 genomes with a protocol fixed in advance and evaluated once on a 200-genome holdout that was sealed by hash before any v2 inference.</p></div><span class="chip amber-chip">v1 REMAINS DEFAULT</span></div>
+          <div class="page-heading"><div><p class="eyebrow">SEALED HOLDOUT</p><h1 id="results-title" tabindex="-1">Bacterial model results</h1><p class="page-description">The v2 model was trained on 5,600 genomes under a versioned protocol with documented amendments, then evaluated once on a 200-genome holdout sealed by hash before v2 inference.</p></div><span class="chip amber-chip">v1 REMAINS DEFAULT</span></div>
 
           <div class="stat-grid">
             <article class="stat-card"><div class="stat-top">Holdout AUROC</div><strong class="stat-value">0.814</strong><p>v2 tuned · v1 was 0.713</p><div class="stat-footer">200 genomes, 84 genera</div></article>
-            <article class="stat-card"><div class="stat-top">Novel genomes AUROC</div><strong class="stat-value">0.892</strong><p>78 genomes least similar to training · v1 was 0.788</p><div class="stat-footer">ANI &lt; 0.95 to development data</div></article>
+            <article class="stat-card"><div class="stat-top">Holdout sensitivity</div><strong class="stat-value">0.938</strong><p>135 / 144 source-positive genomes · v1 was 0.722</p><div class="stat-footer">At the frozen 0.35 operating threshold</div></article>
             <article class="stat-card"><div class="stat-top">Macro-F1</div><strong class="stat-value">0.750</strong><p>v1 was 0.668</p><div class="stat-footer">MCC 0.521 · v1 0.353</div></article>
-            <article class="stat-card"><div class="stat-top">Specificity</div><strong class="stat-value">0.518</strong><p>v1 was 0.661 · required ≥ 0.661 and ≥ 0.60</p><div class="stat-footer">The one gate that failed</div></article>
+            <article class="stat-card"><div class="stat-top">Specificity</div><strong class="stat-value">0.518</strong><p>v1 was 0.661 · required ≥ 0.661 and ≥ 0.60</p><div class="stat-footer">Recorded failing condition</div></article>
           </div>
 
           <article class="panel">
@@ -141,31 +196,32 @@
                 <tr><td>Calibration error, ECE (lower is better)</td><td>0.203</td><td><strong>0.082</strong></td><td>0.110</td></tr>
               </tbody>
             </table></div>
-            <p class="panel-note">Source: <code>outputs/v2_holdout_RESULT.json</code>. AUROC 95% intervals on the full set: v1 0.615 to 0.805, v2 tuned 0.740 to 0.883. Paired bootstrap probability that v2 improves macro-F1: 0.98.</p>
+            <p class="panel-note">Source <code>outputs/v2_holdout_RESULT.json</code>. The 95% AUROC intervals run from 0.615 to 0.805 for v1 and 0.740 to 0.883 for tuned v2. Tuned v2 had higher macro-F1 in 98.14% of paired bootstrap resamples.</p>
           </article>
 
           <div class="overview-grid">
-            <article class="panel"><div class="panel-heading"><div><p class="eyebrow">PRE-DECLARED PROMOTION RULE</p><h2>Nine of ten conditions passed</h2></div><span class="chip amber-chip">NOT PROMOTED</span></div>
+            <article class="panel"><div class="panel-heading"><div><p class="eyebrow">PRE-DECLARED PROMOTION RULE</p><h2>Original result: nine recorded passes</h2></div><span class="chip amber-chip">NOT PROMOTED</span></div>
               <ul class="readiness-list">
                 <li><span class="component-number">✓</span><div><strong>Macro-F1 and MCC gains</strong><p>+0.082 and +0.168 (required ≥ 0.03 each).</p></div></li>
-                <li><span class="component-number">✓</span><div><strong>Bootstrap probability, sensitivity, AUROC, Brier, ECE, encrypted agreement</strong><p>All passed.</p></div></li>
-                <li><span class="component-number">✓</span><div><strong>Novel-subset macro-F1 not worse than v1</strong><p>0.798 against 0.675.</p></div></li>
+                <li><span class="component-number">✓</span><div><strong>Bootstrap support, sensitivity, AUROC, Brier, ECE, encrypted agreement</strong><p>Recorded as passed in the original result. Bootstrap support is a resampling fraction, not a probability of model superiority.</p></div></li>
+                <li><span class="component-number">!</span><div><strong>Similarity guard requires qualification</strong><p>The original subset was mislabelled. Corrected post hoc strata contain 52 / 30 / 118 genomes at estimated ANI &lt;0.95 / 0.95–&lt;0.98 / ≥0.98 against all 9,067 retained development records.</p></div></li>
                 <li><span class="component-number">✗</span><div><strong>Specificity at least v1 and at least 0.60</strong><p>0.518. v2 over-calls pathogenic capacity.</p></div></li>
               </ul>
               <p class="panel-note">As written before the experiment, any failed condition keeps v1 as the default release. v2 is offered as a labelled research release, and nothing was tuned after seeing the result.</p>
             </article>
             <article class="panel"><div class="panel-heading"><div><p class="eyebrow">WHAT THE RESULTS DO NOT ESTABLISH</p><h2>Limitations</h2></div><span class="chip neutral">Read before use</span></div>
               <ul class="data-list">
-                <li>Most of the signal is taxonomic. On genera absent from training, the model is close to chance (within-cluster AUROC about 0.50).</li>
+                <li>Performance is taxonomy-associated. Overall unseen-genus development AUROC is 0.733 on selection and 0.662 on calibration. The approximately 0.50 cluster-residual diagnostic is a different analysis.</li>
+                <li>The sealed holdout includes close development relatives; hash sealing does not establish biological independence.</li>
                 <li>Labels are operational proxies from PathogenFinder2, not clinical outcomes.</li>
                 <li>The confidence tier was chosen after seeing calibration data and is exploratory.</li>
-                <li>Bacteria only. Not clinically validated. Not for diagnosis.</li>
+                <li>This holdout evaluates bacterial assemblies. Clinical validation is outside the study’s scope.</li>
               </ul>
             </article>
           </div>
 
           <article class="panel">
-            <div class="panel-heading"><div><p class="eyebrow">TRAINING DATA</p><h2>v2 dataset roles</h2></div><span class="chip neutral">9,200 genomes, 719 genera</span></div>
+            <div class="panel-heading"><div><p class="eyebrow">TRAINING DATA</p><h2>v2 dataset roles</h2></div><span class="chip neutral">7,952 active development genomes</span></div>
             <div class="table-scroll"><table>
               <thead><tr><th>Role</th><th>Genomes</th><th>Pathogenic / non-pathogenic</th><th>Constraint</th></tr></thead>
               <tbody>
@@ -173,6 +229,7 @@
                 <tr><td>Selection</td><td>1,200</td><td>656 / 544</td><td>genera not in training</td></tr>
                 <tr><td>Calibration, unseen genera</td><td>552</td><td>260 / 292</td><td>genera not in training</td></tr>
                 <tr><td>Calibration, seen genera</td><td>600</td><td>454 / 146</td><td>related-genome groups kept apart</td></tr>
+                <tr><td>Unused retained development</td><td>1,115</td><td>1,035 / 80</td><td>excluded from fitting; included in the post hoc audit reference</td></tr>
                 <tr><td>Sealed holdout</td><td>200</td><td>144 / 56</td><td>hash-sealed, opened once</td></tr>
               </tbody>
             </table></div>

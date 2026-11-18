@@ -32,6 +32,7 @@ SOURCE_PATHS = {
     "capstone_evaluation": "outputs/capstone_final_evaluation_v1/final_evaluation_receipt.json",
     "capstone_ckks": "data/reports/capstone_ckks_integration_receipt.json",
     "bacterial_vertical_slice": "data/reports/GCF_002242285.1_bacterial_vertical_slice_v1.json",
+    "pilot_results": "data/reports/pilot/pilot_permutation_null_post_hoc.json",
 }
 
 ACTIVE_SOURCE_KEYS = {
@@ -54,6 +55,7 @@ DOCUMENT_PATHS = {
     "bacterial-completion-plan": "docs/CAPSTONE_BACTERIAL_COMPLETION_PLAN.md",
     "biological-pda-ablation": "data/reports/BIOLOGICAL_PDA_ABLATION_REPORT.md",
     "real-bacterial-vertical-slice": "data/reports/GCF_002242285.1_bacterial_vertical_slice_v1.md",
+    "pilot-results": "data/reports/pilot/pilot_permutation_null_post_hoc.md",
 }
 
 REQUIRED_COLUMNS = {
@@ -164,6 +166,45 @@ class ProjectDataService:
             "sealed_test_evaluated": True,
             "capstone_experiment_status": "FINAL_TEST_EVALUATION_COMPLETE",
             "capstone_sealed_test_evaluated_once": True,
+        }
+
+    def pilot_results(self) -> dict[str, Any]:
+        """Project the corrected pilot receipt into aggregate cohort comparisons."""
+        receipt = self._read_json("pilot_results")
+        if receipt.get("status") != "POST_HOC_CORRECTION":
+            raise SourceDataError("the corrected pilot receipt is unavailable")
+
+        def cohort(run: str, subset: str, label: str) -> dict[str, Any]:
+            try:
+                rows = receipt["runs"][run]
+                encoder = rows[f"{subset}|dnabert_s"]
+                baseline = rows[f"{subset}|kmer4_baseline"]
+                counts = {key: encoder[key] for key in ("n", "positives", "groups")}
+                if any(type(value) is not int or value != baseline[key] for key, value in counts.items()):
+                    raise ValueError("inconsistent cohort counts")
+                if not 0 < counts["positives"] < counts["n"] or not 1 < counts["groups"] <= counts["n"]:
+                    raise ValueError("invalid cohort counts")
+
+                scores = {}
+                for name, row in (("dnabert_s", encoder), ("kmer4", baseline)):
+                    auc = row["auroc_unseen_clade"]
+                    low, high = row["auroc_ci95_group_bootstrap"]
+                    if not (0 <= auc <= 1 and 0 <= low <= high <= 1):
+                        raise ValueError("invalid AUROC or interval")
+                    scores[name] = {"auroc": auc, "interval95": [low, high]}
+                return {"label": label, **counts, **scores}
+            except (KeyError, TypeError, ValueError) as exc:
+                raise SourceDataError(f"invalid pilot result for {run}/{subset}") from exc
+
+        return {
+            "schema_version": "helixguard-pilot-results-api-v1",
+            "virus": [
+                cohort("virus_ge2000_primary", "all", "Primary cohort"),
+                cohort("virus_ge2000_primary", "human_vs_vertebrate_negatives", "Vertebrate-host comparison"),
+                cohort("virus_ge6000_sensitivity", "all", "Longer-sequence cohort"),
+                cohort("virus_ge6000_sensitivity", "human_vs_vertebrate_negatives", "Longer sequences, vertebrate hosts"),
+            ],
+            "fungi": [cohort("fungi_all", "all", "Curated fungal cohort")],
         }
 
     def capstone_results(self) -> dict[str, Any]:

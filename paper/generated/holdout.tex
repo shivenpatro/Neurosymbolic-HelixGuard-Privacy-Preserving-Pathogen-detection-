@@ -1,0 +1,31 @@
+% Generated from saved evidence by tools/paper/finalize_paper.py
+\begin{table*}[t]
+\caption{Original holdout results ($n=200$, P/N=144/56) and separately labelled post hoc AUROC strata.}
+\label{tab:holdout}
+\centering
+\small
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Metric & v1 & Frozen v2 & Tuned v2 \\
+\midrule
+AUROC [95\% CI] & 0.713 [0.615, 0.805] & 0.792 [0.713, 0.866] & 0.814 [0.740, 0.883] \\
+AUPRC & 0.813 & 0.898 & 0.907 \\
+Accuracy & 0.705 & 0.805 & 0.820 \\
+Sensitivity & 0.722 & 0.938 & 0.938 \\
+Specificity & 0.661 & 0.464 & 0.518 \\
+Macro-F1 & 0.668 & 0.723 & 0.750 \\
+MCC & 0.353 & 0.475 & 0.521 \\
+Brier $\downarrow$ & 0.220 & 0.158 & 0.156 \\
+ECE(10) $\downarrow$ & 0.203 & 0.082 & 0.110 \\
+Operating threshold & 0.600 & 0.400 & 0.350 \\
+TP/TN/FP/FN & 104/37/19/40 & 135/26/30/9 & 135/29/27/9 \\
+\midrule
+\multicolumn{4}{l}{\emph{Post hoc strata: nearest-development sketch-estimated ANI}} \\
+$<0.95$; $n=52$, P/N=33/19 & 0.872 [0.759, 0.954] & 0.887 [0.773, 0.968] & 0.923 [0.842, 0.984] \\
+$0.95$--$<0.98$; $n=30$, P/N=25/5 & 0.536 [0.071, 0.929] & 0.856 [0.630, 1.000] & 0.816 [0.551, 1.000] \\
+$\ge0.98$; $n=118$, P/N=86/32 & 0.652 [0.515, 0.788] & 0.735 [0.629, 0.841] & 0.750 [0.641, 0.859] \\
+\bottomrule
+\end{tabular}
+
+\par\smallskip\parbox{\textwidth}{\footnotesize Full-cohort intervals use the original 5,000-resample group bootstrap; stratum intervals use the later audit (2,000 resamples). The stratum reference is all 9,067 retained records, including unused records. TP/TN/FP/FN are true positives/true negatives/false positives/false negatives. Strata were defined after inspecting the holdout; they are not confirmatory tests.}
+\end{table*}

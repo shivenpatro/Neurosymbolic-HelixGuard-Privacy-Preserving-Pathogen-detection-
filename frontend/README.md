@@ -1,9 +1,10 @@
 # HelixGuard localhost research prototype
 
-The browser UI is served by the Python service on `127.0.0.1`. Historical
-capstone, evidence and governance views remain read-only. The Analyze FASTA
-page sends one bounded JSON request to `POST /api/v1/analyses` and retrieves
-schema-valid JSON/Markdown reports through allowlisted analysis IDs.
+The browser console is served by the Python service on `127.0.0.1`.
+
+- **Bacteria** submits one bounded request to `POST /api/v2/analyses` and retrieves validated JSON and Markdown reports through allowlisted analysis IDs. The CLI defaults to v1.
+- **Viruses** and **Fungi** use the read-only `GET /api/pilot-results` endpoint. It reads the [corrected evaluation receipt](../data/reports/pilot/pilot_permutation_null_post_hoc.json) and returns cohort counts, DNABERT-S and 4-mer AUROC, and their 95% intervals. Sample-level inference is available for bacterial assemblies.
+- **How it works** and **Bacterial model results** explain the bacterial architecture, the one-time holdout, and the failed v2 promotion gate.
 
 The UI never supplies server filesystem paths. Raw FASTA is processed in the
 trusted local application and is not persisted by default. Only CKKS
@@ -25,5 +26,4 @@ node --check .\frontend\app.js
 node .\frontend\smoke-check.mjs
 ```
 
-This is not a production or clinical interface. Every active result displays
-`NOT_CALIBRATED`, `RESEARCH USE ONLY` and review-required status.
+Every scored result requires expert review. The v2 browser result includes a calibrated probability, exploratory tier, and evidence review disposition.

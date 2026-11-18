@@ -3,16 +3,16 @@
 **Privacy-preserving AI-based pathogen detection (bacterial pathogenic-capacity screening, human context)**
 
 Audience: teammates, faculty reviewers, and anyone who needs the whole project in one document.
-Status date: 9 to 12 November 2026. Research prototype. **Not a clinical or diagnostic tool.**
+Status date: publication revision, 13 November 2026. Historical results are preserved; current passages below incorporate the later audit. Research prototype. **Not a clinical or diagnostic tool.**
 
 Companion documents (more detail on each topic):
-`README.md` · `docs/training/CAPSTONE_MODEL_CARD_V2.md` · `docs/data/V2_DATA_SHEET.md` · `configs/CAPSTONE_EXPERIMENT_PROTOCOL_V2.md` · `docs/V2_DELIVERABLES_INDEX.md` · `MODEL_COMPARISON_*.md` · `paper/helixguard_ieee.pdf` (6-page IEEE paper) · `figures/`
+`README.md` · `docs/training/CAPSTONE_MODEL_CARD_V2_CORRECTED.md` · `docs/data/V2_DATA_SHEET_CORRECTED.md` · `configs/CAPSTONE_EXPERIMENT_PROTOCOL_V2.md` · `docs/V2_DELIVERABLES_INDEX.md` · `MODEL_COMPARISON_*.md` · `paper/helixguard_ieee.pdf` (6-page IEEE paper) · `figures/`
 
 ---
 
 ## 1. One-paragraph summary
 
-HelixGuard takes a bacterial genome (a FASTA file) and returns a **screening lean**: pathogenic capacity likely, unlikely or uncertain, with a probability, a confidence tier, a "how familiar is this genome to the training data" band, and rule-based gene-level evidence where available. The genome is turned into a numeric embedding by a DNA language model (DNABERT-S). The embedding is scored by linear classifier heads **under CKKS homomorphic encryption**, so the scoring server never sees the embedding in plaintext and holds no secret key. The project has two releases. **v1** (933 genomes, frozen) is the default. **v2** (9,200 development genomes, LoRA-tuned encoder, calibration, familiarity index) was evaluated once on a sealed 200-genome holdout. v2 scored better on most metrics (AUROC 0.814 vs 0.713) but **failed one pre-declared gate (specificity)**, so by the rules written beforehand **v2 was not promoted and v1 remains the default**. v2 is available as a labelled research release.
+HelixGuard takes a bacterial genome (a FASTA file) and returns a **screening lean**: pathogenic capacity likely, unlikely or uncertain, with a probability, a confidence tier, a "how familiar is this genome to the training data" band, and rule-based gene-level evidence where available. The genome is turned into a numeric embedding by a DNA language model (DNABERT-S). The embedding is scored by linear classifier heads **under CKKS homomorphic encryption**, so the scoring server never sees the embedding in plaintext and holds no secret key. The project has two releases. **v1** (933 genomes, frozen) is the default. **v2** (7,952 active development genomes from 9,200 candidates, LoRA-tuned encoder, calibration, familiarity index) was evaluated once on a sealed 200-genome holdout. v2 scored better on most metrics (AUROC 0.814 vs 0.713) but **failed one pre-declared gate (specificity)**, so by the rules written beforehand **v2 was not promoted and v1 remains the default**. v2 is available as a labelled research release.
 
 ---
 
@@ -27,9 +27,9 @@ Given a bacterial assembly, estimate whether the organism has the capacity to ca
 - **Privacy.** Uploading a raw sequence to a service may be unacceptable.
 
 ### 2.3 Contributions (what is novel)
-1. **Pre-declared, leakage-controlled evaluation.** Protocol, gates and seeds written before training; homology grouping (ANI ≥ 0.98); genus-disjoint selection and calibration sets; a 200-genome holdout sealed by SHA-256 hash and opened exactly once; ten pass/fail promotion gates; every deviation logged. The result is reported as it fell, including the failed gate.
-2. **Taxonomy diagnostic.** A genus-prior baseline and within-cluster AUROC separate "recognises the genus" from "learned something inside a genus". Result: most signal is taxonomic; on genera never seen in training the model is near chance.
-3. **Familiarity index and confidence tier.** A data-driven trust signal: how close is the query genome (FracMinHash containment) to the 5,600 training genomes. Development AUROC falls from 0.964 (very familiar) to 0.691 (unfamiliar).
+1. **Versioned evaluation.** Protocol, gates, seeds and development amendments are recorded; active roles use homology grouping and genus-disjoint selection/unseen calibration. The 200-record holdout was locally hash-sealed and evaluated once. Close relatives and later subset corrections limit independence. The failed promotion condition is retained.
+2. **Taxonomy diagnostic.** A genus prior and a cluster-residual diagnostic examine taxonomic association. Overall unseen-genus development performance and residualised mixed-cluster AUROC are different analyses; the latter does not establish that all unseen-genus performance is near chance.
+3. **Familiarity index and confidence tier.** A data-driven trust signal: how close is the query genome (FracMinHash containment) to the 5,600 training genomes. Corrected development AUROC ranges from 0.968 (very familiar) to 0.674 (unfamiliar); this does not guarantee individual accuracy.
 4. **Encrypted 21-head ensemble.** One primary head and 20 bootstrap heads scored under CKKS, with a versioned bundle and fail-closed validation (bad version, malformed ciphertext, extra field, wrong dimension and short bundle are all rejected).
 5. **Neuro-symbolic evidence.** Pushdown-automaton (PDA) checks of gene order and hierarchy for type III secretion system (T3SS), antimicrobial resistance (AMR) and AB5 toxin (cholera toxin) evidence packs. Evidence supports the lean and never overrides the score.
 
@@ -86,7 +86,7 @@ Honest-but-curious server. The client embeds and encrypts; the server computes d
 - Calibrated probability (operating threshold 0.35)
 - Confidence tier: HIGH, MEDIUM or LOW (exploratory 15% policy)
 - Familiarity band: VERY_FAMILIAR, FAMILIAR, DISTANT or UNFAMILIAR
-- Bootstrap spread over the 21 heads (covers the head only, not the encoder)
+- Bootstrap spread over 20 resampled heads, alongside one primary head (head disagreement only, not total uncertainty)
 - Symbolic evidence (when an annotation pack applies)
 - A small review disclaimer (`requires_review` stays true)
 
@@ -96,10 +96,10 @@ Honest-but-curious server. The client embeds and encrypts; the server computes d
 
 ## 5. Frontend and user workflow
 
-The frontend is a **local, loopback-only** web app (not designed for network exposure or multiple users).
+The local browser console has a **Bacteria** screening workspace and separate **Viruses** and **Fungi** pilot workspaces. The pilot pages show saved cohort counts, AUROC, and bootstrap intervals from `GET /api/pilot-results`.
 
 1. Start the server: `python -B src/helixguard/application/server.py --port 4173`, open the printed localhost address.
-2. Upload a bacterial FASTA and fill the small metadata form (declared domain = bacteria).
+2. In **Bacteria**, upload a bacterial FASTA and fill the metadata form.
 3. The app runs the pipeline: guard checks → windows → embedding → encrypted scoring → calibration → familiarity and tier → evidence.
 4. The result page shows the **screening lean as the headline**, probability, confidence tier, familiarity band, uncertainty spread and evidence panel. The "review required" wording is a small disclaimer, not the headline.
 5. Reports are saved (`outputs/user_analyses_v2/` for v2) and can be re-verified with the CLI (`verify-report`).
@@ -144,10 +144,10 @@ Labels come from **PathogenFinder2** (Ferrer Florensa et al., Bioinformatics 202
 | Unused | 1,115 | | | |
 | **Sealed holdout** | **200** | **144** | **56** | 84 genera; SHA-256 `a9f8e512f…5359ed90f` |
 
-Holdout novelty strata (recorded before scoring): **78 "novel"** genomes (nearest development ANI < 0.95: 55 P / 23 N) and **122 "close"** (ANI ≥ 0.98: 89 P / 33 N). 49 of the 200 belong to genera absent from training (not analysed separately yet).
+The original 78/122 subset labels were defective. The post hoc corrected sketch-estimated ANI strata against all 9,067 retained development records, including unused, contain **52 / 30 / 118** records below 0.95 / 0.95 to below 0.98 / at least 0.98 (P/N 33/19, 25/5, 86/32). Against training alone counts are 82/30/88. Forty-nine holdout genomes have genera absent from training; no separate result is established here.
 
 A first role draft was rejected before any use (a check failed); its files are kept as `bacterial_v2_roles_rejected_draft1.*`.
-Manifests: `data/manifests/v2/`. Full data sheet: `docs/data/V2_DATA_SHEET.md`.
+Manifests: `data/manifests/v2/`. Full data sheet: `docs/data/V2_DATA_SHEET_CORRECTED.md`.
 
 ---
 
@@ -182,10 +182,10 @@ Maximum containment of the query sketch in any of the 5,600 training sketches:
 
 | Band | Containment | Dev AUROC | n |
 |---|---|---|---|
-| VERY_FAMILIAR | ≥ 0.30 | 0.964 | 103 |
-| FAMILIAR | 0.05 to 0.30 | 0.907 | 387 |
-| DISTANT | 0.005 to 0.05 | 0.758 | 718 |
-| UNFAMILIAR | < 0.005 | 0.691 | 1,144 |
+| VERY_FAMILIAR | ≥ 0.30 | 0.968 | 235 |
+| FAMILIAR | 0.05 to 0.30 | 0.917 | 331 |
+| DISTANT | 0.005 to 0.05 | 0.760 | 818 |
+| UNFAMILIAR | < 0.005 | 0.674 | 968 |
 
 ---
 
@@ -238,11 +238,11 @@ Note: tuned selection AUROC is 0.723 in the training receipt (16 windows), 0.733
 | 2,800 | 0.911 | 0.682 |
 | 5,600 | 0.922 | 0.650 |
 
-More data of the same kind helps known genera only.
+In this frozen-encoder experiment, the trend is clearer for known genera. Three smaller subsamples and one full-size fit do not establish a general law about data volume.
 
 ### 9.4 Taxonomy diagnostic
 - Known genera: model AUROC **0.907** vs genus-prior alone **0.877**.
-- Within-cluster AUROC: **0.652** on known genera, **0.495 / 0.503** on the two unseen-genus sets (chance).
+- Cluster-residual AUROC: **0.652** on known genera, **0.495 / 0.503** on selected mixed-label clusters from unseen calibration/selection. Each cluster mean logit is subtracted before pooling; this is not pure same-cluster pairwise AUROC or overall unseen-genus performance.
 
 ### 9.5 v1 vs v2 on development genomes v1 never saw
 | Subset | n | v1 | v2 tuned |
@@ -252,7 +252,7 @@ More data of the same kind helps known genera only.
 | Unseen by both: selection | 400 | 0.481 | 0.568 |
 | Unseen by both: calibration | 262 | 0.668 | 0.608 |
 
-v1's apparent lead on the whole unseen set arises because v1 had seen many of those genera. On genera unseen by both, both models are near chance.
+v1 had seen some genera absent from v2 training, so these are not equivalent novelty tests. The smaller shared-unseen subsets have different, uncertain results; they do not establish that all unseen-genus performance is near chance.
 
 ### 9.6 Sealed holdout (n=200; 144 P / 56 N), one-time result
 | Metric | v1 | v2 frozen | v2 tuned |
@@ -267,34 +267,19 @@ v1's apparent lead on the whole unseen set arises because v1 had seen many of th
 | Brier (lower better) | 0.220 | 0.158 | **0.156** |
 | ECE (lower better) | 0.203 | **0.082** | 0.110 |
 
-AUROC 95% group-bootstrap CIs (full 200): v1 0.615 to 0.805 · v2 frozen 0.713 to 0.866 · v2 tuned 0.740 to 0.883. Paired bootstrap: P(v2 macro-F1 > v1) = 0.98, difference CI [+0.006, +0.155] (lower end near zero).
+AUROC 95% group-bootstrap CIs (full 200): v1 0.615 to 0.805 · v2 frozen 0.713 to 0.866 · v2 tuned 0.740 to 0.883. Paired bootstrap: 0.9814 of resamples favour v2 macro-F1, difference CI [+0.006,+0.155]. This is not a posterior probability. Groups were not class-stratified despite the protocol; separate AUROC intervals are not a paired difference test.
 
-**Novel subset (n=78, ANI < 0.95; 55 P / 23 N)**
-| Metric | v1 | v2 frozen | v2 tuned |
-|---|---|---|---|
-| AUROC | 0.788 | 0.864 | 0.892 |
-| AUPRC | 0.846 | 0.934 | 0.953 |
-| Accuracy | 0.692 | 0.808 | 0.846 |
-| Sensitivity | 0.655 | 0.891 | 0.945 |
-| Specificity | 0.783 | 0.609 | 0.609 |
-| Macro-F1 | 0.675 | 0.759 | 0.798 |
-| MCC | 0.399 | 0.522 | 0.612 |
+**Corrected post hoc strata: sketch-estimated ANI to all retained development, including unused records.**
 
-**Close subset (n=122, ANI ≥ 0.98; 89 P / 33 N)**
-| Metric | v1 | v2 frozen | v2 tuned |
-|---|---|---|---|
-| AUROC | 0.662 | 0.747 | 0.758 |
-| AUPRC | 0.797 | 0.882 | 0.881 |
-| Accuracy | 0.713 | 0.803 | 0.803 |
-| Sensitivity | 0.764 | 0.966 | 0.933 |
-| Specificity | 0.576 | 0.364 | 0.455 |
-| Macro-F1 | 0.658 | 0.689 | 0.715 |
-| MCC | 0.322 | 0.446 | 0.456 |
+| Estimated ANI | n (P/N) | v1 AUROC | Frozen v2 | Tuned v2 [95% CI] |
+|---|---:|---:|---:|---:|
+| Below 0.95 | 52 (33/19) | 0.872 | 0.887 | 0.923 [0.842,0.984] |
+| 0.95 to below 0.98 | 30 (25/5) | 0.536 | 0.856 | 0.816 [0.551,1.000] |
+| At least 0.98 | 118 (86/32) | 0.652 | 0.735 | 0.750 [0.641,0.859] |
 
-The novel subset scores higher than the close subset for all models. That is the opposite of a simple leakage story, but the subsets contain only 23 and 33 non-pathogenic genomes and the difference was not tested.
+Source: corrected overlap audit, with 2,000-resample group-bootstrap intervals. These descriptive strata were defined post hoc; differences were not tested. Original 78/122 subset results remain in historical files but are superseded for interpretation.
 
-**Confidence tier on the holdout (v2):** HIGH n=102 accuracy 0.853 · MEDIUM n=16 accuracy 0.875 · LOW n=82 accuracy 0.768.
-**Familiarity band on the holdout (v2, accuracy):** VERY_FAMILIAR n=86 0.872 · FAMILIAR n=46 0.783 · DISTANT n=29 0.724 · UNFAMILIAR n=39 0.821 (not monotonic; samples are small).
+**Holdout confidence-tier accuracies are withdrawn** after the lookup correction; no new tier evaluation was performed. Corrected familiarity counts are 112/25/32/31 and binary operating-threshold accuracies 0.821/0.920/0.750/0.806, which are not monotonic.
 
 ### 9.7 Promotion decision
 Nine of ten conditions passed. **The specificity condition failed (0.518 vs required ≥ 0.661 and ≥ 0.60).**
@@ -302,7 +287,7 @@ Decision: **`NOT_PROMOTED_V1_REMAINS_ACTIVE`**. v2 tuned is retained as a resear
 
 | Condition | Result |
 |---|---|
-| P(macro-F1 improves) ≥ 0.90 | 0.98, pass |
+| Bootstrap fraction favouring macro-F1 improvement ≥ 0.90 | 0.9814, original pass |
 | Macro-F1 gain ≥ 0.03 | +0.082, pass |
 | MCC gain ≥ 0.03 | +0.168, pass |
 | Specificity ≥ v1 and ≥ 0.60 | 0.518, **fail** |
@@ -311,11 +296,11 @@ Decision: **`NOT_PROMOTED_V1_REMAINS_ACTIVE`**. v2 tuned is retained as a resear
 | AUROC loss ≤ 0.02 | pass |
 | Calibrated Brier not worse than raw | pass |
 | Calibrated ECE ≤ 0.12 and not worse | pass |
-| Novel-subset macro-F1 not below v1 | pass |
+| Original subset macro-F1 guard | recorded pass; subset label defective, corrected strata post hoc only |
 
 ### 9.8 Privacy and performance
 - Development check (5 genomes): max logit error 2.67e-6.
-- Holdout (200 genomes, 21 heads): max error **1.09e-5**, all decisions agree with plaintext, **no secret key on the server**.
+- Holdout (200 genomes, 21 heads): max error **1.09e-5**, all raw-logit signs agree at zero with plaintext (not a separate check of every calibrated cut-off), **no secret key on the server**.
 - Server compute about 0.39 s, wall about 1.75 s per genome after embedding; full analysis about 11.4 s on one RTX 5080.
 - Fail-closed tests (version mismatch, malformed ciphertext, extra field, wrong dimension, short bundle): all rejected.
 
@@ -345,8 +330,8 @@ Decision: **`NOT_PROMOTED_V1_REMAINS_ACTIVE`**. v2 tuned is retained as a resear
 
 ## 11. Limitations (read before presenting)
 
-1. **Taxonomy dominates.** Unseen-genus performance is near chance (within-cluster AUROC ≈ 0.50). "Novel" in the holdout means low ANI to development data, not absent genus.
-2. **Small negative class.** The holdout has only 56 non-pathogenic genomes (23 in the novel subset); specificity estimates are wide.
+1. **Taxonomic association.** Overall unseen-genus development AUROC is 0.733/0.662; the approximately 0.50 cluster-residual diagnostic is a different analysis. Corrected low-similarity strata are post hoc and do not mean absent genus.
+2. **Small negative class.** The holdout has 56 source-negative genomes; corrected strata have 19/five/32. Specificity and subgroup estimates are uncertain.
 3. **Specificity failure.** v2 over-calls pathogenic capacity (specificity 0.518). Fixing the threshold would require a new holdout.
 4. **Exploratory tier.** The 15% confidence policy was chosen after seeing calibration data.
 5. **Uncertainty covers the head only,** not the encoder.
@@ -400,13 +385,13 @@ python -B src\helixguard\application\server.py --port 4173
 python -m pytest tests\analysis tests\application tests\biological -q
 node frontend\smoke-check.mjs
 
-# rebuild figures / evidence manifest (no model is run)
-python docs\make_v2_figures.py
-python docs\make_v2_architecture_svg.py
-python docs\build_v2_manifest.py
+# publication-only tables / figures / consistency (no model is fitted)
+python tools\paper\finalize_paper.py build
+python tools\paper\build_figures.py
+python tools\paper\finalize_paper.py check
 ```
 **Never re-run** `tools/training/v2_sealed_holdout.py`; it is overwrite-protected and the holdout is spent.
-Last verified test status: analysis 33 passed (1 skipped), application 21, evidence 26, biological 38, model interface 11; frontend syntax and smoke checks pass. The privacy and training test suites were not re-run after the v2 changes.
+Publication revision verification: **175 Python tests run, 174 passed and one opt-in real-model smoke test skipped**. Suites: analysis 42 (one skipped), application 21, biological 38, evidence 26, model interface 11, training 11, privacy 12, data 11, paper consistency 3. Application/privacy loopback tests pass with localhost access enabled. Frontend syntax/structural checks and PDF/numeric checks pass. These checks do not establish independent biological validity. Do not regenerate the original evidence manifest; use the additive finalisation manifest after PDF verification.
 
 ---
 
@@ -461,30 +446,30 @@ The verdict string and probability pass through unchanged. Evidence only decides
 | Hierarchy and binding | 100 | 4% | 4% | 4% | 100% |
 | Harmless rewrites wrongly flagged | 12 | 0% | 0% | 0% | 0% |
 
-What this shows: the hierarchical verifier is sound and strictly stronger than weaker checks. What it does not show: independent validation (the corruptions target checks the PDA implements) or any improvement in detection accuracy (only three reference genomes carry rule packs). Evidence must be supplied as an annotation file; it is not derived from the uploaded DNA. Details and wording for the defence: `docs/NEUROSYMBOLIC_DESIGN_AND_EVIDENCE.md`.
+The full verifier detects all tested corruptions; comparators deliberately omit checks. This does not establish formal soundness or a general theoretical expressiveness advantage. What it does not show: independent validation (the corruptions target checks the PDA implements) or any improvement in detection accuracy (only three reference genomes carry rule packs). Evidence must be supplied as an annotation file; it is not derived from the uploaded DNA. Details and wording for the defence: `docs/NEUROSYMBOLIC_DESIGN_AND_EVIDENCE.md`.
 
-### 16.2 Virus and fungi: exploratory pilot (not part of the app)
-Scripts: `tools/pilot/`. Label manifests: `data/manifests/pilot/`. Results: `data/reports/pilot/`. Small saved heads: `outputs/virus_pilot/` and `outputs/fungi_pilot/`. All pilot outputs are marked `EXPLORATORY_NOT_FOR_APP`; the router still disables viral and fungal inputs.
+### 16.2 Virus and fungi: exploratory studies
+Scripts and receipts are under `tools/pilot/` and `data/reports/pilot/`. The browser workspaces display aggregate results from the corrected receipt. The analysis router accepts bacterial assemblies for live screening.
 
-- **Encoder:** frozen base DNABERT-S (no LoRA adapter, which was trained on bacterial labels). **Head:** class-balanced ridge linear classifier. **Evaluation:** whole virus families or fungal genera held out; no sealed holdout is possible at this size.
+- **Encoder:** frozen base DNABERT-S (no LoRA adapter, which was trained on bacterial labels). **Head:** class-balanced ridge linear classifier. **Evaluation:** whole virus families or fungal genera held out; these pilots use clade-held-out cross-validation rather than a sealed holdout.
 - **Virus labels:** Virus-Host DB (human recorded as a host) after removing bacteriophages and unclassified families, because the database also lists phages and gut-metagenome entries with a human "host". Labels are weak and partly noisy.
 - **Fungal labels:** hand-curated from the WHO Fungal Priority Pathogens List plus established human pathogens, against model, industrial and plant species.
 - **Minimum genome length:** 2,000 clean bases, fixed in advance on coverage grounds (one full window); a 6,000-base run is reported only as a sensitivity check.
 
-| Set | n | DNABERT-S AUROC (95% CI), clade held out | 4-mer baseline | Shuffled-label 95th percentile |
-|---|---|---|---|---|
-| Fungi, by genus | 52 | 0.554 (0.36 to 0.78) | 0.504 | 0.693 |
-| Virus, at least 2,000 bases, by family | 384 | 0.590 (0.52 to 0.66) | 0.649 | 0.610 |
-| Virus vs non-human vertebrate hosts | 307 | 0.547 (0.47 to 0.61) | 0.574 | 0.610 |
-| Virus, at least 6,000 bases (sensitivity) | 286 | 0.541 (0.47 to 0.62) | 0.609 | 0.609 |
+| Set | n (P/N) | DNABERT-S AUROC [95% CI] | 4-mer AUROC [95% CI] |
+|---|---:|---:|---:|
+| Fungi, genus held out | 52 (24/28) | 0.554 [0.355,0.776] | 0.504 [0.311,0.769] |
+| Virus, at least 2,000 bases | 384 (155/229) | 0.590 [0.516,0.661] | 0.649 [0.588,0.709] |
+| Virus, vertebrate-host negatives | 307 (155/152) | 0.554 [0.487,0.619] | 0.559 [0.491,0.626] |
+| Virus, at least 6,000 bases | 286 (128/158) | 0.541 [0.467,0.617] | 0.609 [0.541,0.680] |
 
-Conclusion: no run exceeds what shuffled labels produce, and a simple 4-mer composition baseline does as well as or better than the language model. The pilot shows that the data pipelines and evaluation method work. It does not show a usable virus or fungal detector, and the validated scope remains bacterial.
+Current source: `pilot_permutation_null_post_hoc.json`, with subset-specific fitting. Earlier shared-null plots and "no run exceeds shuffled labels" wording are superseded. These small, weakly labelled sets do not establish dependable cross-clade transfer. A higher baseline point estimate does not establish a mechanism. Exploratory global-label permutation diagnostics, actual 100/200 draw counts, exchangeability assumptions and unadjusted p-values are in the separate supplement. Absence from WHO priorities is not a negative pathogenicity label; larger published resources exist.
 
-### 16.3 Frontend (simplified)
-The local web app now has three pages: **Screen a genome** (the live v2 tuned screening flow, with optional annotation upload for the evidence check), **How it works**, and **Model and results**. The result view shows the verdict first, then confidence tier, similarity band, model, encrypted-scoring and evidence panels, and a plain-language explanation of the review outcome. A test battery against the running service (`tools/demo/frontend_v2_test.py`, report in `data/reports/v2/frontend_test_report.json`) recorded 36 passed and 0 failed; it ran before the page was simplified and before the reconciliation change, and the application test suite was not re-run afterwards. Ready-made inputs are generated by `tools/demo/make_test_inputs.py` into `test_inputs/`.
+### 16.3 Frontend
+**Bacteria** runs v2 screening with optional annotations. **Viruses** and **Fungi** show saved study results with cohort counts, baselines, and uncertainty intervals. **How it works** and **Bacterial model results** document the deployed research pipeline and its evaluation. The historical `frontend_test_report.json` records an earlier 36-case run.
 
 ### 16.4 Paper
-`paper/helixguard_ieee.tex` and `paper/helixguard_ieee.pdf`: a 6-page IEEE-format paper covering the bacterial study, the neuro-symbolic verification and the virus and fungi extension, with figures generated by `docs/make_v2_figures.py` and `docs/make_neurosymbolic_figures.py`. Author names are placeholders to be filled in.
+`output/pdf/capstone_final_version.pdf` is the submitted six-page version. The earlier `paper/helixguard_ieee.pdf` contains five source-generated tables and has a separate supplement with methods, LoRA epochs and permutation diagnostics. The [deliverables index](docs/V2_DELIVERABLES_INDEX.md) identifies both versions and their sources.
 
 ### 16.5 Safety net
 A read-only snapshot of all models, results, manifests, code and the paper exists at `capstone-final-BACKUP-2026-11-11-v2-final` (created by `tools/maintenance/backup_snapshot.ps1`, SHA-256 manifest included), and the git tag `v2-final-2026-11-11` marks the finished bacterial state before this addendum.
@@ -507,4 +492,4 @@ What was wrong and what changed (full before/after table: `paper/CHANGELOG_POST_
 4. **Pilot permutation null.** The old null gave each clade a random label. The new one (`tools/pilot/post_hoc_null.py`) permutes the observed labels across genomes within each analysed subset. See `data/reports/pilot/pilot_permutation_null_post_hoc.md`; the conclusion is worded "does not establish dependable cross-clade performance".
 5. **Wording and format.** Statistical wording fixed, related work added, IEEE conference template, redrawn figures; see the change log.
 
-Viva points: v2 was not promoted; unseen-genus performance is near chance; 118 of 200 holdout genomes have a close development relative; the holdout is "sealed" but not fully independent; the pilot is exploratory; the corrections were made after the holdout was opened and are labelled as such.
+Viva points: v2 was not promoted; unseen-genus generalisation is limited and the residual diagnostic must not be confused with overall performance; 118 of 200 holdout genomes have a close development relative; the holdout is "sealed" but not fully independent; the pilot is exploratory; the corrections were made after the holdout was opened and are labelled as such.

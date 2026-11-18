@@ -1,0 +1,19 @@
+% Generated from saved evidence by tools/paper/finalize_paper.py
+\begin{table*}[t]
+\caption{Exploratory pilots: leave-one-family-out for viruses and leave-one-genus-out for fungi.}
+\label{tab:pilots}
+\centering
+\small
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Dataset & $n$ (P/N) & DNABERT-S AUROC [95\% CI] & 4-mer AUROC [95\% CI] \\
+\midrule
+Fungi, held-out genus & 52 (24/28) & 0.554 [0.355, 0.776] & 0.504 [0.311, 0.769] \\
+Virus, $\ge2{,}000$ bases & 384 (155/229) & 0.590 [0.516, 0.661] & 0.649 [0.588, 0.709] \\
+Virus, vertebrate-host negatives & 307 (155/152) & 0.554 [0.487, 0.619] & 0.559 [0.491, 0.626] \\
+Virus, $\ge6{,}000$ bases & 286 (128/158) & 0.541 [0.467, 0.617] & 0.609 [0.541, 0.680] \\
+\bottomrule
+\end{tabular}
+
+\par\smallskip\parbox{\textwidth}{\footnotesize Frozen base encoder and class-balanced ridge head. Intervals bootstrap clades over saved out-of-fold scores; they do not cover all fitting/selection variation. The 307-record row fits within that subset. Labels are human-host association (virus) or curated human-pathogen status (fungi). Exploratory permutation diagnostics and their assumptions are in Supplement S3.}
+\end{table*}
